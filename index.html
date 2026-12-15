@@ -25,6 +25,9 @@
     --mint-soft:#E4FBF4;
     --amber:#F0A32B;
     --amber-soft:#FFF3DD;
+    --mtn:#F2661C;
+    --mtn-deep:#D9530F;
+    --mtn-soft:#FFF0E7;
     --ivory:#FAF7F1;
     --paper:#FFFFFF;
     --line:#E9E3D8;
@@ -715,6 +718,19 @@
   .study{background:linear-gradient(180deg,#F1FBF7 0%,#F8FBF8 46%,var(--ivory) 100%);}
   .study .section-head{margin-bottom:clamp(24px,3.2vw,34px);}
   .study .section-head p strong{color:var(--ink);}
+  .study .section-head p strong.mtn-pp{color:var(--mtn-deep);font-weight:800;white-space:nowrap;}
+  .study .section-head p{word-break:keep-all;}
+  .mtn-lead{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.42em;
+    margin:0 0 16px;font-size:.95rem;font-weight:700;color:var(--ink-soft);letter-spacing:-.02em;
+  }
+  .mtn-lead b{font-size:1.02rem;font-weight:900;color:var(--ink);letter-spacing:-.03em;}
+  .acc-body strong.mtn-pp{color:var(--mtn-deep);}
+  .mtn-lead .mtn-pp{color:var(--mtn-deep);font-weight:900;}
+  .mtn-lead .mtn-k{
+    display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;
+    background:var(--mtn-soft);color:var(--mtn-deep);font-size:.82rem;font-weight:800;
+  }
   .study-badge-wrap{text-align:center;margin-bottom:clamp(26px,3.6vw,38px);}
   .study-badge{
     display:inline-flex;align-items:center;gap:9px;
@@ -780,7 +796,7 @@
     color:#fff;box-shadow:0 16px 30px -14px rgba(20,190,156,.7);
   }
   .study-cta .btn-mint:hover{transform:translateY(-2px);box-shadow:0 22px 38px -14px rgba(14,156,128,.75);}
-  .study-cta .study-cta-note{display:block;margin-top:12px;font-size:.85rem;color:var(--muted);}
+  .study-cta .study-cta-note{display:block;margin-top:12px;font-size:.85rem;color:var(--muted);word-break:keep-all;}
 
   .class-flow{background:var(--ivory);}
   .class-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
@@ -1953,7 +1969,7 @@
         <p>
           수업에서 배운 표현이 내 것이 되려면, 수업 밖의 반복이 필요합니다.
           그 반복을 돕는 네 가지 학습 프로그램을 수강생에게 무료로 제공합니다.
-          휴대폰에서는 <strong>모어톡 미니노트</strong>로 예습·복습합니다.
+          휴대폰에서는 <strong>모어톡 미니노트</strong>로 <strong class="mtn-pp">예습·복습</strong>합니다.
         </p>
       </div>
 
@@ -2044,11 +2060,16 @@
       </div>
 
       <div class="study-cta" data-reveal>
+        <p class="mtn-lead">
+          <b>모어톡 미니노트</b>
+          <span class="mtn-k">수업 전후 5분</span>
+          <span class="mtn-pp">예습·복습</span> 단어장
+        </p>
         <a class="btn btn-mint" href="/study/">
           📱 모어톡 미니노트 열기
           <svg aria-hidden="true"><use href="#i-arrow"/></svg>
         </a>
-        <span class="study-cta-note">모어톡 미니노트 · 설치 없이 브라우저에서 바로 · 8개 세트 264개 표현 수록</span>
+        <span class="study-cta-note">설치 없이 브라우저에서 바로 · 17개 세트 873개 표현 수록</span>
       </div>
     </div>
   </section>
@@ -2537,7 +2558,7 @@
                 <strong>학생 · 성인 공용</strong>(명작 소설·뮤지컬·영화 스토리 &amp; 실전 회화) 두 갈래로 준비되어 있습니다.
                 스토리북은 한 편을 가볍게 읽는 <strong>단편 에디션</strong>과, 4회차로 깊이 읽고 빈칸으로 복습하는
                 <strong>정규 4파트 에디션</strong>이 있습니다.
-                수업 밖에서는 <strong>매일 아침 업데이트되는 뉴스 단어장</strong>과 <strong>모어톡 미니노트</strong>로 예습·복습하실 수 있습니다.
+                수업 밖에서는 <strong>매일 아침 업데이트되는 뉴스 단어장</strong>과 <strong>모어톡 미니노트</strong>로 <strong class="mtn-pp">예습·복습</strong>하실 수 있습니다.
               </p>
             </div>
           </div>
