@@ -3910,6 +3910,7 @@
       state.checkedByDay[state.day] = d.items.map(function () { return false; });
     }
     state.checked = state.checkedByDay[state.day];
+    state.maskedAll = false;
 
     $("#learnTitle").textContent = set.title;
     $("#learnCount").textContent = d.items.length + "개";
@@ -3943,8 +3944,9 @@
   function renderCards() {
     var items = currentItems();
     var html = items.map(function (it, i) {
+      var on = !!state.checked[i];
       return '' +
-        '<article class="card" data-i="' + i + '">' +
+        '<article class="card' + (on ? " checked" : "") + '" data-i="' + i + '">' +
           '<div class="card-top">' +
             '<span class="card-num" aria-hidden="true">' + String(i + 1).padStart(2, "0") + '</span>' +
             '<div class="card-en">' + esc(it.en) + '</div>' +
@@ -3967,7 +3969,7 @@
           (it.tip ? '<p class="card-tip">💡 ' + esc(it.tip) + '</p>' : '') +
           '<div class="card-actions">' +
             '<button class="btn-listen" data-act="speak">🔊 원어민 듣기</button>' +
-            '<button class="btn-check" data-act="check" aria-pressed="false">✓ 따라 말했어요</button>' +
+            '<button class="btn-check" data-act="check" aria-pressed="' + (on ? "true" : "false") + '">✓ 따라 말했어요</button>' +
           '</div>' +
         '</article>';
     }).join("");
