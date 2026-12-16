@@ -200,14 +200,20 @@
   .rate-btn.on{background:#fff; color:var(--blue2); box-shadow:0 1px 5px rgba(16,35,60,.13)}
   .rate-btn.on::before{content:"✓"; font-size:11px; color:var(--blue)}
 
-  .tool-row{display:flex; align-items:center; gap:8px; margin-bottom:14px}
+  .tool-row{display:flex; align-items:center; gap:8px; margin-bottom:14px; flex-wrap:wrap}
   .chip{
     min-height:44px; display:inline-flex; align-items:center; gap:6px;
     font-size:12px; font-weight:800; color:var(--ink2); background:#fff;
     border:1px solid var(--line); border-radius:12px; padding:0 13px;
   }
   .chip[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:#fff}
-  .chip-static{font-size:11.5px; font-weight:800; color:#9AA6BA; margin-left:auto; padding-right:3px}
+  .chip-static{
+    flex:1 0 100%; margin:2px 0 0 2px; min-width:0; font-size:11.5px; font-weight:800; color:#9AA6BA;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  }
+  @media (min-width:600px){
+    .chip-static{flex:0 1 auto; margin:0 0 0 auto; padding-right:3px}
+  }
 
   .speech-note{
     font-size:11.5px; line-height:1.6; color:#8A5B0A; background:var(--amber-soft);
@@ -239,11 +245,20 @@
     transition:filter .2s, opacity .2s;
   }
   .card.masked .ko{filter:blur(6px); opacity:.5; user-select:none}
+  .card.enmasked .card-en,
+  .card.enmasked .card-meta .ipa,
+  .card.enmasked .card-ex .ex-en,
+  .card.enmasked .card-tip{filter:blur(6px); opacity:.45; user-select:none}
+  .card-ko{flex-wrap:wrap; row-gap:6px}
   .ko-eye{
-    flex:none; min-height:44px; padding:0 12px; border-radius:12px; font-size:11px; font-weight:800;
-    color:var(--muted); background:#F2F5FA; display:inline-flex; align-items:center; gap:3px;
+    flex:none; min-height:44px; padding:0 11px; border-radius:12px; font-size:10.5px; font-weight:800;
+    color:var(--muted); background:#F2F5FA; display:inline-flex; align-items:center; gap:2px;
+    letter-spacing:-.02em; white-space:nowrap;
   }
   .ko-eye:active{background:#E5EBF4}
+  .ko-eye[aria-pressed="true"]{background:#E4EDFA; color:var(--blue2)}
+  .ko-eye.en{background:#F7F1E8; color:#8A6A34}
+  .ko-eye.en[aria-pressed="true"]{background:#FBE7C8; color:#8A5B0A}
   .card-ex{
     display:flex; align-items:center; gap:6px; margin:8px 0 0 31px;
     background:#F8FAFD; border-radius:12px; padding:4px 4px 4px 11px;
@@ -586,6 +601,7 @@
           <p class="intro-text" id="introText">
             <b>🔊 버튼</b>으로 원어민 발음을 듣고, 소리 내어 그대로 따라 말해 보세요.
             뜻은 가려 두고 필요할 때만 확인하면 훨씬 오래 남습니다.
+            <b>🙈 영어 모두 가리기</b>를 켜면 뜻만 보고 영어로 말해 보는 연습이 돼요.
           </p>
           <p class="intro-text" id="articleIntro" hidden>
             <b>📰 원문 기사</b>를 먼저 훑어보고, 기사에 나온 표현만 골라 소리 내어 따라 말해 보세요.
@@ -602,6 +618,7 @@
 
           <div class="tool-row">
             <button class="chip" id="hideAll" aria-pressed="false">👁 뜻 모두 가리기</button>
+            <button class="chip" id="hideEnAll" aria-pressed="false">🙈 영어 모두 가리기</button>
             <span class="chip-static" id="setMeta">Day 1 · 11개 · 약 5분</span>
           </div>
 
@@ -2337,7 +2354,7 @@
               "say": "debut",
               "ipa": "/ˈdeɪbjuː/",
               "pos": "명사·동사",
-              "ko": "데뷔",
+              "ko": "데뷔하다, 데뷔",
               "ex": "The group debuted with a single album.",
               "exKo": "그 그룹은 싱글 앨범으로 데뷔했어요.",
               "tip": "마지막 t는 거의 소리 나지 않아 '데이뷰'처럼 들려요."
@@ -4477,7 +4494,7 @@
           {"en": "refund", "ipa": "/ˈriːfʌnd/", "pos": "단어", "ko": "환불 (명사)", "ex": "I’d like a refund, please.", "tip": "비슷한 말: get my money back"},
           {"en": "exchange + noun for + noun", "say": "exchange coffee for coffee", "ipa": "", "pos": "표현", "ko": "~을 ~로 교환하다", "ex": "Can I exchange this shirt for a larger size?", "tip": ""},
           {"en": "It doesn’t fit.", "say": "It doesn’t fit", "ipa": "", "pos": "표현", "ko": "사이즈가 안 맞아요", "ex": "It doesn’t fit. It’s too tight.", "tip": ""},
-          {"en": "be final sale", "ipa": "", "pos": "표현", "ko": "반품 · 교환 불가", "ex": "These shoes are final sale.", "tip": "비슷한 말: no returns"}
+          {"en": "be final sale", "ipa": "", "pos": "표현", "ko": "반품·교환할 수 없다", "ex": "These shoes are final sale.", "tip": "비슷한 말: no returns"}
         ]},
         {"label": "Unit 6", "name": "약속 변경 · 정중하게 거절하기", "note": "핵심 표현", "items": [
           {"en": "Would you mind + verb-ing?", "say": "Would you mind waiting?", "ipa": "", "pos": "표현", "ko": "~해 주실 수 있나요?", "ex": "Would you mind moving it to Friday?", "tip": "비슷한 말: Could we push it to + day?"},
@@ -4588,6 +4605,7 @@
     }
   ];
   Array.prototype.push.apply(SETS, BOOK_SETS);
+
 
   /* 세트의 전체 표현 = Day 회차를 이어 붙인 것 (홈 집계·공개 훅용) */
   SETS.forEach(function (s) {
@@ -4850,6 +4868,7 @@
     checked: [],
     checkedByDay: {},
     maskedAll: false,
+    enMaskedAll: false,
     quiz: [],
     qi: 0,
     score: 0,
@@ -5128,6 +5147,7 @@
     }
     state.checked = state.checkedByDay[state.day];
     state.maskedAll = false;
+    state.enMaskedAll = false;
 
     var isArt = !!set.article;
     var eb = $("#learnEyebrow");
@@ -5161,6 +5181,9 @@
     var hideAllBtn = $("#hideAll");
     hideAllBtn.setAttribute("aria-pressed", "false");
     hideAllBtn.textContent = "👁 뜻 모두 가리기";
+    var hideEnAllBtn = $("#hideEnAll");
+    hideEnAllBtn.setAttribute("aria-pressed", "false");
+    hideEnAllBtn.textContent = "🙈 영어 모두 가리기";
 
     renderCards();
     updateBar();
@@ -5191,6 +5214,7 @@
     state.set = set;
     state.day = Math.min(Math.max(dayIdx || 0, 0), set.days.length - 1);
     state.maskedAll = false;
+    state.enMaskedAll = false;
     state.locked = false;
 
     renderDays();
@@ -5243,6 +5267,7 @@
           '<div class="card-ko">' +
             '<span class="ko">' + esc(it.ko) + '</span>' +
             '<button class="ko-eye" data-act="mask" aria-pressed="false" aria-label="' + String(i + 1) + '번 뜻 가리기">뜻 가리기</button>' +
+            '<button class="ko-eye en" data-act="enmask" aria-pressed="false" aria-label="' + String(i + 1) + '번 영어 가리기">영어 가리기</button>' +
           '</div>' +
           '<div class="card-ex">' +
             '<div class="ex-body">' +
@@ -5269,11 +5294,17 @@
   $("#cardList").addEventListener("click", function (e) {
     var btn = e.target.closest("[data-act]");
     if (!btn) {
-      /* 뜻 영역을 눌러도 가리기/보이기 토글 */
+      /* 가려진 뜻·영어 영역을 눌러도 가리기/보이기 토글 */
       var ko = e.target.closest(".ko");
       if (ko) {
         var card0 = ko.closest(".card");
-        if (card0 && card0.classList.contains("masked")) toggleMask(card0);
+        if (card0 && card0.classList.contains("masked")) { toggleMask(card0); syncAllChips(); }
+        return;
+      }
+      var enTxt = e.target.closest(".card-en") || e.target.closest(".ex-en") || e.target.closest(".card-tip");
+      if (enTxt) {
+        var card1 = enTxt.closest(".card");
+        if (card1 && card1.classList.contains("enmasked")) { toggleEnMask(card1); syncAllChips(); }
       }
       return;
     }
@@ -5295,6 +5326,12 @@
     }
     if (act === "mask") {
       toggleMask(card);
+      syncAllChips();
+      return;
+    }
+    if (act === "enmask") {
+      toggleEnMask(card);
+      syncAllChips();
       return;
     }
     if (act === "check") {
@@ -5308,13 +5345,57 @@
     }
   });
 
-  function toggleMask(card) {
-    var masked = card.classList.toggle("masked");
-    var btn = card.querySelector(".ko-eye");
-    if (btn) {
-      btn.setAttribute("aria-pressed", masked ? "true" : "false");
-      btn.textContent = masked ? "뜻 보기" : "뜻 가리기";
+  /* ---------- 가리기: 뜻 / 영어 (카드 하나씩, 서로 배타) ---------- */
+  function syncCardMask(card) {
+    var koOn = card.classList.contains("masked");
+    var enOn = card.classList.contains("enmasked");
+    var koBtn = card.querySelector('[data-act="mask"]');
+    if (koBtn) {
+      koBtn.setAttribute("aria-pressed", koOn ? "true" : "false");
+      koBtn.textContent = koOn ? "뜻 보기" : "뜻 가리기";
     }
+    var enBtn = card.querySelector('[data-act="enmask"]');
+    if (enBtn) {
+      enBtn.setAttribute("aria-pressed", enOn ? "true" : "false");
+      enBtn.textContent = enOn ? "영어 보기" : "영어 가리기";
+    }
+  }
+
+  function setCardMask(card, kind, on) {
+    if (!card) return;
+    if (kind === "ko") {
+      card.classList.toggle("masked", !!on);
+      if (on) card.classList.remove("enmasked");   /* 한 카드에서 둘 다 켜지지 않게 */
+    } else {
+      card.classList.toggle("enmasked", !!on);
+      if (on) card.classList.remove("masked");
+    }
+    syncCardMask(card);
+  }
+
+  function toggleMask(card) { setCardMask(card, "ko", !card.classList.contains("masked")); }
+  function toggleEnMask(card) { setCardMask(card, "en", !card.classList.contains("enmasked")); }
+
+  function syncAllChips() {
+    var cards = $$(".card");
+    var koAll = cards.length > 0;
+    var enAll = cards.length > 0;
+    cards.forEach(function (c) {
+      if (!c.classList.contains("masked")) koAll = false;
+      if (!c.classList.contains("enmasked")) enAll = false;
+    });
+    state.maskedAll = koAll;
+    state.enMaskedAll = enAll;
+    var b1 = $("#hideAll");
+    b1.setAttribute("aria-pressed", koAll ? "true" : "false");
+    b1.textContent = koAll ? "👁 뜻 모두 보기" : "👁 뜻 모두 가리기";
+    var b2 = $("#hideEnAll");
+    b2.setAttribute("aria-pressed", enAll ? "true" : "false");
+    b2.textContent = enAll ? "🙈 영어 모두 보기" : "🙈 영어 모두 가리기";
+  }
+
+  function maskAll(kind, on) {
+    $$(".card").forEach(function (c) { setCardMask(c, kind, on); });
   }
 
   function updateBar() {
@@ -5338,19 +5419,19 @@
   }
 
   $("#hideAll").addEventListener("click", function () {
-    state.maskedAll = !state.maskedAll;
-    var btn = $("#hideAll");
-    btn.setAttribute("aria-pressed", state.maskedAll ? "true" : "false");
-    btn.textContent = state.maskedAll ? "👁 뜻 모두 보기" : "👁 뜻 모두 가리기";
-    $$(".card").forEach(function (c) {
-      if (state.maskedAll) c.classList.add("masked");
-      else c.classList.remove("masked");
-      var eye = c.querySelector(".ko-eye");
-      if (eye) {
-        eye.setAttribute("aria-pressed", state.maskedAll ? "true" : "false");
-        eye.textContent = state.maskedAll ? "뜻 보기" : "뜻 가리기";
-      }
-    });
+    var on = !state.maskedAll;
+    if (on) maskAll("en", false);          /* 뜻 가리기를 켜면 영어 가리기는 해제 */
+    maskAll("ko", on);
+    syncAllChips();
+    toast(on ? "뜻을 모두 가렸어요 · 영어만 보고 뜻을 떠올려 보세요" : "뜻을 다시 보여 드려요");
+  });
+
+  $("#hideEnAll").addEventListener("click", function () {
+    var on = !state.enMaskedAll;
+    if (on) maskAll("ko", false);          /* 영어 가리기를 켜면 뜻 가리기는 해제 */
+    maskAll("en", on);
+    syncAllChips();
+    toast(on ? "영어를 모두 가렸어요 · 뜻만 보고 영어로 말해 보세요" : "영어를 다시 보여 드려요");
   });
 
   $$(".rate-btn").forEach(function (b) {
@@ -5370,13 +5451,51 @@
   /* ============================================================
      STEP 2 — quiz
      ============================================================ */
+  /* 오답 보기가 어색하지 않도록 품사·뜻 모양이 같은 항목을 먼저 채운다 */
+  function endsWithAny(s, list) {
+    for (var i = 0; i < list.length; i++) {
+      var t = list[i];
+      if (t.length <= s.length && s.slice(-t.length) === t) return true;
+    }
+    return false;
+  }
+
+  function senseClass(it) {
+    var pos = String((it && it.pos) || "");
+    if (/동사|구동사/.test(pos)) return "v";
+    if (/형용사/.test(pos)) return "a";
+    if (/부사/.test(pos)) return "d";
+    if (/명사/.test(pos)) return "n";
+    /* '표현'·'단어'처럼 품사가 모호한 항목은 한국어 뜻 모양으로 판단 */
+    var ko = String((it && it.ko) || "").replace(/\([^)]*\)/g, "").trim();
+    if (!ko) return "n";
+    if (endsWithAny(ko, ["요?", "요", "까?", "까", "죠", "니다", "시다", "네"])) return "s";
+    if (endsWithAny(ko, ["다", "줘", "돼", "해"])) return "v";
+    if (!/\s/.test(ko) && /(한|운|은|린|긴|든|른|픈|픈|편한)$/.test(ko)) return "a";
+    return "n";
+  }
+
+  function pickWrongItems(items, idx, count) {
+    var cls = senseClass(items[idx]);
+    var same = [];
+    var wordy = [];
+    var rest = [];
+    items.forEach(function (it, j) {
+      if (j === idx) return;
+      var c = senseClass(it);
+      if (c === cls) same.push(it);
+      else if (c === "s" ? cls === "s" : cls !== "s") wordy.push(it);
+      else rest.push(it);
+    });
+    return shuffle(same).concat(shuffle(wordy), shuffle(rest)).slice(0, count);
+  }
+
   function buildQuiz(items) {
     var total = Math.min(5, items.length);
     var pick = shuffle(items.map(function (_, i) { return i; })).slice(0, total);
     return pick.map(function (idx) {
       var item = items[idx];
-      var others = items.map(function (_, j) { return j; }).filter(function (j) { return j !== idx; });
-      var wrongs = shuffle(others).slice(0, 3).map(function (j) { return items[j]; });
+      var wrongs = pickWrongItems(items, idx, 3);
       var type = Math.random() < 0.5 ? "en2ko" : "ko2en";
 
       var opts;
@@ -5686,7 +5805,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.1-17sets-9books-article-links",
+    version: "4.2-enmask-verbko",
     sets: SETS,
     articles: ARTICLE_SETS,
     findSet: findSet,
@@ -5699,7 +5818,9 @@
     },
     getStamps: function () { return loadStore().stamps; },
     getTodayCount: stampsToday,
-    getTotalCount: stampsTotal
+    getTotalCount: stampsTotal,
+    buildQuiz: buildQuiz,
+    senseClass: senseClass
   };
 
   $("#soundBtn").textContent = state.sound ? "🔊" : "🔇";
