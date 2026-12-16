@@ -168,6 +168,25 @@
   .intro-text{font-size:12.5px; line-height:1.66; color:var(--muted); margin-bottom:13px}
   .intro-text b{color:var(--ink2); font-weight:800}
 
+  /* ---------- 아티클 전용 (기사 출처·원문 링크) ---------- */
+  .topbar-titles .eyebrow.src{text-transform:none; letter-spacing:.01em; font-size:10.5px; color:var(--orange2)}
+  .topbar-titles b.art{white-space:normal; display:-webkit-box; -webkit-line-clamp:2;
+    -webkit-box-orient:vertical; overflow:hidden; font-size:13px; line-height:1.28; letter-spacing:0}
+  .src-card{
+    display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit;
+    background:linear-gradient(180deg,#FFF8F1,#FFFDFB); border:1.5px solid #FFDCC2;
+    border-radius:16px; padding:10px 12px; margin:0 0 12px;
+    box-shadow:0 2px 8px -3px rgba(242,102,28,.22);
+  }
+  .src-card:active{background:#FFF1E4}
+  .src-ic{width:32px; height:32px; flex:none; border-radius:10px; display:grid; place-items:center;
+    background:#fff; border:1px solid #FFE2CC; font-size:16px}
+  .src-txt{flex:1; min-width:0; display:flex; flex-direction:column; gap:1px}
+  .src-txt b{font-size:11.5px; font-weight:900; color:var(--orange2); letter-spacing:-.01em}
+  .src-txt span{font-size:10.5px; font-weight:700; color:var(--muted);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .src-go{flex:none; font-size:15px; font-weight:900; color:var(--orange); line-height:1}
+
   .speed-row{
     display:flex; align-items:center; gap:10px; background:#fff; border:1px solid var(--line);
     border-radius:16px; padding:7px 8px 7px 13px; margin-bottom:9px; box-shadow:0 1px 3px rgba(16,35,60,.04);
@@ -542,23 +561,35 @@
     <!-- ================= STEP 1 ================= -->
     <section class="screen" id="scrLearn" aria-label="듣고 따라하기">
       <div class="topbar">
-        <button class="icon-btn" id="learnBack" aria-label="세트 목록으로 돌아가기">←</button>
+        <button class="icon-btn" id="learnBack" aria-label="미니노트 홈으로 돌아가기">←</button>
         <div class="topbar-titles">
-          <span class="eyebrow">STEP 1</span>
+          <span class="eyebrow" id="learnEyebrow">STEP 1</span>
           <b id="learnTitle">듣고 따라하기</b>
         </div>
         <span class="count-chip" id="learnCount">6개</span>
       </div>
       <div class="scroll" id="learnScroll">
         <div class="learn-body">
+          <a class="src-card" id="srcCard" hidden target="_blank" rel="noopener noreferrer">
+            <span class="src-ic" aria-hidden="true">📰</span>
+            <span class="src-txt">
+              <b>기사 원문 보기</b>
+              <span id="srcMeta">National Geographic</span>
+            </span>
+            <span class="src-go" aria-hidden="true">↗</span>
+          </a>
           <div class="day-row" id="dayRow" role="group" aria-label="학습 회차 선택"></div>
           <div class="steps">
             <span class="step on" id="step1"><i>1</i>듣고 따라하기</span>
             <span class="step" id="step2"><i>2</i>짧은 테스트</span>
           </div>
-          <p class="intro-text">
+          <p class="intro-text" id="introText">
             <b>🔊 버튼</b>으로 원어민 발음을 듣고, 소리 내어 그대로 따라 말해 보세요.
             뜻은 가려 두고 필요할 때만 확인하면 훨씬 오래 남습니다.
+          </p>
+          <p class="intro-text" id="articleIntro" hidden>
+            <b>📰 원문 기사</b>를 먼저 훑어보고, 기사에 나온 표현만 골라 소리 내어 따라 말해 보세요.
+            수업 전 5분이면 충분합니다.
           </p>
 
           <div class="speed-row">
@@ -664,6 +695,8 @@
 <script>
 (function () {
   "use strict";
+
+  var BASE_TITLE = document.title;   /* 아티클 화면을 벗어나면 되돌릴 기본 제목 */
 
   /* ============================================================
      DATA — 4 themes × 6 items
@@ -4562,6 +4595,150 @@
     if (!s.grp) s.grp = "news";   /* 처음 8세트 = 뉴스·일상 */
   });
 
+  /* ============================================================
+     ARTICLE — 기사 하나를 위한 전용 미니노트
+     홈 타일(17세트)에는 넣지 않고, URL로만 바로 열린다.
+       · ?article=pearl-harbor        → 이 기사 전용 학습 화면
+       · ?set=<id>&day=<1부터>        → 세트·회차 딥링크 (LMS 진도 연동용)
+     새 기사를 추가할 때는 이 배열에만 객체를 더하면 된다.
+     ============================================================ */
+  var ARTICLE_SETS = [
+    {
+      "id": "pearl-harbor",
+      "article": true,
+      "alias": ["pearl-harbor", "pearl_harbor", "pearlharbor", "진주만"],
+      "icon": "📰",
+      "soft": "var(--orange-soft)",
+      "cat": "news",
+      "grp": "article",
+      "tag": "National Geographic",
+      "title": "What Pearl Harbor’s Survivors Can Still Teach Us",
+      "short": "진주만 아티클",
+      "sub": "National Geographic · 아티클 예습·복습",
+      "time": "5분",
+      "src": {
+        "brand": "National Geographic",
+        "label": "📰 National Geographic · 아티클 예습·복습",
+        "author": "Erika Hayasaki",
+        "date": "2026-12-04",
+        "url": "https://www.nationalgeographic.com/photography/article/pearl-harbor-archival-photos-survivors"
+      },
+      "days": [
+        {
+          "label": "아티클",
+          "name": "핵심 표현 10",
+          "note": "진주만 생존자들의 기억",
+          "items": [
+            {
+              "en": "unlikely friendship",
+              "say": "unlikely friendship",
+              "ipa": "/ʌnˈlaɪkli ˈfrendʃɪp/",
+              "pos": "명사구",
+              "ko": "뜻밖의 우정",
+              "ex": "An unlikely friendship between two former wartime enemies shows what is at stake.",
+              "exKo": "옛 전시 적이었던 두 사람 사이의 뜻밖의 우정이 무엇이 걸려 있는지를 보여 줍니다.",
+              "tip": "unlikely는 '있을 것 같지 않은'이라는 뜻이에요. 편견을 넘어 가까워진 사이를 가리킬 때 씁니다."
+            },
+            {
+              "en": "dwindle",
+              "say": "dwindle",
+              "ipa": "/ˈdwɪndl/",
+              "pos": "동사",
+              "ko": "점점 줄어들다",
+              "ex": "The generation that witnessed the attack on Pearl Harbor is dwindling.",
+              "exKo": "진주만 공격을 목격한 세대는 점점 줄어들고 있습니다.",
+              "tip": "수나 힘이 서서히 줄어들 때 씁니다. 비슷한 말: shrink · decline"
+            },
+            {
+              "en": "firsthand account",
+              "say": "firsthand account",
+              "ipa": "/ˌfɜːrstˈhænd əˈkaʊnt/",
+              "pos": "명사구",
+              "ko": "직접 겪은 이의 증언·기록",
+              "ex": "Photographs and firsthand accounts keep that generation’s stories alive.",
+              "exKo": "사진과 직접 겪은 이들의 증언이 그 세대의 이야기를 살아 있게 합니다.",
+              "tip": "firsthand = '직접 겪은'. 전해 들은 이야기는 secondhand account라고 해요."
+            },
+            {
+              "en": "collective memory",
+              "say": "collective memory",
+              "ipa": "/kəˈlektɪv ˈmeməri/",
+              "pos": "명사구",
+              "ko": "집단 기억",
+              "ex": "These images hold the story in our collective memory.",
+              "exKo": "이 사진들은 우리의 집단 기억 속에 그 이야기를 담아 둡니다.",
+              "tip": "한 사회가 함께 기억하는 것을 말할 때 collective를 붙여요."
+            },
+            {
+              "en": "fade away",
+              "say": "fade away",
+              "ipa": "/ˌfeɪd əˈweɪ/",
+              "pos": "구동사",
+              "ko": "서서히 사라지다",
+              "ex": "As the last survivors fade away, these records matter more than ever.",
+              "exKo": "마지막 생존자들이 서서히 사라질수록 이 기록은 더욱 중요해집니다.",
+              "tip": "fade는 빛·소리가 흐려지는 것. away를 붙이면 완전히 사라지는 느낌이에요."
+            },
+            {
+              "en": "pay one’s respects",
+              "say": "pay one's respects",
+              "ipa": "/ˌpeɪ wʌnz rɪˈspekts/",
+              "pos": "표현",
+              "ko": "추모하다·경의를 표하다",
+              "ex": "He stood in silence, paying his respects at the USS Arizona Memorial.",
+              "exKo": "그는 USS 애리조나 기념관에서 말없이 서서 추모했습니다.",
+              "tip": "one’s 자리에 his·her·my를 넣어 씁니다. 장례·기념관 문맥에서 자주 보여요."
+            },
+            {
+              "en": "soften one’s resentment",
+              "say": "soften one's resentment",
+              "ipa": "/ˌsɔːfn wʌnz rɪˈzentmənt/",
+              "pos": "표현",
+              "ko": "원망을 누그러뜨리다",
+              "ex": "It softened Fiske’s resentment enough that he agreed to meet his former enemy.",
+              "exKo": "그 일은 피스크의 원망을 충분히 누그러뜨려, 그가 옛 적을 만나기로 하게 했습니다.",
+              "tip": "soften은 '부드럽게 하다' → 감정을 가라앉힐 때도 씁니다. resentment는 오래 쌓인 원망."
+            },
+            {
+              "en": "harbor anger",
+              "say": "harbor anger",
+              "ipa": "/ˈhɑːrbər ˈæŋɡər/",
+              "pos": "표현",
+              "ko": "분노를 품다",
+              "ex": "For decades he still harbored anger toward the men who attacked his ship.",
+              "exKo": "수십 년이 지나도 그는 자기 배를 공격한 이들에게 여전히 분노를 품고 있었습니다.",
+              "tip": "harbor는 '항구'라는 뜻도 있지만 동사로는 감정을 '품는다'는 뜻으로 써요."
+            },
+            {
+              "en": "embrace",
+              "say": "embrace",
+              "ipa": "/ɪmˈbreɪs/",
+              "pos": "동사",
+              "ko": "포옹하다",
+              "ex": "They embraced and held on to each other, tears streaming down both their faces.",
+              "exKo": "두 사람은 서로를 끌어안고 놓지 않았고, 얼굴에는 눈물이 흘렀습니다.",
+              "tip": "동사 '포옹하다', 명사 '포옹' 둘 다 됩니다. '받아들이다'라는 뜻도 있어요."
+            },
+            {
+              "en": "preserve",
+              "say": "preserve",
+              "ipa": "/prɪˈzɜːrv/",
+              "pos": "동사",
+              "ko": "보존하다·간직하다",
+              "ex": "These archival photographs preserve the voices of a generation that is fast disappearing.",
+              "exKo": "이 기록 사진들은 빠르게 사라지는 세대의 목소리를 보존합니다.",
+              "tip": "keep의 격식 있는 말. preserve a record · preserve memories처럼 씁니다."
+            }
+          ]
+        }
+      ]
+    }
+  ];
+
+  ARTICLE_SETS.forEach(function (s) {
+    s.items = s.days.reduce(function (acc, d) { return acc.concat(d.items); }, []);
+  });
+
   /* 홈 필터 — 1단 구분(전체·뉴스·일상·자체 교재) + 2단 분류 */
   var GROUPS = [
     { "id": "all", "label": "전체" },
@@ -4921,9 +5098,17 @@
     return set.days[state.day].items;
   }
 
+  function setDocTitle(set) {
+    document.title = (set && set.article)
+      ? "📰 " + set.title + " · 모어톡 미니노트"
+      : BASE_TITLE;
+  }
+
   function renderDays() {
     var set = state.set;
-    $("#dayRow").innerHTML = set.days.map(function (d, i) {
+    var row = $("#dayRow");
+    row.hidden = set.days.length < 2;   /* 회차가 하나뿐인 아티클은 알약을 숨김 */
+    row.innerHTML = set.days.map(function (d, i) {
       var on = i === state.day;
       var done = hasStampToday(set.id, i);
       return '<button class="day-pill' + (on ? " on" : "") + (done ? " done" : "") +
@@ -4944,7 +5129,30 @@
     state.checked = state.checkedByDay[state.day];
     state.maskedAll = false;
 
-    $("#learnTitle").textContent = set.title;
+    var isArt = !!set.article;
+    var eb = $("#learnEyebrow");
+    eb.textContent = isArt ? ((set.src && set.src.label) || "📰 아티클 예습·복습") : "STEP 1";
+    eb.className = "eyebrow" + (isArt ? " src" : "");
+    var titleEl = $("#learnTitle");
+    titleEl.textContent = set.title;
+    titleEl.className = isArt ? "art" : "";
+
+    /* 기사 원문 링크 (아티클 세트에서만) */
+    var srcCard = $("#srcCard");
+    if (isArt && set.src && set.src.url) {
+      srcCard.hidden = false;
+      srcCard.setAttribute("href", set.src.url);
+      srcCard.setAttribute("aria-label", set.src.brand + " 기사 원문 새 창에서 열기: " + set.title);
+      $("#srcMeta").textContent = [set.src.brand, set.src.author, set.src.date]
+        .filter(Boolean).join(" · ");
+    } else {
+      srcCard.hidden = true;
+      srcCard.removeAttribute("href");
+      srcCard.removeAttribute("aria-label");
+    }
+    $("#articleIntro").hidden = !isArt;
+    $("#introText").hidden = isArt;
+
     $("#learnCount").textContent = d.items.length + "개";
     $("#setMeta").textContent = d.label + " · " + d.note + " · " + d.items.length +
       "개 · 약 " + Math.max(3, Math.round(d.items.length * 0.45)) + "분";
@@ -4958,9 +5166,26 @@
     updateBar();
   }
 
+  function findSet(id) {
+    var key = String(id || "");
+    var i;
+    for (i = 0; i < SETS.length; i++) { if (SETS[i].id === key) return SETS[i]; }
+    for (i = 0; i < ARTICLE_SETS.length; i++) { if (ARTICLE_SETS[i].id === key) return ARTICLE_SETS[i]; }
+    return null;
+  }
+
+  function findArticle(slug) {
+    var key = String(slug || "").toLowerCase();
+    for (var i = 0; i < ARTICLE_SETS.length; i++) {
+      var s = ARTICLE_SETS[i];
+      if (s.id === key) return s;
+      if (s.alias && s.alias.indexOf(key) !== -1) return s;
+    }
+    return null;
+  }
+
   function openSet(id, dayIdx) {
-    var set = null;
-    for (var i = 0; i < SETS.length; i++) { if (SETS[i].id === id) set = SETS[i]; }
+    var set = findSet(id);
     if (!set) return;
     if (state.openId !== id) { state.checkedByDay = {}; state.openId = id; }
     state.set = set;
@@ -4972,6 +5197,33 @@
     applyDay();
     show("scrLearn");
     $("#bottomBar").hidden = false;
+    setDocTitle(set);
+  }
+
+  /* ============================================================
+     딥링크 — ?article=<id> / ?set=<id>&day=<1부터>
+     ============================================================ */
+  function openFromUrl() {
+    var q = null;
+    try { q = new URLSearchParams(window.location.search); } catch (e) { q = null; }
+    if (!q) return false;
+
+    var dayQ = parseInt(q.get("day") || "1", 10);
+    if (isNaN(dayQ) || dayQ < 1) dayQ = 1;
+
+    var art = q.get("article");
+    if (art) {
+      var a = findArticle(art);
+      if (a) { openSet(a.id, Math.min(dayQ, a.days.length) - 1); return true; }
+      toast("요청한 아티클을 찾지 못했어요");
+    }
+    var sid = q.get("set");
+    if (sid) {
+      var s = findSet(sid);
+      if (s) { openSet(s.id, Math.min(dayQ, s.days.length) - 1); return true; }
+      toast("요청한 회차를 찾지 못했어요");
+    }
+    return false;
   }
 
   function renderCards() {
@@ -5374,6 +5626,7 @@
     $("#bottomBar").hidden = true;
     renderHome();
     show("scrHome");
+    setDocTitle(null);
   });
 
   $("#startQuiz").addEventListener("click", startQuiz);
@@ -5408,6 +5661,7 @@
   $("#doneOther").addEventListener("click", function () {
     renderHome();
     show("scrHome");
+    setDocTitle(null);
   });
 
   $("#doneRetry").addEventListener("click", function () {
@@ -5417,6 +5671,7 @@
   $("#doneHome").addEventListener("click", function () {
     renderHome();
     show("scrHome");
+    setDocTitle(null);
   });
 
   document.addEventListener("keydown", function (e) {
@@ -5431,8 +5686,17 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.0-17sets-9books",
+    version: "4.1-17sets-9books-article-links",
     sets: SETS,
+    articles: ARTICLE_SETS,
+    findSet: findSet,
+    openSet: openSet,
+    openArticle: function (slug) {
+      var a = findArticle(slug);
+      if (!a) return false;
+      openSet(a.id, 0);
+      return true;
+    },
     getStamps: function () { return loadStore().stamps; },
     getTodayCount: stampsToday,
     getTotalCount: stampsTotal
@@ -5457,7 +5721,7 @@
   }
 
   renderHome();
-  show("scrHome");
+  if (!openFromUrl()) { show("scrHome"); }
 })();
 </script>
 </body>
