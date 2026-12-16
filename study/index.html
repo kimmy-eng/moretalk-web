@@ -5466,6 +5466,8 @@
 
   function senseClass(it) {
     var pos = String((it && it.pos) || "");
+    var en = String((it && it.en) || "");
+    if (en.indexOf("+") !== -1) return "s";     /* 'I tend to + verb' 같은 문장 패턴 */
     if (/동사|구동사/.test(pos)) return "v";
     if (/형용사/.test(pos)) return "a";
     if (/부사/.test(pos)) return "d";
@@ -5473,6 +5475,7 @@
     /* '표현'·'단어'처럼 품사가 모호한 항목은 한국어 뜻 모양으로 판단 */
     var ko = String((it && it.ko) || "").replace(/\([^)]*\)/g, "").trim();
     if (!ko) return "n";
+    if (/(편이다|것이다|줄 안다|듯하다)$/.test(ko)) return "s";
     if (endsWithAny(ko, ["요?", "요", "까?", "까", "죠", "니다", "시다", "네"])) return "s";
     if (endsWithAny(ko, ["다", "줘", "돼", "해"])) return "v";
     if (!/\s/.test(ko) && /(한|운|은|린|긴|든|른|픈|픈|편한)$/.test(ko)) return "a";
