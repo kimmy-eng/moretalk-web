@@ -249,7 +249,9 @@
   .card.enmasked .card-meta .ipa,
   .card.enmasked .card-ex .ex-en,
   .card.enmasked .card-tip{filter:blur(6px); opacity:.45; user-select:none}
-  .card-ko{flex-wrap:wrap; row-gap:6px}
+  .card-ko{flex-wrap:wrap; row-gap:6px; column-gap:9px}
+  .card-ko .ko{flex:1 1 auto; min-width:7em}
+  .ko-btns{flex:none; display:flex; gap:6px; margin-left:auto}
   .ko-eye{
     flex:none; min-height:44px; padding:0 11px; border-radius:12px; font-size:10.5px; font-weight:800;
     color:var(--muted); background:#F2F5FA; display:inline-flex; align-items:center; gap:2px;
@@ -5266,8 +5268,10 @@
           '</div>' +
           '<div class="card-ko">' +
             '<span class="ko">' + esc(it.ko) + '</span>' +
-            '<button class="ko-eye" data-act="mask" aria-pressed="false" aria-label="' + String(i + 1) + '번 뜻 가리기">뜻 가리기</button>' +
-            '<button class="ko-eye en" data-act="enmask" aria-pressed="false" aria-label="' + String(i + 1) + '번 영어 가리기">영어 가리기</button>' +
+            '<span class="ko-btns">' +
+              '<button class="ko-eye" data-act="mask" aria-pressed="false" aria-label="' + String(i + 1) + '번 뜻 가리기">뜻 가리기</button>' +
+              '<button class="ko-eye en" data-act="enmask" aria-pressed="false" aria-label="' + String(i + 1) + '번 영어 가리기">영어 가리기</button>' +
+            '</span>' +
           '</div>' +
           '<div class="card-ex">' +
             '<div class="ex-body">' +
