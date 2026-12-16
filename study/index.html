@@ -517,6 +517,51 @@
     color:#B7C2D2; background:#F1F5FA; border-radius:99px; padding:1px 5px}
   .t-daydots i.on{color:#fff; background:var(--mint2)}
 
+  /* ---------- 영문 기사 묶음 (?articles=) ---------- */
+  .bundle-count{
+    flex:none; display:inline-flex; align-items:center; height:30px; padding:0 11px;
+    border-radius:99px; background:var(--orange-soft); color:var(--orange2);
+    font-size:12px; font-weight:900; letter-spacing:.01em;
+  }
+  .bundle-guide{
+    font-size:13.5px; font-weight:700; color:var(--muted); line-height:1.62;
+    margin:2px 0 16px; word-break:keep-all;
+  }
+  .art-list{display:flex; flex-direction:column; gap:11px}
+  .art-tile{
+    display:flex; flex-direction:column; align-items:flex-start; width:100%; text-align:left;
+    background:var(--paper); border:1px solid var(--line); border-radius:20px;
+    padding:14px 15px 13px; box-shadow:0 2px 6px rgba(16,35,60,.045);
+    transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+  }
+  .art-tile:active{transform:scale(.985); box-shadow:0 1px 3px rgba(16,35,60,.07)}
+  .art-tile.stamped{border-color:#BDECDE; background:linear-gradient(180deg,#fff,#F5FEFB)}
+  .at-top{display:flex; align-items:center; gap:7px; width:100%}
+  .at-ic{
+    width:31px; height:31px; border-radius:10px; display:grid; place-items:center;
+    font-size:16px; background:var(--orange-soft); flex:none;
+  }
+  .at-src{
+    font-size:11px; font-weight:800; color:var(--orange2); letter-spacing:.005em;
+    overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  }
+  .at-go{margin-left:auto; flex:none; font-size:17px; font-weight:900; color:#B7C2D2; line-height:1}
+  .at-title{
+    display:block; margin:9px 0 0; font-size:16px; font-weight:900; line-height:1.34;
+    letter-spacing:-.02em; word-break:keep-all; overflow-wrap:break-word;
+  }
+  .at-note{
+    display:block; margin-top:4px; font-size:12.5px; font-weight:700; color:var(--muted);
+    line-height:1.5; word-break:keep-all; overflow-wrap:break-word;
+  }
+  .at-meta{
+    margin-top:9px; display:flex; align-items:center; gap:6px; flex-wrap:wrap;
+    font-size:11.5px; font-weight:800; color:#5D6B82;
+  }
+  .at-badge{font-style:normal; font-size:10px; font-weight:900; border-radius:99px; padding:2px 7px}
+  .at-badge.test{color:var(--mint2); background:var(--mint-soft)}
+  .at-badge.listen{color:var(--blue2); background:var(--blue-soft)}
+
   @media (max-width:359px){
     .day-pill{min-width:0; padding:7px 6px}
     .day-pill b{font-size:12.5px}
@@ -570,6 +615,26 @@
           <div class="set-filters" id="setFilters" role="group" aria-label="세트 분류 선택"></div>
           <div class="set-grid" id="setList"></div>
 
+          <p class="home-foot">모어톡 미니노트 · 수강생 무료 학습 프로그램</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 영문 기사 묶음 (?articles=id1,id2,...) ================= -->
+    <section class="screen" id="scrBundle" aria-label="영문 기사 모음">
+      <header class="home-head">
+        <div class="brand">
+          <img class="brand-logo" id="bundleLogo" alt="" width="86" height="34" aria-hidden="true">
+          <span class="brand-txt"><b>모어톡 미니노트</b><i>5분 <span class="pp">예습·복습</span> 단어장</i></span>
+        </div>
+        <span class="bundle-count" id="bundleCount">3편</span>
+      </header>
+      <div class="scroll" id="bundleScroll">
+        <div class="home-body">
+          <p class="greet"><span class="greet-k">수업 전후 5분</span><span class="pp">예습·복습</span> 기사</p>
+          <h1>이번 수업 기사,<br>여기서 골라요</h1>
+          <p class="bundle-guide" id="bundleGuide">📰 영문 기사 모음 · 총 3편 · 원하는 기사를 눌러 예습·복습하세요</p>
+          <div class="art-list" id="bundleList"></div>
           <p class="home-foot">모어톡 미니노트 · 수강생 무료 학습 프로그램</p>
         </div>
       </div>
@@ -5132,6 +5197,8 @@
     locked: false,
     filter: "all",
     grp: "all",
+    bundle: null,        /* ?articles= 묶음 모드일 때 기사 목록 (아니면 null) */
+    listen: {},          /* 이번 방문에서 기사별로 '따라 말했어요' 누른 개수 */
     rate: prefs.rate === 0.8 ? 0.8 : 1,
     sound: prefs.sound === false ? false : true
   };
@@ -5468,6 +5535,8 @@
     var hideEnAllBtn = $("#hideEnAll");
     hideEnAllBtn.setAttribute("aria-pressed", "false");
     hideEnAllBtn.textContent = "🙈 영어 모두 가리기";
+    $("#learnBack").setAttribute("aria-label",
+      isBundle() ? "기사 목록으로 돌아가기" : "미니노트 홈으로 돌아가기");
 
     renderCards();
     updateBar();
@@ -5509,7 +5578,85 @@
   }
 
   /* ============================================================
-     딥링크 — ?article=<id> / ?set=<id>&day=<1부터>
+     영문 기사 묶음 — ?articles=id1,id2,...  (강사·학생 공유용)
+       · 묶음 모드에서는 미니노트 전체 홈(17주제)을 보여주지 않는다
+       · 기사 학습 화면의 ←는 다시 묶음 목록으로 돌아온다
+       · URL의 ?articles=... 는 그대로 두어 새로고침해도 묶음이 유지된다
+     ============================================================ */
+  function isBundle() { return !!(state.bundle && state.bundle.length); }
+
+  function readArticleBundle(q) {
+    if (!q || !q.get("articles")) return null;   /* 파라미터 없음 = 일반 홈 */
+    var out = [], seen = {};
+    String(q.get("articles") || "").split(",").forEach(function (part) {
+      var key = part.trim();
+      if (!key) return;
+      var s = findArticle(key);
+      if (s && !seen[s.id]) { seen[s.id] = 1; out.push(s); }
+    });
+    return out;   /* 유효한 기사가 하나도 없으면 빈 배열 */
+  }
+
+  function artMinutes(set) {
+    return Math.max(3, Math.round(set.items.length * 0.45));
+  }
+
+  function artDateLine(set) {
+    var d = (set && set.src && set.src.date) ? String(set.src.date) : "";
+    return artSrcName(set) + (d ? " · " + d : "");
+  }
+
+  function bundleTitle() {
+    return "📰 영문 기사 " + (state.bundle ? state.bundle.length : 0) + "편 · 모어톡 미니노트";
+  }
+
+  function renderBundle() {
+    var list = state.bundle || [];
+    var n = list.length;
+    $("#bundleCount").textContent = n + "편";
+    $("#bundleGuide").textContent = "📰 영문 기사 모음 · 총 " + n +
+      "편 · 원하는 기사를 눌러 예습·복습하세요";
+    $("#bundleList").innerHTML = list.map(function (s) {
+      var doneMap = stampDaysToday(s.id);
+      var done = s.days.some(function (_, di) { return !!doneMap[di]; });
+      var listened = 0;
+      s.days.forEach(function (_, di) { listened += (state.listen[s.id + "#" + di] || 0); });
+      var total = s.items.length;
+      var note = (s.days[0] && s.days[0].note) || s.short || "";
+      var badges = "";
+      if (done) badges += '<em class="at-badge test">✓ 테스트 완료</em>';
+      if (listened > 0) {
+        badges += '<em class="at-badge listen">🎧 따라 말하기 ' +
+          Math.min(listened, total) + "/" + total + '</em>';
+      }
+      return '' +
+        '<button class="art-tile' + (done ? " stamped" : "") + '" data-art="' + s.id +
+          '" aria-label="' + esc(artSrcName(s) + " 기사 학습: " + s.title +
+            " (표현 " + total + "개, 약 " + artMinutes(s) + "분)") + '">' +
+          '<span class="at-top">' +
+            '<span class="at-ic" aria-hidden="true">📰</span>' +
+            '<span class="at-src">' + esc(artDateLine(s)) + '</span>' +
+            '<span class="at-go" aria-hidden="true">›</span>' +
+          '</span>' +
+          '<b class="at-title">' + esc(s.title) + '</b>' +
+          (note ? '<span class="at-note">' + esc(note) + '</span>' : '') +
+          '<span class="at-meta"><span>' + total + '개 · 약 ' + artMinutes(s) + '분</span>' +
+            badges + '</span>' +
+        '</button>';
+    }).join("");
+    updateStampUI();
+    document.title = bundleTitle();
+  }
+
+  function openBundle(list) {
+    state.bundle = (list || []).slice();
+    renderBundle();
+    show("scrBundle");
+    $("#bottomBar").hidden = true;
+  }
+
+  /* ============================================================
+     딥링크 — ?articles=<id,id,...> / ?article=<id> / ?set=<id>&day=<1부터>
      ============================================================ */
   function openFromUrl() {
     var q = null;
@@ -5518,6 +5665,22 @@
 
     var dayQ = parseInt(q.get("day") || "1", 10);
     if (isNaN(dayQ) || dayQ < 1) dayQ = 1;
+
+    /* 묶음 모드 — 전체 홈 대신 지정된 기사만 목록으로 */
+    var bundle = readArticleBundle(q);
+    if (bundle) {
+      if (!bundle.length) {
+        toast("요청한 기사 묶음을 찾지 못했어요");
+        return false;   /* 일반 홈으로 */
+      }
+      openBundle(bundle);
+      /* ?articles=a,b&article=b — 묶음 안의 한 기사를 바로 열기 (←는 묶음 목록으로) */
+      var pick = findArticle(q.get("article"));
+      if (pick && bundle.some(function (x) { return x.id === pick.id; })) {
+        openSet(pick.id, Math.min(dayQ, pick.days.length) - 1);
+      }
+      return true;
+    }
 
     var art = q.get("article");
     if (art) {
@@ -5688,6 +5851,9 @@
     var n = state.checked.filter(Boolean).length;
     var total = state.set ? currentItems().length : 6;
     var all = total > 0 && n === total;
+
+    /* 묶음 목록의 '따라 말하기' 배지용 — 이번 방문 진행도만 기억 */
+    if (state.set) state.listen[state.set.id + "#" + state.day] = n;
 
     $("#barProgress").innerHTML = all
       ? "<b>" + n + "개 모두 완료!</b> 이제 테스트로 가볼까요?"
@@ -5966,6 +6132,10 @@
       nextBtn.hidden = true;
     }
 
+    /* 묶음 모드에서는 완료 화면의 두 버튼도 전체 홈 대신 기사 목록으로 */
+    $("#doneOther").textContent = isBundle() ? "다른 기사 보기" : "다른 주제 하러 가기";
+    $("#doneHome").textContent = isBundle() ? "기사 목록으로" : "홈으로";
+
     $("#stampTotal").innerHTML = "🌟 오늘 <b>" + today + "</b>개 · 누적 <b>" + all + "</b>개 스탬프";
 
     var review = $("#review");
@@ -5991,6 +6161,7 @@
     }
     updateStampUI();
     renderHome();
+    if (isBundle()) renderBundle();
   }
 
   /* ============================================================
@@ -6030,11 +6201,27 @@
     openSet(card.getAttribute("data-set"));
   });
 
-  $("#learnBack").addEventListener("click", function () {
-    $("#bottomBar").hidden = true;
+  $("#bundleList").addEventListener("click", function (e) {
+    var card = e.target.closest(".art-tile");
+    if (!card) return;
+    openSet(card.getAttribute("data-art"), 0);
+  });
+
+  /* 학습 화면·완료 화면에서 돌아갈 곳 — 묶음 모드면 기사 목록, 아니면 홈 */
+  function backToMenu() {
+    if (isBundle()) {
+      renderBundle();
+      show("scrBundle");
+      return;
+    }
     renderHome();
     show("scrHome");
     setDocTitle(null);
+  }
+
+  $("#learnBack").addEventListener("click", function () {
+    $("#bottomBar").hidden = true;
+    backToMenu();
   });
 
   $("#startQuiz").addEventListener("click", startQuiz);
@@ -6067,9 +6254,7 @@
   });
 
   $("#doneOther").addEventListener("click", function () {
-    renderHome();
-    show("scrHome");
-    setDocTitle(null);
+    backToMenu();
   });
 
   $("#doneRetry").addEventListener("click", function () {
@@ -6077,9 +6262,7 @@
   });
 
   $("#doneHome").addEventListener("click", function () {
-    renderHome();
-    show("scrHome");
-    setDocTitle(null);
+    backToMenu();
   });
 
   document.addEventListener("keydown", function (e) {
@@ -6094,7 +6277,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.2-enmask-verbko",
+    version: "4.3-article-bundle",
     sets: SETS,
     articles: ARTICLE_SETS,
     articleSource: artSrcName,   /* 기사 출처 표기 규칙 확인용 */
@@ -6105,6 +6288,19 @@
       if (!a) return false;
       openSet(a.id, 0);
       return true;
+    },
+    openArticles: function (ids) {   /* "a,b,c" 또는 [...] → 묶음 목록 */
+      var list = [], seen = {};
+      String(Array.isArray(ids) ? ids.join(",") : (ids || "")).split(",").forEach(function (k) {
+        var a = findArticle(k.trim());
+        if (a && !seen[a.id]) { seen[a.id] = 1; list.push(a); }
+      });
+      if (!list.length) return false;
+      openBundle(list);
+      return true;
+    },
+    bundle: function () {
+      return isBundle() ? state.bundle.map(function (s) { return s.id; }) : [];
     },
     getStamps: function () { return loadStore().stamps; },
     getTodayCount: stampsToday,
@@ -6130,6 +6326,10 @@
     note.hidden = false;
     note.textContent = "이 브라우저에서는 영어 음성을 재생할 수 없어요. 소리 없이도 발음기호와 예문으로 학습할 수 있고, 테스트·스탬프는 정상 작동합니다.";
   }
+
+  /* 묶음 화면 헤더도 홈과 같은 워드마크 로고를 쓴다 (base64 중복 없이 복사) */
+  var homeLogo = document.querySelector("#scrHome .brand-logo");
+  if (homeLogo) $("#bundleLogo").setAttribute("src", homeLogo.getAttribute("src"));
 
   renderHome();
   if (!openFromUrl()) { show("scrHome"); }
