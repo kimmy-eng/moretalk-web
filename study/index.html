@@ -5452,6 +5452,7 @@
     filter: "all",
     grp: "all",
     bundle: null,        /* ?articles= 묶음 모드일 때 기사 목록 (아니면 null) */
+    solo: false,         /* ?set= 단독 교재 모드 — 이 교재 밖(17개 전체 목록)으로 나가지 않는다 */
     listen: {},          /* 이번 방문에서 기사별로 '따라 말했어요' 누른 개수 */
     rate: prefs.rate === 0.8 ? 0.8 : 1,
     sound: prefs.sound === false ? false : true
@@ -5790,7 +5791,10 @@
     hideEnAllBtn.setAttribute("aria-pressed", "false");
     hideEnAllBtn.textContent = "🙈 영어 모두 가리기";
     $("#learnBack").setAttribute("aria-label",
-      isBundle() ? "기사 목록으로 돌아가기" : "미니노트 홈으로 돌아가기");
+      state.solo ? "이 교재 안에서만 학습할 수 있어요" :
+      (isBundle() ? "기사 목록으로 돌아가기" : "미니노트 홈으로 돌아가기"));
+    /* 단독 교재 모드(?set=) — ←를 숨겨 다른 교재 전체 목록으로 나가지 못하게 한다 */
+    $("#learnBack").hidden = state.solo;
 
     renderCards();
     updateBar();
@@ -5814,9 +5818,11 @@
     return null;
   }
 
-  function openSet(id, dayIdx) {
+  function openSet(id, dayIdx, opts) {
     var set = findSet(id);
     if (!set) return;
+    /* opts.solo 를 넘긴 호출만 단독 모드를 바꾼다 (같은 교재 안의 회차 이동은 그대로 유지) */
+    if (opts && typeof opts.solo === "boolean") state.solo = opts.solo;
     if (state.openId !== id) { state.checkedByDay = {}; state.openId = id; }
     state.set = set;
     state.day = Math.min(Math.max(dayIdx || 0, 0), set.days.length - 1);
@@ -5945,7 +5951,7 @@
     var sid = q.get("set");
     if (sid) {
       var s = findSet(sid);
-      if (s) { openSet(s.id, Math.min(dayQ, s.days.length) - 1); return true; }
+      if (s) { openSet(s.id, Math.min(dayQ, s.days.length) - 1, { solo: true }); return true; }
       toast("요청한 회차를 찾지 못했어요");
     }
     return false;
@@ -6387,8 +6393,11 @@
     }
 
     /* 묶음 모드에서는 완료 화면의 두 버튼도 전체 홈 대신 기사 목록으로 */
-    $("#doneOther").textContent = isBundle() ? "다른 기사 보기" : "다른 주제 하러 가기";
+    /* 단독 교재 모드에서는 완료 화면에서도 이 교재 밖으로 나갈 버튼을 두지 않는다 */
+    $("#doneOther").textContent = state.solo ? "이 교재로 돌아가기"
+      : (isBundle() ? "다른 기사 보기" : "다른 주제 하러 가기");
     $("#doneHome").textContent = isBundle() ? "기사 목록으로" : "홈으로";
+    $("#doneHome").hidden = state.solo;
 
     $("#stampTotal").innerHTML = "🌟 오늘 <b>" + today + "</b>개 · 누적 <b>" + all + "</b>개 스탬프";
 
@@ -6463,6 +6472,14 @@
 
   /* 학습 화면·완료 화면에서 돌아갈 곳 — 묶음 모드면 기사 목록, 아니면 홈 */
   function backToMenu() {
+    /* 단독 교재 모드에서는 전체 홈으로 나가지 않고 이 교재의 학습 화면으로 돌아온다 */
+    if (state.solo && state.set) {
+      renderDays();
+      applyDay();
+      show("scrLearn");
+      $("#bottomBar").hidden = false;
+      return;
+    }
     if (isBundle()) {
       renderBundle();
       show("scrBundle");
@@ -6531,7 +6548,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.3-article-bundle",
+    version: "4.4-solo-set",
     sets: SETS,
     articles: ARTICLE_SETS,
     articleSource: artSrcName,   /* 기사 출처 표기 규칙 확인용 */
