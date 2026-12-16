@@ -5791,9 +5791,9 @@
     hideEnAllBtn.setAttribute("aria-pressed", "false");
     hideEnAllBtn.textContent = "🙈 영어 모두 가리기";
     $("#learnBack").setAttribute("aria-label",
-      state.solo ? "이 교재 안에서만 학습할 수 있어요" :
+      state.solo ? "이 학습 안에서만 볼 수 있어요" :
       (isBundle() ? "기사 목록으로 돌아가기" : "미니노트 홈으로 돌아가기"));
-    /* 단독 교재 모드(?set=) — ←를 숨겨 다른 교재 전체 목록으로 나가지 못하게 한다 */
+    /* 단독 모드(?set= · ?article=) — ←를 숨겨 다른 교재 전체 목록으로 나가지 못하게 한다 */
     $("#learnBack").hidden = state.solo;
 
     renderCards();
@@ -5945,7 +5945,8 @@
     var art = q.get("article");
     if (art) {
       var a = findArticle(art);
-      if (a) { openSet(a.id, Math.min(dayQ, a.days.length) - 1); return true; }
+      /* 단독 기사 모드 — ?articles= 묶음 안의 기사가 아니면 이 기사 밖으로 나가지 않는다 */
+      if (a) { openSet(a.id, Math.min(dayQ, a.days.length) - 1, { solo: !isBundle() }); return true; }
       toast("요청한 기사를 찾지 못했어요");
     }
     var sid = q.get("set");
@@ -6394,9 +6395,11 @@
 
     /* 묶음 모드에서는 완료 화면의 두 버튼도 전체 홈 대신 기사 목록으로 */
     /* 단독 교재 모드에서는 완료 화면에서도 이 교재 밖으로 나갈 버튼을 두지 않는다 */
-    $("#doneOther").textContent = state.solo ? "이 교재로 돌아가기"
+    $("#doneOther").textContent = state.solo
+      ? (set.article ? "이 기사로 돌아가기" : "이 교재로 돌아가기")
       : (isBundle() ? "다른 기사 보기" : "다른 주제 하러 가기");
     $("#doneHome").textContent = isBundle() ? "기사 목록으로" : "홈으로";
+    /* 단독 모드(?set= · ?article=) — 이 학습 밖으로 나갈 수 없게 완료 화면도 잠근다 */
     $("#doneHome").hidden = state.solo;
 
     $("#stampTotal").innerHTML = "🌟 오늘 <b>" + today + "</b>개 · 누적 <b>" + all + "</b>개 스탬프";
@@ -6472,7 +6475,7 @@
 
   /* 학습 화면·완료 화면에서 돌아갈 곳 — 묶음 모드면 기사 목록, 아니면 홈 */
   function backToMenu() {
-    /* 단독 교재 모드에서는 전체 홈으로 나가지 않고 이 교재의 학습 화면으로 돌아온다 */
+    /* 단독 모드에서는 전체 홈으로 나가지 않고 이 학습 화면으로 돌아온다 */
     if (state.solo && state.set) {
       renderDays();
       applyDay();
@@ -6548,7 +6551,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.4-solo-set",
+    version: "4.4-solo-mode",
     sets: SETS,
     articles: ARTICLE_SETS,
     articleSource: artSrcName,   /* 기사 출처 표기 규칙 확인용 */
