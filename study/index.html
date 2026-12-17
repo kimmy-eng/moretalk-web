@@ -6418,6 +6418,15 @@
     return null;
   }
 
+  /* sets/<id>.json 이 있는 폴더 — /study/ · /study(끝 슬래시 없음) · /study/index.html 모두 대응 */
+  function setsBase() {
+    var path = window.location.pathname;
+    if (/\/$/.test(path)) return path + "sets/";
+    var last = path.slice(path.lastIndexOf("/") + 1);
+    if (last.indexOf(".") !== -1) return path.slice(0, path.lastIndexOf("/") + 1) + "sets/";
+    return path + "/sets/";
+  }
+
   /* 유닛 번호 → days 인덱스 — 회차 라벨("Unit 6", "Review 1")을 먼저 보고,
      빠진 유닛(예: Unit 5 없음)은 다음 유닛으로, 넘치면 마지막 회차로 맞춥니다. */
   function dayIndexForUnit(set, n) {
@@ -6441,7 +6450,7 @@
     if (CATALOG_LOADING[id]) return true;
     CATALOG_LOADING[id] = 1;
     toast("단어 세트를 불러오는 중…");
-    fetch("sets/" + id + ".json")
+    fetch(setsBase() + id + ".json")
       .then(function (res) {
         if (!res.ok) throw new Error("HTTP " + res.status);
         return res.json();
