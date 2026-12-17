@@ -537,9 +537,12 @@
   .art-tile:active{transform:scale(.985); box-shadow:0 1px 3px rgba(16,35,60,.07)}
   .art-tile.stamped{border-color:#BDECDE; background:linear-gradient(180deg,#fff,#F5FEFB)}
   .at-top{display:flex; align-items:center; gap:7px; width:100%}
-  .at-ic{
-    width:31px; height:31px; border-radius:10px; display:grid; place-items:center;
-    font-size:16px; background:var(--orange-soft); flex:none;
+  /* 수업 순서 배지 — ?articles= 순서 그대로 1st, 2nd, 3rd, 4th … */
+  .at-ord{
+    flex:none; display:inline-flex; align-items:center; justify-content:center;
+    min-width:40px; height:31px; padding:0 8px; border-radius:10px;
+    background:var(--ink); color:#fff; font-size:13px; font-weight:900;
+    letter-spacing:-.01em; font-variant-numeric:tabular-nums;
   }
   .at-src{
     font-size:11px; font-weight:800; color:var(--orange2); letter-spacing:.005em;
@@ -6211,7 +6214,8 @@
   }
 
   function artEyebrow(set) {
-    return "📰 " + artSrcName(set) + " · 예습·복습";
+    var ord = bundleOrdinal(set);
+    return "📰 " + (ord ? ord + " · " : "") + artSrcName(set) + " · 예습·복습";
   }
 
   function setDocTitle(set) {
@@ -6359,6 +6363,23 @@
     return Math.max(3, Math.round(set.items.length * 0.45));
   }
 
+  /* 1 → 1st, 2 → 2nd, 3 → 3rd, 4 → 4th, 11~13 → th, 21 → 21st … */
+  function ordinal(n) {
+    var k = Math.abs(Math.round(n));
+    var t = k % 100;
+    var suf = (t >= 11 && t <= 13) ? "th" : ({ 1: "st", 2: "nd", 3: "rd" }[k % 10] || "th");
+    return k + suf;
+  }
+
+  /* 묶음(?articles=) 안에서 이 기사가 몇 번째인지 — 묶음이 아니면 '' */
+  function bundleOrdinal(set) {
+    if (!isBundle() || !set) return "";
+    for (var i = 0; i < state.bundle.length; i++) {
+      if (state.bundle[i].id === set.id) return ordinal(i + 1);
+    }
+    return "";
+  }
+
   function artDateLine(set) {
     var d = (set && set.src && set.src.date) ? String(set.src.date) : "";
     return artSrcName(set) + (d ? " · " + d : "");
@@ -6372,9 +6393,10 @@
     var list = state.bundle || [];
     var n = list.length;
     $("#bundleCount").textContent = n + "편";
-    $("#bundleGuide").textContent = "📰 영문 기사 모음 · 총 " + n +
-      "편 · 원하는 기사를 눌러 예습·복습하세요";
-    $("#bundleList").innerHTML = list.map(function (s) {
+    $("#bundleGuide").textContent = "📰 영문 기사 모음 · 총 " + n + "편 · " +
+      (n > 1 ? "1st부터 순서대로 " : "") + "눌러서 예습·복습하세요";
+    $("#bundleList").innerHTML = list.map(function (s, oi) {
+      var ord = ordinal(oi + 1);
       var doneMap = stampDaysToday(s.id);
       var done = s.days.some(function (_, di) { return !!doneMap[di]; });
       var listened = 0;
@@ -6389,10 +6411,11 @@
       }
       return '' +
         '<button class="art-tile' + (done ? " stamped" : "") + '" data-art="' + s.id +
-          '" aria-label="' + esc(artSrcName(s) + " 기사 학습: " + s.title +
+          '" data-ord="' + ord + '" aria-label="' + esc(ord + " · " + artSrcName(s) +
+            " 학습: " + s.title +
             " (표현 " + total + "개, 약 " + artMinutes(s) + "분)") + '">' +
           '<span class="at-top">' +
-            '<span class="at-ic" aria-hidden="true">📰</span>' +
+            '<span class="at-ord" aria-hidden="true">' + ord + '</span>' +
             '<span class="at-src">' + esc(artDateLine(s)) + '</span>' +
             '<span class="at-go" aria-hidden="true">›</span>' +
           '</span>' +
