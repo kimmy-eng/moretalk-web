@@ -1,0 +1,674 @@
+{
+  "id": "kid-21",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "내 동생 잭",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "eye",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "눈",
+          "ex": "I have big eyes.",
+          "tip": ""
+        },
+        {
+          "en": "diary",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일기장",
+          "ex": "I write in my diary.",
+          "tip": ""
+        },
+        {
+          "en": "talk",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이야기하다, 말하다",
+          "ex": "I talk with my friends.",
+          "tip": ""
+        },
+        {
+          "en": "walk",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "걷다",
+          "ex": "We walk to school.",
+          "tip": ""
+        },
+        {
+          "en": "rip",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찢다",
+          "ex": "Don't rip the paper.",
+          "tip": ""
+        },
+        {
+          "en": "drink",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "마시다",
+          "ex": "I drink water.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "같기도 하고 다르기도 하고",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bow tie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나비넥타이",
+          "ex": "My brother has a red bow tie.",
+          "tip": ""
+        },
+        {
+          "en": "aunt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고모, 이모, 숙모",
+          "ex": "My aunt is a teacher.",
+          "tip": ""
+        },
+        {
+          "en": "curly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "곱슬곱슬한",
+          "ex": "Her hair is curly.",
+          "tip": ""
+        },
+        {
+          "en": "uncle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "삼촌, 고모부, 이모부",
+          "ex": "My uncle is tall.",
+          "tip": ""
+        },
+        {
+          "en": "glasses",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안경",
+          "ex": "My dad wears glasses.",
+          "tip": ""
+        },
+        {
+          "en": "smile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미소",
+          "ex": "The baby has a big smile.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "학교 갈 준비",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "notebook",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공책",
+          "ex": "My notebook is blue.",
+          "tip": ""
+        },
+        {
+          "en": "pencil case",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "필통",
+          "ex": "My pencil case is full.",
+          "tip": ""
+        },
+        {
+          "en": "eraser",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지우개",
+          "ex": "I use an eraser.",
+          "tip": ""
+        },
+        {
+          "en": "ruler",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자",
+          "ex": "This ruler is long.",
+          "tip": ""
+        },
+        {
+          "en": "glue",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "풀",
+          "ex": "I need some glue.",
+          "tip": ""
+        },
+        {
+          "en": "hamster",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "햄스터",
+          "ex": "My hamster is small and soft.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "나의 학교 시간",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "math",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수학",
+          "ex": "I like math.",
+          "tip": ""
+        },
+        {
+          "en": "art",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미술",
+          "ex": "Art is fun.",
+          "tip": ""
+        },
+        {
+          "en": "P. E.",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "체육",
+          "ex": "We run in P. E. class.",
+          "tip": ""
+        },
+        {
+          "en": "recess",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쉬는 시간",
+          "ex": "I play at recess.",
+          "tip": ""
+        },
+        {
+          "en": "hate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "몹시 싫어하다",
+          "ex": "I hate cold days.",
+          "tip": ""
+        },
+        {
+          "en": "exercise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "운동하다",
+          "ex": "We exercise in the gym.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "플루토는 어디에 있을까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "behind",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~뒤에",
+          "ex": "The cat is behind the door.",
+          "tip": ""
+        },
+        {
+          "en": "between",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~사이에",
+          "ex": "The ball is between the chairs.",
+          "tip": ""
+        },
+        {
+          "en": "curtain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "커튼",
+          "ex": "The curtain is white.",
+          "tip": ""
+        },
+        {
+          "en": "chair",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의자",
+          "ex": "Please sit on the chair.",
+          "tip": ""
+        },
+        {
+          "en": "basket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바구니",
+          "ex": "The apples are in the basket.",
+          "tip": ""
+        },
+        {
+          "en": "bone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뼈",
+          "ex": "The dog has a big bone.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "어디에나 있는 숫자",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "numbers",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숫자들",
+          "ex": "I can write numbers.",
+          "tip": ""
+        },
+        {
+          "en": "clock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시계",
+          "ex": "The clock is very big.",
+          "tip": ""
+        },
+        {
+          "en": "calendar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "달력",
+          "ex": "Today is on the calendar.",
+          "tip": ""
+        },
+        {
+          "en": "zero",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "영",
+          "ex": "Zero comes before one.",
+          "tip": ""
+        },
+        {
+          "en": "twelve",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "열둘",
+          "ex": "There are twelve months in a year.",
+          "tip": ""
+        },
+        {
+          "en": "thirty",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "서른",
+          "ex": "My mom is thirty years old.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "나는 누구일까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hump",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "혹",
+          "ex": "A camel has a big hump.",
+          "tip": ""
+        },
+        {
+          "en": "desert",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사막",
+          "ex": "The desert is very hot.",
+          "tip": ""
+        },
+        {
+          "en": "camel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "낙타",
+          "ex": "A camel lives in the desert.",
+          "tip": ""
+        },
+        {
+          "en": "wing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날개",
+          "ex": "The bird has two wings.",
+          "tip": ""
+        },
+        {
+          "en": "penguin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "펭귄",
+          "ex": "A penguin cannot fly.",
+          "tip": ""
+        },
+        {
+          "en": "eagle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "독수리",
+          "ex": "The eagle is in the sky.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "박물관 현장 학습",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "museum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "박물관",
+          "ex": "The museum is very big.",
+          "tip": ""
+        },
+        {
+          "en": "hairy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "털이 많은",
+          "ex": "The mammoth was hairy.",
+          "tip": ""
+        },
+        {
+          "en": "buffalo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "버팔로",
+          "ex": "The buffalo is big and strong.",
+          "tip": ""
+        },
+        {
+          "en": "huge",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "The dinosaur was huge.",
+          "tip": ""
+        },
+        {
+          "en": "tusk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상아",
+          "ex": "A mammoth has a long tusk.",
+          "tip": ""
+        },
+        {
+          "en": "mammoth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "맘모스",
+          "ex": "The mammoth is very old.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "즐거운 할로윈",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "broom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빗자루",
+          "ex": "The witch has a broom.",
+          "tip": ""
+        },
+        {
+          "en": "witch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마녀",
+          "ex": "The witch has a hat.",
+          "tip": ""
+        },
+        {
+          "en": "vest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조끼",
+          "ex": "My pirate vest is black.",
+          "tip": ""
+        },
+        {
+          "en": "pirate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해적",
+          "ex": "The pirate has a ship.",
+          "tip": ""
+        },
+        {
+          "en": "crown",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "왕관",
+          "ex": "The king has a crown.",
+          "tip": ""
+        },
+        {
+          "en": "cape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "망토",
+          "ex": "My cape is red.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "미술 시간",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "insect",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곤충",
+          "ex": "An ant is an insect.",
+          "tip": ""
+        },
+        {
+          "en": "ladybug",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무당벌레",
+          "ex": "The ladybug is red.",
+          "tip": ""
+        },
+        {
+          "en": "dragonfly",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잠자리",
+          "ex": "A dragonfly can fly.",
+          "tip": ""
+        },
+        {
+          "en": "bee",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌",
+          "ex": "The bee is on the flower.",
+          "tip": ""
+        },
+        {
+          "en": "crawl",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기어가다",
+          "ex": "A baby can crawl.",
+          "tip": ""
+        },
+        {
+          "en": "sit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "앉다",
+          "ex": "Please sit down.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "큰일 났다",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "van",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "승합차",
+          "ex": "The van is white.",
+          "tip": ""
+        },
+        {
+          "en": "mud",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "진흙",
+          "ex": "My shoes are in the mud.",
+          "tip": ""
+        },
+        {
+          "en": "pull",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잡아당기다",
+          "ex": "Pull the door, please.",
+          "tip": ""
+        },
+        {
+          "en": "move",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "움직이다",
+          "ex": "The car can move fast.",
+          "tip": ""
+        },
+        {
+          "en": "push",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "밀다",
+          "ex": "Push the box, please.",
+          "tip": ""
+        },
+        {
+          "en": "wet",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "젖은",
+          "ex": "My socks are wet.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "뭔지 맞혀 봐",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "plane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비행기",
+          "ex": "The plane is in the sky.",
+          "tip": ""
+        },
+        {
+          "en": "track",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기찻길",
+          "ex": "The train runs on the track.",
+          "tip": ""
+        },
+        {
+          "en": "wheel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바퀴",
+          "ex": "A car has four wheels.",
+          "tip": ""
+        },
+        {
+          "en": "train",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기차",
+          "ex": "The train is long.",
+          "tip": ""
+        },
+        {
+          "en": "anchor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "닻",
+          "ex": "The ship has an anchor.",
+          "tip": ""
+        },
+        {
+          "en": "ship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배",
+          "ex": "The ship is on the sea.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

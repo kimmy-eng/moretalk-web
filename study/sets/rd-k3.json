@@ -1,0 +1,766 @@
+{
+  "id": "rd-k3",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~16",
+  "title": "리딩 핵심 단어 (Unit 1~16)",
+  "short": "리딩 단어 16",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "거꾸로 매달린 박쥐",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fact",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사실",
+          "ex": "It is a fact that the Earth is round.",
+          "tip": ""
+        },
+        {
+          "en": "upside down",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "거꾸로",
+          "ex": "Bats live upside down in a cave.",
+          "tip": ""
+        },
+        {
+          "en": "give birth to",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "낳다",
+          "ex": "Your birthday is the day your mom gave birth to you.",
+          "tip": ""
+        },
+        {
+          "en": "hanging",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "매달리다",
+          "ex": "Monkeys are hanging from the tree.",
+          "tip": ""
+        },
+        {
+          "en": "curve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구부러지다",
+          "ex": "If a road is curved, it is not straight.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "고대 그리스 이야기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "enjoy",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "즐기다",
+          "ex": "Everybody had a great time and enjoyed the party.",
+          "tip": ""
+        },
+        {
+          "en": "ancient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "고대의",
+          "ex": "The Greek myths tell us about the ancient Greece.",
+          "tip": ""
+        },
+        {
+          "en": "cheering",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "환호하는",
+          "ex": "The sports fans are cheering loud for the winning team.",
+          "tip": ""
+        },
+        {
+          "en": "receive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "받다",
+          "ex": "I received many presents on my birthday this year.",
+          "tip": ""
+        },
+        {
+          "en": "attention",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주목",
+          "ex": "You should pay attention to your teacher in class.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "아기 동물의 성장",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pouch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주머니",
+          "ex": "A father seahorse has a pouch.",
+          "tip": ""
+        },
+        {
+          "en": "crawl",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기어가다",
+          "ex": "A baby crawls over to his mom.",
+          "tip": ""
+        },
+        {
+          "en": "grow up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "어른이 되다",
+          "ex": "When I grow up, I want to be a singer.",
+          "tip": ""
+        },
+        {
+          "en": "a few",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "조금",
+          "ex": "I only have a few candies left.",
+          "tip": ""
+        },
+        {
+          "en": "leave",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠나다",
+          "ex": "The party is so fun that I don't want to leave.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "무늬로 알아보기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "change",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "바꾸다",
+          "ex": "If you change your hair color, you usually look different.",
+          "tip": ""
+        },
+        {
+          "en": "pattern",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무늬",
+          "ex": "The tablecloth has a strawberry pattern.",
+          "tip": ""
+        },
+        {
+          "en": "sign",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "서명하다",
+          "ex": "Please, sign your name on the library card.",
+          "tip": ""
+        },
+        {
+          "en": "recognize",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알아보다",
+          "ex": "It is different to recognize people in masks.",
+          "tip": ""
+        },
+        {
+          "en": "unlock",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "열다",
+          "ex": "A key is used to lock and unlock the door.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "벌레에 물리면",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "buzzing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "윙윙거리는",
+          "ex": "Bees make a buzzing sound with their wings.",
+          "tip": ""
+        },
+        {
+          "en": "female",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "여성의",
+          "ex": "She won the award for best female artist.",
+          "tip": ""
+        },
+        {
+          "en": "suck",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "빨다",
+          "ex": "Mosquitoes suck your blood with a needle-like tube.",
+          "tip": ""
+        },
+        {
+          "en": "sneeze",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재채기",
+          "ex": "The cold made me sneeze all day.",
+          "tip": ""
+        },
+        {
+          "en": "itch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가렵다",
+          "ex": "Mosquito bites itch.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "말아서 채우기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "thin",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "얇은",
+          "ex": "Don't skate on the thin ice.",
+          "tip": ""
+        },
+        {
+          "en": "fill",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "채우다",
+          "ex": "Please, fill the empty jar with water.",
+          "tip": ""
+        },
+        {
+          "en": "roll",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구르다",
+          "ex": "The ball rolls down the hill.",
+          "tip": ""
+        },
+        {
+          "en": "along",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~을 따라서",
+          "ex": "I took a walk along the river.",
+          "tip": ""
+        },
+        {
+          "en": "leave",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "남기다",
+          "ex": "Do not leave any trash when you go.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "쉬어야 힘이 나요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tire",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "피곤해지다",
+          "ex": "You feel tired after working hard.",
+          "tip": ""
+        },
+        {
+          "en": "breathe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨쉬다",
+          "ex": "We breathe to let air into our body.",
+          "tip": ""
+        },
+        {
+          "en": "rest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쉬다",
+          "ex": "Taking a nap is a good way to rest.",
+          "tip": ""
+        },
+        {
+          "en": "active",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "활동적인",
+          "ex": "My active dog jumps around in the house.",
+          "tip": ""
+        },
+        {
+          "en": "forget",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잊다",
+          "ex": "Don't forget to carry an umbrella on a rainy day.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "물과 전기를 아껴요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "save",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "모으다",
+          "ex": "I will save money to buy a bicycle.",
+          "tip": ""
+        },
+        {
+          "en": "turn off",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끄다",
+          "ex": "Mom wants me to turn off the TV and do my homework.",
+          "tip": ""
+        },
+        {
+          "en": "Turn down",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "줄이다",
+          "ex": "Turn down the music, please.",
+          "tip": ""
+        },
+        {
+          "en": "dripping",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떨어지다",
+          "ex": "Water is dripping from the tap.",
+          "tip": ""
+        },
+        {
+          "en": "healthy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "건강한",
+          "ex": "Kate was sick. But now she is healthy.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "옛 무덤과 그림",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bury",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "묻다",
+          "ex": "My dog buries its bone in the garden.",
+          "tip": ""
+        },
+        {
+          "en": "weigh",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "무게를 달다",
+          "ex": "I weigh myself on a scale every week.",
+          "tip": ""
+        },
+        {
+          "en": "painting",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그림",
+          "ex": "I used many colors in my painting.",
+          "tip": ""
+        },
+        {
+          "en": "carve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "조각하다",
+          "ex": "People carve pumpkins for Halloween.",
+          "tip": ""
+        },
+        {
+          "en": "coffin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관",
+          "ex": "Dracula lives in a coffin.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "야생 동물 구조",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "wild",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "야생의",
+          "ex": "Wild animals are not fed by humans.",
+          "tip": ""
+        },
+        {
+          "en": "rescue",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구조하다",
+          "ex": "The policeman rescued a girl from danger.",
+          "tip": ""
+        },
+        {
+          "en": "stuck",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "못 움직이게 되다",
+          "ex": "A boat was stuck in the mud.",
+          "tip": ""
+        },
+        {
+          "en": "confuse",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "당황한",
+          "ex": "I was confused and gave a wrong answer to the teacher.",
+          "tip": ""
+        },
+        {
+          "en": "follow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "따라가다",
+          "ex": "I followed Mom to the supermarket.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "얼음 위의 기록",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "floating",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠있다",
+          "ex": "Balloons are floating in the blue sky.",
+          "tip": ""
+        },
+        {
+          "en": "thick",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "두꺼운",
+          "ex": "The thick coat will keep you warm in winter.",
+          "tip": ""
+        },
+        {
+          "en": "freezing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "몹시 추운",
+          "ex": "It was freezing cold in the desert at night.",
+          "tip": ""
+        },
+        {
+          "en": "piece",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각",
+          "ex": "The glass fell and broke into pieces.",
+          "tip": ""
+        },
+        {
+          "en": "record",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기록",
+          "ex": "He has the world record for being the fastest skateboarder.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "불을 밝히는 방법",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "need",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "필요하다",
+          "ex": "We need food to live.",
+          "tip": ""
+        },
+        {
+          "en": "find",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찾다",
+          "ex": "I try to find the answer to the puzzle.",
+          "tip": ""
+        },
+        {
+          "en": "poke",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찌르다",
+          "ex": "Don't poke me with your finger!",
+          "tip": ""
+        },
+        {
+          "en": "set",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세트",
+          "ex": "I have the whole set of the Harry Potter series.",
+          "tip": ""
+        },
+        {
+          "en": "light",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가벼운",
+          "ex": "The wind blows the light feather up to the sky.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "종이의 재료",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "similar",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비슷한",
+          "ex": "Frogs and toads look similar.",
+          "tip": ""
+        },
+        {
+          "en": "spread",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "바르다",
+          "ex": "I always spread strawberry jam on my bread.",
+          "tip": ""
+        },
+        {
+          "en": "chew",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "씹다",
+          "ex": "Do not chew gum in class.",
+          "tip": ""
+        },
+        {
+          "en": "soft",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "부드러운",
+          "ex": "I like to sleep with a soft pillow.",
+          "tip": ""
+        },
+        {
+          "en": "pulp",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "펄프",
+          "ex": "Paper is made from wood pulp.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "식물 키우기와 기온",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "dry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "말리다",
+          "ex": "Mom tells me to dry my hair after washing it.",
+          "tip": ""
+        },
+        {
+          "en": "plant",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "심다",
+          "ex": "To save the Earth, we have to plant many trees.",
+          "tip": ""
+        },
+        {
+          "en": "space",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공간",
+          "ex": "There is space next to the table for a TV.",
+          "tip": ""
+        },
+        {
+          "en": "at least",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "적어도",
+          "ex": "Try to drink at least one glass of milk everyday.",
+          "tip": ""
+        },
+        {
+          "en": "temperature",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기온",
+          "ex": "In winter, the temperature goes down.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "등산과 전망",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "spectacular",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "장관의",
+          "ex": "Niagara Falls is spectacular.",
+          "tip": ""
+        },
+        {
+          "en": "view",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전망",
+          "ex": "The view from the top of the tower is amazing.",
+          "tip": ""
+        },
+        {
+          "en": "hike",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "도보여행하다",
+          "ex": "Dad likes to hike over the mountain.",
+          "tip": ""
+        },
+        {
+          "en": "search",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찾다",
+          "ex": "I searched everywhere in my room to find an eraser.",
+          "tip": ""
+        },
+        {
+          "en": "hole",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구멍",
+          "ex": "My dog dug many holes in the garden.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "쓰레기 재활용",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "garbage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기",
+          "ex": "Throw the stinky garbage away.",
+          "tip": ""
+        },
+        {
+          "en": "recycle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재활용하다",
+          "ex": "Old tires are recycled to make new tires.",
+          "tip": ""
+        },
+        {
+          "en": "break down",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "파괴되다",
+          "ex": "When things break down, they get spoiled.",
+          "tip": ""
+        },
+        {
+          "en": "useful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유용한",
+          "ex": "A calculator is very useful when you are adding big numbers.",
+          "tip": ""
+        },
+        {
+          "en": "mark",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기호",
+          "ex": "Put the question mark at the end the sentence.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

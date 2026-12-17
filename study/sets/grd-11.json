@@ -1,0 +1,866 @@
+{
+  "id": "grd-11",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "행복한 가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "mom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "엄마",
+          "ex": "She is a mom.",
+          "tip": ""
+        },
+        {
+          "en": "dad",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아빠",
+          "ex": "He is a dad.",
+          "tip": ""
+        },
+        {
+          "en": "brother",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오빠, 형, 남동생",
+          "ex": "He is a brother.",
+          "tip": ""
+        },
+        {
+          "en": "sister",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "언니, 누나, 여동생",
+          "ex": "She is a sister.",
+          "tip": ""
+        },
+        {
+          "en": "baby",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아기",
+          "ex": "Look at the baby.",
+          "tip": ""
+        },
+        {
+          "en": "family",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가족",
+          "ex": "They are a family.",
+          "tip": ""
+        },
+        {
+          "en": "man",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성인 남자",
+          "ex": "Look at the man.",
+          "tip": ""
+        },
+        {
+          "en": "woman",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성인 여자",
+          "ex": "Look at the woman.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "나의 대가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "grandma",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "할머니",
+          "ex": "I’m with my grandma.",
+          "tip": ""
+        },
+        {
+          "en": "grandpa",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "할아버지",
+          "ex": "I’m with my grandpa, too.",
+          "tip": ""
+        },
+        {
+          "en": "uncle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "삼촌",
+          "ex": "Simon is my uncle.",
+          "tip": ""
+        },
+        {
+          "en": "aunt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고모, 이모",
+          "ex": "Clare is my aunt.",
+          "tip": ""
+        },
+        {
+          "en": "cousin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사촌",
+          "ex": "John is my cousin.",
+          "tip": ""
+        },
+        {
+          "en": "great",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "훌륭한, 좋은",
+          "ex": "My family is great!",
+          "tip": ""
+        },
+        {
+          "en": "name",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이름",
+          "ex": "Her name is Maria.",
+          "tip": ""
+        },
+        {
+          "en": "eight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여덟",
+          "ex": "I’m eight.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "나의 할아버지",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "seven",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일곱",
+          "ex": "I’m seven.",
+          "tip": ""
+        },
+        {
+          "en": "young",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "어린",
+          "ex": "I’m young.",
+          "tip": ""
+        },
+        {
+          "en": "short",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "키가 작은",
+          "ex": "I’m short.",
+          "tip": ""
+        },
+        {
+          "en": "old",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "늙은, 나이 많은",
+          "ex": "He’s old.",
+          "tip": ""
+        },
+        {
+          "en": "tall",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "키가 큰",
+          "ex": "He’s tall.",
+          "tip": ""
+        },
+        {
+          "en": "funny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "재미있는",
+          "ex": "He’s funny!",
+          "tip": ""
+        },
+        {
+          "en": "jeans",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "청바지",
+          "ex": "I’m in a white T-shirt and blue jeans.",
+          "tip": ""
+        },
+        {
+          "en": "friend",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "친구",
+          "ex": "We’re good friends.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "인도의 학교",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "classroom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교실",
+          "ex": "This is a classroom.",
+          "tip": ""
+        },
+        {
+          "en": "teacher",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교사",
+          "ex": "The woman is a teacher.",
+          "tip": ""
+        },
+        {
+          "en": "student",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "학생",
+          "ex": "The students have many lessons.",
+          "tip": ""
+        },
+        {
+          "en": "lesson",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수업",
+          "ex": "The students have many lessons.",
+          "tip": ""
+        },
+        {
+          "en": "homework",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숙제",
+          "ex": "They get homework every day.",
+          "tip": ""
+        },
+        {
+          "en": "school",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "학교",
+          "ex": "School is fun in India!",
+          "tip": ""
+        },
+        {
+          "en": "sit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "앉다",
+          "ex": "They sit on the rug.",
+          "tip": ""
+        },
+        {
+          "en": "rug",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양탄자",
+          "ex": "They sit on the rug.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "남아프리카의 학교",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "board",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "칠판",
+          "ex": "The teacher is at the board.",
+          "tip": ""
+        },
+        {
+          "en": "map",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지도",
+          "ex": "She’s by the map.",
+          "tip": ""
+        },
+        {
+          "en": "desk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책상",
+          "ex": "The students are at the desks.",
+          "tip": ""
+        },
+        {
+          "en": "chair",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의자",
+          "ex": "The chairs are orange.",
+          "tip": ""
+        },
+        {
+          "en": "orange",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주황색",
+          "ex": "The chairs are orange.",
+          "tip": ""
+        },
+        {
+          "en": "clock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시계",
+          "ex": "Look at the clock!",
+          "tip": ""
+        },
+        {
+          "en": "white",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흰색",
+          "ex": "It’s white.",
+          "tip": ""
+        },
+        {
+          "en": "cool",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멋진",
+          "ex": "Your new bike is cool.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "개학",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pencil",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연필",
+          "ex": "I have a pencil.",
+          "tip": ""
+        },
+        {
+          "en": "pen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "펜",
+          "ex": "This pen is blue.",
+          "tip": ""
+        },
+        {
+          "en": "ruler",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자",
+          "ex": "I need a ruler.",
+          "tip": ""
+        },
+        {
+          "en": "eraser",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지우개",
+          "ex": "This is my eraser.",
+          "tip": ""
+        },
+        {
+          "en": "paper",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "종이",
+          "ex": "I need paper.",
+          "tip": ""
+        },
+        {
+          "en": "book",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책",
+          "ex": "Are books on your list?",
+          "tip": ""
+        },
+        {
+          "en": "school bag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책가방",
+          "ex": "This is my school bag.",
+          "tip": ""
+        },
+        {
+          "en": "list",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목록",
+          "ex": "Are they on your list?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "나의 반려동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고양이",
+          "ex": "This is a cat.",
+          "tip": ""
+        },
+        {
+          "en": "rabbit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토끼",
+          "ex": "That is a rabbit.",
+          "tip": ""
+        },
+        {
+          "en": "little",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "작은",
+          "ex": "That is a little, white rabbit.",
+          "tip": ""
+        },
+        {
+          "en": "fish",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물고기",
+          "ex": "This is a fish.",
+          "tip": ""
+        },
+        {
+          "en": "big",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "큰",
+          "ex": "This is a big, orange fish.",
+          "tip": ""
+        },
+        {
+          "en": "snake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뱀",
+          "ex": "That is a snake.",
+          "tip": ""
+        },
+        {
+          "en": "gray",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "회색",
+          "ex": "This is a cute, gray cat.",
+          "tip": ""
+        },
+        {
+          "en": "yellow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "노란색",
+          "ex": "That is a long, yellow snake.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "아프리카의 동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "animal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동물",
+          "ex": "Lots of animals live in Africa.",
+          "tip": ""
+        },
+        {
+          "en": "lion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사자",
+          "ex": "Lions, giraffes, zebras, and monkeys all live there.",
+          "tip": ""
+        },
+        {
+          "en": "giraffe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기린",
+          "ex": "Lions, giraffes, zebras, and monkeys all live there.",
+          "tip": ""
+        },
+        {
+          "en": "zebra",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "얼룩말",
+          "ex": "Lions, giraffes, zebras, and monkeys all live there.",
+          "tip": ""
+        },
+        {
+          "en": "monkey",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "원숭이",
+          "ex": "Lions, giraffes, zebras, and monkeys all live there.",
+          "tip": ""
+        },
+        {
+          "en": "elephant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코끼리",
+          "ex": "Look at these elephants.",
+          "tip": ""
+        },
+        {
+          "en": "live",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "살다",
+          "ex": "Elephants live in Africa, too.",
+          "tip": ""
+        },
+        {
+          "en": "together",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "함께",
+          "ex": "These elephants stay together.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "호주의 바다 동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sea",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바다",
+          "ex": "They’re of the sea near Australia.",
+          "tip": ""
+        },
+        {
+          "en": "turtle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거북",
+          "ex": "They’re turtles.",
+          "tip": ""
+        },
+        {
+          "en": "shark",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상어",
+          "ex": "This shark is old.",
+          "tip": ""
+        },
+        {
+          "en": "whale",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고래",
+          "ex": "Is this a whale?",
+          "tip": ""
+        },
+        {
+          "en": "dolphin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돌고래",
+          "ex": "Yes, dolphins are cool!",
+          "tip": ""
+        },
+        {
+          "en": "penguin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "펭귄",
+          "ex": "Are there penguins in Australia, too?",
+          "tip": ""
+        },
+        {
+          "en": "near",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(거리상으로) …에서 가까이",
+          "ex": "They’re of the sea near Australia.",
+          "tip": ""
+        },
+        {
+          "en": "picture",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사진",
+          "ex": "Look at my pictures!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "나의 멋진 집",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "house",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "집",
+          "ex": "Welcome to my house!",
+          "tip": ""
+        },
+        {
+          "en": "yard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마당",
+          "ex": "It is a big yard.",
+          "tip": ""
+        },
+        {
+          "en": "kitchen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부엌",
+          "ex": "There is a kitchen.",
+          "tip": ""
+        },
+        {
+          "en": "bedroom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "침실",
+          "ex": "There are three bedrooms and two bathrooms.",
+          "tip": ""
+        },
+        {
+          "en": "bathroom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "욕실",
+          "ex": "There are three bedrooms and two bathrooms.",
+          "tip": ""
+        },
+        {
+          "en": "living room",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거실",
+          "ex": "Look at the living room.",
+          "tip": ""
+        },
+        {
+          "en": "sofa",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소파",
+          "ex": "There is a red sofa.",
+          "tip": ""
+        },
+        {
+          "en": "curtain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "커튼",
+          "ex": "There are red curtains, too.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "아가타의 방",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bed",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "침대",
+          "ex": "There’s a bed in the bedroom.",
+          "tip": ""
+        },
+        {
+          "en": "nice",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멋진",
+          "ex": "There’s a nice lamp, too.",
+          "tip": ""
+        },
+        {
+          "en": "lamp",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "램프",
+          "ex": "There’s a nice lamp, too.",
+          "tip": ""
+        },
+        {
+          "en": "toy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장난감",
+          "ex": "Are there any toys?",
+          "tip": ""
+        },
+        {
+          "en": "computer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "컴퓨터",
+          "ex": "Is there a computer?",
+          "tip": ""
+        },
+        {
+          "en": "TV",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "텔레비전",
+          "ex": "Is there a TV?",
+          "tip": ""
+        },
+        {
+          "en": "book",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책",
+          "ex": "Are there any books?",
+          "tip": ""
+        },
+        {
+          "en": "map",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지도",
+          "ex": "There’s a map in her bedroom, too.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "쌍둥이의 집에서",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "birthday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생일",
+          "ex": "What a great birthday!",
+          "tip": ""
+        },
+        {
+          "en": "doll",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인형",
+          "ex": "There’s a nice doll.",
+          "tip": ""
+        },
+        {
+          "en": "game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "게임",
+          "ex": "There’s a cool game, too!",
+          "tip": ""
+        },
+        {
+          "en": "car",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자동차",
+          "ex": "There’s a car for my brother.",
+          "tip": ""
+        },
+        {
+          "en": "teddy bear",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(봉제) 곰 인형",
+          "ex": "There’s a brown teddy bear for me!",
+          "tip": ""
+        },
+        {
+          "en": "ball",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공",
+          "ex": "There are two balls.",
+          "tip": ""
+        },
+        {
+          "en": "twins",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쌍둥이",
+          "ex": "We’re twins!",
+          "tip": ""
+        },
+        {
+          "en": "brown",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "갈색",
+          "ex": "There’s a brown teddy bear for me!",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

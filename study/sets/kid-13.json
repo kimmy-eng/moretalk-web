@@ -1,0 +1,642 @@
+{
+  "id": "kid-13",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "나의 하루",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "get up",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "일어나다",
+          "ex": "I get up at seven.",
+          "tip": ""
+        },
+        {
+          "en": "make one’s bed",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "이불을 정리하다",
+          "ex": "I make my bed every morning.",
+          "tip": "one’s = 자기 자신의"
+        },
+        {
+          "en": "brush one’s teeth",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "이를 닦다",
+          "ex": "I brush my teeth after lunch.",
+          "tip": "one’s = 자기 자신의"
+        },
+        {
+          "en": "get dressed",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "옷을 입다",
+          "ex": "I get dressed for school.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "역할 놀이",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "gown",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가운",
+          "ex": "A doctor wears a gown.",
+          "tip": ""
+        },
+        {
+          "en": "uniform",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "제복, 유니폼",
+          "ex": "A police officer wears a uniform.",
+          "tip": ""
+        },
+        {
+          "en": "apron",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "앞치마",
+          "ex": "My mom wears an apron.",
+          "tip": ""
+        },
+        {
+          "en": "dress",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "드레스",
+          "ex": "The princess has a pink dress.",
+          "tip": ""
+        },
+        {
+          "en": "police officer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경찰관",
+          "ex": "The police officer is brave.",
+          "tip": ""
+        },
+        {
+          "en": "chef",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요리사",
+          "ex": "The chef makes good food.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "음악 시간",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "drum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북",
+          "ex": "I play the drum.",
+          "tip": ""
+        },
+        {
+          "en": "piano",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "피아노",
+          "ex": "She plays the piano.",
+          "tip": ""
+        },
+        {
+          "en": "violin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바이올린",
+          "ex": "He plays the violin.",
+          "tip": ""
+        },
+        {
+          "en": "clap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "박수 치다",
+          "ex": "We clap for the singer.",
+          "tip": ""
+        },
+        {
+          "en": "stomp",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발을 구르다",
+          "ex": "The children stomp their feet.",
+          "tip": ""
+        },
+        {
+          "en": "sing",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "노래 부르다",
+          "ex": "Let's sing a song.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "미술 시간",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "draw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "그림 그리다",
+          "ex": "I draw a cat.",
+          "tip": ""
+        },
+        {
+          "en": "color",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "색칠하다",
+          "ex": "I color the sky blue.",
+          "tip": ""
+        },
+        {
+          "en": "paint",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "붓으로 칠하다",
+          "ex": "I paint with a big brush.",
+          "tip": ""
+        },
+        {
+          "en": "crayon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "크레용",
+          "ex": "I have a red crayon.",
+          "tip": ""
+        },
+        {
+          "en": "water color",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물감",
+          "ex": "I use water color for the flower.",
+          "tip": ""
+        },
+        {
+          "en": "clay",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "찰흙",
+          "ex": "We make a cup with clay.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "날씨가 어때요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "spring",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "봄",
+          "ex": "Flowers bloom in spring.",
+          "tip": ""
+        },
+        {
+          "en": "summer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여름",
+          "ex": "Summer is hot.",
+          "tip": ""
+        },
+        {
+          "en": "fall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가을",
+          "ex": "Leaves fall in fall.",
+          "tip": ""
+        },
+        {
+          "en": "winter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "겨울",
+          "ex": "Winter is cold.",
+          "tip": ""
+        },
+        {
+          "en": "cloudy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "구름이 낀",
+          "ex": "It is cloudy today.",
+          "tip": ""
+        },
+        {
+          "en": "windy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "바람이 부는",
+          "ex": "It is windy outside.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "사계절",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "year",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "1년, 해",
+          "ex": "There are four seasons in a year.",
+          "tip": ""
+        },
+        {
+          "en": "ride",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "타다",
+          "ex": "I ride a bike.",
+          "tip": ""
+        },
+        {
+          "en": "bike",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자전거",
+          "ex": "My bike is red.",
+          "tip": ""
+        },
+        {
+          "en": "pick",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "따다",
+          "ex": "We pick apples.",
+          "tip": ""
+        },
+        {
+          "en": "ski",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스키, 스키를 타다",
+          "ex": "I ski in winter.",
+          "tip": ""
+        },
+        {
+          "en": "enjoy",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "즐기다",
+          "ex": "We enjoy the snow.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "알 속에는 무엇이 있을까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "egg",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "알",
+          "ex": "The egg is small.",
+          "tip": ""
+        },
+        {
+          "en": "chicken",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "닭",
+          "ex": "A chicken is on the farm.",
+          "tip": ""
+        },
+        {
+          "en": "quail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "메추리",
+          "ex": "A quail is a small bird.",
+          "tip": ""
+        },
+        {
+          "en": "dinosaur",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공룡",
+          "ex": "A dinosaur was very big.",
+          "tip": ""
+        },
+        {
+          "en": "snake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뱀",
+          "ex": "A snake is in the egg.",
+          "tip": ""
+        },
+        {
+          "en": "hatch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "부화하다",
+          "ex": "The baby birds hatch in spring.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "알을 낳는 동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "turtle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거북이",
+          "ex": "A turtle is slow.",
+          "tip": ""
+        },
+        {
+          "en": "alligator",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "악어",
+          "ex": "The alligator has big teeth.",
+          "tip": ""
+        },
+        {
+          "en": "butterfly",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나비",
+          "ex": "The butterfly is pretty.",
+          "tip": ""
+        },
+        {
+          "en": "ostrich",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "타조",
+          "ex": "An ostrich is very tall.",
+          "tip": ""
+        },
+        {
+          "en": "soft",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "부드러운",
+          "ex": "The rabbit is soft.",
+          "tip": ""
+        },
+        {
+          "en": "hard",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "딱딱한",
+          "ex": "The rock is hard.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "로봇 아틀라스",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "on",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~위에",
+          "ex": "The book is on the desk.",
+          "tip": ""
+        },
+        {
+          "en": "under",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~아래에",
+          "ex": "The cat is under the chair.",
+          "tip": ""
+        },
+        {
+          "en": "around",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "주변에",
+          "ex": "The robot walks around the room.",
+          "tip": ""
+        },
+        {
+          "en": "over",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~넘어",
+          "ex": "The ball goes over the wall.",
+          "tip": ""
+        },
+        {
+          "en": "inside",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~안에",
+          "ex": "The toy is inside the box.",
+          "tip": ""
+        },
+        {
+          "en": "out of",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~의 밖에",
+          "ex": "The dog runs out of the house.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "물건이 움직여요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "back",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "뒤로",
+          "ex": "The car goes back.",
+          "tip": ""
+        },
+        {
+          "en": "forth",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "앞으로",
+          "ex": "The swing goes back and forth.",
+          "tip": ""
+        },
+        {
+          "en": "in",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~안에",
+          "ex": "The fish is in the water.",
+          "tip": ""
+        },
+        {
+          "en": "out",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~밖에",
+          "ex": "The cat goes out.",
+          "tip": ""
+        },
+        {
+          "en": "left",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "왼쪽",
+          "ex": "Turn left here.",
+          "tip": ""
+        },
+        {
+          "en": "right",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "오른쪽",
+          "ex": "The ball is on the right.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "메리 이모의 새 휴대폰",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "take a picture",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "사진 찍다",
+          "ex": "I take a picture of my dog.",
+          "tip": ""
+        },
+        {
+          "en": "text a message",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "메시지를 보내다",
+          "ex": "I text a message to my mom.",
+          "tip": ""
+        },
+        {
+          "en": "listen to a song",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "노래를 듣다",
+          "ex": "I listen to a song.",
+          "tip": ""
+        },
+        {
+          "en": "make a call",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "전화를 걸다",
+          "ex": "My dad makes a call.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "우리 동네의 탈것",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fast",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "빠른",
+          "ex": "The bike is fast.",
+          "tip": ""
+        },
+        {
+          "en": "slow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "느린",
+          "ex": "The bus is slow.",
+          "tip": ""
+        },
+        {
+          "en": "dirty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "더러운",
+          "ex": "My shoes are dirty.",
+          "tip": ""
+        },
+        {
+          "en": "clean",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "깨끗한",
+          "ex": "The car is clean.",
+          "tip": ""
+        },
+        {
+          "en": "old",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "오래된",
+          "ex": "This is an old car.",
+          "tip": ""
+        },
+        {
+          "en": "new",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "새로운",
+          "ex": "My bike is new.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

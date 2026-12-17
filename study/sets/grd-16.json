@@ -1,0 +1,858 @@
+{
+  "id": "grd-16",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "고생물학자들은 무슨 일을 하나요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뼈",
+          "ex": "Do you see these big bones?",
+          "tip": ""
+        },
+        {
+          "en": "dinosaur",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공룡",
+          "ex": "That was a big dinosaur!",
+          "tip": ""
+        },
+        {
+          "en": "alive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "살아 있는",
+          "ex": "Dinosaurs were alive millions of years ago.",
+          "tip": ""
+        },
+        {
+          "en": "fossil",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화석",
+          "ex": "Dinosaurs left us fossils.",
+          "tip": ""
+        },
+        {
+          "en": "dirt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흙, 먼지",
+          "ex": "Long ago, the bones were stuck between layers of dirt or rock.",
+          "tip": ""
+        },
+        {
+          "en": "hunt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사냥하다, 찾다",
+          "ex": "It was a hunter.",
+          "tip": ""
+        },
+        {
+          "en": "layer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "층",
+          "ex": "Long ago, the bones were stuck between layers of dirt or rock.",
+          "tip": ""
+        },
+        {
+          "en": "rock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "암석, 바위",
+          "ex": "Long ago, the bones were stuck between layers of dirt or rock.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "공룡 박물관",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lizard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도마뱀",
+          "ex": "The word dinosaur means ‘‘terrible lizard.’’ Tyrannosaurus rex, or T. rex, was a good example of a terrible lizard.",
+          "tip": ""
+        },
+        {
+          "en": "friendly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "우호적인, 친절한",
+          "ex": "T. rex wasn’t friendly.",
+          "tip": ""
+        },
+        {
+          "en": "sharp",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "날카로운",
+          "ex": "Its teeth were sharp.",
+          "tip": ""
+        },
+        {
+          "en": "afraid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "두려워하는",
+          "ex": "Smaller dinosaurs were afraid of it.",
+          "tip": ""
+        },
+        {
+          "en": "Earth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지구",
+          "ex": "T. rex was on Earth 65 million years ago.",
+          "tip": ""
+        },
+        {
+          "en": "plant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "식물",
+          "ex": "Water the plant every day.",
+          "tip": ""
+        },
+        {
+          "en": "teeth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이빨, 치아",
+          "ex": "Its teeth were sharp.",
+          "tip": "단수형: tooth"
+        },
+        {
+          "en": "tail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꼬리",
+          "ex": "Some were big with long tails.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "지구상 최초의 사람들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "strong",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "강한",
+          "ex": "Yes, they were strong.",
+          "tip": ""
+        },
+        {
+          "en": "early",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "초기의",
+          "ex": "Was your class about these early people?",
+          "tip": ""
+        },
+        {
+          "en": "meat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고기",
+          "ex": "Their food was meat and plants.",
+          "tip": ""
+        },
+        {
+          "en": "dark",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "어두운",
+          "ex": "Their homes were often in dark caves.",
+          "tip": ""
+        },
+        {
+          "en": "cave",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동굴",
+          "ex": "Their homes were often in dark caves.",
+          "tip": ""
+        },
+        {
+          "en": "know",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알다",
+          "ex": "You know a lot about history, Dean!",
+          "tip": ""
+        },
+        {
+          "en": "fire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불",
+          "ex": "They used fire to stay warm and to see.",
+          "tip": ""
+        },
+        {
+          "en": "hunter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사냥꾼",
+          "ex": "Were they dinosaur hunters?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "상하이에 있는 높은 탑",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "building",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건물",
+          "ex": "There were many tall buildings, museums, and temples in Shanghai.",
+          "tip": ""
+        },
+        {
+          "en": "museum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "박물관",
+          "ex": "There were many tall buildings, museums, and temples in Shanghai.",
+          "tip": ""
+        },
+        {
+          "en": "tower",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탑",
+          "ex": "We walked inside the tower.",
+          "tip": ""
+        },
+        {
+          "en": "high",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "높은, 높이가 ~인",
+          "ex": "It is 468 meters high.",
+          "tip": ""
+        },
+        {
+          "en": "bridge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "다리",
+          "ex": "We crossed a bridge and arrived at the tower.",
+          "tip": ""
+        },
+        {
+          "en": "castle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성",
+          "ex": "It seemed like we were at the top of a castle.",
+          "tip": ""
+        },
+        {
+          "en": "temple",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사원, 절",
+          "ex": "There were many tall buildings, museums, and temples in Shanghai.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "기자의 피라미드",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "desert",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사막",
+          "ex": "In the desert in Egypt, you can see the famous Pyramids of Giza.",
+          "tip": ""
+        },
+        {
+          "en": "pyramid",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "피라미드",
+          "ex": "Many people studied these pyramids.",
+          "tip": ""
+        },
+        {
+          "en": "build",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "짓다, 건설하다",
+          "ex": "Egyptians built these pyramids 4,500 years ago.",
+          "tip": ""
+        },
+        {
+          "en": "large",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "큰",
+          "ex": "It’s the largest one!",
+          "tip": ""
+        },
+        {
+          "en": "village",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마을",
+          "ex": "The builders lived in a village near the pyramids.",
+          "tip": ""
+        },
+        {
+          "en": "statue",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각상",
+          "ex": "This is a large statue.",
+          "tip": ""
+        },
+        {
+          "en": "past",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과거",
+          "ex": "The drawings show the life in the past in Egypt.",
+          "tip": ""
+        },
+        {
+          "en": "future",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미래",
+          "ex": "Robots will do more work in the future.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "나의 삼촌의 여행",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "travel",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "여행하다",
+          "ex": "He likes to travel.",
+          "tip": ""
+        },
+        {
+          "en": "Greek",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "그리스의",
+          "ex": "Uncle Ahmed loves Greek food.",
+          "tip": ""
+        },
+        {
+          "en": "Spanish",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스페인어",
+          "ex": "In Spain, Uncle Ahmed spoke Spanish.",
+          "tip": ""
+        },
+        {
+          "en": "Japanese",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일본어",
+          "ex": "He didn’t speak any Japanese.",
+          "tip": ""
+        },
+        {
+          "en": "Brazilian",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "브라질의",
+          "ex": "He thought Brazilian people were friendly.",
+          "tip": ""
+        },
+        {
+          "en": "American",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "미국의",
+          "ex": "He loved American music, but he didn’t like baseball.",
+          "tip": ""
+        },
+        {
+          "en": "Vietnamese",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "베트남의",
+          "ex": "My friend's mom makes Vietnamese food.",
+          "tip": ""
+        },
+        {
+          "en": "Egyptian",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이집트인",
+          "ex": "I’m Egyptian.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "시내에서 즐거운 시간 보내기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "downtown",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시내에",
+          "ex": "John and I went downtown yesterday.",
+          "tip": ""
+        },
+        {
+          "en": "fountain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "분수",
+          "ex": "We played in the fountain.",
+          "tip": ""
+        },
+        {
+          "en": "trash can",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기통",
+          "ex": "We threw our trash in the trash can.",
+          "tip": ""
+        },
+        {
+          "en": "sign",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "표지판",
+          "ex": "We saw “Do Not Litter” signs everywhere.",
+          "tip": ""
+        },
+        {
+          "en": "sidewalk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보도, 인도",
+          "ex": "Did you ride your bikes on the sidewalks?",
+          "tip": ""
+        },
+        {
+          "en": "walk",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "걷다",
+          "ex": "Riding a bike on the sidewalks is against the law, so we walked instead.",
+          "tip": ""
+        },
+        {
+          "en": "Do not litter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기 버리지 마시오",
+          "ex": "We saw “Do Not Litter” signs everywhere.",
+          "tip": ""
+        },
+        {
+          "en": "Do not walk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "걷지 마시오",
+          "ex": "The light is red, so do not walk.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "우리 학교 청소하기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "litter",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(쓰레기 등을) 버리다",
+          "ex": "In some schools, students litter everywhere.",
+          "tip": ""
+        },
+        {
+          "en": "dirty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "더러운",
+          "ex": "This makes the school dirty.",
+          "tip": ""
+        },
+        {
+          "en": "clean",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "청소하다",
+          "ex": "They even clean the toilets!",
+          "tip": ""
+        },
+        {
+          "en": "pick up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "집다",
+          "ex": "They pick up the paper and other garbage.",
+          "tip": ""
+        },
+        {
+          "en": "garbage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기",
+          "ex": "So, they throw garbage in the trash can.",
+          "tip": ""
+        },
+        {
+          "en": "toilet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "변기, 화장실",
+          "ex": "They even clean the toilets!",
+          "tip": ""
+        },
+        {
+          "en": "messy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지저분한",
+          "ex": "Students in Japan don’t make the school messy and dirty.",
+          "tip": ""
+        },
+        {
+          "en": "neat",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "깔끔한, 단정한",
+          "ex": "They keep the school neat.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "마을 돌아다니기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cross the road",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "길을 건너다",
+          "ex": "Let’s cross the road here.",
+          "tip": ""
+        },
+        {
+          "en": "go straight",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "직진하다",
+          "ex": "We go straight to High Street and then turn right.",
+          "tip": ""
+        },
+        {
+          "en": "turn right",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "우회전하다",
+          "ex": "We go straight to High Street and then turn right.",
+          "tip": ""
+        },
+        {
+          "en": "turn left",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "좌회전하다",
+          "ex": "From High Street, we turn left at Third Street.",
+          "tip": ""
+        },
+        {
+          "en": "library",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도서관",
+          "ex": "The arcade is between the library and the market.",
+          "tip": ""
+        },
+        {
+          "en": "market",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시장",
+          "ex": "The arcade is between the library and the market.",
+          "tip": ""
+        },
+        {
+          "en": "mall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쇼핑몰",
+          "ex": "We buy shoes at the mall.",
+          "tip": ""
+        },
+        {
+          "en": "arcade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오락실",
+          "ex": "There’s an arcade downtown.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "로마 여행",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "leave",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠나다",
+          "ex": "I’m going to leave tomorrow morning.",
+          "tip": ""
+        },
+        {
+          "en": "meet",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만나다",
+          "ex": "I’m going to meet my cousin at the hotel.",
+          "tip": ""
+        },
+        {
+          "en": "hotel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호텔",
+          "ex": "I’m going to meet my cousin at the hotel.",
+          "tip": ""
+        },
+        {
+          "en": "arrive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "도착하다",
+          "ex": "She’s going to arrive two hours after me.",
+          "tip": ""
+        },
+        {
+          "en": "visit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방문하다",
+          "ex": "We’re going to visit some famous places.",
+          "tip": ""
+        },
+        {
+          "en": "journey",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여행",
+          "ex": "It should be an amazing journey.",
+          "tip": ""
+        },
+        {
+          "en": "run a marathon",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "마라톤을 뛰다",
+          "ex": "I’m going to run a marathon for charity with my dad.",
+          "tip": ""
+        },
+        {
+          "en": "sell cookies",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쿠키를 팔다",
+          "ex": "The students sell cookies for their school.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "여름 방학",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fly",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날다, 비행하다",
+          "ex": "We’ll fly into Stockholm.",
+          "tip": ""
+        },
+        {
+          "en": "airport",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공항",
+          "ex": "Our hotel will be near the airport.",
+          "tip": ""
+        },
+        {
+          "en": "airplane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비행기",
+          "ex": "In fact, we’ll stay in an old airplane!",
+          "tip": ""
+        },
+        {
+          "en": "cockpit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조종석",
+          "ex": "We’re going to sleep in the cockpit.",
+          "tip": ""
+        },
+        {
+          "en": "go sightseeing",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "관광하다",
+          "ex": "We’ll go sightseeing in Stockholm.",
+          "tip": ""
+        },
+        {
+          "en": "train station",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기차역",
+          "ex": "It arrives at the downtown train station.",
+          "tip": ""
+        },
+        {
+          "en": "cabin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선실",
+          "ex": "Our cabin on the ship was small.",
+          "tip": ""
+        },
+        {
+          "en": "fin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(비행기 꼬리 부분의) 수직안정판",
+          "ex": "The plane's fin is blue and white.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "휴가 계획들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "trip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여행",
+          "ex": "It’s a long trip.",
+          "tip": ""
+        },
+        {
+          "en": "go shopping",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쇼핑하러 가다",
+          "ex": "We’ll go shopping!",
+          "tip": ""
+        },
+        {
+          "en": "present",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선물",
+          "ex": "Grandma gave me some money, so I’ll buy her a present.",
+          "tip": ""
+        },
+        {
+          "en": "diary",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일기장",
+          "ex": "I’ll take my diary with me.",
+          "tip": ""
+        },
+        {
+          "en": "postcard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "엽서",
+          "ex": "I will buy postcards.",
+          "tip": ""
+        },
+        {
+          "en": "stamp",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우표",
+          "ex": "I will put stamps on them.",
+          "tip": ""
+        },
+        {
+          "en": "Canada",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "캐나다",
+          "ex": "Ralph, Canada We always go to the mountains.",
+          "tip": ""
+        },
+        {
+          "en": "England",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영국",
+          "ex": "Charlotte, England In August, Mom and I will go to London for three days.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

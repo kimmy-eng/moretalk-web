@@ -1,0 +1,638 @@
+{
+  "id": "kid-32",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~16",
+  "title": "리딩 핵심 단어 (Unit 1~16)",
+  "short": "리딩 단어 16",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "우리 가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "family",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가족",
+          "ex": "This is my family.",
+          "tip": ""
+        },
+        {
+          "en": "mom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "엄마",
+          "ex": "My mom is kind.",
+          "tip": ""
+        },
+        {
+          "en": "brother",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "형, 오빠, 남동생",
+          "ex": "My brother is quiet.",
+          "tip": ""
+        },
+        {
+          "en": "sister",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "언니, 누나, 여동생",
+          "ex": "My sister is six.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "여러 가지 기분",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "funny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "재미있는",
+          "ex": "My brother is funny.",
+          "tip": ""
+        },
+        {
+          "en": "bad",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "나쁜",
+          "ex": "Sometimes he is bad.",
+          "tip": ""
+        },
+        {
+          "en": "angry",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "화난",
+          "ex": "I was so angry.",
+          "tip": ""
+        },
+        {
+          "en": "cry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "울다",
+          "ex": "I yelled and cried.",
+          "tip": "과거형은 cried"
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "소풍",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sandwich",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "샌드위치",
+          "ex": "I make sandwiches.",
+          "tip": ""
+        },
+        {
+          "en": "basket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바구니",
+          "ex": "My sister gets the basket.",
+          "tip": ""
+        },
+        {
+          "en": "pack",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "싸다",
+          "ex": "Mom packs everything.",
+          "tip": ""
+        },
+        {
+          "en": "picnic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소풍",
+          "ex": "It is family picnic day!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "할머니 할아버지와 선물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "grandma",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "할머니, 외할머니",
+          "ex": "My grandma gives me a hug.",
+          "tip": ""
+        },
+        {
+          "en": "grandpa",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "할아버지, 외할아버지",
+          "ex": "My grandpa gives me a gift.",
+          "tip": ""
+        },
+        {
+          "en": "gift",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선물",
+          "ex": "My grandpa gives me a special gift.",
+          "tip": ""
+        },
+        {
+          "en": "kitten",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "새끼 고양이",
+          "ex": "It is a kitten!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "겨울옷",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "coat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "외투, 코트",
+          "ex": "Your coat is wet.",
+          "tip": ""
+        },
+        {
+          "en": "hat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모자",
+          "ex": "Your hat is missing.",
+          "tip": ""
+        },
+        {
+          "en": "pants",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바지",
+          "ex": "Your pants are muddy.",
+          "tip": ""
+        },
+        {
+          "en": "glasses",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안경",
+          "ex": "Your glasses are very dirty.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "신발",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "wear",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "입다, 신다, 쓰다",
+          "ex": "What should I wear?",
+          "tip": "옷·신발·모자에 모두 씀"
+        },
+        {
+          "en": "sandals",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "샌들",
+          "ex": "Can I wear sandals?",
+          "tip": ""
+        },
+        {
+          "en": "sneakers",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "운동화",
+          "ex": "I wear sneakers to school.",
+          "tip": ""
+        },
+        {
+          "en": "boots",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부츠",
+          "ex": "I'll wear my boots.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "공주",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "princess",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공주",
+          "ex": "She is a princess.",
+          "tip": ""
+        },
+        {
+          "en": "pink",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "분홍색의",
+          "ex": "She needs pink shoes.",
+          "tip": ""
+        },
+        {
+          "en": "dress",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "드레스",
+          "ex": "She has a pink dress.",
+          "tip": ""
+        },
+        {
+          "en": "pretty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "예쁜",
+          "ex": "She is so pretty.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "황제의 새 옷",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "suit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "옷",
+          "ex": "Here is a magic suit.",
+          "tip": ""
+        },
+        {
+          "en": "tailor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재단사",
+          "ex": "You are the best tailor!",
+          "tip": ""
+        },
+        {
+          "en": "emperor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "황제",
+          "ex": "Look at the emperor!",
+          "tip": ""
+        },
+        {
+          "en": "parade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "행진, 퍼레이드",
+          "ex": "The emperor has a parade.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "하늘과 자연",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sky",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "하늘",
+          "ex": "I see the blue sky.",
+          "tip": ""
+        },
+        {
+          "en": "flower",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꽃",
+          "ex": "I smell the sweet flowers.",
+          "tip": ""
+        },
+        {
+          "en": "bird",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "새",
+          "ex": "I hear the bird sing.",
+          "tip": ""
+        },
+        {
+          "en": "worm",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌레",
+          "ex": "It is a big worm!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "양치기 소년",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "wolf",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "늑대",
+          "ex": "There is a wolf!",
+          "tip": ""
+        },
+        {
+          "en": "hill",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "언덕, 나지막한 산",
+          "ex": "The people run up the hill.",
+          "tip": ""
+        },
+        {
+          "en": "liar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거짓말쟁이",
+          "ex": "You are a liar!",
+          "tip": ""
+        },
+        {
+          "en": "sheep",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양",
+          "ex": "I will eat your sheep.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "물에 뜨는 배",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "boat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배, 보트",
+          "ex": "We are in a boat.",
+          "tip": ""
+        },
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "물에 뜨다",
+          "ex": "We float on the water.",
+          "tip": ""
+        },
+        {
+          "en": "water",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물",
+          "ex": "We float on the water.",
+          "tip": ""
+        },
+        {
+          "en": "wave",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파도",
+          "ex": "A big wave is coming!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "물놀이 장소",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수영장",
+          "ex": "She plays in the pool.",
+          "tip": ""
+        },
+        {
+          "en": "lake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호수",
+          "ex": "She jumps in the lake.",
+          "tip": ""
+        },
+        {
+          "en": "swim",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수영하다",
+          "ex": "She even swims in the river.",
+          "tip": ""
+        },
+        {
+          "en": "river",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "강",
+          "ex": "She swims in the river.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "마술사",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "magician",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마술사",
+          "ex": "Watch the magician!",
+          "tip": ""
+        },
+        {
+          "en": "hold",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잡고 있다",
+          "ex": "He holds a hat.",
+          "tip": ""
+        },
+        {
+          "en": "bunny",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토끼",
+          "ex": "The bunny is in his hat!",
+          "tip": ""
+        },
+        {
+          "en": "disappear",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사라지다",
+          "ex": "Now the bunny disappears!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "기타와 상자",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "guitar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기타",
+          "ex": "We can make a guitar.",
+          "tip": ""
+        },
+        {
+          "en": "box",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상자",
+          "ex": "First, get a box.",
+          "tip": ""
+        },
+        {
+          "en": "cut",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "자르다",
+          "ex": "Next, cut the top of it.",
+          "tip": ""
+        },
+        {
+          "en": "rubber band",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고무줄",
+          "ex": "Then get some rubber bands.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "악기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "music",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "음악",
+          "ex": "Let's make music!",
+          "tip": ""
+        },
+        {
+          "en": "piano",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "피아노",
+          "ex": "Peter can play the piano.",
+          "tip": ""
+        },
+        {
+          "en": "drum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북, 드럼",
+          "ex": "Danny can play the drum.",
+          "tip": ""
+        },
+        {
+          "en": "violin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바이올린",
+          "ex": "Vicky can play the violin.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "사람들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "people",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사람들",
+          "ex": "He paints people.",
+          "tip": ""
+        },
+        {
+          "en": "strange",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "이상한",
+          "ex": "His paintings are strange.",
+          "tip": ""
+        },
+        {
+          "en": "laugh",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "웃다",
+          "ex": "Everybody laughs.",
+          "tip": "소리 내어 웃을 때"
+        },
+        {
+          "en": "great",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대단한, 아주 좋은",
+          "ex": "His mom says his paintings are great.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

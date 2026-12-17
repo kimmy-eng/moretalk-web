@@ -1,0 +1,866 @@
+{
+  "id": "grd-14",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "농장에 사는 동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "farm",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "농장",
+          "ex": "We can see them on a farm.",
+          "tip": ""
+        },
+        {
+          "en": "sheep",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양",
+          "ex": "Look at the sheep.",
+          "tip": ""
+        },
+        {
+          "en": "goat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "염소",
+          "ex": "Farm animals include cows, chickens, pigs, sheep, ducks, goats, horses, and more!",
+          "tip": ""
+        },
+        {
+          "en": "nutrient",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영양소, 영양분",
+          "ex": "Milk has many nutrients.",
+          "tip": ""
+        },
+        {
+          "en": "wool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양털",
+          "ex": "We use their wool.",
+          "tip": ""
+        },
+        {
+          "en": "clothes",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "옷, 의복",
+          "ex": "We make clothes for a cold winter!",
+          "tip": ""
+        },
+        {
+          "en": "long",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "(길이가) 긴",
+          "ex": "They have long tails.",
+          "tip": ""
+        },
+        {
+          "en": "short",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "(길이가) 짧은",
+          "ex": "They have short tails.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "피자 농장들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "field",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "들판, 밭",
+          "ex": "You can run in the fields of grass.",
+          "tip": ""
+        },
+        {
+          "en": "grass",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "풀, 잔디",
+          "ex": "You can run in the fields of grass.",
+          "tip": ""
+        },
+        {
+          "en": "tractor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "트랙터",
+          "ex": "You can ride on a tractor, too.",
+          "tip": ""
+        },
+        {
+          "en": "pizza",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "피자",
+          "ex": "Do you like pizza?",
+          "tip": ""
+        },
+        {
+          "en": "farmer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "농부",
+          "ex": "On these farms, farmers don’t have pigs or chickens.",
+          "tip": ""
+        },
+        {
+          "en": "grow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재배하다",
+          "ex": "They grow tomatoes, too.",
+          "tip": ""
+        },
+        {
+          "en": "dough",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밀가루 반죽",
+          "ex": "They grow wheat for the pizza dough.",
+          "tip": ""
+        },
+        {
+          "en": "cheese",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "치즈",
+          "ex": "They have cows for cheese and meat.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "할아버지의 농장",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "work",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "일하다",
+          "ex": "He works on a farm.",
+          "tip": ""
+        },
+        {
+          "en": "dig",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(구멍 등을) 파다",
+          "ex": "In spring, Grandpa digs and plants seeds in the field.",
+          "tip": ""
+        },
+        {
+          "en": "plant",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "심다",
+          "ex": "He waters the plants every day.",
+          "tip": ""
+        },
+        {
+          "en": "water",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "물을 주다",
+          "ex": "He waters the plants every day.",
+          "tip": ""
+        },
+        {
+          "en": "pick",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(과일 등을) 따다",
+          "ex": "When the fruits are ready, he picks them.",
+          "tip": ""
+        },
+        {
+          "en": "feed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "먹이를 주다",
+          "ex": "I feed the goats and chickens for him.",
+          "tip": ""
+        },
+        {
+          "en": "farmer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "농부",
+          "ex": "On these farms, farmers don’t have pigs or chickens.",
+          "tip": ""
+        },
+        {
+          "en": "tractor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "트랙터",
+          "ex": "Does he have a tractor?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "가족 소풍",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "picnic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소풍",
+          "ex": "A family goes on a picnic.",
+          "tip": ""
+        },
+        {
+          "en": "husband",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "남편",
+          "ex": "The husband and wife have two children.",
+          "tip": ""
+        },
+        {
+          "en": "wife",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아내",
+          "ex": "The husband and wife have two children.",
+          "tip": ""
+        },
+        {
+          "en": "daughter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "딸",
+          "ex": "They don’t have any daughters.",
+          "tip": ""
+        },
+        {
+          "en": "son",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아들",
+          "ex": "They have two sons.",
+          "tip": ""
+        },
+        {
+          "en": "twin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쌍둥이(중의 한 명)",
+          "ex": "Do you have a twin?",
+          "tip": ""
+        },
+        {
+          "en": "picnic basket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소풍 바구니",
+          "ex": "Dad put the sandwiches in the picnic basket.",
+          "tip": ""
+        },
+        {
+          "en": "blanket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "담요",
+          "ex": "They are on a colorful blanket.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "특별한 동물 가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cute",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "귀여운",
+          "ex": "They’re cute and clever animals.",
+          "tip": ""
+        },
+        {
+          "en": "clever",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "영리한, 똑똑한",
+          "ex": "They’re cute and clever animals.",
+          "tip": ""
+        },
+        {
+          "en": "naughty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "버릇 없는",
+          "ex": "Some monkeys can be naughty.",
+          "tip": ""
+        },
+        {
+          "en": "throw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "던지다",
+          "ex": "They sometimes hit and throw things.",
+          "tip": ""
+        },
+        {
+          "en": "help",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "돕다",
+          "ex": "Monkeys sometimes help other animals.",
+          "tip": ""
+        },
+        {
+          "en": "hug",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포옹",
+          "ex": "She takes care of him and gives him love and hugs.",
+          "tip": ""
+        },
+        {
+          "en": "funny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "재미있는, 웃기는",
+          "ex": "My cat is very funny.",
+          "tip": ""
+        },
+        {
+          "en": "angry",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "화난",
+          "ex": "The coach is angry.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "너 기분이 어때?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sad",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "슬픈",
+          "ex": "I’m sad.",
+          "tip": ""
+        },
+        {
+          "en": "angry",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "화난",
+          "ex": "The coach is angry.",
+          "tip": ""
+        },
+        {
+          "en": "tired",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지친",
+          "ex": "The players are tired!",
+          "tip": ""
+        },
+        {
+          "en": "happy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "행복한",
+          "ex": "Actually, I’m happy.",
+          "tip": ""
+        },
+        {
+          "en": "hungry",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "배고픈",
+          "ex": "Are you hungry?",
+          "tip": ""
+        },
+        {
+          "en": "thirsty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "목이 마른",
+          "ex": "I’m thirsty, too.",
+          "tip": ""
+        },
+        {
+          "en": "win",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이기다",
+          "ex": "Our team wants to win the game.",
+          "tip": ""
+        },
+        {
+          "en": "lose",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지다",
+          "ex": "My team is losing.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "계단에서",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "stairs",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "계단",
+          "ex": "Our house has stairs.",
+          "tip": ""
+        },
+        {
+          "en": "window",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "창문",
+          "ex": "We can see out the front window.",
+          "tip": ""
+        },
+        {
+          "en": "dining room",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "식당",
+          "ex": "We can see the dining room downstairs.",
+          "tip": ""
+        },
+        {
+          "en": "wall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벽",
+          "ex": "There are pictures on the wall.",
+          "tip": ""
+        },
+        {
+          "en": "table",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "식탁",
+          "ex": "There is a table and six chairs.",
+          "tip": ""
+        },
+        {
+          "en": "door",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문",
+          "ex": "We can also see the front door.",
+          "tip": ""
+        },
+        {
+          "en": "upstairs",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "위층에",
+          "ex": "There are three bedrooms upstairs.",
+          "tip": ""
+        },
+        {
+          "en": "downstairs",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아래층에",
+          "ex": "We can see the dining room downstairs.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "여러분의 침실을 청소하세요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "floor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바닥",
+          "ex": "Are there books and toys on the floor?",
+          "tip": ""
+        },
+        {
+          "en": "bookshelf",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책장",
+          "ex": "Put your books on the bookshelf.",
+          "tip": ""
+        },
+        {
+          "en": "sleep",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(잠을) 자다",
+          "ex": "A neat bedroom can help you sleep well!",
+          "tip": ""
+        },
+        {
+          "en": "messy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지저분한",
+          "ex": "A messy bedroom can make you tired.",
+          "tip": ""
+        },
+        {
+          "en": "toy box",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장난감 상자",
+          "ex": "Put your toys in the toy box.",
+          "tip": ""
+        },
+        {
+          "en": "neat",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "정돈된, 깔끔한",
+          "ex": "A neat bedroom can help you sleep well!",
+          "tip": ""
+        },
+        {
+          "en": "closet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벽장",
+          "ex": "Put your clothes in the closet.",
+          "tip": ""
+        },
+        {
+          "en": "clothes",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "옷",
+          "ex": "Put your clothes in the closet.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "새로운 집",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sofa",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소파",
+          "ex": "We have a big sofa and a big rug for the living room.",
+          "tip": ""
+        },
+        {
+          "en": "sink",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "싱크대, 개수대",
+          "ex": "What a big sink!",
+          "tip": ""
+        },
+        {
+          "en": "far",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "먼",
+          "ex": "Is it far from my school?",
+          "tip": ""
+        },
+        {
+          "en": "near",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가까운",
+          "ex": "It’s near your school.",
+          "tip": ""
+        },
+        {
+          "en": "fridge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "냉장고",
+          "ex": "It has a new fridge!",
+          "tip": ""
+        },
+        {
+          "en": "between",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사이에",
+          "ex": "It’s between a park and a library.",
+          "tip": ""
+        },
+        {
+          "en": "small",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "작은",
+          "ex": "Yes, but the living room is too small!",
+          "tip": ""
+        },
+        {
+          "en": "big",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "큰",
+          "ex": "What a big sink!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "점심시간!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lunch box",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도시락",
+          "ex": "What’s in your lunch box?",
+          "tip": ""
+        },
+        {
+          "en": "vegetable",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "채소",
+          "ex": "Are there any vegetables or eggs in your lunch box?",
+          "tip": ""
+        },
+        {
+          "en": "broccoli",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "브로콜리",
+          "ex": "There are some carrots, broccoli, and a tomato.",
+          "tip": ""
+        },
+        {
+          "en": "fruit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과일",
+          "ex": "There isn’t any fruit.",
+          "tip": ""
+        },
+        {
+          "en": "sandwich",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "샌드위치",
+          "ex": "Do you want a sandwich, some lemonade, and an orange instead?",
+          "tip": ""
+        },
+        {
+          "en": "lemonade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "레모네이드",
+          "ex": "Do you want a sandwich, some lemonade, and an orange instead?",
+          "tip": ""
+        },
+        {
+          "en": "carrot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "당근",
+          "ex": "There are some carrots, broccoli, and a tomato.",
+          "tip": ""
+        },
+        {
+          "en": "garlic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마늘",
+          "ex": "This soup has a lot of garlic.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "인기 있는 음식들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "eat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "먹다",
+          "ex": "How much meat do you eat?",
+          "tip": ""
+        },
+        {
+          "en": "year",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해, 년",
+          "ex": "Each person eats about nine kilograms a year.",
+          "tip": ""
+        },
+        {
+          "en": "week",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주",
+          "ex": "That’s four chocolate bars each week!",
+          "tip": ""
+        },
+        {
+          "en": "piece",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각",
+          "ex": "How many pieces do you eat?",
+          "tip": ""
+        },
+        {
+          "en": "sugar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "설탕",
+          "ex": "Do you eat and drink a lot of sugar?",
+          "tip": ""
+        },
+        {
+          "en": "drink",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "음료, 마시다",
+          "ex": "It’s also in lots of drinks.",
+          "tip": ""
+        },
+        {
+          "en": "chocolate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "초콜릿",
+          "ex": "How much chocolate do you eat?",
+          "tip": ""
+        },
+        {
+          "en": "ice cream",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아이스크림",
+          "ex": "Sugar is in ice cream, cookies, and other sweets.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "파티 음식",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "invitation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "초대, 초대장",
+          "ex": "I got your invitation.",
+          "tip": ""
+        },
+        {
+          "en": "soda",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탄산음료",
+          "ex": "I like soda with pizza.",
+          "tip": ""
+        },
+        {
+          "en": "nut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "견과",
+          "ex": "Nuts and chips are good snacks.",
+          "tip": ""
+        },
+        {
+          "en": "chip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "둥글고 얇게 썬 감자 튀김",
+          "ex": "Nuts and chips are good snacks.",
+          "tip": ""
+        },
+        {
+          "en": "yogurt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요구르트",
+          "ex": "Don’t buy anything messy like yogurt or popcorn.",
+          "tip": ""
+        },
+        {
+          "en": "popcorn",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "팝콘",
+          "ex": "Don’t buy anything messy like yogurt or popcorn.",
+          "tip": ""
+        },
+        {
+          "en": "food",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "음식",
+          "ex": "Can you give me some ideas for food and drink?",
+          "tip": ""
+        },
+        {
+          "en": "gift",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선물",
+          "ex": "I got a gift from my friend.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

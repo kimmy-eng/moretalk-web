@@ -1,0 +1,682 @@
+{
+  "id": "kid-22",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "생일 케이크 만들기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bake",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "굽다",
+          "ex": "We bake a cake.",
+          "tip": ""
+        },
+        {
+          "en": "butter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "버터",
+          "ex": "I put butter on my bread.",
+          "tip": ""
+        },
+        {
+          "en": "milk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우유",
+          "ex": "I drink milk every day.",
+          "tip": ""
+        },
+        {
+          "en": "sugar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "설탕",
+          "ex": "The cake has a lot of sugar.",
+          "tip": ""
+        },
+        {
+          "en": "flour",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밀가루",
+          "ex": "We need flour for the cake.",
+          "tip": ""
+        },
+        {
+          "en": "mix",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "섞다",
+          "ex": "Mix the eggs and the milk.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "가족을 위한 10달러",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "dollar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "달러",
+          "ex": "This book is one dollar.",
+          "tip": ""
+        },
+        {
+          "en": "spend",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소비하다, 돈을 쓰다",
+          "ex": "I spend my money on books.",
+          "tip": ""
+        },
+        {
+          "en": "buy",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사다",
+          "ex": "I buy a gift for my mom.",
+          "tip": ""
+        },
+        {
+          "en": "sock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양말",
+          "ex": "My sock is on the bed.",
+          "tip": ""
+        },
+        {
+          "en": "mitten",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벙어리 장갑",
+          "ex": "I wear a mitten on my hand.",
+          "tip": ""
+        },
+        {
+          "en": "scarf",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스카프",
+          "ex": "My scarf is warm.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "빨래하는 날",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "laundry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세탁물",
+          "ex": "The laundry is in the basket.",
+          "tip": ""
+        },
+        {
+          "en": "white",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "흰색",
+          "ex": "My shirt is white.",
+          "tip": ""
+        },
+        {
+          "en": "T-shirt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "티셔츠",
+          "ex": "I wear a T-shirt in summer.",
+          "tip": ""
+        },
+        {
+          "en": "pants",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바지",
+          "ex": "My pants are blue.",
+          "tip": ""
+        },
+        {
+          "en": "skirt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "치마",
+          "ex": "Her skirt is long.",
+          "tip": ""
+        },
+        {
+          "en": "sweater",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스웨터",
+          "ex": "I wear a sweater in winter.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "집 안의 기계들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bread",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빵",
+          "ex": "I eat bread for breakfast.",
+          "tip": ""
+        },
+        {
+          "en": "toaster",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토스터기",
+          "ex": "The toaster is on the table.",
+          "tip": ""
+        },
+        {
+          "en": "washing machine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세탁기",
+          "ex": "The washing machine is loud.",
+          "tip": ""
+        },
+        {
+          "en": "vacuum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "청소기",
+          "ex": "The vacuum is under the bed.",
+          "tip": ""
+        },
+        {
+          "en": "refrigerator",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "냉장고",
+          "ex": "The milk is in the refrigerator.",
+          "tip": ""
+        },
+        {
+          "en": "air conditioner",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "에어컨",
+          "ex": "We turn on the air conditioner in summer.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "빨간 버스",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "ballpark",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "야구장",
+          "ex": "We watch a game at the ballpark.",
+          "tip": ""
+        },
+        {
+          "en": "library",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도서관",
+          "ex": "I read books at the library.",
+          "tip": ""
+        },
+        {
+          "en": "toy store",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장난감 가게",
+          "ex": "The toy store is near my house.",
+          "tip": ""
+        },
+        {
+          "en": "stop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정류장",
+          "ex": "I wait at the bus stop.",
+          "tip": ""
+        },
+        {
+          "en": "get on",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "타다",
+          "ex": "I get on the bus.",
+          "tip": ""
+        },
+        {
+          "en": "get off",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "내리다",
+          "ex": "I get off at the next stop.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "제프는 어디로 가야 할까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "theater",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영화관",
+          "ex": "We watch a movie at the theater.",
+          "tip": ""
+        },
+        {
+          "en": "twenty",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "스물",
+          "ex": "I have twenty pencils.",
+          "tip": ""
+        },
+        {
+          "en": "wait",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기다리다",
+          "ex": "Please wait here.",
+          "tip": ""
+        },
+        {
+          "en": "crowded",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "붐비는, 복잡한",
+          "ex": "The bus is crowded.",
+          "tip": ""
+        },
+        {
+          "en": "aquarium",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수족관",
+          "ex": "We see fish at the aquarium.",
+          "tip": ""
+        },
+        {
+          "en": "amusement park",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "놀이공원",
+          "ex": "The amusement park is fun.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "나쁜 용",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "dragon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "용",
+          "ex": "The dragon has a long tail.",
+          "tip": ""
+        },
+        {
+          "en": "fight",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "싸우다",
+          "ex": "The two dogs fight.",
+          "tip": ""
+        },
+        {
+          "en": "throw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "던지다",
+          "ex": "Throw the ball to me.",
+          "tip": ""
+        },
+        {
+          "en": "roll",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "굴리다",
+          "ex": "Roll the ball to me.",
+          "tip": ""
+        },
+        {
+          "en": "bounce",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "튕기다",
+          "ex": "The ball can bounce.",
+          "tip": ""
+        },
+        {
+          "en": "hit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "치다",
+          "ex": "Hit the ball with the bat.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "크기가 다른 공들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "baseball",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "야구공",
+          "ex": "I play baseball with my dad.",
+          "tip": ""
+        },
+        {
+          "en": "golf",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "골프",
+          "ex": "My grandpa plays golf.",
+          "tip": ""
+        },
+        {
+          "en": "soccer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축구",
+          "ex": "We play soccer after school.",
+          "tip": ""
+        },
+        {
+          "en": "basketball",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "농구공",
+          "ex": "The basketball is big.",
+          "tip": ""
+        },
+        {
+          "en": "bigger",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~보다 큰",
+          "ex": "The elephant is bigger than the dog.",
+          "tip": ""
+        },
+        {
+          "en": "smaller",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~보다 작은",
+          "ex": "The cat is smaller than the dog.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "애완동물을 키우고 싶어!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "giraffe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기린",
+          "ex": "The giraffe has a long neck.",
+          "tip": ""
+        },
+        {
+          "en": "roof",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지붕",
+          "ex": "The cat is on the roof.",
+          "tip": ""
+        },
+        {
+          "en": "whale",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고래",
+          "ex": "The whale is very big.",
+          "tip": ""
+        },
+        {
+          "en": "pool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수영장",
+          "ex": "We swim in the pool.",
+          "tip": ""
+        },
+        {
+          "en": "ruin",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "망가뜨리다",
+          "ex": "The dog can ruin my book.",
+          "tip": ""
+        },
+        {
+          "en": "swallow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "삼키다",
+          "ex": "A snake can swallow an egg.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "북극곰과 판다",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "polar bear",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북극곰",
+          "ex": "A polar bear is white.",
+          "tip": ""
+        },
+        {
+          "en": "panda",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "판다",
+          "ex": "The panda eats bamboo.",
+          "tip": ""
+        },
+        {
+          "en": "North Pole",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북극",
+          "ex": "The North Pole is very cold.",
+          "tip": ""
+        },
+        {
+          "en": "China",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "중국",
+          "ex": "I want to go to China.",
+          "tip": ""
+        },
+        {
+          "en": "fur",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "털",
+          "ex": "The bear has thick fur.",
+          "tip": ""
+        },
+        {
+          "en": "bamboo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대나무",
+          "ex": "The panda eats bamboo.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "핑키의 한 주",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "Sunday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일요일",
+          "ex": "We go to the park on Sunday.",
+          "tip": ""
+        },
+        {
+          "en": "Monday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "월요일",
+          "ex": "I go to school on Monday.",
+          "tip": ""
+        },
+        {
+          "en": "Tuesday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화요일",
+          "ex": "We have art on Tuesday.",
+          "tip": ""
+        },
+        {
+          "en": "Wednesday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수요일",
+          "ex": "It is Wednesday today.",
+          "tip": ""
+        },
+        {
+          "en": "Thursday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목요일",
+          "ex": "I play soccer on Thursday.",
+          "tip": ""
+        },
+        {
+          "en": "Friday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "금요일",
+          "ex": "Friday is my favorite day.",
+          "tip": ""
+        },
+        {
+          "en": "Saturday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토요일",
+          "ex": "We go to the zoo on Saturday.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "모두가 아파요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sick",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아픈",
+          "ex": "My brother is sick.",
+          "tip": ""
+        },
+        {
+          "en": "fever",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "열",
+          "ex": "He has a high fever.",
+          "tip": ""
+        },
+        {
+          "en": "cold",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감기",
+          "ex": "I have a cold.",
+          "tip": ""
+        },
+        {
+          "en": "toothache",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "치통",
+          "ex": "I have a toothache.",
+          "tip": ""
+        },
+        {
+          "en": "stomachache",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "복통",
+          "ex": "He has a stomachache.",
+          "tip": ""
+        },
+        {
+          "en": "headache",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "두통",
+          "ex": "I have a headache.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

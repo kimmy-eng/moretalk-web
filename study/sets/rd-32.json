@@ -1,0 +1,218 @@
+{
+  "id": "rd-32",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "나무 위의 집",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "roof", "ipa": "", "pos": "명사", "ko": "지붕", "ex": "The tree house has a red roof.", "tip": "" },
+        { "en": "floor", "ipa": "", "pos": "명사", "ko": "마루, 바닥", "ex": "We sit on the floor.", "tip": "" },
+        { "en": "ladder", "ipa": "", "pos": "명사", "ko": "사다리", "ex": "Climb up the ladder.", "tip": "" },
+        { "en": "secret", "ipa": "", "pos": "형용사", "ko": "비밀의", "ex": "This is our secret place.", "tip": "" },
+        { "en": "climb up", "say": "climb up the ladder", "ipa": "", "pos": "표현", "ko": "~에 오르다", "ex": "Climb up the ladder.", "tip": "반대말: climb down" },
+        { "en": "invite", "ipa": "", "pos": "동사", "ko": "초대하다", "ex": "I invite my friends to my tree house.", "tip": "" },
+        { "en": "play a game", "say": "play a game", "ipa": "", "pos": "표현", "ko": "게임을 하다", "ex": "Let's play a game.", "tip": "" },
+        { "en": "place", "ipa": "", "pos": "명사", "ko": "장소", "ex": "This is a great place.", "tip": "" },
+        { "en": "wall", "ipa": "", "pos": "명사", "ko": "벽", "ex": "There is a picture on the wall.", "tip": "" },
+        { "en": "often", "ipa": "", "pos": "부사", "ko": "종종, 자주", "ex": "We often play in the tree house.", "tip": "비슷한 말: usually" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "핼러윈 trick or treat",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "witch", "ipa": "", "pos": "명사", "ko": "마녀", "ex": "I am a witch.", "tip": "" },
+        { "en": "mummy", "ipa": "", "pos": "명사", "ko": "미라", "ex": "He is a mummy.", "tip": "" },
+        { "en": "neighbor", "ipa": "", "pos": "명사", "ko": "이웃 (사람)", "ex": "My neighbor gives me candy.", "tip": "" },
+        { "en": "trick-or-treat", "ipa": "", "pos": "표현", "ko": "trick or treat 놀이를 하다", "ex": "We trick-or-treat at night.", "tip": "" },
+        { "en": "dress up", "say": "dress up", "ipa": "", "pos": "표현", "ko": "변장하다", "ex": "We dress up for Halloween.", "tip": "" },
+        { "en": "ring", "say": "ring the doorbell", "ipa": "", "pos": "동사", "ko": "(종·벨 등을) 울리다", "ex": "Ring the doorbell.", "tip": "" },
+        { "en": "give", "ipa": "", "pos": "동사", "ko": "주다", "ex": "They give us candy.", "tip": "" },
+        { "en": "empty", "ipa": "", "pos": "동사", "ko": "비우다", "ex": "I empty the bag.", "tip": "" },
+        { "en": "piece", "ipa": "", "pos": "명사", "ko": "한 개, 한 조각, 부분", "ex": "I take one piece of candy.", "tip": "a piece of ~" },
+        { "en": "twenty", "ipa": "", "pos": "수사", "ko": "20, 스물", "ex": "I get twenty candies.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "나와 그림자",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "shadow", "ipa": "", "pos": "명사", "ko": "그림자", "ex": "My shadow is long.", "tip": "" },
+        { "en": "jump rope", "say": "jump rope", "ipa": "", "pos": "표현", "ko": "줄넘기를 하다", "ex": "I jump rope with my friend.", "tip": "" },
+        { "en": "high", "ipa": "", "pos": "부사", "ko": "높이", "ex": "The shadow jumps high.", "tip": "반대말: low" },
+        { "en": "low", "ipa": "", "pos": "부사", "ko": "낮게", "ex": "The sun is low.", "tip": "반대말: high" },
+        { "en": "change", "ipa": "", "pos": "동사", "ko": "변하다", "ex": "My shadow changes.", "tip": "" },
+        { "en": "hide", "ipa": "", "pos": "동사", "ko": "숨다", "ex": "The sun hides behind a cloud.", "tip": "" },
+        { "en": "leave", "ipa": "", "pos": "동사", "ko": "떠나다", "ex": "Shadows leave at night.", "tip": "" },
+        { "en": "sunshine", "ipa": "", "pos": "명사", "ko": "햇빛", "ex": "My shadow needs sunshine.", "tip": "" },
+        { "en": "when", "say": "when the sun shines", "ipa": "", "pos": "접속사", "ko": "~할 때", "ex": "When the sun shines, I see my shadow.", "tip": "" },
+        { "en": "darkness", "ipa": "", "pos": "명사", "ko": "어둠", "ex": "In darkness, I can't see my shadow.", "tip": "반대말: light" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "눈 오는 날",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "yesterday", "ipa": "", "pos": "부사", "ko": "어제", "ex": "Yesterday it snowed.", "tip": "반대말: tomorrow" },
+        { "en": "ground", "ipa": "", "pos": "명사", "ko": "땅, 땅바닥", "ex": "The snow covers the ground.", "tip": "" },
+        { "en": "snowman", "ipa": "", "pos": "명사", "ko": "눈사람", "ex": "We make a snowman.", "tip": "" },
+        { "en": "snow angel", "ipa": "", "pos": "명사", "ko": "눈 천사", "ex": "I make a snow angel.", "tip": "" },
+        { "en": "sled", "ipa": "", "pos": "동사", "ko": "썰매를 타다", "ex": "We sled down the hill.", "tip": "" },
+        { "en": "lie", "ipa": "", "pos": "동사", "ko": "눕다", "ex": "Lie on the snow.", "tip": "" },
+        { "en": "snowy", "ipa": "", "pos": "형용사", "ko": "눈이 내리는", "ex": "It was a snowy day.", "tip": "" },
+        { "en": "shape", "ipa": "", "pos": "명사", "ko": "모양", "ex": "The snow angel has a pretty shape.", "tip": "" },
+        { "en": "a lot of", "say": "a lot of snow", "ipa": "", "pos": "표현", "ko": "많은", "ex": "There is a lot of snow.", "tip": "비슷한 말: lots of" },
+        { "en": "park", "ipa": "", "pos": "명사", "ko": "공원", "ex": "We play in the park.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "우주 여행",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "astronaut", "ipa": "", "pos": "명사", "ko": "우주 비행사", "ex": "I want to be an astronaut.", "tip": "" },
+        { "en": "space", "ipa": "", "pos": "명사", "ko": "우주", "ex": "The rocket goes into space.", "tip": "" },
+        { "en": "solar system", "ipa": "", "pos": "명사", "ko": "태양계", "ex": "Earth is in the solar system.", "tip": "" },
+        { "en": "planet", "ipa": "", "pos": "명사", "ko": "행성", "ex": "Mars is a red planet.", "tip": "" },
+        { "en": "take a trip", "say": "take a trip", "ipa": "", "pos": "표현", "ko": "여행하다", "ex": "Let's take a trip into space.", "tip": "" },
+        { "en": "move around", "say": "move around the sun", "ipa": "", "pos": "표현", "ko": "~주위를 돌며 움직이다", "ex": "Planets move around the sun.", "tip": "" },
+        { "en": "turn on", "say": "turn on the light", "ipa": "", "pos": "표현", "ko": "(~을) 켜다", "ex": "Turn on the light.", "tip": "반대말: turn off" },
+        { "en": "those", "ipa": "", "pos": "대명사", "ko": "저것들 (that의 복수형)", "ex": "Those are stars.", "tip": "that의 복수형" },
+        { "en": "ring", "ipa": "", "pos": "명사", "ko": "고리, 반지", "ex": "Saturn has a big ring.", "tip": "" },
+        { "en": "heat", "ipa": "", "pos": "명사", "ko": "난방 (장치), 열", "ex": "The sun gives us heat.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "지구, 우리의 집",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "land", "ipa": "", "pos": "명사", "ko": "땅, 육지", "ex": "Fish live in water, not on land.", "tip": "" },
+        { "en": "water", "ipa": "", "pos": "명사", "ko": "물", "ex": "Water covers most of Earth.", "tip": "" },
+        { "en": "plain", "ipa": "", "pos": "명사", "ko": "평원", "ex": "A plain is a flat land.", "tip": "" },
+        { "en": "lake", "ipa": "", "pos": "명사", "ko": "호수", "ex": "There is a lake in the park.", "tip": "" },
+        { "en": "grow food", "say": "grow food", "ipa": "", "pos": "표현", "ko": "식량을 재배하다", "ex": "Farmers grow food on the land.", "tip": "" },
+        { "en": "sail", "ipa": "", "pos": "동사", "ko": "항해하다", "ex": "Boats sail on the water.", "tip": "" },
+        { "en": "third", "ipa": "", "pos": "형용사", "ko": "세 번째의", "ex": "Earth is the third planet from the sun.", "tip": "" },
+        { "en": "through", "say": "through the city", "ipa": "", "pos": "전치사", "ko": "~ 사이로, ~을 통해", "ex": "The river runs through the city.", "tip": "" },
+        { "en": "ocean", "ipa": "", "pos": "명사", "ko": "대양, 바다", "ex": "The ocean is very deep.", "tip": "" },
+        { "en": "river", "ipa": "", "pos": "명사", "ko": "강", "ex": "The river is long and wide.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "물을 아껴요",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "precious", "ipa": "", "pos": "형용사", "ko": "소중한", "ex": "Water is precious.", "tip": "비슷한 말: important" },
+        { "en": "tap", "ipa": "", "pos": "명사", "ko": "수도꼭지", "ex": "Turn off the tap.", "tip": "" },
+        { "en": "use", "ipa": "", "pos": "동사", "ko": "사용하다", "ex": "We use water every day.", "tip": "" },
+        { "en": "turn off", "say": "turn off the tap", "ipa": "", "pos": "표현", "ko": "(~을) 끄다", "ex": "Turn off the tap.", "tip": "반대말: turn on" },
+        { "en": "drink", "ipa": "", "pos": "동사", "ko": "마시다", "ex": "I drink water.", "tip": "" },
+        { "en": "take a shower", "say": "take a shower", "ipa": "", "pos": "표현", "ko": "샤워하다", "ex": "I take a shower.", "tip": "" },
+        { "en": "save", "ipa": "", "pos": "동사", "ko": "아끼다, 절약하다", "ex": "We save water.", "tip": "" },
+        { "en": "waste", "ipa": "", "pos": "동사", "ko": "낭비하다", "ex": "Don't waste water.", "tip": "" },
+        { "en": "without", "say": "without water", "ipa": "", "pos": "전치사", "ko": "~없이", "ex": "We can't live without water.", "tip": "반대말: with" },
+        { "en": "drop", "ipa": "", "pos": "명사", "ko": "방울", "ex": "One drop of water is precious.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "재활용하기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "bottle", "ipa": "", "pos": "명사", "ko": "병", "ex": "Put the bottle in the bin.", "tip": "" },
+        { "en": "can", "ipa": "", "pos": "명사", "ko": "캔, 통조림, 깡통", "ex": "This is a soda can.", "tip": "" },
+        { "en": "trash can", "ipa": "", "pos": "명사", "ko": "쓰레기통", "ex": "Throw it in the trash can.", "tip": "" },
+        { "en": "recycling bin", "ipa": "", "pos": "명사", "ko": "재활용품 통", "ex": "Put the paper in the recycling bin.", "tip": "" },
+        { "en": "recycle", "ipa": "", "pos": "동사", "ko": "재활용하다", "ex": "We recycle paper and glass.", "tip": "" },
+        { "en": "reuse", "ipa": "", "pos": "동사", "ko": "재사용하다", "ex": "I reuse my bag.", "tip": "" },
+        { "en": "reduce", "ipa": "", "pos": "동사", "ko": "줄이다", "ex": "We reduce trash.", "tip": "" },
+        { "en": "put ~ into", "say": "put the bottle into the bin", "ipa": "", "pos": "표현", "ko": "~을 ∙∙∙에 넣다", "ex": "Put the bottle into the recycling bin.", "tip": "" },
+        { "en": "mark", "ipa": "", "pos": "명사", "ko": "표시, 부호, 마크", "ex": "Look at the mark on the box.", "tip": "" },
+        { "en": "amount", "ipa": "", "pos": "명사", "ko": "양, 합계", "ex": "The amount of trash is small.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "곤충의 몸",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "insect", "ipa": "", "pos": "명사", "ko": "곤충", "ex": "An ant is an insect.", "tip": "" },
+        { "en": "antenna", "ipa": "", "pos": "명사", "ko": "(곤충의) 더듬이", "ex": "An insect has two antennae.", "tip": "복수형: antennae" },
+        { "en": "pair", "ipa": "", "pos": "명사", "ko": "한 쌍", "ex": "A butterfly has a pair of wings.", "tip": "a pair of ~" },
+        { "en": "body part", "ipa": "", "pos": "명사", "ko": "신체 부위", "ex": "The head is a body part.", "tip": "" },
+        { "en": "hop", "ipa": "", "pos": "동사", "ko": "깡충깡충 뛰다", "ex": "Grasshoppers hop high.", "tip": "" },
+        { "en": "fly", "ipa": "", "pos": "동사", "ko": "날다", "ex": "Bees fly from flower to flower.", "tip": "" },
+        { "en": "crawl", "ipa": "", "pos": "동사", "ko": "기어가다", "ex": "Ants crawl on the ground.", "tip": "" },
+        { "en": "kind", "ipa": "", "pos": "명사", "ko": "종류", "ex": "What kind of insect is this?", "tip": "" },
+        { "en": "most", "ipa": "", "pos": "형용사", "ko": "대부분의", "ex": "Most insects are small.", "tip": "" },
+        { "en": "wing", "ipa": "", "pos": "명사", "ko": "날개", "ex": "A fly has two wings.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "물고기의 특징",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "fish", "ipa": "", "pos": "명사", "ko": "물고기", "ex": "A fish lives in water.", "tip": "" },
+        { "en": "fin", "ipa": "", "pos": "명사", "ko": "지느러미", "ex": "A fish swims with its fins.", "tip": "" },
+        { "en": "gill", "ipa": "", "pos": "명사", "ko": "아가미", "ex": "A fish breathes with its gills.", "tip": "" },
+        { "en": "backbone", "ipa": "", "pos": "명사", "ko": "등뼈, 척추", "ex": "A fish has a backbone.", "tip": "" },
+        { "en": "live", "ipa": "", "pos": "동사", "ko": "살다", "ex": "Fish live in the sea.", "tip": "" },
+        { "en": "swim", "ipa": "", "pos": "동사", "ko": "헤엄치다", "ex": "Fish swim fast.", "tip": "" },
+        { "en": "breathe", "ipa": "", "pos": "동사", "ko": "숨을 쉬다", "ex": "Fish breathe under water.", "tip": "" },
+        { "en": "underneath", "say": "underneath the boat", "ipa": "", "pos": "전치사", "ko": "~의 아래에", "ex": "The fish swims underneath the boat.", "tip": "비슷한 말: under" },
+        { "en": "skin", "ipa": "", "pos": "명사", "ko": "(동물의) 껍질, 피부", "ex": "A fish has wet skin.", "tip": "" },
+        { "en": "jellyfish", "ipa": "", "pos": "명사", "ko": "해파리", "ex": "A jellyfish has no backbone.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "식충 식물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "amazing", "ipa": "", "pos": "형용사", "ko": "놀라운, 멋진", "ex": "This plant is amazing.", "tip": "" },
+        { "en": "special", "ipa": "", "pos": "형용사", "ko": "특별한", "ex": "It is a special plant.", "tip": "" },
+        { "en": "sticky", "ipa": "", "pos": "형용사", "ko": "끈적거리는", "ex": "The leaves are sticky.", "tip": "" },
+        { "en": "fly", "ipa": "", "pos": "명사", "ko": "파리", "ex": "A fly lands on the leaf.", "tip": "" },
+        { "en": "land", "ipa": "", "pos": "동사", "ko": "내려앉다, 착륙하다", "ex": "A fly lands on the plant.", "tip": "" },
+        { "en": "catch", "ipa": "", "pos": "동사", "ko": "잡다", "ex": "The plant catches the fly.", "tip": "" },
+        { "en": "trap", "ipa": "", "pos": "동사", "ko": "가두다", "ex": "The leaves trap the insect.", "tip": "" },
+        { "en": "fall", "ipa": "", "pos": "동사", "ko": "떨어지다", "ex": "The insect falls into the trap.", "tip": "" },
+        { "en": "close", "ipa": "", "pos": "동사", "ko": "닫다, 덮다", "ex": "The plant closes its leaves.", "tip": "반대말: open" },
+        { "en": "get out", "say": "get out", "ipa": "", "pos": "표현", "ko": "밖으로 나가다", "ex": "The fly can't get out.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "나무에 사는 동물들",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "squirrel", "ipa": "", "pos": "명사", "ko": "다람쥐", "ex": "A squirrel lives in the tree.", "tip": "" },
+        { "en": "raccoon", "ipa": "", "pos": "명사", "ko": "미국너구리", "ex": "A raccoon sleeps in the tree.", "tip": "" },
+        { "en": "bug", "ipa": "", "pos": "명사", "ko": "벌레", "ex": "A bug lives on the tree.", "tip": "" },
+        { "en": "nest", "ipa": "", "pos": "명사", "ko": "둥지", "ex": "A bird makes a nest.", "tip": "" },
+        { "en": "make a nest", "say": "make a nest", "ipa": "", "pos": "표현", "ko": "둥지를 틀다", "ex": "Birds make a nest in the tree.", "tip": "" },
+        { "en": "cut down", "say": "cut down the trees", "ipa": "", "pos": "표현", "ko": "베어 쓰러뜨리다", "ex": "Don't cut down the trees.", "tip": "" },
+        { "en": "take away", "say": "take away their homes", "ipa": "", "pos": "표현", "ko": "빼앗다, 치우다", "ex": "Cutting down trees takes away their homes.", "tip": "" },
+        { "en": "forest", "ipa": "", "pos": "명사", "ko": "숲", "ex": "Many animals live in the forest.", "tip": "" },
+        { "en": "entire", "ipa": "", "pos": "형용사", "ko": "전체의", "ex": "We should save the entire forest.", "tip": "" },
+        { "en": "should", "ipa": "", "pos": "조동사", "ko": "~해야 한다", "ex": "We should save trees.", "tip": "" }
+      ]
+    }
+  ]
+}

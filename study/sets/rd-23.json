@@ -1,0 +1,206 @@
+{
+  "id": "rd-23",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "밴드 연주",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "play", "say": "play the drum", "ipa": "", "pos": "동사", "ko": "연주하다", "ex": "I play the drum.", "tip": "play + 악기: 악기를 연주하다" },
+        { "en": "drum", "ipa": "", "pos": "명사", "ko": "드럼, 북", "ex": "He plays the drum.", "tip": "" },
+        { "en": "trumpet", "ipa": "", "pos": "명사", "ko": "트럼펫", "ex": "She plays the trumpet.", "tip": "" },
+        { "en": "xylophone", "ipa": "", "pos": "명사", "ko": "실로폰", "ex": "I play the xylophone.", "tip": "" },
+        { "en": "guitar", "ipa": "", "pos": "명사", "ko": "기타", "ex": "My dad plays the guitar.", "tip": "" },
+        { "en": "band", "ipa": "", "pos": "명사", "ko": "밴드, 악단", "ex": "We are in a band.", "tip": "" },
+        { "en": "cymbals", "ipa": "", "pos": "명사", "ko": "심벌즈", "ex": "The cymbals are loud.", "tip": "" },
+        { "en": "have fun", "say": "have fun", "ipa": "", "pos": "표현", "ko": "재미있게 놀다", "ex": "We have fun with music.", "tip": "" },
+        { "en": "much", "ipa": "", "pos": "형용사", "ko": "많은", "ex": "We have so much fun.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "악기 연주하기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "instrument", "ipa": "", "pos": "명사", "ko": "악기, 기구", "ex": "The drum is an instrument.", "tip": "" },
+        { "en": "hit", "ipa": "", "pos": "동사", "ko": "치다", "ex": "Hit the drum.", "tip": "" },
+        { "en": "shake", "ipa": "", "pos": "동사", "ko": "흔들다", "ex": "Shake it with your hand.", "tip": "" },
+        { "en": "bow", "ipa": "", "pos": "명사", "ko": "활", "ex": "I play the violin with a bow.", "tip": "" },
+        { "en": "stick", "ipa": "", "pos": "명사", "ko": "채", "ex": "Hit the drum with a stick.", "tip": "" },
+        { "en": "drumstick", "ipa": "", "pos": "명사", "ko": "드럼 채", "ex": "He holds a drumstick.", "tip": "" },
+        { "en": "musical", "ipa": "", "pos": "형용사", "ko": "음악의", "ex": "It is a musical instrument.", "tip": "" },
+        { "en": "finger", "ipa": "", "pos": "명사", "ko": "손가락", "ex": "I use my fingers to play.", "tip": "" },
+        { "en": "hand", "ipa": "", "pos": "명사", "ko": "손", "ex": "Put your hand on the drum.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "아침에 일어나요",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "wake up", "say": "wake up", "ipa": "", "pos": "표현", "ko": "일어나다", "ex": "I wake up at seven.", "tip": "" },
+        { "en": "morning", "ipa": "", "pos": "명사", "ko": "아침", "ex": "Good morning!", "tip": "" },
+        { "en": "sun", "ipa": "", "pos": "명사", "ko": "해, 태양", "ex": "The sun is bright.", "tip": "" },
+        { "en": "shine", "ipa": "", "pos": "동사", "ko": "빛나다", "ex": "The sun shines in the sky.", "tip": "" },
+        { "en": "hear", "ipa": "", "pos": "동사", "ko": "듣다", "ex": "I hear the birds.", "tip": "" },
+        { "en": "smell", "ipa": "", "pos": "동사", "ko": "냄새를 맡다", "ex": "I smell breakfast.", "tip": "" },
+        { "en": "breakfast", "ipa": "", "pos": "명사", "ko": "아침 식사", "ex": "Breakfast is on the table.", "tip": "" },
+        { "en": "cook", "ipa": "", "pos": "동사", "ko": "요리하다", "ex": "Mom cooks breakfast.", "tip": "" },
+        { "en": "sleepyhead", "ipa": "", "pos": "명사", "ko": "잠꾸러기", "ex": "Wake up, sleepyhead!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "샌드위치 만들기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "cheese", "ipa": "", "pos": "명사", "ko": "치즈", "ex": "I put cheese on my bread.", "tip": "" },
+        { "en": "tomato", "ipa": "", "pos": "명사", "ko": "토마토", "ex": "Cut the tomato.", "tip": "" },
+        { "en": "lettuce", "ipa": "", "pos": "명사", "ko": "상추", "ex": "Wash the lettuce.", "tip": "" },
+        { "en": "bread", "ipa": "", "pos": "명사", "ko": "빵", "ex": "This bread is soft.", "tip": "" },
+        { "en": "spread", "ipa": "", "pos": "동사", "ko": "바르다", "ex": "Spread butter on the bread.", "tip": "" },
+        { "en": "add", "ipa": "", "pos": "동사", "ko": "더하다, 추가하다", "ex": "Add some cheese.", "tip": "" },
+        { "en": "sandwich", "ipa": "", "pos": "명사", "ko": "샌드위치", "ex": "This sandwich is yummy.", "tip": "" },
+        { "en": "butter", "ipa": "", "pos": "명사", "ko": "버터", "ex": "I spread butter on the bread.", "tip": "" },
+        { "en": "on top", "say": "on top", "ipa": "", "pos": "표현", "ko": "맨 위에", "ex": "Lettuce is on top.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "앤디의 하루",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "noon", "ipa": "", "pos": "명사", "ko": "정오, 낮 12시", "ex": "We eat lunch at noon.", "tip": "" },
+        { "en": "afternoon", "ipa": "", "pos": "명사", "ko": "오후", "ex": "I play in the afternoon.", "tip": "" },
+        { "en": "evening", "ipa": "", "pos": "명사", "ko": "저녁", "ex": "We eat dinner in the evening.", "tip": "" },
+        { "en": "night", "ipa": "", "pos": "명사", "ko": "밤", "ex": "I read at night.", "tip": "" },
+        { "en": "homework", "ipa": "", "pos": "명사", "ko": "숙제", "ex": "I do my homework.", "tip": "" },
+        { "en": "dinner", "ipa": "", "pos": "명사", "ko": "저녁 식사", "ex": "Dinner is ready.", "tip": "" },
+        { "en": "time", "ipa": "", "pos": "명사", "ko": "시간", "ex": "What time is it?", "tip": "" },
+        { "en": "lunch", "ipa": "", "pos": "명사", "ko": "점심 식사", "ex": "I have lunch at school.", "tip": "" },
+        { "en": "go to bed", "say": "go to bed", "ipa": "", "pos": "표현", "ko": "잠자리에 들다", "ex": "I go to bed at nine.", "tip": "반대말: wake up" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "일주일",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "Monday", "ipa": "", "pos": "명사", "ko": "월요일", "ex": "Today is Monday.", "tip": "" },
+        { "en": "Tuesday", "ipa": "", "pos": "명사", "ko": "화요일", "ex": "I play soccer on Tuesday.", "tip": "" },
+        { "en": "Wednesday", "ipa": "", "pos": "명사", "ko": "수요일", "ex": "We have art on Wednesday.", "tip": "" },
+        { "en": "Thursday", "ipa": "", "pos": "명사", "ko": "목요일", "ex": "Thursday is a school day.", "tip": "" },
+        { "en": "Friday", "ipa": "", "pos": "명사", "ko": "금요일", "ex": "I like Friday.", "tip": "" },
+        { "en": "Saturday", "ipa": "", "pos": "명사", "ko": "토요일", "ex": "We go to the park on Saturday.", "tip": "" },
+        { "en": "Sunday", "ipa": "", "pos": "명사", "ko": "일요일", "ex": "I visit grandma on Sunday.", "tip": "" },
+        { "en": "week", "ipa": "", "pos": "명사", "ko": "주, 일주일", "ex": "There are seven days in a week.", "tip": "" },
+        { "en": "schedule", "ipa": "", "pos": "명사", "ko": "일정, 스케줄", "ex": "This is my weekly schedule.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "자전거 안전",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "helmet", "ipa": "", "pos": "명사", "ko": "헬멧", "ex": "I wear a helmet.", "tip": "" },
+        { "en": "street", "ipa": "", "pos": "명사", "ko": "길", "ex": "Don't play in the street.", "tip": "" },
+        { "en": "traffic light", "ipa": "", "pos": "명사", "ko": "신호등", "ex": "Stop at the traffic light.", "tip": "" },
+        { "en": "cross", "ipa": "", "pos": "동사", "ko": "건너다", "ex": "Cross the street carefully.", "tip": "" },
+        { "en": "watch", "ipa": "", "pos": "동사", "ko": "보다", "ex": "Watch for cars.", "tip": "" },
+        { "en": "stop", "ipa": "", "pos": "동사", "ko": "멈추다", "ex": "Stop at the red light.", "tip": "반대말: go" },
+        { "en": "check", "ipa": "", "pos": "동사", "ko": "점검하다", "ex": "Check your bike.", "tip": "" },
+        { "en": "bright", "ipa": "", "pos": "형용사", "ko": "(색이) 밝은, 선명한", "ex": "I wear bright clothes.", "tip": "" },
+        { "en": "clothes", "ipa": "", "pos": "명사", "ko": "옷", "ex": "Wear bright clothes.", "tip": "항상 복수형 clothes" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "이름이 닮은 동물과 식물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "starfish", "ipa": "", "pos": "명사", "ko": "불가사리", "ex": "A starfish looks like a star.", "tip": "" },
+        { "en": "seahorse", "ipa": "", "pos": "명사", "ko": "해마", "ex": "A seahorse looks like a horse.", "tip": "" },
+        { "en": "firefly", "ipa": "", "pos": "명사", "ko": "반딧불이", "ex": "A firefly shines at night.", "tip": "" },
+        { "en": "fire", "ipa": "", "pos": "명사", "ko": "불꽃, 불", "ex": "Fire is hot.", "tip": "" },
+        { "en": "sunflower", "ipa": "", "pos": "명사", "ko": "해바라기", "ex": "A sunflower looks like the sun.", "tip": "" },
+        { "en": "look like", "say": "look like a star", "ipa": "", "pos": "표현", "ko": "~처럼 보이다", "ex": "A starfish looks like a star.", "tip": "look like + 명사" },
+        { "en": "guess", "ipa": "", "pos": "동사", "ko": "추측하다", "ex": "Can you guess?", "tip": "" },
+        { "en": "star", "ipa": "", "pos": "명사", "ko": "별", "ex": "Stars shine at night.", "tip": "" },
+        { "en": "horse", "ipa": "", "pos": "명사", "ko": "말", "ex": "I can ride a horse.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "강아지와 고양이 친구",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "black", "ipa": "", "pos": "형용사", "ko": "검은", "ex": "The kitten is black.", "tip": "반대말: white" },
+        { "en": "white", "ipa": "", "pos": "형용사", "ko": "흰", "ex": "The puppy is white.", "tip": "반대말: black" },
+        { "en": "kitten", "ipa": "", "pos": "명사", "ko": "새끼 고양이", "ex": "The kitten is small.", "tip": "" },
+        { "en": "spot", "ipa": "", "pos": "명사", "ko": "반점, 얼룩", "ex": "The puppy has a black spot.", "tip": "" },
+        { "en": "floppy", "ipa": "", "pos": "형용사", "ko": "늘어진", "ex": "The puppy has floppy ears.", "tip": "" },
+        { "en": "tail", "ipa": "", "pos": "명사", "ko": "꼬리", "ex": "The dog wags its tail.", "tip": "" },
+        { "en": "puppy", "ipa": "", "pos": "명사", "ko": "강아지", "ex": "The puppy is cute.", "tip": "" },
+        { "en": "name", "ipa": "", "pos": "명사", "ko": "이름", "ex": "My pet's name is Spot.", "tip": "" },
+        { "en": "every day", "say": "every day", "ipa": "", "pos": "표현", "ko": "매일", "ex": "We play together every day.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "농장 동물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "farm", "ipa": "", "pos": "명사", "ko": "농장", "ex": "We visit a farm.", "tip": "" },
+        { "en": "moo", "ipa": "", "pos": "동사", "ko": "음매 하고 울다", "ex": "The cow says moo.", "tip": "" },
+        { "en": "oink", "ipa": "", "pos": "동사", "ko": "꿀꿀 하고 울다", "ex": "The pig says oink.", "tip": "" },
+        { "en": "baa", "ipa": "", "pos": "동사", "ko": "매 하고 울다", "ex": "The sheep says baa.", "tip": "" },
+        { "en": "bark", "ipa": "", "pos": "동사", "ko": "짖다", "ex": "The dog barks at the cat.", "tip": "" },
+        { "en": "wag", "say": "wag its tail", "ipa": "", "pos": "동사", "ko": "(꼬리를) 흔들다", "ex": "Dogs wag their tails.", "tip": "" },
+        { "en": "coat", "ipa": "", "pos": "명사", "ko": "(동물의) 털, 가죽", "ex": "The dog has a soft coat.", "tip": "" },
+        { "en": "sheep", "ipa": "", "pos": "명사", "ko": "양", "ex": "The sheep is white.", "tip": "단수·복수 모양이 같음" },
+        { "en": "tail", "ipa": "", "pos": "명사", "ko": "꼬리", "ex": "The pig has a curly tail.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "식물을 먹어요",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "plant", "ipa": "", "pos": "명사", "ko": "식물", "ex": "A plant needs water.", "tip": "" },
+        { "en": "food", "ipa": "", "pos": "명사", "ko": "음식", "ex": "Plants give us food.", "tip": "" },
+        { "en": "strawberry", "ipa": "", "pos": "명사", "ko": "딸기", "ex": "This strawberry is red.", "tip": "" },
+        { "en": "taste", "ipa": "", "pos": "동사", "ko": "맛이 ~하다", "ex": "Strawberries taste sweet.", "tip": "taste + 형용사" },
+        { "en": "healthy", "ipa": "", "pos": "형용사", "ko": "건강에 좋은", "ex": "Fruit is healthy.", "tip": "" },
+        { "en": "favorite", "ipa": "", "pos": "형용사", "ko": "가장 좋아하는", "ex": "Strawberries are my favorite fruit.", "tip": "" },
+        { "en": "French fry", "ipa": "", "pos": "명사", "ko": "감자튀김", "ex": "I eat a French fry.", "tip": "" },
+        { "en": "potato", "ipa": "", "pos": "명사", "ko": "감자", "ex": "A potato grows in the ground.", "tip": "" },
+        { "en": "list", "ipa": "", "pos": "명사", "ko": "목록", "ex": "This is my food list.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "여러 가지 씨앗",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "seed", "ipa": "", "pos": "명사", "ko": "씨, 씨앗", "ex": "A seed grows into a plant.", "tip": "" },
+        { "en": "these", "ipa": "", "pos": "대명사", "ko": "이것들", "ex": "These are seeds.", "tip": "this의 복수형" },
+        { "en": "different", "ipa": "", "pos": "형용사", "ko": "다른", "ex": "These seeds are different.", "tip": "반대말: same" },
+        { "en": "soft", "ipa": "", "pos": "형용사", "ko": "연한, 부드러운", "ex": "This peach is soft.", "tip": "반대말: hard" },
+        { "en": "hard", "ipa": "", "pos": "형용사", "ko": "딱딱한", "ex": "The seed is hard.", "tip": "반대말: soft" },
+        { "en": "grow", "ipa": "", "pos": "동사", "ko": "자라다", "ex": "Seeds grow into plants.", "tip": "" },
+        { "en": "peach", "ipa": "", "pos": "명사", "ko": "복숭아", "ex": "A peach has one big seed.", "tip": "" },
+        { "en": "watermelon", "ipa": "", "pos": "명사", "ko": "수박", "ex": "A watermelon has many seeds.", "tip": "" },
+        { "en": "inside", "say": "inside the watermelon", "ipa": "", "pos": "전치사", "ko": "~ 안에", "ex": "Look inside the watermelon.", "tip": "반대말: outside" }
+      ]
+    }
+  ]
+}

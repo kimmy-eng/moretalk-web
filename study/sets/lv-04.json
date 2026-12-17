@@ -1,0 +1,674 @@
+{
+ "id": "lv-04",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "벼룩시장에서",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "look",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보다; ~처럼 보이다, ~인 것 같다",
+     "ex": "You look happy today.",
+     "tip": ""
+    },
+    {
+     "en": "sound",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "소리가 나다; ~처럼 들리다, ~인 것 같다",
+     "ex": "The music sounds nice.",
+     "tip": ""
+    },
+    {
+     "en": "feel",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "느끼다; ~한 느낌이 들다",
+     "ex": "I feel happy today.",
+     "tip": ""
+    },
+    {
+     "en": "taste",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "맛보다; ~한 맛이 나다",
+     "ex": "This soup tastes good.",
+     "tip": ""
+    },
+    {
+     "en": "smell",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "냄새 맡다; ~한 냄새가 나다",
+     "ex": "It smells so bad.",
+     "tip": ""
+    },
+    {
+     "en": "flea market",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "벼룩시장",
+     "ex": "We buy old books at the flea market.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "놀이공원",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "hungry",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "배고픈",
+     "ex": "I am hungry now.",
+     "tip": ""
+    },
+    {
+     "en": "angry",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "화가 난",
+     "ex": "My dad is angry with me.",
+     "tip": ""
+    },
+    {
+     "en": "excited",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "신이 난, 들뜬",
+     "ex": "I am excited about the trip.",
+     "tip": ""
+    },
+    {
+     "en": "wait",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기다리다",
+     "ex": "I’m waiting in line.",
+     "tip": ""
+    },
+    {
+     "en": "melt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "녹다",
+     "ex": "The ice cream is melting.",
+     "tip": ""
+    },
+    {
+     "en": "ride",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(탈것을) 타다",
+     "ex": "I ride my bike to the park.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "많은 훌륭한 직업들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "cook",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "요리사",
+     "ex": "My dad is a cook.",
+     "tip": ""
+    },
+    {
+     "en": "doctor",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "의사",
+     "ex": "My uncle is a doctor.",
+     "tip": ""
+    },
+    {
+     "en": "vet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수의사",
+     "ex": "My aunt is a vet.",
+     "tip": ""
+    },
+    {
+     "en": "restaurant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "식당, 레스토랑",
+     "ex": "He works at a restaurant.",
+     "tip": ""
+    },
+    {
+     "en": "hospital",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "병원",
+     "ex": "He works at a hospital.",
+     "tip": ""
+    },
+    {
+     "en": "animal hospital",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "동물 병원",
+     "ex": "She works at an animal hospital.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "동물 가족들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "mommy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "엄마",
+     "ex": "This is a mommy zebra.",
+     "tip": ""
+    },
+    {
+     "en": "daddy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "아빠",
+     "ex": "This is a daddy penguin.",
+     "tip": ""
+    },
+    {
+     "en": "baby",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "아기",
+     "ex": "This is a baby zebra.",
+     "tip": ""
+    },
+    {
+     "en": "same",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(똑)같은",
+     "ex": "They look the same.",
+     "tip": ""
+    },
+    {
+     "en": "alike",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(아주) 비슷한",
+     "ex": "Do they look alike?",
+     "tip": ""
+    },
+    {
+     "en": "different",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "다른",
+     "ex": "Do they look different?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "나의 고양이를 잃어버렸어요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "lost",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "잃어버린, 분실된",
+     "ex": "My cat is lost.",
+     "tip": ""
+    },
+    {
+     "en": "soft",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "부드러운",
+     "ex": "She has very soft white fur.",
+     "tip": ""
+    },
+    {
+     "en": "cute",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "귀여운",
+     "ex": "She has cute little ears.",
+     "tip": ""
+    },
+    {
+     "en": "fur",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(동물의) 털",
+     "ex": "She has very soft white fur.",
+     "tip": ""
+    },
+    {
+     "en": "whisker",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(고양이 등의) 수염",
+     "ex": "She has nice long whiskers.",
+     "tip": ""
+    },
+    {
+     "en": "collar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(개, 고양이 등의 목에 거는) 목걸이",
+     "ex": "She is wearing a cute pink collar.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "애완동물 장기 자랑",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "talent show",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "장기 자랑",
+     "ex": "Let’s have a pet talent show!",
+     "tip": ""
+    },
+    {
+     "en": "track",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "선로, 트랙",
+     "ex": "My hamster can run on the track.",
+     "tip": ""
+    },
+    {
+     "en": "trick",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재주, 마술",
+     "ex": "The dog can do a fun trick.",
+     "tip": ""
+    },
+    {
+     "en": "sit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "앉다, 앉아 있다",
+     "ex": "Please sit next to me.",
+     "tip": ""
+    },
+    {
+     "en": "catch",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잡다, 붙잡다",
+     "ex": "My iguana can catch a fly.",
+     "tip": ""
+    },
+    {
+     "en": "clap",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "박수를 치다",
+     "ex": "We clap after the show.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "공룡 그리기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "dinosaur",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공룡",
+     "ex": "Let’s draw a dinosaur.",
+     "tip": ""
+    },
+    {
+     "en": "head",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "머리",
+     "ex": "Andy draws a big head.",
+     "tip": ""
+    },
+    {
+     "en": "tail",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "꼬리",
+     "ex": "Sam draws a long tail.",
+     "tip": ""
+    },
+    {
+     "en": "lizard",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "도마뱀",
+     "ex": "It looks like a lizard.",
+     "tip": ""
+    },
+    {
+     "en": "ostrich",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "타조",
+     "ex": "It looks like an ostrich.",
+     "tip": ""
+    },
+    {
+     "en": "look like",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~처럼 보이다",
+     "ex": "It looks like a lizard.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "우리는 운동을 좋아해요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "basketball",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "농구",
+     "ex": "He likes to play basketball.",
+     "tip": ""
+    },
+    {
+     "en": "soccer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "축구",
+     "ex": "She likes to play soccer.",
+     "tip": ""
+    },
+    {
+     "en": "baseball",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "야구",
+     "ex": "I like to play baseball.",
+     "tip": ""
+    },
+    {
+     "en": "play",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(게임, 놀이 등을) 하다",
+     "ex": "He likes to play catch.",
+     "tip": ""
+    },
+    {
+     "en": "kick",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(발로) 차다",
+     "ex": "Jenny likes to kick.",
+     "tip": ""
+    },
+    {
+     "en": "hit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "치다, 때리다",
+     "ex": "I like to hit.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "조용해 주세요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "quiet",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "조용한",
+     "ex": "The library is very quiet.",
+     "tip": ""
+    },
+    {
+     "en": "cheer",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "환호하다",
+     "ex": "We cheer for our team.",
+     "tip": ""
+    },
+    {
+     "en": "sleep",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잠자다",
+     "ex": "I sleep at nine every night.",
+     "tip": ""
+    },
+    {
+     "en": "study",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "공부하다",
+     "ex": "Your brother is studying.",
+     "tip": ""
+    },
+    {
+     "en": "watch TV",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "TV를 보다",
+     "ex": "We are watching TV.",
+     "tip": ""
+    },
+    {
+     "en": "win",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이기다",
+     "ex": "We win the game!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "너무 지저분해요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "messy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "지저분한, 엉망인",
+     "ex": "This room is so messy!",
+     "tip": ""
+    },
+    {
+     "en": "clean up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "청소하다",
+     "ex": "Let’s clean up the room.",
+     "tip": ""
+    },
+    {
+     "en": "put away",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(~에) 넣다, 치우다",
+     "ex": "First, put away the toys.",
+     "tip": ""
+    },
+    {
+     "en": "first",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "우선, 맨 먼저, 첫째로",
+     "ex": "First, put away the toys.",
+     "tip": ""
+    },
+    {
+     "en": "next",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "그 다음에, 그리고는",
+     "ex": "Next, put away the balls.",
+     "tip": ""
+    },
+    {
+     "en": "last",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "마지막으로, 마지막에",
+     "ex": "Last, put away the paper planes.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "보세요! 잎들!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "seed",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "씨, 씨앗",
+     "ex": "Sam and Pam have seeds.",
+     "tip": ""
+    },
+    {
+     "en": "leaf",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "잎, 잎사귀",
+     "ex": "The leaf is green and small.",
+     "tip": ""
+    },
+    {
+     "en": "dig",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(구멍 등을) 파다",
+     "ex": "First, they dig a hole in the garden.",
+     "tip": ""
+    },
+    {
+     "en": "plant",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(나무, 씨앗 등을) 심다",
+     "ex": "Next, they plant the seeds.",
+     "tip": ""
+    },
+    {
+     "en": "water",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "물을 주다",
+     "ex": "Then, they water the seeds every day.",
+     "tip": ""
+    },
+    {
+     "en": "wait",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기다리다",
+     "ex": "Last, they wait and wait.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "우리는 식물들을 먹어요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "plant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "식물",
+     "ex": "This plant needs water every day.",
+     "tip": ""
+    },
+    {
+     "en": "fruit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "과일",
+     "ex": "Some fruits are big.",
+     "tip": ""
+    },
+    {
+     "en": "root",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뿌리",
+     "ex": "Some roots are thin.",
+     "tip": ""
+    },
+    {
+     "en": "thin",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "얇은, 가는",
+     "ex": "Some roots are thin.",
+     "tip": ""
+    },
+    {
+     "en": "large",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "큰, 많은",
+     "ex": "Some leaves are large.",
+     "tip": ""
+    },
+    {
+     "en": "hard",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "단단한, 딱딱한",
+     "ex": "Some seeds are hard.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

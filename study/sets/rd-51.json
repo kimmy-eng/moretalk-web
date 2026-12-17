@@ -1,0 +1,254 @@
+{
+  "id": "rd-51",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "동물의 분류",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "reptile", "ipa": "", "pos": "명사", "ko": "파충류", "ex": "A snake is a reptile.", "tip": "" },
+        { "en": "amphibian", "ipa": "", "pos": "명사", "ko": "양서류", "ex": "A frog is an amphibian.", "tip": "" },
+        { "en": "young", "ipa": "", "pos": "명사", "ko": "(동물의) 새끼", "ex": "The mother feeds her young.", "tip": "" },
+        { "en": "scale", "ipa": "", "pos": "명사", "ko": "비늘", "ex": "A fish has scales on its body.", "tip": "" },
+        { "en": "gill", "ipa": "", "pos": "명사", "ko": "아가미", "ex": "Fish breathe with gills.", "tip": "" },
+        { "en": "lung", "ipa": "", "pos": "명사", "ko": "폐", "ex": "Frogs use lungs to breathe.", "tip": "" },
+        { "en": "mammal", "ipa": "", "pos": "명사", "ko": "포유류", "ex": "A dog is a mammal.", "tip": "" },
+        { "en": "give birth to", "say": "give birth to babies", "ipa": "", "pos": "표현", "ko": "~을 낳다", "ex": "Mammals give birth to babies.", "tip": "" },
+        { "en": "live", "say": "live young", "ipa": "", "pos": "형용사", "ko": "살아 있는", "ex": "Some snakes give birth to live young.", "tip": "반대말: dead" },
+        { "en": "lay", "ipa": "", "pos": "동사", "ko": "(알을) 낳다", "ex": "Birds lay eggs.", "tip": "" },
+        { "en": "hatch", "ipa": "", "pos": "동사", "ko": "부화하다", "ex": "The eggs hatch in the nest.", "tip": "" },
+        { "en": "breathe", "ipa": "", "pos": "동사", "ko": "숨을 쉬다", "ex": "Whales breathe air.", "tip": "" },
+        { "en": "be covered with", "say": "be covered with scales", "ipa": "", "pos": "표현", "ko": "~으로 덮여 있다", "ex": "Fish are covered with scales.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "애벌레에서 나비로",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "stage", "ipa": "", "pos": "명사", "ko": "단계, 시기", "ex": "A butterfly has four stages.", "tip": "" },
+        { "en": "caterpillar (= larva)", "ipa": "", "pos": "명사", "ko": "애벌레, 유충", "ex": "A caterpillar eats leaves.", "tip": "" },
+        { "en": "chrysalis (= pupa)", "ipa": "", "pos": "명사", "ko": "번데기", "ex": "The caterpillar becomes a chrysalis.", "tip": "" },
+        { "en": "reach", "ipa": "", "pos": "동사", "ko": "~에 이르다, 도달하다", "ex": "It reaches the last stage.", "tip": "" },
+        { "en": "hang", "ipa": "", "pos": "동사", "ko": "매달리다", "ex": "The chrysalis hangs from a leaf.", "tip": "" },
+        { "en": "split", "ipa": "", "pos": "동사", "ko": "찢어지다, 나뉘다", "ex": "The case splits open.", "tip": "" },
+        { "en": "life cycle", "ipa": "", "pos": "표현", "ko": "생애 주기", "ex": "This is the butterfly's life cycle.", "tip": "" },
+        { "en": "immediately", "ipa": "", "pos": "부사", "ko": "곧바로, 즉시", "ex": "The butterfly flies immediately.", "tip": "" },
+        { "en": "all day long", "say": "all day long", "ipa": "", "pos": "표현", "ko": "하루 종일", "ex": "It eats leaves all day long.", "tip": "" },
+        { "en": "upside down", "say": "upside down", "ipa": "", "pos": "표현", "ko": "거꾸로", "ex": "The chrysalis hangs upside down.", "tip": "" },
+        { "en": "case", "ipa": "", "pos": "명사", "ko": "집, 통", "ex": "The butterfly comes out of the case.", "tip": "" },
+        { "en": "at last", "say": "at last", "ipa": "", "pos": "표현", "ko": "마침내", "ex": "At last, it is a butterfly!", "tip": "비슷한 말: finally" },
+        { "en": "come out", "say": "come out", "ipa": "", "pos": "표현", "ko": "나오다", "ex": "The butterfly comes out.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "공룡: 무시무시한 도마뱀",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "lizard", "ipa": "", "pos": "명사", "ko": "도마뱀", "ex": "A dinosaur was a big lizard.", "tip": "" },
+        { "en": "terrible", "ipa": "", "pos": "형용사", "ko": "무시무시한, 무서운", "ex": "The T. rex was a terrible animal.", "tip": "" },
+        { "en": "strange", "ipa": "", "pos": "형용사", "ko": "이상한", "ex": "Some dinosaurs were strange.", "tip": "" },
+        { "en": "horn", "ipa": "", "pos": "명사", "ko": "뿔", "ex": "The dinosaur has a horn on its head.", "tip": "" },
+        { "en": "bill", "ipa": "", "pos": "명사", "ko": "부리", "ex": "It has a bill like a duck.", "tip": "" },
+        { "en": "crest", "ipa": "", "pos": "명사", "ko": "볏", "ex": "The dinosaur has a crest on its head.", "tip": "" },
+        { "en": "look like", "say": "look like a big bird", "ipa": "", "pos": "표현", "ko": "~처럼 생기다(보이다)", "ex": "It looks like a big bird.", "tip": "" },
+        { "en": "one of + the 최상급 + 복수명사", "say": "one of the longest dinosaurs", "ipa": "", "pos": "표현", "ko": "가장 ~한 것들 중 하나", "ex": "It is one of the longest dinosaurs.", "tip": "one of + the + 최상급 + 복수 명사" },
+        { "en": "the longest", "say": "the longest dinosaur", "ipa": "", "pos": "표현", "ko": "가장 긴", "ex": "This is the longest dinosaur.", "tip": "" },
+        { "en": "frill", "ipa": "", "pos": "명사", "ko": "주름", "ex": "The dinosaur has a big frill.", "tip": "" },
+        { "en": "flat", "ipa": "", "pos": "형용사", "ko": "납작한, 평평한", "ex": "The plate is flat.", "tip": "" },
+        { "en": "bony plate", "ipa": "", "pos": "표현", "ko": "골판", "ex": "It has bony plates on its back.", "tip": "" },
+        { "en": "be made of", "say": "be made of bone", "ipa": "", "pos": "표현", "ko": "~으로 되어 있다", "ex": "The plates are made of bone.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "화석이 알려 주는 것",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "fossil", "ipa": "", "pos": "명사", "ko": "화석", "ex": "This is a dinosaur fossil.", "tip": "" },
+        { "en": "extinct", "ipa": "", "pos": "형용사", "ko": "멸종된", "ex": "Dinosaurs are extinct.", "tip": "" },
+        { "en": "die out", "say": "die out", "ipa": "", "pos": "표현", "ko": "멸종되다", "ex": "Dinosaurs died out long ago.", "tip": "비슷한 말: become extinct" },
+        { "en": "disappear", "ipa": "", "pos": "동사", "ko": "사라지다", "ex": "The dinosaurs disappear from Earth.", "tip": "반대말: appear" },
+        { "en": "bury", "ipa": "", "pos": "동사", "ko": "(땅에) 묻다", "ex": "The bones are buried in the ground.", "tip": "" },
+        { "en": "clue", "ipa": "", "pos": "명사", "ko": "단서, 실마리", "ex": "A fossil is a clue about the past.", "tip": "" },
+        { "en": "completely", "ipa": "", "pos": "부사", "ko": "완전히", "ex": "The bones are completely covered.", "tip": "" },
+        { "en": "turn into", "say": "turn into fossils", "ipa": "", "pos": "표현", "ko": "~(으)로 변하다, ~이 되다", "ex": "The bones turn into fossils.", "tip": "" },
+        { "en": "footprint", "ipa": "", "pos": "명사", "ko": "발자국", "ex": "We find a big footprint.", "tip": "" },
+        { "en": "search for", "say": "search for fossils", "ipa": "", "pos": "표현", "ko": "~을/를 찾다", "ex": "We search for fossils.", "tip": "" },
+        { "en": "piece", "ipa": "", "pos": "명사", "ko": "조각, 부분", "ex": "This is a piece of bone.", "tip": "a piece of ~" },
+        { "en": "put … together", "say": "put the bones together", "ipa": "", "pos": "표현", "ko": "…을 맞추다, 합치다", "ex": "We put the bones together.", "tip": "" },
+        { "en": "tell", "ipa": "", "pos": "동사", "ko": "알려주다", "ex": "Fossils tell us about dinosaurs.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "기차와 자기부상열차",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "wheel", "ipa": "", "pos": "명사", "ko": "바퀴, 핸들", "ex": "The train has many wheels.", "tip": "" },
+        { "en": "track", "ipa": "", "pos": "명사", "ko": "선로, 길", "ex": "The train runs on a track.", "tip": "" },
+        { "en": "conductor", "ipa": "", "pos": "명사", "ko": "(기차) 차장, 지휘자", "ex": "The conductor helps the people.", "tip": "" },
+        { "en": "bullet", "ipa": "", "pos": "명사", "ko": "총알", "ex": "A bullet train is very fast.", "tip": "" },
+        { "en": "float", "ipa": "", "pos": "동사", "ko": "떠 가다, 뜨다", "ex": "The train floats on the track.", "tip": "" },
+        { "en": "magnetically", "ipa": "", "pos": "부사", "ko": "자기로, 자석으로", "ex": "The train moves magnetically.", "tip": "" },
+        { "en": "roll", "ipa": "", "pos": "동사", "ko": "구르다", "ex": "Old trains roll on steel tracks.", "tip": "" },
+        { "en": "steel", "ipa": "", "pos": "명사", "ko": "강철", "ex": "The track is made of steel.", "tip": "" },
+        { "en": "smooth", "ipa": "", "pos": "형용사", "ko": "매끈한, 매끄러운", "ex": "The ride is very smooth.", "tip": "반대말: rough" },
+        { "en": "turn", "ipa": "", "pos": "동사", "ko": "돌다, 돌리다", "ex": "The wheels turn fast.", "tip": "" },
+        { "en": "engine", "ipa": "", "pos": "명사", "ko": "엔진", "ex": "The engine makes the train go.", "tip": "" },
+        { "en": "more than", "say": "more than 300 kilometers", "ipa": "", "pos": "표현", "ko": "~ 이상, ~보다 많이", "ex": "It goes more than 300 kilometers per hour.", "tip": "" },
+        { "en": "per", "say": "per hour", "ipa": "", "pos": "전치사", "ko": "~마다, 당", "ex": "It runs at 300 kilometers per hour.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "자전거의 역사",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "front wheel", "ipa": "", "pos": "명사", "ko": "앞바퀴", "ex": "The front wheel is very big.", "tip": "" },
+        { "en": "back wheel", "ipa": "", "pos": "명사", "ko": "뒷바퀴", "ex": "The back wheel is small.", "tip": "" },
+        { "en": "two-wheeled", "ipa": "", "pos": "형용사", "ko": "이륜의, 두 발의", "ex": "It was a two-wheeled bike.", "tip": "" },
+        { "en": "push", "ipa": "", "pos": "동사", "ko": "밀다", "ex": "People push the bike with their feet.", "tip": "" },
+        { "en": "get hurt", "say": "get hurt", "ipa": "", "pos": "표현", "ko": "다치다", "ex": "People can get hurt on it.", "tip": "" },
+        { "en": "connect", "ipa": "", "pos": "동사", "ko": "연결하다", "ex": "The pedals connect to the wheels.", "tip": "" },
+        { "en": "have changed", "say": "have changed a lot", "ipa": "", "pos": "표현", "ko": "(과거→현재) 변화해 왔다", "ex": "Bikes have changed a lot.", "tip": "현재완료: 계속 이어져 온 변화" },
+        { "en": "past", "say": "bikes of the past", "ipa": "", "pos": "형용사", "ko": "지난", "ex": "Let's look at bikes of the past.", "tip": "" },
+        { "en": "inventor", "ipa": "", "pos": "명사", "ko": "발명가", "ex": "The inventor made a new bike.", "tip": "" },
+        { "en": "pedal", "ipa": "", "pos": "명사", "ko": "페달", "ex": "The bike has two pedals.", "tip": "" },
+        { "en": "safety", "ipa": "", "pos": "명사", "ko": "안전", "ex": "The new bike is about safety.", "tip": "" },
+        { "en": "chain", "ipa": "", "pos": "명사", "ko": "체인, 사슬", "ex": "The chain moves the wheel.", "tip": "" },
+        { "en": "model", "ipa": "", "pos": "명사", "ko": "모델, 본보기", "ex": "This is a new model.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "엄지손가락의 뜻",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "ancient", "ipa": "", "pos": "형용사", "ko": "고대의, 아주 오래된", "ex": "This is an ancient picture.", "tip": "" },
+        { "en": "hope", "ipa": "", "pos": "명사", "ko": "희망", "ex": "They ask for hope.", "tip": "" },
+        { "en": "gladiator", "ipa": "", "pos": "명사", "ko": "검투사", "ex": "The gladiator fights in Rome.", "tip": "" },
+        { "en": "winning", "ipa": "", "pos": "명사", "ko": "승리", "ex": "Winning means life.", "tip": "" },
+        { "en": "losing", "ipa": "", "pos": "명사", "ko": "패배", "ex": "Losing means death.", "tip": "" },
+        { "en": "opposite", "ipa": "", "pos": "명사", "ko": "반대, 다른 편", "ex": "The thumb shows the opposite.", "tip": "" },
+        { "en": "icon", "ipa": "", "pos": "명사", "ko": "아이콘, 우상", "ex": "The thumb is an icon.", "tip": "" },
+        { "en": "dislike", "ipa": "", "pos": "동사", "ko": "싫어하다", "ex": "I dislike his answer.", "tip": "반대말: like" },
+        { "en": "common", "ipa": "", "pos": "형용사", "ko": "흔한, 공통의", "ex": "Thumbs up is common today.", "tip": "" },
+        { "en": "everything", "ipa": "", "pos": "대명사", "ko": "모든 것, 전부", "ex": "Everything is good!", "tip": "" },
+        { "en": "careful", "ipa": "", "pos": "형용사", "ko": "조심하는, 세심한", "ex": "Be careful with your thumb.", "tip": "" },
+        { "en": "the Middle East", "ipa": "", "pos": "표현", "ko": "중동", "ex": "The sign is common in the Middle East.", "tip": "" },
+        { "en": "rude", "ipa": "", "pos": "형용사", "ko": "무례한, 버릇없는", "ex": "That sign is rude there.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "코끼리의 코 이야기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "trunk", "ipa": "", "pos": "명사", "ko": "(코끼리의) 코, 나무 몸통", "ex": "An elephant has a long trunk.", "tip": "" },
+        { "en": "greet", "ipa": "", "pos": "동사", "ko": "인사하다, 환영하다", "ex": "Elephants greet each other.", "tip": "" },
+        { "en": "communicate", "ipa": "", "pos": "동사", "ko": "의사소통하다", "ex": "Elephants communicate with their trunks.", "tip": "" },
+        { "en": "call out", "say": "call out loudly", "ipa": "", "pos": "표현", "ko": "소리지르다, 외치다", "ex": "The elephant calls out loudly.", "tip": "" },
+        { "en": "express", "ipa": "", "pos": "동사", "ko": "표현하다", "ex": "Elephants express their feelings.", "tip": "" },
+        { "en": "scared", "ipa": "", "pos": "형용사", "ko": "무서워하는, 겁먹은", "ex": "The baby elephant is scared.", "tip": "비슷한 말: afraid" },
+        { "en": "twist", "ipa": "", "pos": "동사", "ko": "꼬다, 비틀다", "ex": "It can twist its trunk.", "tip": "" },
+        { "en": "like", "say": "like a hand", "ipa": "", "pos": "전치사", "ko": "~처럼, ~와 같이", "ex": "It uses its trunk like a hand.", "tip": "" },
+        { "en": "instead of", "say": "instead of hands", "ipa": "", "pos": "표현", "ko": "~ 대신에", "ex": "It uses the trunk instead of hands.", "tip": "" },
+        { "en": "important", "ipa": "", "pos": "형용사", "ko": "중요한", "ex": "The trunk is very important.", "tip": "" },
+        { "en": "sense", "ipa": "", "pos": "동사", "ko": "감지하다, 느끼다", "ex": "Elephants sense water far away.", "tip": "" },
+        { "en": "widen", "ipa": "", "pos": "동사", "ko": "넓히다, 키우다", "ex": "They widen their ears.", "tip": "" },
+        { "en": "so ~ that …", "say": "so strong that it can lift a tree", "ipa": "", "pos": "표현", "ko": "너무 ~해서 ...하다", "ex": "The trunk is so strong that it can lift a tree.", "tip": "so + 형용사 + that + 주어 + 동사" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "빛과 시각",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "object", "ipa": "", "pos": "명사", "ko": "사물, 물체", "ex": "Light bounces off the object.", "tip": "" },
+        { "en": "straight line", "ipa": "", "pos": "명사", "ko": "직선", "ex": "Light travels in a straight line.", "tip": "" },
+        { "en": "bounce off", "say": "bounce off the mirror", "ipa": "", "pos": "표현", "ko": "튕기다, 튕겨 나가다", "ex": "The light bounces off the mirror.", "tip": "" },
+        { "en": "clear", "ipa": "", "pos": "형용사", "ko": "투명한, 깨끗한", "ex": "The glass is clear.", "tip": "" },
+        { "en": "regular", "ipa": "", "pos": "형용사", "ko": "일반적인, 규칙적인", "ex": "A regular mirror is smooth.", "tip": "" },
+        { "en": "block", "ipa": "", "pos": "동사", "ko": "막다, 차단하다", "ex": "The wall blocks the light.", "tip": "" },
+        { "en": "a kind of", "say": "a kind of energy", "ipa": "", "pos": "표현", "ko": "일종의", "ex": "Light is a kind of energy.", "tip": "" },
+        { "en": "energy", "ipa": "", "pos": "명사", "ko": "에너지, 힘", "ex": "Light is a kind of energy.", "tip": "" },
+        { "en": "let", "ipa": "", "pos": "동사", "ko": "~하게 해 주다", "ex": "Clear glass lets light go through.", "tip": "let + 목적어 + 동사원형" },
+        { "en": "go into", "say": "go into your eyes", "ipa": "", "pos": "표현", "ko": "~에 들어가다", "ex": "The light goes into your eyes.", "tip": "" },
+        { "en": "pass through", "say": "pass through glass", "ipa": "", "pos": "표현", "ko": "~을 통과하다, 관통하다", "ex": "Light passes through glass.", "tip": "" },
+        { "en": "shadow", "ipa": "", "pos": "명사", "ko": "그림자, 그늘", "ex": "The tree makes a shadow.", "tip": "" },
+        { "en": "allow A to B", "say": "allow light to pass through", "ipa": "", "pos": "표현", "ko": "A가 B하게 하다", "ex": "The glass allows light to pass through.", "tip": "allow + 목적어 + to + 동사원형" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "선글라스 이야기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "harmful", "ipa": "", "pos": "형용사", "ko": "해로운", "ex": "Sunlight can be harmful to your eyes.", "tip": "be harmful to ~" },
+        { "en": "oversized", "ipa": "", "pos": "형용사", "ko": "특대의, 너무 큰", "ex": "She wears oversized sunglasses.", "tip": "" },
+        { "en": "mirrored", "ipa": "", "pos": "형용사", "ko": "거울 같은, 거울이 달린", "ex": "The mirrored glasses are cool.", "tip": "" },
+        { "en": "filming", "ipa": "", "pos": "명사", "ko": "(영화의) 촬영", "ex": "The glasses are for filming.", "tip": "" },
+        { "en": "protect", "ipa": "", "pos": "동사", "ko": "보호하다", "ex": "Sunglasses protect your eyes.", "tip": "" },
+        { "en": "become popular", "say": "become popular", "ipa": "", "pos": "표현", "ko": "인기를 얻게 되다", "ex": "They become popular.", "tip": "" },
+        { "en": "lens", "ipa": "", "pos": "명사", "ko": "렌즈", "ex": "The lens is dark.", "tip": "" },
+        { "en": "look", "say": "look cool", "ipa": "", "pos": "동사", "ko": "~해 보이다", "ex": "You look cool in them.", "tip": "look + 형용사" },
+        { "en": "set", "ipa": "", "pos": "명사", "ko": "세트, 촬영장", "ex": "The glasses are used on the set.", "tip": "" },
+        { "en": "be over", "say": "be over", "ipa": "", "pos": "표현", "ko": "끝나다", "ex": "The filming is over.", "tip": "" },
+        { "en": "since then", "say": "since then", "ipa": "", "pos": "표현", "ko": "그때부터, 그 이후에", "ex": "Since then, many people wear them.", "tip": "" },
+        { "en": "hit", "ipa": "", "pos": "명사", "ko": "히트, 인기", "ex": "The movie is a big hit.", "tip": "" },
+        { "en": "used to", "say": "used to wear", "ipa": "", "pos": "표현", "ko": "~하곤 했다", "ex": "People used to wear small glasses.", "tip": "used to + 동사원형" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "감자의 고향",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "baked", "ipa": "", "pos": "형용사", "ko": "구운", "ex": "I like a baked potato.", "tip": "" },
+        { "en": "mashed", "ipa": "", "pos": "형용사", "ko": "으깬", "ex": "We eat mashed potatoes.", "tip": "" },
+        { "en": "fried", "ipa": "", "pos": "형용사", "ko": "튀긴", "ex": "French fries are fried potatoes.", "tip": "" },
+        { "en": "frozen", "ipa": "", "pos": "형용사", "ko": "얼린, 냉동의", "ex": "Frozen fries are easy to cook.", "tip": "" },
+        { "en": "conquer", "ipa": "", "pos": "동사", "ko": "정복하다", "ex": "The Spanish conquered the land.", "tip": "" },
+        { "en": "take A to B", "say": "take the potato to Europe", "ipa": "", "pos": "표현", "ko": "A를 B로 가져가다", "ex": "They took the potato to Europe.", "tip": "" },
+        { "en": "originally", "ipa": "", "pos": "부사", "ko": "원래", "ex": "The potato was originally from South America.", "tip": "" },
+        { "en": "the Incas", "ipa": "", "pos": "표현", "ko": "잉카 족", "ex": "The Incas grew potatoes.", "tip": "" },
+        { "en": "the first", "say": "the first to grow potatoes", "ipa": "", "pos": "표현", "ko": "최초의 사람들", "ex": "The Incas were the first to grow potatoes.", "tip": "" },
+        { "en": "grow", "ipa": "", "pos": "동사", "ko": "재배하다", "ex": "Farmers grow potatoes.", "tip": "" },
+        { "en": "the Spanish", "ipa": "", "pos": "표현", "ko": "스페인 사람들", "ex": "The Spanish took it to Europe.", "tip": "" },
+        { "en": "empire", "ipa": "", "pos": "명사", "ko": "제국", "ex": "The Inca empire was big.", "tip": "" },
+        { "en": "French fries", "ipa": "", "pos": "명사", "ko": "감자 튀김", "ex": "I love French fries.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "팝콘의 역사",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "beloved", "ipa": "", "pos": "형용사", "ko": "사랑받는, 인기 많은", "ex": "Popcorn is a beloved snack.", "tip": "" },
+        { "en": "perfect", "ipa": "", "pos": "형용사", "ko": "완벽한, 안성맞춤의", "ex": "Popcorn is perfect for movies.", "tip": "" },
+        { "en": "commercial", "ipa": "", "pos": "형용사", "ko": "상업적인", "ex": "The first commercial popcorn machine came later.", "tip": "" },
+        { "en": "moviegoer", "ipa": "", "pos": "명사", "ko": "영화 팬", "ex": "Every moviegoer loves popcorn.", "tip": "" },
+        { "en": "microwave", "ipa": "", "pos": "명사", "ko": "전자레인지", "ex": "We make popcorn in the microwave.", "tip": "" },
+        { "en": "spread", "ipa": "", "pos": "동사", "ko": "퍼지다, 확산되다", "ex": "Popcorn spread around the world.", "tip": "" },
+        { "en": "flavor", "ipa": "", "pos": "명사", "ko": "맛, 풍미", "ex": "Sweet flavor is popular.", "tip": "" },
+        { "en": "among", "say": "among children", "ipa": "", "pos": "전치사", "ko": "~ 가운데, 중에서", "ex": "It is popular among children.", "tip": "" },
+        { "en": "commonly", "ipa": "", "pos": "부사", "ko": "흔히, 보통", "ex": "Popcorn is commonly eaten at movies.", "tip": "" },
+        { "en": "throughout", "say": "throughout the world", "ipa": "", "pos": "전치사", "ko": "전역에서, 도처에", "ex": "Popcorn is eaten throughout the world.", "tip": "" },
+        { "en": "machine", "ipa": "", "pos": "명사", "ko": "기계", "ex": "The popcorn machine is loud.", "tip": "" },
+        { "en": "invent", "ipa": "", "pos": "동사", "ko": "발명하다", "ex": "He invented the popcorn machine.", "tip": "" },
+        { "en": "even", "ipa": "", "pos": "부사", "ko": "훨씬", "ex": "The popcorn is even better with butter.", "tip": "" }
+      ]
+    }
+  ]
+}

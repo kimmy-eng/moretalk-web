@@ -1,0 +1,1442 @@
+{
+  "id": "grd-34",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "성공하는 법",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "achieve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "달성하다, 성취하다",
+          "ex": "It’s hard to achieve success.",
+          "tip": ""
+        },
+        {
+          "en": "struggle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "크게 노력하다, 애쓰다",
+          "ex": "The young Albert Einstein struggled to do well on his French exams.",
+          "tip": ""
+        },
+        {
+          "en": "concentrate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "집중하다, 전념하다",
+          "ex": "Fortunately, he concentrated on his scientific studies and became a Nobel Prize-winning physicist.",
+          "tip": ""
+        },
+        {
+          "en": "ultimate",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "궁극적인",
+          "ex": "When you’re dreaming of your ultimate goal, think about someone who has achieved something similar.",
+          "tip": ""
+        },
+        {
+          "en": "enthusiastic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "열정적인, 열렬한",
+          "ex": "You want to stay enthusiastic about your goals.",
+          "tip": ""
+        },
+        {
+          "en": "avoid",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "피하다, 막다",
+          "ex": "Build these into your daily routine to avoid health problems.",
+          "tip": ""
+        },
+        {
+          "en": "lose sight of",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 잊어버리다",
+          "ex": "Don’t forget that stress can lower your energy levels and make you lose sight of your aims.",
+          "tip": ""
+        },
+        {
+          "en": "disappointed",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "실망한",
+          "ex": "Don’t be disappointed if this happens to you.",
+          "tip": ""
+        },
+        {
+          "en": "milestone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "중요한 단계",
+          "ex": "Divide your goals into smaller steps, and as you reach each milestone, reward yourself.",
+          "tip": ""
+        },
+        {
+          "en": "reward",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "상을 주다, 보상하다",
+          "ex": "Divide your goals into smaller steps, and as you reach each milestone, reward yourself.",
+          "tip": ""
+        },
+        {
+          "en": "excellence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뛰어남, 탁월함",
+          "ex": "Are you working toward excellence, whether in sports, music, or an academic subject?",
+          "tip": ""
+        },
+        {
+          "en": "hopeless",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "형편없는, 서툰",
+          "ex": "If you’re getting great grades in science, but you’re hopeless at art, then don’t try to be a painter.",
+          "tip": ""
+        },
+        {
+          "en": "physicist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물리학자",
+          "ex": "Fortunately, he concentrated on his scientific studies and became a Nobel Prize-winning physicist.",
+          "tip": ""
+        },
+        {
+          "en": "failure",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "실패",
+          "ex": "“It’s not a failure!” he explains.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "피오나 무테시",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "charity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자선 단체",
+          "ex": "She had followed her brother, Brian, to a children’s sports charity in Kampala.",
+          "tip": ""
+        },
+        {
+          "en": "silent",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "조용한",
+          "ex": "Silent?’ Charity worker Robert Katende noticed the barefoot nine-year-old in a grubby skirt hanging around.",
+          "tip": ""
+        },
+        {
+          "en": "barefoot",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "맨발의",
+          "ex": "Silent?’ Charity worker Robert Katende noticed the barefoot nine-year-old in a grubby skirt hanging around.",
+          "tip": ""
+        },
+        {
+          "en": "grubby",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "더러운, 지저분한",
+          "ex": "Silent?’ Charity worker Robert Katende noticed the barefoot nine-year-old in a grubby skirt hanging around.",
+          "tip": ""
+        },
+        {
+          "en": "rare",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "보기 드문",
+          "ex": "It was soon clear that Phiona had a rare talent for chess.",
+          "tip": ""
+        },
+        {
+          "en": "beat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이기다",
+          "ex": "Our team beat theirs by two goals.",
+          "tip": ""
+        },
+        {
+          "en": "prodigy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영재",
+          "ex": "He became coach to the young prodigy, and she went from strength to strength.",
+          "tip": ""
+        },
+        {
+          "en": "championship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우승, 선수권",
+          "ex": "In 2007, she won the Uganda women’s junior championship and went on to win the same title twice more.",
+          "tip": ""
+        },
+        {
+          "en": "remarkable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "놀라운",
+          "ex": "She has also represented her country at four Women’s Chess Olympiads, and her remarkable story has inspired a film and a book.",
+          "tip": ""
+        },
+        {
+          "en": "slum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빈민가",
+          "ex": "Thanks to Phiona’s success, her family has now moved out of the slums and into a house.",
+          "tip": ""
+        },
+        {
+          "en": "unknown",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "알려지지 않은",
+          "ex": "Shortly after, her older sister died of unknown causes.",
+          "tip": ""
+        },
+        {
+          "en": "afford",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "형편이 되다",
+          "ex": "Phiona had to leave school for some time because her family could no longer afford to send her to school.",
+          "tip": ""
+        },
+        {
+          "en": "impressed",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "감명을 받은, 인상 깊게 생각하는",
+          "ex": "Robert Katende was impressed.",
+          "tip": ""
+        },
+        {
+          "en": "totally",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "완전히, 전적으로",
+          "ex": "It’s easy to believe her when she says, Chess has totally changed my life.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "카트웨의 여왕",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "odds",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "역경",
+          "ex": "Queen of Katwe is based on the true story of a girl who succeeds against the odds.",
+          "tip": ""
+        },
+        {
+          "en": "predictable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "예측할 수 있는, 너무 뻔한",
+          "ex": "The story sometimes feels rather predictable, and the script didn’t always work.",
+          "tip": ""
+        },
+        {
+          "en": "critic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비평가, 평론가",
+          "ex": "Critics will say that this plot has been done before.",
+          "tip": ""
+        },
+        {
+          "en": "plot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "줄거리, 구성",
+          "ex": "Critics will say that this plot has been done before.",
+          "tip": ""
+        },
+        {
+          "en": "audience",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시청자, 관객",
+          "ex": "Although this is her first movie, she charms audiences with her moving performance.",
+          "tip": ""
+        },
+        {
+          "en": "overcome",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "극복하다",
+          "ex": "They overcome many challenges.",
+          "tip": ""
+        },
+        {
+          "en": "challenge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과제, 난제",
+          "ex": "They overcome many challenges.",
+          "tip": ""
+        },
+        {
+          "en": "ambition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포부, 야망",
+          "ex": "They achieve their ambition.",
+          "tip": ""
+        },
+        {
+          "en": "debut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "데뷔, 첫 출연",
+          "ex": "Madina Nalwanga makes her film debut playing Phiona.",
+          "tip": ""
+        },
+        {
+          "en": "limelight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "각광, 주목",
+          "ex": "These young actors often steal the limelight from the more experienced actors.",
+          "tip": ""
+        },
+        {
+          "en": "hit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "히트, 인기 작품",
+          "ex": "It might not be a huge hit, but you will love this film’s real-life story.",
+          "tip": ""
+        },
+        {
+          "en": "gift",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재능",
+          "ex": "She found success through her amazing gift for playing the game of chess.",
+          "tip": ""
+        },
+        {
+          "en": "judge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "심사위원",
+          "ex": "The judge gave the film first prize.",
+          "tip": ""
+        },
+        {
+          "en": "award",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상",
+          "ex": "She won an award for her photography.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "당신의 가족의 과거를 알아내기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "previous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "이전의",
+          "ex": "Most people are aware of some information about the previous generations in their family: who their grandparents.",
+          "tip": ""
+        },
+        {
+          "en": "generation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세대, 대",
+          "ex": "The first one tells you about recent generations.",
+          "tip": ""
+        },
+        {
+          "en": "trace",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찾아내다, 추적하다",
+          "ex": "So, what are the reasons that people start on the long journey of tracing their past?",
+          "tip": ""
+        },
+        {
+          "en": "related",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "친척의",
+          "ex": "Am I related to anyone famous?",
+          "tip": ""
+        },
+        {
+          "en": "analysis",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "분석",
+          "ex": "Typically, you submit a DNA sample to a DNA testing company for analysis.",
+          "tip": ""
+        },
+        {
+          "en": "ancestry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가계, 혈통",
+          "ex": "The second way to research your ancestry is by DNA testing.",
+          "tip": ""
+        },
+        {
+          "en": "submit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "제출하다",
+          "ex": "Typically, you submit a DNA sample to a DNA testing company for analysis.",
+          "tip": ""
+        },
+        {
+          "en": "reveal",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "드러내다, 밝혀내다",
+          "ex": "The DNA test can reveal information that records cannot.",
+          "tip": ""
+        },
+        {
+          "en": "distant",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "먼 (친척 관계인)",
+          "ex": "He is a distant cousin of mine.",
+          "tip": ""
+        },
+        {
+          "en": "populate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "살다, 거주하다",
+          "ex": "People have populated this valley for hundreds of years.",
+          "tip": ""
+        },
+        {
+          "en": "family tree",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가계도, 족보",
+          "ex": "A ten-generation family tree could show more than 2,000 people!",
+          "tip": ""
+        },
+        {
+          "en": "accomplishment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "업적, 공적",
+          "ex": "What are their accomplishments? .",
+          "tip": ""
+        },
+        {
+          "en": "research",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "연구하다, 조사하다",
+          "ex": "Many people also do internet research.",
+          "tip": ""
+        },
+        {
+          "en": "seek",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "청하다, 구하다",
+          "ex": "Some people seek the help of a professional genealogist, whose job is to help people trace their family history.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "고고학의 기술",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "archaeologist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고고학자",
+          "ex": "The use of new technologies allows archaeologists to build a better understanding of the past.",
+          "tip": ""
+        },
+        {
+          "en": "remove",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "제거하다, 없애다",
+          "ex": "Scientists would use only these tools at a dig site to carefully remove the soil surrounding ancient remains.",
+          "tip": ""
+        },
+        {
+          "en": "surround",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "둘러싸다",
+          "ex": "Scientists would use only these tools at a dig site to carefully remove the soil surrounding ancient remains.",
+          "tip": ""
+        },
+        {
+          "en": "prehistoric",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "선사 시대의",
+          "ex": "They hope to discover more about this prehistoric monument.",
+          "tip": ""
+        },
+        {
+          "en": "remote",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "원격의, 먼",
+          "ex": "The new remote sensing techniques can scan the ground to a depth of about three meters.",
+          "tip": ""
+        },
+        {
+          "en": "invisible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "보이지 않는",
+          "ex": "These scans can reveal objects below the surface that are invisible to the naked eye.",
+          "tip": ""
+        },
+        {
+          "en": "satellite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "위성",
+          "ex": "They also used satellite imaging and aerial photography to complete their research.",
+          "tip": ""
+        },
+        {
+          "en": "estimate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "추정하다, 어림잡다",
+          "ex": "The team estimates that they have found evidence of up to 100 previously unknown standing stones.",
+          "tip": ""
+        },
+        {
+          "en": "bury",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "묻다, 숨기다",
+          "ex": "Thirty or forty of them are still buried beneath the surface.",
+          "tip": ""
+        },
+        {
+          "en": "enclosure",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "담으로 둘러싸인 땅",
+          "ex": "It seems to form part of a circular enclosure around the part of Stonehenge that we knew of.",
+          "tip": ""
+        },
+        {
+          "en": "civilization",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문명, 문명사회",
+          "ex": "The ancient civilization built huge stone cities.",
+          "tip": ""
+        },
+        {
+          "en": "naked",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "육안의, 맨눈의",
+          "ex": "These scans can reveal objects below the surface that are invisible to the naked eye.",
+          "tip": ""
+        },
+        {
+          "en": "aerial",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "항공기의, 항공기에 의한",
+          "ex": "They also used satellite imaging and aerial photography to complete their research.",
+          "tip": ""
+        },
+        {
+          "en": "deliberately",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "고의로, 의도적으로",
+          "ex": "Archaeologists believe that these 4.5-meter-tall stones were pushed over deliberately and covered with soil.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "보존하는가 아니면 보존하지 않는가?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "government",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정부",
+          "ex": "These days, governments spend large sums of money on archaeological digs and on preserving archaeological finds.",
+          "tip": ""
+        },
+        {
+          "en": "preserve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보존하다, 보관하다",
+          "ex": "The question is, should we preserve all finds?",
+          "tip": ""
+        },
+        {
+          "en": "argue",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "주장하다, 논증하다",
+          "ex": "Many people argue that ancient objects are important.",
+          "tip": ""
+        },
+        {
+          "en": "impossible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불가능한",
+          "ex": "However, it is impossible to decide which objects are not important.",
+          "tip": ""
+        },
+        {
+          "en": "basement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지하층, 지하실",
+          "ex": "The basements of many museums and universities are already packed full of ancient objects.",
+          "tip": ""
+        },
+        {
+          "en": "storage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "저장, 보관",
+          "ex": "Some organizations have even had to create large storage centers just for archaeological finds.",
+          "tip": ""
+        },
+        {
+          "en": "valuable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가치가 큰, 귀중한",
+          "ex": "If all museums have a vast collection of ancient objects, the pieces that make up the collection may seem less valuable.",
+          "tip": ""
+        },
+        {
+          "en": "significant",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "중요한",
+          "ex": "Moreover, archaeologists might not immediately realize how significant an object is.",
+          "tip": ""
+        },
+        {
+          "en": "clue",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "단서, 실마리",
+          "ex": "Archaeological finds, no matter how insignificant they may seem, are sometimes the only clues we have.",
+          "tip": ""
+        },
+        {
+          "en": "apply",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "적용하다",
+          "ex": "In addition, newly developed technologies and techniques can be applied to preserved remains.",
+          "tip": ""
+        },
+        {
+          "en": "costly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "많은 비용이 드는",
+          "ex": "Others say that preserving ancient artifacts is costly and time- consuming.",
+          "tip": ""
+        },
+        {
+          "en": "time-consuming",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "시간이 걸리는",
+          "ex": "Making bread at home is time-consuming.",
+          "tip": ""
+        },
+        {
+          "en": "vast",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "방대한, 막대한",
+          "ex": "If all museums have a vast collection of ancient objects, the pieces that make up the collection may seem less valuable.",
+          "tip": ""
+        },
+        {
+          "en": "overwhelm",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(너무 많은 일 등으로) 어쩔 줄 모르게 만들다",
+          "ex": "The more ancient objects we are overwhelmed with, the less significant each one becomes.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "그린뱅크 청소년 배구",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "strenuous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "격렬한, 힘이 많이 드는",
+          "ex": "Strenuous team sport that improves your physical fitness.",
+          "tip": ""
+        },
+        {
+          "en": "compete",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~와 겨루다, (시합 등에) 참가하다",
+          "ex": "Since the team has been competing against other clubs, we’ve won the local competition three times.",
+          "tip": ""
+        },
+        {
+          "en": "show off",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~를 자랑하다, 으스대다",
+          "ex": "I don’t want to show off too much.",
+          "tip": ""
+        },
+        {
+          "en": "fundraising",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모금",
+          "ex": "Does anyone have any fundraising ideas?",
+          "tip": ""
+        },
+        {
+          "en": "accommodations",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숙박 시설",
+          "ex": "The bad news is we still need to find money for accommodations and our meals while we’re there.",
+          "tip": ""
+        },
+        {
+          "en": "sponsor",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "후원하다",
+          "ex": "Please sponsor them.",
+          "tip": ""
+        },
+        {
+          "en": "refreshments",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "다과, 음식물",
+          "ex": "There will be drinks and refreshments.",
+          "tip": ""
+        },
+        {
+          "en": "demonstration",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시범",
+          "ex": "This evening, there is a demonstration game from the national adult team players with a lot of spectators.",
+          "tip": ""
+        },
+        {
+          "en": "spectator",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관중",
+          "ex": "This evening, there is a demonstration game from the national adult team players with a lot of spectators.",
+          "tip": ""
+        },
+        {
+          "en": "progress",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "진전, 경과",
+          "ex": "Watch this space for an update on our progress!",
+          "tip": ""
+        },
+        {
+          "en": "balance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "균형",
+          "ex": "Improves your sense of balance.",
+          "tip": ""
+        },
+        {
+          "en": "teamwork",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "팀워크, 협동 작업",
+          "ex": "To play volleyball well, you need good teamwork, and I’ve made some really good friends here.",
+          "tip": ""
+        },
+        {
+          "en": "organize",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "준비하다, 조직하다",
+          "ex": "We’ve been working really hard to organize fundraising events for our team trip to Hungary.",
+          "tip": ""
+        },
+        {
+          "en": "look forward to",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 기대하다",
+          "ex": "We’ve been looking forward to that so much.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "모험 수도",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "situated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "위치해 있는",
+          "ex": "The resort town, which is situated on New Zealand’s South Island, is truly a capital of adventure.",
+          "tip": ""
+        },
+        {
+          "en": "attach",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "붙들어 매다",
+          "ex": "Bungee jumping—jumping from a bridge attached only by a long rope—was first developed here.",
+          "tip": ""
+        },
+        {
+          "en": "risky",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "위험한",
+          "ex": "If bungee jumping is a little too risky for you, there are plenty of other exciting activities to choose from.",
+          "tip": ""
+        },
+        {
+          "en": "reckless",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무모한",
+          "ex": "SUMMER If you don’t mind being a little reckless, paragliding could be for you!",
+          "tip": ""
+        },
+        {
+          "en": "private",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "사유의, 개인 소유의",
+          "ex": "WINTER Do you want to go skiing on your own private slope?",
+          "tip": ""
+        },
+        {
+          "en": "breathtaking",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "숨이 막히는, 깜짝 놀랄 만한",
+          "ex": "Ski down at your own speed, and enjoy the breathtaking views as you go.",
+          "tip": ""
+        },
+        {
+          "en": "scenery",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경치, 풍경",
+          "ex": "DRY Off-road tours take you deep into the country, where you can experience some of the most impressive scenery in New Zealand.",
+          "tip": ""
+        },
+        {
+          "en": "exhilarating",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아주 신나는",
+          "ex": "One exhilarating way to explore off-road is on a quad bike.",
+          "tip": ""
+        },
+        {
+          "en": "whirlpool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소용돌이",
+          "ex": "There are waves and whirlpools to carry you along, so you’ll need to be bold.",
+          "tip": ""
+        },
+        {
+          "en": "soak",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "담그다, 흠뻑 적시다",
+          "ex": "You can soak your feet in warm water.",
+          "tip": ""
+        },
+        {
+          "en": "hemisphere",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(지구의) 반구",
+          "ex": "Queenstown is home to a huge bungee jump, which is now the highest in the southern hemisphere.",
+          "tip": ""
+        },
+        {
+          "en": "off-road",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "오프로드의, 공공 도로에서가 아닌",
+          "ex": "One exhilarating way to explore off-road is on a quad bike.",
+          "tip": ""
+        },
+        {
+          "en": "quad bike",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "4륜 오토바이",
+          "ex": "One exhilarating way to explore off-road is on a quad bike.",
+          "tip": ""
+        },
+        {
+          "en": "bodyboard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보디보드",
+          "ex": "Climb on your bodyboard and surf along 12 km of the Kawarau River.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "캠프에서의 멋진 여름",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "except",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~를 제외하고는",
+          "ex": "I’ve been too busy to do anything except camp activities.",
+          "tip": ""
+        },
+        {
+          "en": "take part in",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 참여하다",
+          "ex": "I’ve been here for two weeks now, and I’ve taken part in lots of activities.",
+          "tip": ""
+        },
+        {
+          "en": "typical",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "보통의, 전형적인",
+          "ex": "Since I was looking forward to doing typical summer activities, I was a bit upset about it at first.",
+          "tip": ""
+        },
+        {
+          "en": "atmosphere",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "분위기",
+          "ex": "The atmosphere here makes me feel really comfortable.",
+          "tip": ""
+        },
+        {
+          "en": "supportive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "도와주는, 힘을 주는",
+          "ex": "Everyone is kind and supportive, so I’m able to work up the courage to do things that I was too nervous to do in the past.",
+          "tip": ""
+        },
+        {
+          "en": "courage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "용기",
+          "ex": "Everyone is kind and supportive, so I’m able to work up the courage to do things that I was too nervous to do in the past.",
+          "tip": ""
+        },
+        {
+          "en": "performance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공연",
+          "ex": "Shall I send you tickets for the performance?",
+          "tip": ""
+        },
+        {
+          "en": "wildlife",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "야생 동물",
+          "ex": "I’ve seen so much wildlife that I wouldn’t have seen otherwise.",
+          "tip": ""
+        },
+        {
+          "en": "fit",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "건강한",
+          "ex": "I’ve become quite fit.",
+          "tip": ""
+        },
+        {
+          "en": "pleased",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "기쁜, 만족해하는",
+          "ex": "I would be so pleased if you came and watched it.",
+          "tip": ""
+        },
+        {
+          "en": "canoeing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "카누 타기",
+          "ex": "The weather hasn’t really been good enough for things like canoeing.",
+          "tip": ""
+        },
+        {
+          "en": "otherwise",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "그렇지 않았다면",
+          "ex": "I’ve seen so much wildlife that I wouldn’t have seen otherwise.",
+          "tip": ""
+        },
+        {
+          "en": "so far",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지금까지",
+          "ex": "So far, we have visited three countries.",
+          "tip": ""
+        },
+        {
+          "en": "shame",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "애석한 일, 아쉬운 일",
+          "ex": "It’s just a shame there isn’t enough time to do everything I would like to try!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "도시 생활에서 떨어져",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "picturesque",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "그림 같은, 아름다운",
+          "ex": "It’s a picturesque village high up in the Sierra de Ancares mountains in Spain.",
+          "tip": ""
+        },
+        {
+          "en": "dirt road",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흙길, 비포장도로",
+          "ex": "Matavenero is very remote; there are no roads leading there, only a dirt road.",
+          "tip": ""
+        },
+        {
+          "en": "self-sufficient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "자급자족할 수 있는",
+          "ex": "Lotte Because it’s far from other places, it has to be self-sufficient.",
+          "tip": ""
+        },
+        {
+          "en": "recycle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재활용하다",
+          "ex": "People grow their own food, build their own houses, and recycle their own garbage.",
+          "tip": ""
+        },
+        {
+          "en": "necessary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "필요한",
+          "ex": "Money is not necessary there.",
+          "tip": ""
+        },
+        {
+          "en": "inhabitant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주민",
+          "ex": "The eco-village that exists today has about 60 inhabitants.",
+          "tip": ""
+        },
+        {
+          "en": "miner",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "광부",
+          "ex": "The village’s original inhabitants were miners, but the village was abandoned in the 1960s when life became too difficult.",
+          "tip": ""
+        },
+        {
+          "en": "lifestyle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생활 방식",
+          "ex": "They moved to the country for a quieter lifestyle.",
+          "tip": ""
+        },
+        {
+          "en": "privilege",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "특권, 영광",
+          "ex": "It was a privilege to experience a totally different way of living, but there are drawbacks.",
+          "tip": ""
+        },
+        {
+          "en": "drawback",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "결점, 문제점",
+          "ex": "It was a privilege to experience a totally different way of living, but there are drawbacks.",
+          "tip": ""
+        },
+        {
+          "en": "remote",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "외진, 외딴",
+          "ex": "Matavenero is very remote; there are no roads leading there, only a dirt road.",
+          "tip": ""
+        },
+        {
+          "en": "spectacular",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "장관의, 굉장한",
+          "ex": "It was a long way, but the view was spectacular.",
+          "tip": ""
+        },
+        {
+          "en": "garbage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기",
+          "ex": "People grow their own food, build their own houses, and recycle their own garbage.",
+          "tip": ""
+        },
+        {
+          "en": "vision",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미래상, 비전",
+          "ex": "They were joined by an international mix of others who shared the same vision.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "도시의 야생 동물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "urban",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "도시의",
+          "ex": "With a population of approximately 6.7 million people, it is one of the largest urban areas in South America.",
+          "tip": ""
+        },
+        {
+          "en": "chaos",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "혼돈, 혼란",
+          "ex": "How can these tiny, shy monkeys survive in all the noise and chaos of the city?",
+          "tip": ""
+        },
+        {
+          "en": "adaptable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "적응할 수 있는",
+          "ex": "However, they are very adaptable and have learned to survive in the suburbs and in the city itself.",
+          "tip": ""
+        },
+        {
+          "en": "suburb",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교외",
+          "ex": "However, they are very adaptable and have learned to survive in the suburbs and in the city itself.",
+          "tip": ""
+        },
+        {
+          "en": "sensitive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "(감각이) 예민한",
+          "ex": "They have very sensitive noses, and they can tell if fruit is ripe by smell alone.",
+          "tip": ""
+        },
+        {
+          "en": "ripe",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "익은",
+          "ex": "They have very sensitive noses, and they can tell if fruit is ripe by smell alone.",
+          "tip": ""
+        },
+        {
+          "en": "consume",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "먹다, 마시다",
+          "ex": "In the city, they are happy to consume food left behind by people.",
+          "tip": ""
+        },
+        {
+          "en": "warn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "경고하다, 주의를 주다",
+          "ex": "They work together in teams to search for food and look out for predators, giving a special alarm call to warn each other of danger.",
+          "tip": ""
+        },
+        {
+          "en": "leap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뛰다, 뛰어오르다",
+          "ex": "Leap a long way from one tree to another.",
+          "tip": ""
+        },
+        {
+          "en": "illegal",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불법적인",
+          "ex": "People had been capturing wild marmosets and selling them as pets for many years before this was made illegal.",
+          "tip": ""
+        },
+        {
+          "en": "rain forest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(열대) 우림",
+          "ex": "Their natural home is in the rain forest.",
+          "tip": ""
+        },
+        {
+          "en": "varied",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "다양한, 다채로운",
+          "ex": "In the wild, they eat a varied diet of anything from insects and frogs to seeds, eggs, fruit, flowers, and fungi.",
+          "tip": ""
+        },
+        {
+          "en": "fungus",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "균류, 곰팡이류",
+          "ex": "This fungus grows on old trees in wet weather.",
+          "tip": "복수형: fungi"
+        },
+        {
+          "en": "attractive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매력적인",
+          "ex": "Are happy to help protect these clever, attractive creatures.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "예기치 않은 손님",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fearless",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "겁 없는, 두려움을 모르는",
+          "ex": "Jody was normally a fearless cat, so this was definitely not a usual situation.",
+          "tip": ""
+        },
+        {
+          "en": "comfort",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "위로하다, 안심시키다",
+          "ex": "I was bending down to comfort her when I realized why she was afraid.",
+          "tip": ""
+        },
+        {
+          "en": "wander",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "거닐다, 돌아다니다",
+          "ex": "A visitor had wandered in from the woods.",
+          "tip": ""
+        },
+        {
+          "en": "stare",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "응시하다, 빤히 쳐다보다",
+          "ex": "For a moment, I stared into the unexpected visitor’s eyes, unable to move.",
+          "tip": ""
+        },
+        {
+          "en": "still",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가만히 있는",
+          "ex": "I stood as still as a statue, unsure of what to do.",
+          "tip": ""
+        },
+        {
+          "en": "statue",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각상",
+          "ex": "I stood as still as a statue, unsure of what to do.",
+          "tip": ""
+        },
+        {
+          "en": "edible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "먹을 수 있는",
+          "ex": "The contents of the trash can were spread out across the yard, and the bear was quickly eating anything edible.",
+          "tip": ""
+        },
+        {
+          "en": "terrified",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무서워하는, 겁이 난",
+          "ex": "Mom was terrified, and I was too, although I tried not to show my fear.",
+          "tip": ""
+        },
+        {
+          "en": "residential",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "주거의, 주택지의",
+          "ex": "I remembered that Dad had been reading an article on wild animals showing up in residential areas.",
+          "tip": ""
+        },
+        {
+          "en": "advise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "조언하다, 충고하다",
+          "ex": "It advised us to stay inside and call for professional help.",
+          "tip": ""
+        },
+        {
+          "en": "stretch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 펴다, 뻗다",
+          "ex": "After eating lunch at home, I decided to go outside to do some stretching in the yard.",
+          "tip": ""
+        },
+        {
+          "en": "doorstep",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현관 계단, 문간",
+          "ex": "My cat, Jody, was shaking with fear on the doorstep.",
+          "tip": ""
+        },
+        {
+          "en": "bend",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "굽히다, 숙이다",
+          "ex": "I was bending down to comfort her when I realized why she was afraid.",
+          "tip": ""
+        },
+        {
+          "en": "contents",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "속에 든 것들, 내용물",
+          "ex": "The contents of the trash can were spread out across the yard, and the bear was quickly eating anything edible.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

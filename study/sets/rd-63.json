@@ -1,0 +1,249 @@
+{
+  "id": "rd-63",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "동물을 지켜요",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "the Arctic", "ipa": "", "pos": "명사", "ko": "북극", "ex": "The Arctic is very cold.", "tip": "" },
+        { "en": "global warming", "ipa": "", "pos": "명사", "ko": "지구 온난화", "ex": "Global warming melts the ice.", "tip": "" },
+        { "en": "endangered", "ipa": "", "pos": "형용사", "ko": "멸종 위기에 처한", "ex": "Polar bears are endangered.", "tip": "" },
+        { "en": "extinction", "ipa": "", "pos": "명사", "ko": "멸종", "ex": "The animals face extinction.", "tip": "" },
+        { "en": "bushfire", "ipa": "", "pos": "명사", "ko": "삼림 화재", "ex": "Bushfires destroy the forest.", "tip": "" },
+        { "en": "threat", "ipa": "", "pos": "명사", "ko": "위협, 위험", "ex": "Global warming is a big threat.", "tip": "" },
+        { "en": "threaten", "ipa": "", "pos": "동사", "ko": "위태롭게 하다, 위협을 주다", "ex": "The fire threatens the animals.", "tip": "" },
+        { "en": "specialized", "ipa": "", "pos": "형용사", "ko": "특수화된", "ex": "Polar bears have specialized fur.", "tip": "" },
+        { "en": "grip", "ipa": "", "pos": "동사", "ko": "꽉 잡다", "ex": "The claws grip the ice.", "tip": "" },
+        { "en": "rely on", "say": "rely on the ice", "ipa": "", "pos": "표현", "ko": "…에 의존하다, …을 필요로 하다", "ex": "Polar bears rely on the ice.", "tip": "비슷한 말: depend on" },
+        { "en": "suitable for", "say": "suitable for polar bears", "ipa": "", "pos": "표현", "ko": "…에 알맞은[적합한]", "ex": "The Arctic is suitable for polar bears.", "tip": "" },
+        { "en": "habitat", "ipa": "", "pos": "명사", "ko": "서식지", "ex": "The ice is their habitat.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "나뭇잎의 색이 변하는 이유",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "photosynthesis", "ipa": "", "pos": "명사", "ko": "광합성", "ex": "Plants make food by photosynthesis.", "tip": "" },
+        { "en": "chlorophyll", "ipa": "", "pos": "명사", "ko": "엽록소", "ex": "Chlorophyll makes leaves green.", "tip": "" },
+        { "en": "process", "ipa": "", "pos": "명사", "ko": "과정, 진행", "ex": "Photosynthesis is a process.", "tip": "" },
+        { "en": "absorb", "ipa": "", "pos": "동사", "ko": "흡수하다, 빨아들이다", "ex": "Leaves absorb sunlight.", "tip": "" },
+        { "en": "release", "ipa": "", "pos": "동사", "ko": "내뿜다, 방출하다", "ex": "Plants release oxygen.", "tip": "" },
+        { "en": "break down", "say": "break down in fall", "ipa": "", "pos": "표현", "ko": "분해되다, 부패하다", "ex": "Chlorophyll breaks down in fall.", "tip": "" },
+        { "en": "carbon dioxide", "ipa": "", "pos": "명사", "ko": "이산화탄소", "ex": "Plants take in carbon dioxide.", "tip": "" },
+        { "en": "appear", "ipa": "", "pos": "동사", "ko": "(…처럼) 보이다, …인 것 같다", "ex": "The leaves appear yellow.", "tip": "" },
+        { "en": "prepare for", "say": "prepare for winter", "ipa": "", "pos": "표현", "ko": "(…에) 대비하다, (…을 위해) 준비하다", "ex": "Trees prepare for winter.", "tip": "" },
+        { "en": "disappear", "ipa": "", "pos": "동사", "ko": "사라지다, 없어지다", "ex": "The green color disappears.", "tip": "반대말: appear" },
+        { "en": "factory", "ipa": "", "pos": "명사", "ko": "공장, 제조소", "ex": "The leaf is a tiny food factory.", "tip": "" },
+        { "en": "visible", "ipa": "", "pos": "형용사", "ko": "눈에 보이는, 볼 수 있는", "ex": "Other colors become visible.", "tip": "반대말: invisible" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "바다 속 플라스틱",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "marine", "ipa": "", "pos": "형용사", "ko": "바다[해양]의, 바다에 사는", "ex": "Plastic harms marine animals.", "tip": "" },
+        { "en": "chase", "ipa": "", "pos": "동사", "ko": "뒤쫓다", "ex": "Fish chase the plastic.", "tip": "" },
+        { "en": "confuse", "ipa": "", "pos": "동사", "ko": "혼동하다", "ex": "Fish confuse plastic with food.", "tip": "confuse A with B" },
+        { "en": "get stuck", "say": "get stuck in plastic", "ipa": "", "pos": "표현", "ko": "꼼짝 못하게 되다, 갇히다", "ex": "Sea turtles get stuck in plastic.", "tip": "" },
+        { "en": "entangled", "ipa": "", "pos": "형용사", "ko": "얽힌, 걸린", "ex": "The turtle is entangled in a bag.", "tip": "" },
+        { "en": "single-use", "ipa": "", "pos": "형용사", "ko": "일회용의", "ex": "Single-use plastic is a big problem.", "tip": "" },
+        { "en": "deadly", "ipa": "", "pos": "형용사", "ko": "치명적인", "ex": "Plastic can be deadly to fish.", "tip": "" },
+        { "en": "result in", "say": "result in death", "ipa": "", "pos": "표현", "ko": "(결과적으로) …을 야기하다", "ex": "Plastic waste can result in death.", "tip": "" },
+        { "en": "at risk", "say": "at risk", "ipa": "", "pos": "표현", "ko": "위험에 처한", "ex": "Many animals are at risk.", "tip": "" },
+        { "en": "contain", "ipa": "", "pos": "동사", "ko": "…을 가지다, 포함하다", "ex": "The bottle contains water.", "tip": "" },
+        { "en": "swallow", "ipa": "", "pos": "동사", "ko": "삼키다", "ex": "Fish swallow small pieces of plastic.", "tip": "" },
+        { "en": "waste", "ipa": "", "pos": "명사", "ko": "쓰레기, 폐기물", "ex": "Plastic waste fills the ocean.", "tip": "" },
+        { "en": "reduce", "ipa": "", "pos": "동사", "ko": "줄이다, 감소시키다", "ex": "We should reduce plastic.", "tip": "반대말: increase" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "위기에 처한 산호초",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "coral", "ipa": "", "pos": "명사", "ko": "산호", "ex": "Coral looks like a plant, but it is an animal.", "tip": "" },
+        { "en": "sea creature", "ipa": "", "pos": "명사", "ko": "해양 생물", "ex": "Coral is a sea creature.", "tip": "" },
+        { "en": "jewelry", "ipa": "", "pos": "명사", "ko": "장신구류", "ex": "People make jewelry from coral.", "tip": "" },
+        { "en": "colony", "ipa": "", "pos": "명사", "ko": "군집, 군체", "ex": "A coral colony is very big.", "tip": "" },
+        { "en": "bleaching", "ipa": "", "pos": "명사", "ko": "표백", "ex": "Coral bleaching is a big problem.", "tip": "" },
+        { "en": "oil spill", "ipa": "", "pos": "명사", "ko": "석유 유출, 기름 유출", "ex": "An oil spill harms the reef.", "tip": "" },
+        { "en": "coral reef", "ipa": "", "pos": "명사", "ko": "산호초", "ex": "The coral reef is in danger.", "tip": "" },
+        { "en": "bleach", "ipa": "", "pos": "동사", "ko": "희어지다, 표백되다", "ex": "The coral bleaches when the water is warm.", "tip": "" },
+        { "en": "in fact", "say": "in fact", "ipa": "", "pos": "표현", "ko": "실제로, 사실은", "ex": "In fact, coral is an animal.", "tip": "비슷한 말: actually" },
+        { "en": "enormous", "ipa": "", "pos": "형용사", "ko": "거대한", "ex": "The reef is enormous.", "tip": "비슷한 말: huge" },
+        { "en": "notice", "ipa": "", "pos": "동사", "ko": "…을 알아차리다, …에 주목하다", "ex": "Did you notice the white coral?", "tip": "" },
+        { "en": "rainforest", "ipa": "", "pos": "명사", "ko": "(열대) 우림", "ex": "The reef is like a rainforest in the sea.", "tip": "" },
+        { "en": "skeleton", "ipa": "", "pos": "명사", "ko": "골격, 뼈대", "ex": "The coral has a hard skeleton.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "새로운 고기를 만나다",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "product", "ipa": "", "pos": "명사", "ko": "제품, 상품", "ex": "This product is made from plants.", "tip": "" },
+        { "en": "grocery store", "ipa": "", "pos": "명사", "ko": "식품점, 슈퍼마켓", "ex": "You can buy it at the grocery store.", "tip": "" },
+        { "en": "laboratory", "ipa": "", "pos": "명사", "ko": "실험실, 연구소", "ex": "The meat is made in a laboratory.", "tip": "" },
+        { "en": "sci-fi", "ipa": "", "pos": "명사", "ko": "공상 과학 소설[영화]", "ex": "It sounds like a sci-fi movie.", "tip": "" },
+        { "en": "alternative", "ipa": "", "pos": "형용사", "ko": "대안이 되는, 대체의", "ex": "It is an alternative to real meat.", "tip": "" },
+        { "en": "cell", "ipa": "", "pos": "명사", "ko": "세포", "ex": "The meat is made of cells.", "tip": "" },
+        { "en": "plant-based meat", "ipa": "", "pos": "명사", "ko": "식물성 고기", "ex": "Plant-based meat is made from beans.", "tip": "" },
+        { "en": "veggie burger", "ipa": "", "pos": "명사", "ko": "베지 버거(고기를 안 쓴 버거)", "ex": "I tried a veggie burger.", "tip": "" },
+        { "en": "lab-grown meat", "ipa": "", "pos": "명사", "ko": "실험실 고기, 배양육", "ex": "Lab-grown meat is new.", "tip": "" },
+        { "en": "veggie", "ipa": "", "pos": "형용사", "ko": "채식의, 채식주의자를 위한", "ex": "The veggie pizza has no meat.", "tip": "" },
+        { "en": "multiply", "ipa": "", "pos": "동사", "ko": "증식하다", "ex": "The cells multiply in the lab.", "tip": "" },
+        { "en": "taste", "ipa": "", "pos": "동사", "ko": "맛이 나다; 맛보다, 시식하다", "ex": "This meat tastes like beef.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "껌의 끈적한 이야기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "tree bark", "ipa": "", "pos": "명사", "ko": "나무껍질", "ex": "The gum came from tree bark.", "tip": "" },
+        { "en": "chew", "ipa": "", "pos": "동사", "ko": "(음식을) 씹다", "ex": "We chew gum.", "tip": "" },
+        { "en": "freshen", "ipa": "", "pos": "동사", "ko": "상쾌하게 하다", "ex": "Gum freshens your breath.", "tip": "" },
+        { "en": "experiment", "ipa": "", "pos": "동사", "ko": "실험하다", "ex": "He experimented with new ingredients.", "tip": "" },
+        { "en": "line up", "say": "line up", "ipa": "", "pos": "표현", "ko": "줄을 서다", "ex": "People line up to buy gum.", "tip": "" },
+        { "en": "commercially", "ipa": "", "pos": "부사", "ko": "상업적으로", "ex": "The gum was sold commercially.", "tip": "" },
+        { "en": "sap", "ipa": "", "pos": "명사", "ko": "수액", "ex": "The sap comes from the tree.", "tip": "" },
+        { "en": "sticky", "ipa": "", "pos": "형용사", "ko": "끈적거리는, 찐득찐득한", "ex": "The sap is sticky.", "tip": "" },
+        { "en": "resin", "ipa": "", "pos": "명사", "ko": "송진, 수지", "ex": "Resin is a sticky liquid.", "tip": "" },
+        { "en": "accidentally", "ipa": "", "pos": "부사", "ko": "우연히, 뜻하지 않게", "ex": "He invented it accidentally.", "tip": "" },
+        { "en": "develop", "ipa": "", "pos": "동사", "ko": "개발하다", "ex": "He developed a new gum.", "tip": "" },
+        { "en": "breath", "ipa": "", "pos": "명사", "ko": "숨, 호흡", "ex": "Gum makes your breath fresh.", "tip": "" },
+        { "en": "pack", "ipa": "", "pos": "명사", "ko": "팩, 통, 꾸러미", "ex": "I bought a pack of gum.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "시간대",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "board", "ipa": "", "pos": "동사", "ko": "탑승하다, 타다", "ex": "We board the plane at nine.", "tip": "" },
+        { "en": "depart", "ipa": "", "pos": "동사", "ko": "출발하다, 떠나다", "ex": "The plane departs at noon.", "tip": "반대말: arrive" },
+        { "en": "meridian", "ipa": "", "pos": "명사", "ko": "자오선", "ex": "The meridian is a line on the map.", "tip": "" },
+        { "en": "time zone", "ipa": "", "pos": "명사", "ko": "시간대, 표준시간대", "ex": "Korea is in one time zone.", "tip": "" },
+        { "en": "ahead", "ipa": "", "pos": "전치사", "ko": "(시간상으로) 앞에", "ex": "Korea is ahead of New York.", "tip": "ahead of ~" },
+        { "en": "behind", "ipa": "", "pos": "전치사", "ko": "(시간상으로) 뒤에, 늦게", "ex": "New York is behind Korea.", "tip": "반대말: ahead of" },
+        { "en": "standard time", "ipa": "", "pos": "명사", "ko": "표준시", "ex": "The planes fly on standard time.", "tip": "" },
+        { "en": "Prime Meridian", "ipa": "", "pos": "명사", "ko": "본초 자오선", "ex": "The Prime Meridian goes through London.", "tip": "" },
+        { "en": "pass through", "say": "pass through many countries", "ipa": "", "pos": "표현", "ko": "지나가다, 거쳐가다", "ex": "The line passes through many countries.", "tip": "" },
+        { "en": "local time", "ipa": "", "pos": "명사", "ko": "현지 시간", "ex": "What is the local time in Paris?", "tip": "" },
+        { "en": "noon", "ipa": "", "pos": "명사", "ko": "정오, 낮 12시", "ex": "It is noon in London.", "tip": "" },
+        { "en": "apart", "ipa": "", "pos": "부사", "ko": "떨어져, 떨어져서", "ex": "The two cities are 14 hours apart.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "유럽의 성",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "fortress", "ipa": "", "pos": "명사", "ko": "요새", "ex": "The castle was a strong fortress.", "tip": "" },
+        { "en": "noble", "ipa": "", "pos": "명사", "ko": "귀족, 상류층", "ex": "A noble lived in the castle.", "tip": "" },
+        { "en": "royalty", "ipa": "", "pos": "명사", "ko": "왕족(들), 왕실 사람들", "ex": "The castle was home to royalty.", "tip": "" },
+        { "en": "attack", "ipa": "", "pos": "명사", "ko": "공격, 습격", "ex": "The castle could stop an attack.", "tip": "" },
+        { "en": "lookout", "ipa": "", "pos": "명사", "ko": "망보는 곳", "ex": "The lookout is at the top of the castle.", "tip": "" },
+        { "en": "surround", "ipa": "", "pos": "동사", "ko": "둘러싸다, 둘러막다", "ex": "A wall surrounds the castle.", "tip": "" },
+        { "en": "castle", "ipa": "", "pos": "명사", "ko": "성", "ex": "The old castle is on the hill.", "tip": "" },
+        { "en": "moat", "ipa": "", "pos": "명사", "ko": "해자(성 주위에 둘러 판 못)", "ex": "The moat is full of water.", "tip": "" },
+        { "en": "drawbridge", "ipa": "", "pos": "명사", "ko": "도개교, 가동교(들어올릴 수 있는 다리)", "ex": "The drawbridge goes up and down.", "tip": "" },
+        { "en": "buy", "ipa": "", "pos": "동사", "ko": "사다, 구입하다", "ex": "People buy tickets here.", "tip": "" },
+        { "en": "use", "ipa": "", "pos": "동사", "ko": "쓰다, 이용하다, 사용하다", "ex": "We use the castle as a museum now.", "tip": "" },
+        { "en": "used to", "say": "used to live here", "ipa": "", "pos": "표현", "ko": "과거 한때는 …이었다[했다]", "ex": "A king used to live here.", "tip": "used to + 동사원형" },
+        { "en": "attraction", "ipa": "", "pos": "명사", "ko": "명소", "ex": "The castle is a famous attraction.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "빙하: 움직이는 얼음",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "glacier", "ipa": "", "pos": "명사", "ko": "빙하", "ex": "The glacier is a river of ice.", "tip": "" },
+        { "en": "frozen", "ipa": "", "pos": "형용사", "ko": "얼어붙은, 언", "ex": "The water is frozen.", "tip": "" },
+        { "en": "pack down", "say": "pack down the snow", "ipa": "", "pos": "표현", "ko": "(눈, 흙을) 눌러 다지다", "ex": "Snow packs down and turns into ice.", "tip": "" },
+        { "en": "source", "ipa": "", "pos": "명사", "ko": "근원, 원천, 수원", "ex": "The glacier is a source of fresh water.", "tip": "" },
+        { "en": "sea level", "ipa": "", "pos": "명사", "ko": "(평균) 해수면", "ex": "Sea level is rising.", "tip": "" },
+        { "en": "rise", "ipa": "", "pos": "동사", "ko": "올라가다, 오르다", "ex": "The sea level may rise.", "tip": "반대말: fall" },
+        { "en": "mass of", "say": "a mass of ice", "ipa": "", "pos": "표현", "ko": "대량의, 대규모의", "ex": "A mass of ice covers the land.", "tip": "" },
+        { "en": "appear to", "say": "appear to move slowly", "ipa": "", "pos": "표현", "ko": "(…하는 것처럼) 보이다", "ex": "The ice appears to move slowly.", "tip": "appear to + 동사원형" },
+        { "en": "year-round", "say": "year-round", "ipa": "", "pos": "부사", "ko": "일년 내내", "ex": "The glacier stays frozen year-round.", "tip": "" },
+        { "en": "cause", "ipa": "", "pos": "동사", "ko": "초래하다, 야기하다", "ex": "Melting ice causes floods.", "tip": "" },
+        { "en": "range", "ipa": "", "pos": "명사", "ko": "산맥, 산줄기", "ex": "The mountain range is very long.", "tip": "" },
+        { "en": "fresh water", "ipa": "", "pos": "명사", "ko": "담수, 민물", "ex": "Glaciers hold much of Earth's fresh water.", "tip": "" },
+        { "en": "climate change", "ipa": "", "pos": "명사", "ko": "기후변화", "ex": "Climate change melts the ice.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "물의 순환",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "atmosphere", "ipa": "", "pos": "명사", "ko": "대기", "ex": "Water goes up into the atmosphere.", "tip": "" },
+        { "en": "water vapor", "ipa": "", "pos": "명사", "ko": "수증기", "ex": "Water vapor is in the air.", "tip": "" },
+        { "en": "water droplet", "ipa": "", "pos": "명사", "ko": "물방울", "ex": "Tiny water droplets form clouds.", "tip": "" },
+        { "en": "precipitation", "ipa": "", "pos": "명사", "ko": "강수", "ex": "Rain and snow are precipitation.", "tip": "" },
+        { "en": "evaporate", "ipa": "", "pos": "동사", "ko": "증발하다", "ex": "Water evaporates from the sea.", "tip": "" },
+        { "en": "condense", "ipa": "", "pos": "동사", "ko": "액화하다, 응결하다", "ex": "The vapor condenses into drops.", "tip": "" },
+        { "en": "continuously", "ipa": "", "pos": "부사", "ko": "끊임없이, 계속해서", "ex": "Water moves continuously.", "tip": "" },
+        { "en": "run out of", "say": "run out of water", "ipa": "", "pos": "표현", "ko": "…이 없어지다, …을 다 써버리다", "ex": "We will not run out of water.", "tip": "" },
+        { "en": "create", "ipa": "", "pos": "동사", "ko": "만들어 내다, 창조하다", "ex": "The sun creates heat.", "tip": "" },
+        { "en": "soak", "ipa": "", "pos": "동사", "ko": "스며들다", "ex": "The rain soaks into the ground.", "tip": "" },
+        { "en": "form", "ipa": "", "pos": "명사", "ko": "형태, 모양", "ex": "Water has three forms.", "tip": "" },
+        { "en": "power", "ipa": "", "pos": "동사", "ko": "작동시키다, 동력을 공급하다", "ex": "Water can power machines.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "북유럽 신화와 바이킹",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "legend", "ipa": "", "pos": "명사", "ko": "전설", "ex": "The Norse legend is about Thor.", "tip": "" },
+        { "en": "warrior", "ipa": "", "pos": "명사", "ko": "전사, 용사", "ex": "The Vikings were brave warriors.", "tip": "" },
+        { "en": "battle", "ipa": "", "pos": "명사, 동사", "ko": "전투, 전쟁; 싸우다, 투쟁하다", "ex": "They fought a great battle.", "tip": "" },
+        { "en": "troll", "ipa": "", "pos": "명사", "ko": "트롤", "ex": "A troll lives in a cave.", "tip": "" },
+        { "en": "trickster", "ipa": "", "pos": "명사", "ko": "사기꾼, 책략가", "ex": "Loki is a trickster.", "tip": "" },
+        { "en": "raid", "ipa": "", "pos": "동사", "ko": "습격하다, 쳐들어가다", "ex": "The Vikings raided the town.", "tip": "" },
+        { "en": "fierce", "ipa": "", "pos": "형용사", "ko": "사나운, 무시무시한", "ex": "The wolf is fierce.", "tip": "" },
+        { "en": "rule", "ipa": "", "pos": "동사", "ko": "다스리다, 통치하다", "ex": "The king rules the land.", "tip": "" },
+        { "en": "maiden", "ipa": "", "pos": "명사", "ko": "아가씨, 소녀", "ex": "The maiden is brave.", "tip": "" },
+        { "en": "soul", "ipa": "", "pos": "명사", "ko": "영혼, 혼", "ex": "The soul goes to the underworld.", "tip": "" },
+        { "en": "explore", "ipa": "", "pos": "동사", "ko": "탐사하다, 탐험하다", "ex": "The Vikings explored new lands.", "tip": "" },
+        { "en": "chief", "ipa": "", "pos": "형용사", "ko": "최고위자인, 우두머리인", "ex": "Odin is the chief god.", "tip": "" },
+        { "en": "the underworld", "ipa": "", "pos": "명사", "ko": "지하 세계, 저승", "ex": "The Vikings believed in the underworld.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "행성 이름의 유래",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "messenger", "ipa": "", "pos": "명사", "ko": "전령, 배달원, 전달자", "ex": "Mercury was the messenger god.", "tip": "" },
+        { "en": "war", "ipa": "", "pos": "명사", "ko": "전쟁", "ex": "Mars is the god of war.", "tip": "" },
+        { "en": "agriculture", "ipa": "", "pos": "명사", "ko": "농업, 농사", "ex": "Saturn is the god of agriculture.", "tip": "" },
+        { "en": "exception", "ipa": "", "pos": "명사", "ko": "예외", "ex": "Earth is an exception.", "tip": "" },
+        { "en": "decide", "ipa": "", "pos": "동사", "ko": "결정하다, 정하다", "ex": "People decide the name.", "tip": "" },
+        { "en": "continue", "ipa": "", "pos": "동사", "ko": "계속하다, 지속하다", "ex": "The names continue today.", "tip": "" },
+        { "en": "Mercury", "ipa": "", "pos": "명사", "ko": "머큐리, 메르쿠리우스", "ex": "Mercury is the messenger god.", "tip": "" },
+        { "en": "Venus", "ipa": "", "pos": "명사", "ko": "비너스, 베누스", "ex": "Venus is the goddess of love and beauty.", "tip": "" },
+        { "en": "Mars", "ipa": "", "pos": "명사", "ko": "마르스", "ex": "Mars is the god of war.", "tip": "" },
+        { "en": "Neptune", "ipa": "", "pos": "명사", "ko": "넵튠, 넵투누스", "ex": "Neptune is the god of the sea.", "tip": "" },
+        { "en": "except for", "say": "except for Earth", "ipa": "", "pos": "표현", "ko": "…을 제외하고는, …외에는", "ex": "Except for Earth, the planets are named after Roman gods.", "tip": "" },
+        { "en": "give a name", "say": "give a name to each planet", "ipa": "", "pos": "표현", "ko": "이름을[명칭을] 붙이다", "ex": "The Romans gave a name to each planet.", "tip": "" },
+        { "en": "with the naked eye", "say": "with the naked eye", "ipa": "", "pos": "표현", "ko": "육안으로, 맨 눈으로", "ex": "You can see Venus with the naked eye.", "tip": "" }
+      ]
+    }
+  ]
+}

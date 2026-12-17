@@ -1,0 +1,1408 @@
+{
+ "id": "lv-15",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~16",
+ "title": "리딩 핵심 단어 (Unit 1~16)",
+ "short": "리딩 단어 16",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "세상에서 가장 규모가 큰 작은 쇼",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "tiny",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "아주 작은",
+     "ex": "Why are they tiny?",
+     "tip": ""
+    },
+    {
+     "en": "miniature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "미니어처, 축소 모형",
+     "ex": "He builds miniature models of trains.",
+     "tip": ""
+    },
+    {
+     "en": "performer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공연자",
+     "ex": "It has tiny tents, performers, and animals.",
+     "tip": ""
+    },
+    {
+     "en": "photograph",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사진",
+     "ex": "It was based on his collection of old circus photographs.",
+     "tip": ""
+    },
+    {
+     "en": "observation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "관찰",
+     "ex": "Climb up the observation tower to see the circus from above.",
+     "tip": ""
+    },
+    {
+     "en": "on display",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "전시된, 진열된",
+     "ex": "The circus is on display at the Ringling Museum.",
+     "tip": ""
+    },
+    {
+     "en": "be named for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~의 이름을 따서 명명되다",
+     "ex": "The Howard Brothers Circus is named for Howard Tibbals.",
+     "tip": ""
+    },
+    {
+     "en": "be based on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 바탕을 두다",
+     "ex": "It was based on his collection of old circus photographs.",
+     "tip": ""
+    },
+    {
+     "en": "collection",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수집품",
+     "ex": "It was based on his collection of old circus photographs.",
+     "tip": ""
+    },
+    {
+     "en": "by hand",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "사람 손으로",
+     "ex": "He worked for more than 50 years to make nearly 1,000,000 circus pieces by hand.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "뉴욕 여행",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "double-decker",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "이층으로 된; 이층 버스",
+     "ex": "Emily was totally thrilled when she saw the red double-decker.",
+     "tip": ""
+    },
+    {
+     "en": "observatory",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전망대",
+     "ex": "The city view from the observatory was amazing.",
+     "tip": ""
+    },
+    {
+     "en": "statue",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조각상",
+     "ex": "The class went inside the statue, too.",
+     "tip": ""
+    },
+    {
+     "en": "torch",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "횃불",
+     "ex": "On the island, the Statue of Liberty was standing tall with a torch in her right hand.",
+     "tip": ""
+    },
+    {
+     "en": "thrilled",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "아주 흥분한",
+     "ex": "Emily was totally thrilled when she saw the red double-decker.",
+     "tip": ""
+    },
+    {
+     "en": "stand tall",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "우뚝 서 있다",
+     "ex": "On the island, the Statue of Liberty was standing tall with a torch in her right hand.",
+     "tip": ""
+    },
+    {
+     "en": "go through",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 통과하다",
+     "ex": "They went through Times Square and passed by Wall Street.",
+     "tip": ""
+    },
+    {
+     "en": "go on a trip",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "여행을 가다",
+     "ex": "They go on a trip every summer.",
+     "tip": ""
+    },
+    {
+     "en": "cruise",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "유람선을 타고 다니다",
+     "ex": "They cruised through New York Harbor.",
+     "tip": ""
+    },
+    {
+     "en": "tour",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "관광하다",
+     "ex": "On the first day, her class toured the city on a double-decker bus.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "세계의 디저트",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "light",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가벼운, (음식이) 담백한",
+     "ex": "Some are light and fruity, and some are rich and chocolaty.",
+     "tip": ""
+    },
+    {
+     "en": "rich",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(음식이) 기름진",
+     "ex": "In Austria, people enjoy a rich chocolate cake called Sachertorte.",
+     "tip": ""
+    },
+    {
+     "en": "fruity",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "과일 맛[향]이 나는",
+     "ex": "Some are light and fruity, and some are rich and chocolaty.",
+     "tip": ""
+    },
+    {
+     "en": "common",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "흔한",
+     "ex": "In the United States, apple pie is a common dessert.",
+     "tip": ""
+    },
+    {
+     "en": "popular",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "인기 있는",
+     "ex": "As the name suggests, Belgian waffles are a popular snack in Belgium.",
+     "tip": ""
+    },
+    {
+     "en": "powdered",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가루로 된",
+     "ex": "The waffles taste good when you put powdered sugar on top.",
+     "tip": ""
+    },
+    {
+     "en": "differ",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "다르다",
+     "ex": "Desserts differ from country to country.",
+     "tip": ""
+    },
+    {
+     "en": "suggest",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "암시하다",
+     "ex": "As the name suggests, Belgian waffles are a popular snack in Belgium.",
+     "tip": ""
+    },
+    {
+     "en": "chocolaty",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "초콜릿 같은, 초콜릿 맛이 나는",
+     "ex": "Some are light and fruity, and some are rich and chocolaty.",
+     "tip": ""
+    },
+    {
+     "en": "miss",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "놓치다",
+     "ex": "When you go to Italy, don’t miss tiramisu.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "콩에서부터 바까지",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "average",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "보통의, 일반적인",
+     "ex": "The average American eats about 5.5 kilograms of chocolate per year.",
+     "tip": ""
+    },
+    {
+     "en": "treat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "단것, 단 음식",
+     "ex": "Did you know that this popular treat comes from trees?",
+     "tip": ""
+    },
+    {
+     "en": "tropical",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "열대의, 열대 지방의",
+     "ex": "Cacao trees grow in tropical countries, such as Ghana and Brazil.",
+     "tip": ""
+    },
+    {
+     "en": "liquid",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "액체 형태의",
+     "ex": "At the factories, cacao beans are roasted and ground into liquid chocolate.",
+     "tip": ""
+    },
+    {
+     "en": "ferment",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발효시키다",
+     "ex": "Then, they ferment and dry the beans.",
+     "tip": ""
+    },
+    {
+     "en": "grind",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "갈다, 빻다",
+     "ex": "People grind the beans into powder.",
+     "tip": ""
+    },
+    {
+     "en": "pour",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "붓다, 따르다",
+     "ex": "Then, it is poured into molds and shaped into bars.",
+     "tip": ""
+    },
+    {
+     "en": "take out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "꺼내다",
+     "ex": "They take out the beans inside the pods.",
+     "tip": ""
+    },
+    {
+     "en": "pick",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(과일 등을) 따다",
+     "ex": "First, farmers pick cacao pods from cacao trees.",
+     "tip": ""
+    },
+    {
+     "en": "roast",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(콩 등을) 볶다",
+     "ex": "At the factories, cacao beans are roasted and ground into liquid chocolate.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "인터넷 암호",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "abbreviation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "축약형",
+     "ex": "Why do people use abbreviations?",
+     "tip": ""
+    },
+    {
+     "en": "nowadays",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "요즘",
+     "ex": "Nowadays, many people send emails and text messages from their phones.",
+     "tip": ""
+    },
+    {
+     "en": "secret code",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "암호",
+     "ex": "In some ways, they are like a secret code.",
+     "tip": ""
+    },
+    {
+     "en": "convenient",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "편리한",
+     "ex": "Using abbreviations is more convenient.",
+     "tip": ""
+    },
+    {
+     "en": "chat",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "수다 떨다, 채팅하다",
+     "ex": "You would love to chat, but your fingers cannot type as fast as your mouth can talk.",
+     "tip": ""
+    },
+    {
+     "en": "complete",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "완전한",
+     "ex": "They are easier to write than complete phrases and sentences.",
+     "tip": ""
+    },
+    {
+     "en": "stand for",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~을 나타내다[의미하다]",
+     "ex": "Internet abbreviations are letters or numbers used together to stand for special meanings.",
+     "tip": ""
+    },
+    {
+     "en": "out loud",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "소리 내어, 큰 소리로",
+     "ex": "Read the sentence out loud.",
+     "tip": ""
+    },
+    {
+     "en": "type",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "타이핑하다",
+     "ex": "But it is not easy to type on phones.",
+     "tip": ""
+    },
+    {
+     "en": "phrase",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "어구, 구절",
+     "ex": "They are easier to write than complete phrases and sentences.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "우리 삼촌은 장난감을 좋아해요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "character",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "등장인물, 캐릭터",
+     "ex": "He especially likes characters from Star Wars.",
+     "tip": ""
+    },
+    {
+     "en": "sci-fi",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공상과학 소설[영화]",
+     "ex": "He collects action figures of superheroes, robots, and characters from sci-fi movies.",
+     "tip": ""
+    },
+    {
+     "en": "action figure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "영웅이나 캐릭터 인형, 액션 피규어",
+     "ex": "He collects action figures of superheroes, robots, and characters from sci-fi movies.",
+     "tip": ""
+    },
+    {
+     "en": "combination",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조합(물), 결합(물)",
+     "ex": "This dish is a combination of sweet and sour.",
+     "tip": ""
+    },
+    {
+     "en": "childish",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "어린애 같은, 유치한",
+     "ex": "His joke sounded a little childish.",
+     "tip": ""
+    },
+    {
+     "en": "childhood",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "어린 시절",
+     "ex": "Maybe they want to go back to their childhood.",
+     "tip": ""
+    },
+    {
+     "en": "collect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "모으다, 수집하다",
+     "ex": "But he still collects toys!",
+     "tip": ""
+    },
+    {
+     "en": "increase",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "증가하다",
+     "ex": "The price of milk increases every year.",
+     "tip": ""
+    },
+    {
+     "en": "suitable for",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "~에 적합한[어울리는]",
+     "ex": "They like doing or buying things that are suitable for children.",
+     "tip": ""
+    },
+    {
+     "en": "rapidly",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "급속히",
+     "ex": "According to a news report, sales of toys to adults are increasing rapidly all around the world.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "라스코 동굴",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "teenage",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "십대의",
+     "ex": "One day in September 1940, four teenage boys were hiking in the woods in southern France.",
+     "tip": ""
+    },
+    {
+     "en": "cave",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "동굴",
+     "ex": "The cave walls were covered with paintings.",
+     "tip": ""
+    },
+    {
+     "en": "painting",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "그림",
+     "ex": "Were the paintings art or a way to communicate?",
+     "tip": ""
+    },
+    {
+     "en": "discover",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발견하다",
+     "ex": "There, they discovered something amazing.",
+     "tip": ""
+    },
+    {
+     "en": "communicate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "의사소통을 하다",
+     "ex": "Were the paintings art or a way to communicate?",
+     "tip": ""
+    },
+    {
+     "en": "wonder",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "궁금해하다",
+     "ex": "Scientists still wonder today.",
+     "tip": ""
+    },
+    {
+     "en": "the public",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대중",
+     "ex": "The cave was opened to the public in 1948.",
+     "tip": ""
+    },
+    {
+     "en": "have an effect on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 영향을 끼치다",
+     "ex": "The many visitors and lights had an effect on the paintings.",
+     "tip": ""
+    },
+    {
+     "en": "curiosity",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "호기심",
+     "ex": "Out of curiosity, they went down into it.",
+     "tip": ""
+    },
+    {
+     "en": "be covered with",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~으로 뒤덮이다",
+     "ex": "The cave walls were covered with paintings.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "행운의 상징",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "superstition",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "미신",
+     "ex": "People often believe in superstitions.",
+     "tip": ""
+    },
+    {
+     "en": "the Devil",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "악마",
+     "ex": "In Russia, people think that whistling inside a house will attract the Devil.",
+     "tip": ""
+    },
+    {
+     "en": "death",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "죽음",
+     "ex": "The word “four” sounds like the word for death.",
+     "tip": ""
+    },
+    {
+     "en": "labeled",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(~의) 표를 붙인",
+     "ex": "So many buildings do not have floors labeled with that unlucky number.",
+     "tip": ""
+    },
+    {
+     "en": "whistle",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "휘파람을 불다",
+     "ex": "He whistles a happy song.",
+     "tip": ""
+    },
+    {
+     "en": "attract",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "끌어들이다",
+     "ex": "In Russia, people think that whistling inside a house will attract the Devil.",
+     "tip": ""
+    },
+    {
+     "en": "be considered",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(~로) 여겨지다",
+     "ex": "But the number 13 is considered an unlucky number.",
+     "tip": ""
+    },
+    {
+     "en": "be related to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~와 관계가 있다",
+     "ex": "Many superstitions are related to good luck or bad luck.",
+     "tip": ""
+    },
+    {
+     "en": "sound like",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~처럼 들리다",
+     "ex": "The word “four” sounds like the word for death.",
+     "tip": ""
+    },
+    {
+     "en": "probably",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "아마",
+     "ex": "You would probably feel lucky.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "별이 총총한 밤",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "starry",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "별이 총총한",
+     "ex": "It is so much fun to look at the starry night sky.",
+     "tip": ""
+    },
+    {
+     "en": "constellation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "별자리",
+     "ex": "It is called a constellation.",
+     "tip": ""
+    },
+    {
+     "en": "form",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이루다, 형성하다",
+     "ex": "A group of stars forms a pattern and looks like a picture.",
+     "tip": ""
+    },
+    {
+     "en": "shining",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "빛나는",
+     "ex": "It has seven shining stars, so it is easy to find.",
+     "tip": ""
+    },
+    {
+     "en": "faint",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "희미한",
+     "ex": "Its stars are faint, so she looks for Polaris first.",
+     "tip": ""
+    },
+    {
+     "en": "look for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 찾다",
+     "ex": "Its stars are faint, so she looks for Polaris first.",
+     "tip": ""
+    },
+    {
+     "en": "be located",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(~에) 위치해 있다",
+     "ex": "The castle is located on a hill.",
+     "tip": ""
+    },
+    {
+     "en": "in a row",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "일렬로, 한 줄로",
+     "ex": "Jenny finds three bright stars in a row.",
+     "tip": ""
+    },
+    {
+     "en": "lie down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "눕다, 누워 있다",
+     "ex": "She lies down on the grass and looks up at the sky.",
+     "tip": ""
+    },
+    {
+     "en": "look up at",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 올려다보다",
+     "ex": "She lies down on the grass and looks up at the sky.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "태양",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "Earth",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지구",
+     "ex": "The sun lights Earth during the day.",
+     "tip": ""
+    },
+    {
+     "en": "daytime",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "낮, 낮 시간",
+     "ex": "In the daytime, sunlight is so bright that we cannot see other stars.",
+     "tip": ""
+    },
+    {
+     "en": "bright",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "밝은",
+     "ex": "But it looks bigger and brighter than the other stars because it is the closest to Earth.",
+     "tip": ""
+    },
+    {
+     "en": "medium-sized",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "중간 크기의",
+     "ex": "In fact, the sun is a medium-sized star.",
+     "tip": ""
+    },
+    {
+     "en": "life",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "생물(체)",
+     "ex": "The sun’s energy keeps Earth warm enough for life to live here.",
+     "tip": ""
+    },
+    {
+     "en": "light",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(빛을) 비추다",
+     "ex": "The hot gases give off light and heat.",
+     "tip": ""
+    },
+    {
+     "en": "give off",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "방출하다",
+     "ex": "The hot gases give off light and heat.",
+     "tip": ""
+    },
+    {
+     "en": "keep warm",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "따뜻하게 해 주다",
+     "ex": "This coat keeps you warm in winter.",
+     "tip": ""
+    },
+    {
+     "en": "in the form of",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~의 형태로",
+     "ex": "It makes energy in the form of heat and light.",
+     "tip": ""
+    },
+    {
+     "en": "energy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "에너지",
+     "ex": "It makes energy in the form of heat and light.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "새대가리",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "study",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연구",
+     "ex": "However, a new study has found that birds are much smarter than we thought.",
+     "tip": ""
+    },
+    {
+     "en": "intelligent",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "총명한, (동물 등이) 지능이 있는",
+     "ex": "Scientists believe that they are about as intelligent as a five-year-old child.",
+     "tip": ""
+    },
+    {
+     "en": "memory",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기억(력)",
+     "ex": "They have excellent memories.",
+     "tip": ""
+    },
+    {
+     "en": "ancient",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "고대의",
+     "ex": "Since the time of ancient Egypt, humans have used them to send messages.",
+     "tip": ""
+    },
+    {
+     "en": "unique",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "독특한",
+     "ex": "They save their food for winter in a unique way.",
+     "tip": ""
+    },
+    {
+     "en": "solve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "풀다, 해결하다",
+     "ex": "They can also solve puzzles to get food.",
+     "tip": ""
+    },
+    {
+     "en": "hide",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "숨기다",
+     "ex": "They hide seeds in the ground.",
+     "tip": ""
+    },
+    {
+     "en": "bury",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(땅에) 묻다, 파묻다",
+     "ex": "Some bury seeds in thousands of places.",
+     "tip": ""
+    },
+    {
+     "en": "stupid",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "어리석은",
+     "ex": "Calling someone a “birdbrain” meant a “stupid person” for a long time.",
+     "tip": ""
+    },
+    {
+     "en": "find one’s way",
+     "say": "find your way",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "길을 찾아가다",
+     "ex": "The ants find their way home.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "달마티안",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "firehouse",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "소방서",
+     "ex": "Since then, Dalmatians have served as firehouse mascots.",
+     "tip": ""
+    },
+    {
+     "en": "horse-drawn wagon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "말이 끄는 짐마차",
+     "ex": "Instead, firefighters rode on horse-drawn wagons.",
+     "tip": ""
+    },
+    {
+     "en": "notice",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "알아차리다",
+     "ex": "But in the 1700s, people noticed something about Dalmatians.",
+     "tip": ""
+    },
+    {
+     "en": "bark",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(개가) 짖다",
+     "ex": "First, when a fire alarm rang, the Dalmatians ran out of the station and barked.",
+     "tip": ""
+    },
+    {
+     "en": "guard",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "지키다, 보호하다",
+     "ex": "They also guarded the wagon so that nobody could steal anything from it.",
+     "tip": ""
+    },
+    {
+     "en": "be afraid of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 무서워하다",
+     "ex": "Horses are afraid of fire.",
+     "tip": ""
+    },
+    {
+     "en": "calm down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "진정시키다",
+     "ex": "Take a deep breath and calm down.",
+     "tip": ""
+    },
+    {
+     "en": "serve as",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~의 역할을 하다",
+     "ex": "Since then, Dalmatians have served as firehouse mascots.",
+     "tip": ""
+    },
+    {
+     "en": "ring",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(종 등이) 울리다",
+     "ex": "The bell rings at noon.",
+     "tip": ""
+    },
+    {
+     "en": "steal",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "훔치다, 도둑질하다",
+     "ex": "They also guarded the wagon so that nobody could steal anything from it.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 13",
+   "name": "점자 이야기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "dot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "점",
+     "ex": "Each group of dots was one letter.",
+     "tip": ""
+    },
+    {
+     "en": "button",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "버튼, 단추",
+     "ex": "You may see his dots on the buttons!",
+     "tip": ""
+    },
+    {
+     "en": "raised",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "볼록 튀어나온",
+     "ex": "One day, Louis tried raised dots instead of letters.",
+     "tip": ""
+    },
+    {
+     "en": "blind",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "눈이 먼, 시각 장애인의",
+     "ex": "Although he was blind, Louis did not stop learning.",
+     "tip": ""
+    },
+    {
+     "en": "stab",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "찌르다",
+     "ex": "When he was three, Louis accidentally stabbed his eye with a sharp tool.",
+     "tip": ""
+    },
+    {
+     "en": "invent",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발명하다",
+     "ex": "It took him three years, but he finally invented a system of dots for the blind.",
+     "tip": ""
+    },
+    {
+     "en": "search for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 찾다",
+     "ex": "Louis constantly searched for a new way for blind people to read.",
+     "tip": ""
+    },
+    {
+     "en": "lose one’s sight",
+     "say": "lose your sight",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "시력을 잃다, 실명하다",
+     "ex": "He lost his sight as a baby.",
+     "tip": ""
+    },
+    {
+     "en": "attend",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "참석하다, 다니다",
+     "ex": "He attended a special school with other blind kids.",
+     "tip": ""
+    },
+    {
+     "en": "be born",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "태어나다",
+     "ex": "Louis Braille was born in France in 1809.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 14",
+   "name": "전화",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "mouthpiece",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "송화구",
+     "ex": "On March 10, 1876, Alexander Graham Bell spoke those words into a mouthpiece to his assistant, Thomas Watson.",
+     "tip": ""
+    },
+    {
+     "en": "operator",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전화 교환원",
+     "ex": "At first, an operator had to dial phone numbers to connect people.",
+     "tip": ""
+    },
+    {
+     "en": "experiment",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "실험",
+     "ex": "So he did many experiments on sound.",
+     "tip": ""
+    },
+    {
+     "en": "deaf",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "귀가 먹은, 청각 장애가 있는",
+     "ex": "His mother and wife were both deaf.",
+     "tip": ""
+    },
+    {
+     "en": "wire",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "철사, 전선",
+     "ex": "Over time, he learned to send voice signals by wire.",
+     "tip": ""
+    },
+    {
+     "en": "cell phone",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "휴대폰",
+     "ex": "Today, many people use cell phones.",
+     "tip": ""
+    },
+    {
+     "en": "connect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "연결하다",
+     "ex": "At first, an operator had to dial phone numbers to connect people.",
+     "tip": ""
+    },
+    {
+     "en": "be interested in",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 관심이 있다",
+     "ex": "She is interested in art.",
+     "tip": ""
+    },
+    {
+     "en": "assistant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조수, 보조원",
+     "ex": "On March 10, 1876, Alexander Graham Bell spoke those words into a mouthpiece to his assistant, Thomas Watson.",
+     "tip": ""
+    },
+    {
+     "en": "directly",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "직접",
+     "ex": "Then, people were able to dial numbers directly from their telephones.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 15",
+   "name": "안녕, 로베어",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "elderly",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "나이가 지긋한, 연세 드신",
+     "ex": "The elderly population is growing faster and faster.",
+     "tip": ""
+    },
+    {
+     "en": "patient",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "환자",
+     "ex": "This bear-shaped robot is designed to care for the elderly and patients.",
+     "tip": ""
+    },
+    {
+     "en": "the latter",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "후자",
+     "ex": "The latter task can be very hard work for care workers.",
+     "tip": ""
+    },
+    {
+     "en": "care worker",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "간병인, 간호인",
+     "ex": "The latter task can be very hard work for care workers.",
+     "tip": ""
+    },
+    {
+     "en": "nursing home",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "양로원",
+     "ex": "So robots like Robear can be very helpful at hospitals and nursing homes.",
+     "tip": ""
+    },
+    {
+     "en": "aging population",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "노령화 인구",
+     "ex": "The aging population is one of the biggest problems in Japan.",
+     "tip": ""
+    },
+    {
+     "en": "care for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 돌보다",
+     "ex": "This bear-shaped robot is designed to care for the elderly and patients.",
+     "tip": ""
+    },
+    {
+     "en": "be designed to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~하도록 고안되다",
+     "ex": "This bear-shaped robot is designed to care for the elderly and patients.",
+     "tip": ""
+    },
+    {
+     "en": "lift",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "들어 올리다",
+     "ex": "It can help patients stand up or lift them from beds into wheelchairs.",
+     "tip": ""
+    },
+    {
+     "en": "solution",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "해결(책)",
+     "ex": "Many scientists hope to find a solution through technology.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 16",
+   "name": "3D 인쇄",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "material",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재료, 구성 물질",
+     "ex": "3D printers make things by adding material layer by layer.",
+     "tip": ""
+    },
+    {
+     "en": "layer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "겹, 층",
+     "ex": "3D printers make things by adding material layer by layer.",
+     "tip": ""
+    },
+    {
+     "en": "ingredient",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(요리의) 재료, 성분",
+     "ex": "They can print with all sorts of materials, such as plastics, metals, concrete, and even food ingredients.",
+     "tip": ""
+    },
+    {
+     "en": "object",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "물체, 물건",
+     "ex": "In addition, they are not only used for small things but can also make huge objects like houses.",
+     "tip": ""
+    },
+    {
+     "en": "residential",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "주거의, 거주의",
+     "ex": "It was the first residential building made with a printer.",
+     "tip": ""
+    },
+    {
+     "en": "provide",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "제공하다",
+     "ex": "Then, provide your size.",
+     "tip": ""
+    },
+    {
+     "en": "cost",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(비용이) ~들다",
+     "ex": "It only cost $10,134.",
+     "tip": ""
+    },
+    {
+     "en": "be familiar with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 익숙하다",
+     "ex": "Most people are familiar with regular printers.",
+     "tip": ""
+    },
+    {
+     "en": "select",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "선택하다",
+     "ex": "First, select the style and color you want.",
+     "tip": ""
+    },
+    {
+     "en": "regular",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "보통의, 일반적인",
+     "ex": "Most people are familiar with regular printers.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

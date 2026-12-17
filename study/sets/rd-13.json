@@ -1,0 +1,194 @@
+{
+  "id": "rd-13",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "맛있는 집",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "make", "ipa": "", "pos": "동사", "ko": "만들다", "ex": "Let's make a house.", "tip": "" },
+        { "en": "house", "ipa": "", "pos": "명사", "ko": "집", "ex": "The house has a red roof.", "tip": "" },
+        { "en": "wall", "ipa": "", "pos": "명사", "ko": "벽", "ex": "The wall is brown.", "tip": "" },
+        { "en": "roof", "ipa": "", "pos": "명사", "ko": "지붕", "ex": "The roof is white.", "tip": "" },
+        { "en": "door", "ipa": "", "pos": "명사", "ko": "문", "ex": "Open the door.", "tip": "" },
+        { "en": "window", "ipa": "", "pos": "명사", "ko": "창문", "ex": "The window is square.", "tip": "" },
+        { "en": "yummy", "ipa": "", "pos": "형용사", "ko": "아주 맛있는", "ex": "The house is yummy!", "tip": "비슷한 말: delicious" },
+        { "en": "gingerbread", "ipa": "", "pos": "명사", "ko": "생강 쿠키", "ex": "The gingerbread man can run.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "여러 가지 표정",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "happy", "ipa": "", "pos": "형용사", "ko": "행복한", "ex": "I am happy today.", "tip": "반대말: sad" },
+        { "en": "sad", "ipa": "", "pos": "형용사", "ko": "슬픈", "ex": "The baby is sad.", "tip": "반대말: happy" },
+        { "en": "angry", "ipa": "", "pos": "형용사", "ko": "화난", "ex": "Don't be angry.", "tip": "" },
+        { "en": "hungry", "ipa": "", "pos": "형용사", "ko": "배고픈", "ex": "I am hungry.", "tip": "반대말: full" },
+        { "en": "sleepy", "ipa": "", "pos": "형용사", "ko": "졸리는", "ex": "The cat is sleepy.", "tip": "" },
+        { "en": "face", "ipa": "", "pos": "명사", "ko": "얼굴", "ex": "Make a happy face.", "tip": "" },
+        { "en": "look", "say": "look happy", "ipa": "", "pos": "동사", "ko": "~해 보이다", "ex": "You look happy.", "tip": "look + 형용사" },
+        { "en": "woof", "ipa": "", "pos": "감탄사", "ko": "멍멍", "ex": "Woof! Woof! says the dog.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "사파리 동물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "giraffe", "ipa": "", "pos": "명사", "ko": "기린", "ex": "The giraffe is tall.", "tip": "" },
+        { "en": "sloth", "ipa": "", "pos": "명사", "ko": "나무늘보", "ex": "The sloth is very slow.", "tip": "" },
+        { "en": "big", "ipa": "", "pos": "형용사", "ko": "크기가 큰", "ex": "The elephant is big.", "tip": "반대말: small" },
+        { "en": "tall", "ipa": "", "pos": "형용사", "ko": "키가 큰", "ex": "My dad is tall.", "tip": "반대말: short" },
+        { "en": "fast", "ipa": "", "pos": "형용사", "ko": "빠른", "ex": "The zebra is fast.", "tip": "반대말: slow" },
+        { "en": "slow", "ipa": "", "pos": "형용사", "ko": "느린", "ex": "The turtle is slow.", "tip": "반대말: fast" },
+        { "en": "elephant", "ipa": "", "pos": "명사", "ko": "코끼리", "ex": "An elephant has big ears.", "tip": "" },
+        { "en": "zebra", "ipa": "", "pos": "명사", "ko": "얼룩말", "ex": "The zebra is black and white.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "동물 맞히기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "hippo", "ipa": "", "pos": "명사", "ko": "하마", "ex": "The hippo has a big mouth.", "tip": "" },
+        { "en": "guess", "ipa": "", "pos": "동사", "ko": "알아맞히다", "ex": "Guess the animal.", "tip": "" },
+        { "en": "small", "ipa": "", "pos": "형용사", "ko": "크기가 작은", "ex": "The mouse is small.", "tip": "반대말: big" },
+        { "en": "short", "ipa": "", "pos": "형용사", "ko": "키가 작은", "ex": "The rabbit has a short tail.", "tip": "반대말: long" },
+        { "en": "long", "ipa": "", "pos": "형용사", "ko": "긴", "ex": "The snake is long.", "tip": "반대말: short" },
+        { "en": "fat", "ipa": "", "pos": "형용사", "ko": "뚱뚱한", "ex": "The pig is fat.", "tip": "" },
+        { "en": "what", "ipa": "", "pos": "대명사", "ko": "무엇", "ex": "What animal is it?", "tip": "" },
+        { "en": "right", "ipa": "", "pos": "형용사", "ko": "맞는", "ex": "Yes, you are right!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "누구를 위한 선물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "scarf", "ipa": "", "pos": "명사", "ko": "목도리", "ex": "This scarf is for you.", "tip": "" },
+        { "en": "watch", "ipa": "", "pos": "명사", "ko": "손목시계", "ex": "The watch is for Dad.", "tip": "" },
+        { "en": "bone", "ipa": "", "pos": "명사", "ko": "뼈다귀", "ex": "The bone is for the dog.", "tip": "" },
+        { "en": "drone", "ipa": "", "pos": "명사", "ko": "무인 비행기", "ex": "The drone is for my brother.", "tip": "" },
+        { "en": "for you", "say": "for you", "ipa": "", "pos": "표현", "ko": "당신을 위한", "ex": "This gift is for you.", "tip": "" },
+        { "en": "for me", "say": "for me", "ipa": "", "pos": "표현", "ko": "나를 위한", "ex": "Is this hat for me?", "tip": "" },
+        { "en": "bear", "ipa": "", "pos": "명사", "ko": "곰", "ex": "I have a soft bear.", "tip": "" },
+        { "en": "hooray", "ipa": "", "pos": "감탄사", "ko": "만세", "ex": "Hooray! Thank you!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "먹고 싶은 음식",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "want", "ipa": "", "pos": "동사", "ko": "원하다", "ex": "I want some milk.", "tip": "" },
+        { "en": "bread", "ipa": "", "pos": "명사", "ko": "빵", "ex": "I like this bread.", "tip": "" },
+        { "en": "milk", "ipa": "", "pos": "명사", "ko": "우유", "ex": "I drink milk every day.", "tip": "" },
+        { "en": "chicken", "ipa": "", "pos": "명사", "ko": "닭고기", "ex": "We eat chicken for dinner.", "tip": "" },
+        { "en": "salad", "ipa": "", "pos": "명사", "ko": "샐러드", "ex": "I want some salad.", "tip": "" },
+        { "en": "full", "ipa": "", "pos": "형용사", "ko": "배부른", "ex": "I am full now.", "tip": "반대말: hungry" },
+        { "en": "hungry", "ipa": "", "pos": "형용사", "ko": "배고픈", "ex": "Are you hungry?", "tip": "반대말: full" },
+        { "en": "thank", "ipa": "", "pos": "동사", "ko": "감사하다", "ex": "Thank you for the bread.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "애완동물의 날",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "pet", "ipa": "", "pos": "명사", "ko": "애완동물", "ex": "My pet is a hamster.", "tip": "" },
+        { "en": "bird", "ipa": "", "pos": "명사", "ko": "새", "ex": "The bird is yellow.", "tip": "" },
+        { "en": "hamster", "ipa": "", "pos": "명사", "ko": "햄스터", "ex": "The hamster is small.", "tip": "" },
+        { "en": "goldfish", "ipa": "", "pos": "명사", "ko": "금붕어", "ex": "The goldfish swims in the bowl.", "tip": "" },
+        { "en": "he", "ipa": "", "pos": "대명사", "ko": "그", "ex": "He is my pet.", "tip": "" },
+        { "en": "she", "ipa": "", "pos": "대명사", "ko": "그녀", "ex": "She is my friend.", "tip": "" },
+        { "en": "happy", "ipa": "", "pos": "형용사", "ko": "행복한", "ex": "The pet is happy.", "tip": "" },
+        { "en": "day", "ipa": "", "pos": "명사", "ko": "날, 하루", "ex": "Today is Pet Day.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "농장 동물과 소리",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "cow", "ipa": "", "pos": "명사", "ko": "젖소", "ex": "The cow is black and white.", "tip": "" },
+        { "en": "rooster", "ipa": "", "pos": "명사", "ko": "수탉", "ex": "The rooster says cock-a-doodle-do.", "tip": "" },
+        { "en": "farmer", "ipa": "", "pos": "명사", "ko": "농부", "ex": "The farmer is on the farm.", "tip": "" },
+        { "en": "sleepy", "ipa": "", "pos": "형용사", "ko": "졸린", "ex": "The farmer is sleepy.", "tip": "" },
+        { "en": "quiet", "ipa": "", "pos": "형용사", "ko": "조용한", "ex": "Please be quiet.", "tip": "반대말: loud" },
+        { "en": "say", "ipa": "", "pos": "동사", "ko": "말하다", "ex": "The cow says moo.", "tip": "" },
+        { "en": "cock-a-doodle-do", "ipa": "", "pos": "감탄사", "ko": "꼬끼오", "ex": "Cock-a-doodle-do! Wake up!", "tip": "" },
+        { "en": "bow-wow", "ipa": "", "pos": "감탄사", "ko": "멍멍", "ex": "Bow-wow! The dog says hello.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "나무와 계절",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "spring", "ipa": "", "pos": "명사", "ko": "봄", "ex": "Spring is warm.", "tip": "" },
+        { "en": "summer", "ipa": "", "pos": "명사", "ko": "여름", "ex": "Summer is hot and sunny.", "tip": "" },
+        { "en": "fall", "ipa": "", "pos": "명사", "ko": "가을", "ex": "The leaves are red in fall.", "tip": "비슷한 말: autumn" },
+        { "en": "winter", "ipa": "", "pos": "명사", "ko": "겨울", "ex": "Winter is cold and white.", "tip": "" },
+        { "en": "season", "ipa": "", "pos": "명사", "ko": "계절", "ex": "There are four seasons.", "tip": "" },
+        { "en": "leaf", "ipa": "", "pos": "명사", "ko": "나뭇잎", "ex": "One leaf falls down.", "tip": "복수형: leaves" },
+        { "en": "new", "ipa": "", "pos": "형용사", "ko": "새로운", "ex": "The tree has new leaves.", "tip": "반대말: old" },
+        { "en": "no", "say": "no leaves", "ipa": "", "pos": "형용사", "ko": "하나의 ~도 없는", "ex": "There are no leaves on the tree.", "tip": "no + 명사" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "날씨와 옷",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "hot", "ipa": "", "pos": "형용사", "ko": "더운", "ex": "It is hot today.", "tip": "반대말: cold" },
+        { "en": "cold", "ipa": "", "pos": "형용사", "ko": "추운", "ex": "My hands are cold.", "tip": "반대말: hot" },
+        { "en": "wear", "ipa": "", "pos": "동사", "ko": "입다", "ex": "I wear a hat in winter.", "tip": "" },
+        { "en": "raincoat", "ipa": "", "pos": "명사", "ko": "비옷", "ex": "I wear a raincoat on rainy days.", "tip": "" },
+        { "en": "sunglasses", "ipa": "", "pos": "명사", "ko": "선글라스", "ex": "He wears sunglasses.", "tip": "항상 복수형 sunglasses" },
+        { "en": "glove", "ipa": "", "pos": "명사", "ko": "장갑", "ex": "I wear gloves in winter.", "tip": "" },
+        { "en": "cap", "ipa": "", "pos": "명사", "ko": "모자", "ex": "The cap is blue.", "tip": "" },
+        { "en": "boot", "ipa": "", "pos": "명사", "ko": "장화", "ex": "I wear boots in the rain.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "동물의 다리 수",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "snake", "ipa": "", "pos": "명사", "ko": "뱀", "ex": "A snake has no legs.", "tip": "" },
+        { "en": "spider", "ipa": "", "pos": "명사", "ko": "거미", "ex": "A spider has eight legs.", "tip": "" },
+        { "en": "ladybug", "ipa": "", "pos": "명사", "ko": "무당벌레", "ex": "A ladybug has six legs.", "tip": "" },
+        { "en": "zero", "ipa": "", "pos": "수사", "ko": "0, 영", "ex": "A snake has zero legs.", "tip": "" },
+        { "en": "eight", "ipa": "", "pos": "수사", "ko": "8, 여덟", "ex": "A spider has eight legs.", "tip": "" },
+        { "en": "ten", "ipa": "", "pos": "수사", "ko": "10, 열", "ex": "A crab has ten legs.", "tip": "" },
+        { "en": "animal", "ipa": "", "pos": "명사", "ko": "동물", "ex": "The lion is a big animal.", "tip": "" },
+        { "en": "leg", "ipa": "", "pos": "명사", "ko": "다리", "ex": "The dog has four legs.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "여러 가지 모양",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "circle", "ipa": "", "pos": "명사", "ko": "원형", "ex": "Draw a big circle.", "tip": "" },
+        { "en": "oval", "ipa": "", "pos": "명사", "ko": "타원형", "ex": "This face is an oval.", "tip": "" },
+        { "en": "triangle", "ipa": "", "pos": "명사", "ko": "삼각형", "ex": "Draw a triangle.", "tip": "" },
+        { "en": "rectangle", "ipa": "", "pos": "명사", "ko": "직사각형", "ex": "The door is a rectangle.", "tip": "" },
+        { "en": "square", "ipa": "", "pos": "명사", "ko": "정사각형", "ex": "The window is a square.", "tip": "" },
+        { "en": "diamond", "ipa": "", "pos": "명사", "ko": "마름모꼴", "ex": "A kite is a diamond.", "tip": "" },
+        { "en": "picture", "ipa": "", "pos": "명사", "ko": "그림", "ex": "This is a picture of a house.", "tip": "" },
+        { "en": "shape", "ipa": "", "pos": "명사", "ko": "모양", "ex": "What shape is it?", "tip": "" }
+      ]
+    }
+  ]
+}

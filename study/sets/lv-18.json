@@ -1,0 +1,1406 @@
+{
+ "id": "lv-18",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~16",
+ "title": "리딩 핵심 단어 (Unit 1~16)",
+ "short": "리딩 단어 16",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "루브르 박물관",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "work of art",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "예술 작품",
+     "ex": "Today, the museum’s collection includes about 380,000 works of art.",
+     "tip": ""
+    },
+    {
+     "en": "mummy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "미라",
+     "ex": "It has more than 50,000 pieces from ancient Egypt, including mummies.",
+     "tip": ""
+    },
+    {
+     "en": "fortress",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "요새",
+     "ex": "At first, however, it was not a museum but a fortress.",
+     "tip": ""
+    },
+    {
+     "en": "valuable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가치가 큰, 값비싼",
+     "ex": "Since then, it has been filled with the world’s most valuable works of art.",
+     "tip": ""
+    },
+    {
+     "en": "transform",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "완전히 바꾸다",
+     "ex": "Later, it was transformed into a palace for the king.",
+     "tip": ""
+    },
+    {
+     "en": "exist",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "존재하다",
+     "ex": "This museum actually exists.",
+     "tip": ""
+    },
+    {
+     "en": "take a break",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "휴식을 취하다",
+     "ex": "Let us take a break.",
+     "tip": ""
+    },
+    {
+     "en": "on display",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "전시된, 진열된",
+     "ex": "Among them, about 35,000 pieces are on display.",
+     "tip": ""
+    },
+    {
+     "en": "continue",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "계속하다",
+     "ex": "You continue doing this without taking a break.",
+     "tip": ""
+    },
+    {
+     "en": "be filled with",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~으로 가득 차다[채워지다]",
+     "ex": "Since then, it has been filled with the world’s most valuable works of art.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "진시황의 무덤",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "exhibition",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전시(회)",
+     "ex": "Today, exhibitions of the terracotta soldiers attract huge crowds.",
+     "tip": ""
+    },
+    {
+     "en": "archaeologist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "고고학자",
+     "ex": "Archaeologists soon arrived at the site and began digging.",
+     "tip": ""
+    },
+    {
+     "en": "hidden",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "숨겨진",
+     "ex": "It stayed hidden for more than 2,000 years.",
+     "tip": ""
+    },
+    {
+     "en": "life-sized",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "실물 크기의",
+     "ex": "The life-sized soldiers have their own clothing, hair, and facial expressions.",
+     "tip": ""
+    },
+    {
+     "en": "dig",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(구멍 등을) 파다",
+     "ex": "They dig a hole in the sand.",
+     "tip": ""
+    },
+    {
+     "en": "attract",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "끌어들이다, 끌어 모으다",
+     "ex": "Today, exhibitions of the terracotta soldiers attract huge crowds.",
+     "tip": ""
+    },
+    {
+     "en": "turn out",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~인 것으로 드러나다[밝혀지다]",
+     "ex": "The statue turned out to be just one of the soldiers in the terracotta army of Qin Shi Huang.",
+     "tip": ""
+    },
+    {
+     "en": "be buried",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "묻히다, 매장되다",
+     "ex": "When he died, he was buried in a secret tomb.",
+     "tip": ""
+    },
+    {
+     "en": "impressive",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "인상적인",
+     "ex": "The statues are impressive because they all look different from one another.",
+     "tip": ""
+    },
+    {
+     "en": "weapon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "무기",
+     "ex": "They carry different types of weapons, too.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "드림캐처",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "tribe",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "종족, 부족",
+     "ex": "She served as the spiritual protector for the tribe, especially for kids.",
+     "tip": ""
+    },
+    {
+     "en": "nightmare",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "악몽",
+     "ex": "So they hang dreamcatchers over sleeping babies to protect them from nightmares.",
+     "tip": ""
+    },
+    {
+     "en": "spiritual",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "정신적인, 영적인",
+     "ex": "She served as the spiritual protector for the tribe, especially for kids.",
+     "tip": ""
+    },
+    {
+     "en": "hang",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "걸다, 매달다",
+     "ex": "So they hang dreamcatchers over sleeping babies to protect them from nightmares.",
+     "tip": ""
+    },
+    {
+     "en": "originate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "비롯되다, 유래하다",
+     "ex": "The dreamcatcher originated from the Native American Ojibwa people.",
+     "tip": ""
+    },
+    {
+     "en": "be decorated with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~로 장식되다",
+     "ex": "The tree is decorated with lights.",
+     "tip": ""
+    },
+    {
+     "en": "pass down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 물려주다",
+     "ex": "So she created the dreamcatcher and passed down how to make a dreamcatcher to the grandmothers and the mothers in the tribe.",
+     "tip": ""
+    },
+    {
+     "en": "be responsible for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 책임지다",
+     "ex": "According to an Ojibwa legend, there was a special woman who was responsible for children.",
+     "tip": ""
+    },
+    {
+     "en": "web",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거미줄, 거미집",
+     "ex": "But bad dreams get caught in the web.",
+     "tip": ""
+    },
+    {
+     "en": "protector",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "보호자",
+     "ex": "She served as the spiritual protector for the tribe, especially for kids.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "망자들을 위한 축제",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "the dead",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "죽은 자들, 망자들",
+     "ex": "It is called the Day of the Dead.",
+     "tip": ""
+    },
+    {
+     "en": "cemetery",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "묘지",
+     "ex": "On this holiday, Mexicans visit cemeteries and decorate graves with flowers.",
+     "tip": ""
+    },
+    {
+     "en": "ancestor",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조상",
+     "ex": "In Mexico, people remember their dead ancestors on November 2.",
+     "tip": ""
+    },
+    {
+     "en": "spirit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "혼령, 유령",
+     "ex": "But Halloween is not the only night when spirits come back.",
+     "tip": ""
+    },
+    {
+     "en": "skull",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "두개골",
+     "ex": "They also make colored skulls from sugar and have parades.",
+     "tip": ""
+    },
+    {
+     "en": "lunar",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "달의",
+     "ex": "The 7th lunar month is also known as Ghost Month.",
+     "tip": ""
+    },
+    {
+     "en": "float",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(물 등에) 띄우다",
+     "ex": "At night, people float handmade paper lanterns to guide the spirits back to the underworld.",
+     "tip": ""
+    },
+    {
+     "en": "take place",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "개최되다, 열리다",
+     "ex": "It takes place on the 15th day of the 7th lunar month.",
+     "tip": ""
+    },
+    {
+     "en": "the underworld",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "저승, 지하 세계",
+     "ex": "It is said that the souls of the dead return from the underworld during Ghost Month.",
+     "tip": ""
+    },
+    {
+     "en": "calm",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "진정시키다",
+     "ex": "To calm these spirits, people burn fake money and other items made of paper.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "컴퓨터 바이러스",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "virus",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "바이러스",
+     "ex": "That made the viruses spread easily.",
+     "tip": ""
+    },
+    {
+     "en": "invader",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "침략자",
+     "ex": "Luckily, there are “cures” for computer viruses and lots of ways to fight the invaders.",
+     "tip": ""
+    },
+    {
+     "en": "infected",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "감염된",
+     "ex": "Second, scan your computer regularly and delete infected files.",
+     "tip": ""
+    },
+    {
+     "en": "cure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "치료, 치료법",
+     "ex": "Luckily, there are “cures” for computer viruses and lots of ways to fight the invaders.",
+     "tip": ""
+    },
+    {
+     "en": "do harm",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "해를 끼치다",
+     "ex": "Too much sun does harm to your skin.",
+     "tip": ""
+    },
+    {
+     "en": "damage",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "손상을 입히다",
+     "ex": "It can make the computer run slowly or damage files.",
+     "tip": ""
+    },
+    {
+     "en": "erase",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "지우다, 없애다",
+     "ex": "At worst, it can erase the entire hard drive.",
+     "tip": ""
+    },
+    {
+     "en": "install",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "설치하다",
+     "ex": "First, install anti-virus programs on your computer.",
+     "tip": ""
+    },
+    {
+     "en": "delete",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "삭제하다",
+     "ex": "Second, scan your computer regularly and delete infected files.",
+     "tip": ""
+    },
+    {
+     "en": "boom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "갑작스런 인기, 붐",
+     "ex": "That was when the personal computer boom began.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "인공 지능",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "artificial intelligence",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인공 지능",
+     "ex": "It is called artificial intelligence (AI).",
+     "tip": ""
+    },
+    {
+     "en": "automation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자동화",
+     "ex": "In fact, many scientists believe that AI will create new jobs, such as robot trainers and automation experts.",
+     "tip": ""
+    },
+    {
+     "en": "cancer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "암",
+     "ex": "Watson, an AI system, helps doctors treat cancer patients at hospitals.",
+     "tip": ""
+    },
+    {
+     "en": "patient",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "환자",
+     "ex": "Watson, an AI system, helps doctors treat cancer patients at hospitals.",
+     "tip": ""
+    },
+    {
+     "en": "display",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(정보를) 보여 주다",
+     "ex": "AI is intelligence displayed by machines, which can perform intelligent tasks like humans.",
+     "tip": ""
+    },
+    {
+     "en": "store",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "저장하다",
+     "ex": "Computers can store and process information rapidly.",
+     "tip": ""
+    },
+    {
+     "en": "process",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(데이터를) 처리하다",
+     "ex": "AI can also save lots of time because it learns and processes everything amazingly fast.",
+     "tip": ""
+    },
+    {
+     "en": "recommend",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "추천하다, 권장하다",
+     "ex": "At shopping malls, AI apps recommend and find items for customers.",
+     "tip": ""
+    },
+    {
+     "en": "perform",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "수행하다",
+     "ex": "AI is intelligence displayed by machines, which can perform intelligent tasks like humans.",
+     "tip": ""
+    },
+    {
+     "en": "take",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "빼앗다",
+     "ex": "Some people say AI will take our jobs in the future.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "수라는 이름의 공룡",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "remains",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "유해",
+     "ex": "A fossil is the remains of an animal that lived long ago.",
+     "tip": ""
+    },
+    {
+     "en": "fossil",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "화석",
+     "ex": "A fossil may be a bone.",
+     "tip": ""
+    },
+    {
+     "en": "footprint",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "발자국",
+     "ex": "It may be a footprint in rock.",
+     "tip": ""
+    },
+    {
+     "en": "skeleton",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뼈대, 골격, 해골",
+     "ex": "About 90% of the entire dinosaur’s skeleton was recovered.",
+     "tip": ""
+    },
+    {
+     "en": "extinct",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "멸종된",
+     "ex": "They have all become extinct.",
+     "tip": ""
+    },
+    {
+     "en": "fearsome",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무시무시한",
+     "ex": "The T-Rex was the most fearsome of all dinosaurs.",
+     "tip": ""
+    },
+    {
+     "en": "preserve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보존하다",
+     "ex": "Many of their bones were preserved and became fossils.",
+     "tip": ""
+    },
+    {
+     "en": "recover",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "회복시키다, 복원하다",
+     "ex": "About 90% of the entire dinosaur’s skeleton was recovered.",
+     "tip": ""
+    },
+    {
+     "en": "shell",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "껍질, 껍데기",
+     "ex": "Shells, teeth, and even skin can become fossils.",
+     "tip": ""
+    },
+    {
+     "en": "discovery",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "발견",
+     "ex": "She made an amazing discovery.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "물: 생명의 원천",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sweat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "땀",
+     "ex": "The reason is that the body loses a lot of water from sweat.",
+     "tip": ""
+    },
+    {
+     "en": "nutrient",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "영양소, 영양분",
+     "ex": "Water also helps carry nutrients and oxygen to cells.",
+     "tip": ""
+    },
+    {
+     "en": "oxygen",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "산소",
+     "ex": "Water also helps carry nutrients and oxygen to cells.",
+     "tip": ""
+    },
+    {
+     "en": "cell",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "세포",
+     "ex": "Every cell in your entire body needs water, or you will die.",
+     "tip": ""
+    },
+    {
+     "en": "conditions",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "환경, 상황",
+     "ex": "But in extreme conditions when temperatures are high, a person might survive for two days.",
+     "tip": ""
+    },
+    {
+     "en": "dehydrated",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "탈수 상태가 된",
+     "ex": "When people do not have enough water in their bodies, they become dehydrated.",
+     "tip": ""
+    },
+    {
+     "en": "make up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 이루다[형성하다]",
+     "ex": "Water makes up about 60% of the human body.",
+     "tip": ""
+    },
+    {
+     "en": "get rid of",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~을 제거하다[없애다]",
+     "ex": "It controls the body’s temperature and helps get rid of waste.",
+     "tip": ""
+    },
+    {
+     "en": "control",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조절하다",
+     "ex": "It controls the body’s temperature and helps get rid of waste.",
+     "tip": ""
+    },
+    {
+     "en": "lose",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잃다, 잃어버리다",
+     "ex": "The reason is that the body loses a lot of water from sweat.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "왕나비",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "monarch",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "군주",
+     "ex": "These monarchs live longer than others.",
+     "tip": ""
+    },
+    {
+     "en": "flock",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(양, 새 등의) 떼",
+     "ex": "As they fly south, more and more monarchs join these flocks.",
+     "tip": ""
+    },
+    {
+     "en": "destination",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목적지",
+     "ex": "It can take them up to two months to reach their destination.",
+     "tip": ""
+    },
+    {
+     "en": "route",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "길, 경로, 루트",
+     "ex": "Along the route, monarchs lay eggs and die.",
+     "tip": ""
+    },
+    {
+     "en": "recognizable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "쉽게 알아볼 수 있는",
+     "ex": "In North America, one of the most recognizable butterflies is the monarch butterfly.",
+     "tip": ""
+    },
+    {
+     "en": "migrate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이동하다, 이주하다",
+     "ex": "These birds migrate south in winter.",
+     "tip": ""
+    },
+    {
+     "en": "disappear",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "사라지다",
+     "ex": "At the end of summer, they begin to disappear.",
+     "tip": ""
+    },
+    {
+     "en": "head to",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~로 향하다[가다]",
+     "ex": "Many monarchs head to Mexico, but some fly to Florida and California.",
+     "tip": ""
+    },
+    {
+     "en": "reach",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "도달하다, 이르다",
+     "ex": "It can take them up to two months to reach their destination.",
+     "tip": ""
+    },
+    {
+     "en": "up to",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "(최대) ~까지",
+     "ex": "It can take them up to two months to reach their destination.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "수색 구조견",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "scent",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "냄새, 향기",
+     "ex": "It is important for them to pick up the person’s scent.",
+     "tip": ""
+    },
+    {
+     "en": "disaster",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재난, 재해",
+     "ex": "Disaster dogs search for people buried under collapsed buildings.",
+     "tip": ""
+    },
+    {
+     "en": "avalanche",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "눈사태",
+     "ex": "These avalanche dogs can detect scents above the surface of the snow.",
+     "tip": ""
+    },
+    {
+     "en": "rescue",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구조, 구출",
+     "ex": "The search and rescue (SAR) dog saved the man’s life.",
+     "tip": ""
+    },
+    {
+     "en": "sniff",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(코를 킁킁거리며) 냄새를 맡다",
+     "ex": "Suddenly, it sniffs the ground.",
+     "tip": ""
+    },
+    {
+     "en": "track",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "추적하다",
+     "ex": "How can they track people so well?",
+     "tip": ""
+    },
+    {
+     "en": "detect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발견하다, 감지하다",
+     "ex": "Some can even detect humans under water.",
+     "tip": ""
+    },
+    {
+     "en": "collapsed",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "붕괴된, 무너진",
+     "ex": "Disaster dogs search for people buried under collapsed buildings.",
+     "tip": ""
+    },
+    {
+     "en": "let out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(소리 등을) 내다",
+     "ex": "It lets out a loud bark and starts to run.",
+     "tip": ""
+    },
+    {
+     "en": "missing",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "실종된, 행방불명된",
+     "ex": "When there is a missing person, tracking dogs should search for that person.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "슈퍼볼",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "broadcast",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "방송",
+     "ex": "The game is the most popular broadcast of the year in the U.S.",
+     "tip": ""
+    },
+    {
+     "en": "advertisement",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "광고",
+     "ex": "They only want to watch the advertisements.",
+     "tip": ""
+    },
+    {
+     "en": "advertiser",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "광고주",
+     "ex": "Because so many people watch the game, advertisers want to make the best commercials.",
+     "tip": ""
+    },
+    {
+     "en": "commercial",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(TV, 라디오의) 광고 (방송)",
+     "ex": "Some people only watch the Super Bowl for the commercials.",
+     "tip": ""
+    },
+    {
+     "en": "championship",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "챔피언전, 선수권 대회",
+     "ex": "It is the championship game for an American football league.",
+     "tip": ""
+    },
+    {
+     "en": "memorable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "기억할 만한, 잊지 못할",
+     "ex": "The ads are usually creative, funny, and memorable.",
+     "tip": ""
+    },
+    {
+     "en": "average price",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "평균 가격",
+     "ex": "The average price for an ad during the event is more than $160,000 per second!",
+     "tip": ""
+    },
+    {
+     "en": "except",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~을 제외하고는",
+     "ex": "In fact, soccer is called “football” everywhere except in the United States.",
+     "tip": ""
+    },
+    {
+     "en": "league",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(스포츠 경기의) 리그",
+     "ex": "It is the championship game for an American football league.",
+     "tip": ""
+    },
+    {
+     "en": "interested in",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "~에 관심을 가진",
+     "ex": "They are not interested in the game itself.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "스포츠 클라이밍",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "trail",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "오솔길, 산길",
+     "ex": "Some people walk up trails, and others climb up rocks by using equipment.",
+     "tip": ""
+    },
+    {
+     "en": "bolt",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "볼트",
+     "ex": "As they go, climbers clip ropes into the bolts.",
+     "tip": ""
+    },
+    {
+     "en": "accessible",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "접근하기 쉬운",
+     "ex": "For beginners, the most accessible form of sport climbing is indoor climbing.",
+     "tip": ""
+    },
+    {
+     "en": "artificial",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "인공의",
+     "ex": "Indoor climbing is done on artificial walls.",
+     "tip": ""
+    },
+    {
+     "en": "drill",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(드릴로) 구멍을 뚫다",
+     "ex": "In sport climbing, however, there are already fixed bolts drilled into the rock.",
+     "tip": ""
+    },
+    {
+     "en": "clip",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "클립으로 고정하다[끼우다]",
+     "ex": "As they go, climbers clip ropes into the bolts.",
+     "tip": ""
+    },
+    {
+     "en": "improve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "향상시키다",
+     "ex": "So indoor climbing is often used to improve climbing skills.",
+     "tip": ""
+    },
+    {
+     "en": "come up with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 생각해 내다",
+     "ex": "So people came up with a new form of climbing: sport climbing.",
+     "tip": ""
+    },
+    {
+     "en": "the former",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전자",
+     "ex": "The former is too easy for many people while the latter is too hard.",
+     "tip": ""
+    },
+    {
+     "en": "fixed",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "고정된",
+     "ex": "In sport climbing, however, there are already fixed bolts drilled into the rock.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 13",
+   "name": "지구에서 가장 추운 곳",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "temperature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "온도, 기온",
+     "ex": "Antarctica is the Earth’s southernmost continent, where the temperature can reach -40 degrees Celsius!",
+     "tip": ""
+    },
+    {
+     "en": "feather",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(새의) 털, 깃털",
+     "ex": "Penguins have very short and thick feathers.",
+     "tip": ""
+    },
+    {
+     "en": "fur",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(일부 동물의) 털, 모피",
+     "ex": "Their coat of thick fur and fat keep them warm in the icy water.",
+     "tip": ""
+    },
+    {
+     "en": "layer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "층, 겹",
+     "ex": "When they go outside, they wear layers of special clothing.",
+     "tip": ""
+    },
+    {
+     "en": "waterproof",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "방수의",
+     "ex": "This jacket is waterproof.",
+     "tip": ""
+    },
+    {
+     "en": "stay warm",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "따뜻함을 유지하다",
+     "ex": "How do they stay warm in such a cold place?",
+     "tip": ""
+    },
+    {
+     "en": "be covered with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~로 덮여 있다",
+     "ex": "It is covered with ice and snow all year round.",
+     "tip": ""
+    },
+    {
+     "en": "adapt to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 적응하다",
+     "ex": "Their bodies have adapted to living in cold weather.",
+     "tip": ""
+    },
+    {
+     "en": "southernmost",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "최남단의",
+     "ex": "Antarctica is the Earth’s southernmost continent, where the temperature can reach -40 degrees Celsius!",
+     "tip": ""
+    },
+    {
+     "en": "keep",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(어떤 상태∙위치를) 유지하게 하다",
+     "ex": "So their feathers keep them warm even in the cold water.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 14",
+   "name": "그레이트 배리어 리프",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "reef",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "암초",
+     "ex": "The reef provides lots of food.",
+     "tip": ""
+    },
+    {
+     "en": "coral",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "산호",
+     "ex": "It is the world’s largest coral reef.",
+     "tip": ""
+    },
+    {
+     "en": "rainforest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "열대우림",
+     "ex": "Many animals live in the rainforest.",
+     "tip": ""
+    },
+    {
+     "en": "shallow",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "얕은",
+     "ex": "Coral reefs often form in warm, shallow water, so large fish have trouble swimming in the reefs.",
+     "tip": ""
+    },
+    {
+     "en": "lie",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(특정 장소에) 있다, 위치하다",
+     "ex": "The Great Barrier Reef lies on the east coast of Australia.",
+     "tip": ""
+    },
+    {
+     "en": "provide",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "제공하다",
+     "ex": "The reef provides lots of food.",
+     "tip": ""
+    },
+    {
+     "en": "be formed",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "생기다, 형성되다",
+     "ex": "A coral reef is formed by tiny sea animals called coral polyps.",
+     "tip": ""
+    },
+    {
+     "en": "build up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "점점 커지다[많아지다]",
+     "ex": "Over time, the coral skeletons build up and form a reef.",
+     "tip": ""
+    },
+    {
+     "en": "tiny",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "아주 작은",
+     "ex": "A coral reef is formed by tiny sea animals called coral polyps.",
+     "tip": ""
+    },
+    {
+     "en": "sea creature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "해양 생물",
+     "ex": "It attracts all kinds of sea creatures.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 15",
+   "name": "위장",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "adaptation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "적응",
+     "ex": "Animals rely on adaptations to survive.",
+     "tip": ""
+    },
+    {
+     "en": "camouflage",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "위장",
+     "ex": "Some animals have an adaptation called camouflage.",
+     "tip": ""
+    },
+    {
+     "en": "enemy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "적",
+     "ex": "No enemies can find them on trees.",
+     "tip": ""
+    },
+    {
+     "en": "prey",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "먹이",
+     "ex": "Its brown fur helps it blend into its surroundings, so it can sneak up on prey.",
+     "tip": ""
+    },
+    {
+     "en": "surroundings",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "환경",
+     "ex": "They blend in with their surroundings so naturally that other animals cannot see them easily.",
+     "tip": ""
+    },
+    {
+     "en": "avoid",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "피하다",
+     "ex": "Animals need to hide to hunt or to avoid hunters.",
+     "tip": ""
+    },
+    {
+     "en": "threaten",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "위협하다",
+     "ex": "They change colors when they are threatened.",
+     "tip": ""
+    },
+    {
+     "en": "sneak up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "살금살금[몰래] 다가가다",
+     "ex": "Its brown fur helps it blend into its surroundings, so it can sneak up on prey.",
+     "tip": ""
+    },
+    {
+     "en": "behavior",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "행동",
+     "ex": "An adaptation is a body part or a behavior that helps a living thing survive.",
+     "tip": ""
+    },
+    {
+     "en": "blend into",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~에 뒤섞이다",
+     "ex": "Color helps them blend into their background easily.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 16",
+   "name": "멸종 위기에 처한 동물들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "species",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(생물의) 종",
+     "ex": "What are some endangered species?",
+     "tip": ""
+    },
+    {
+     "en": "conservation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(환경, 자원 등의) 보호, 보존",
+     "ex": "The good news is that conservation efforts have saved many animals from becoming extinct.",
+     "tip": ""
+    },
+    {
+     "en": "cause",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "원인",
+     "ex": "But today, the main cause for this is humans.",
+     "tip": ""
+    },
+    {
+     "en": "go extinct",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "멸종되다",
+     "ex": "The woolly mammoth and the dodo bird went extinct, too.",
+     "tip": ""
+    },
+    {
+     "en": "endangered",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "멸종 위기에 처한",
+     "ex": "Maybe there is still time to save endangered animals.",
+     "tip": ""
+    },
+    {
+     "en": "protected",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "보호를 받는",
+     "ex": "Now grizzly bears live in protected national parks.",
+     "tip": ""
+    },
+    {
+     "en": "rule",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "다스리다, 지배하다",
+     "ex": "More than 230 million years ago, dinosaurs ruled the Earth.",
+     "tip": ""
+    },
+    {
+     "en": "estimate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "추정하다, 추산하다",
+     "ex": "Scientists estimate that 30,000 species disappear each year.",
+     "tip": ""
+    },
+    {
+     "en": "be in danger of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~할 위험이 있다",
+     "ex": "In the 1960s, the bald eagle was in danger of extinction.",
+     "tip": ""
+    },
+    {
+     "en": "cut down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "벌채하다, 벌목하다",
+     "ex": "People cut down the forests where grizzly bears used to live.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

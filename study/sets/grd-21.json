@@ -1,0 +1,866 @@
+{
+  "id": "grd-21",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "쌍둥이 자매, 칼라와 로레나",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "same",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "같은",
+          "ex": "Their eyes are the same.",
+          "tip": ""
+        },
+        {
+          "en": "tell",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구별하다",
+          "ex": "Their friends cannot tell one from the other.",
+          "tip": ""
+        },
+        {
+          "en": "different",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "다른",
+          "ex": "Carla and Lorena are the same in lots of ways, but they’re different in lots of ways, too.",
+          "tip": ""
+        },
+        {
+          "en": "loud",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "시끄러운",
+          "ex": "Carla is loud.",
+          "tip": ""
+        },
+        {
+          "en": "silly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "엉뚱한",
+          "ex": "She is silly, too!",
+          "tip": ""
+        },
+        {
+          "en": "quiet",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "조용한",
+          "ex": "Lorena is quiet.",
+          "tip": ""
+        },
+        {
+          "en": "crazy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "열광하는",
+          "ex": "They’re crazy about technology.",
+          "tip": ""
+        },
+        {
+          "en": "technology",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과학 기술",
+          "ex": "They’re crazy about technology.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "펭귄 가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "amazing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "놀라운",
+          "ex": "Emperor penguins are amazing birds.",
+          "tip": ""
+        },
+        {
+          "en": "the Antarctic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "남극",
+          "ex": "They live in the Antarctic.",
+          "tip": ""
+        },
+        {
+          "en": "parent",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아버지 또는 어머니",
+          "ex": "They’re also great parents.",
+          "tip": ""
+        },
+        {
+          "en": "keep warm",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "따뜻이 간직하다",
+          "ex": "The birds stay together to keep warm.",
+          "tip": ""
+        },
+        {
+          "en": "stay",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "머무르다",
+          "ex": "He stays with the egg, and he doesn’t eat.",
+          "tip": ""
+        },
+        {
+          "en": "chick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "새끼 새",
+          "ex": "Then after two months, the chick comes out of the egg.",
+          "tip": ""
+        },
+        {
+          "en": "come out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "나오다",
+          "ex": "Then after two months, the chick comes out of the egg.",
+          "tip": ""
+        },
+        {
+          "en": "leave",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠나다",
+          "ex": "The father penguin leaves.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "나의 가장 친한 친구",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cool",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멋진",
+          "ex": "Your shoes are cool.",
+          "tip": ""
+        },
+        {
+          "en": "together",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "함께",
+          "ex": "Yann is together with me in Class 3A at school.",
+          "tip": ""
+        },
+        {
+          "en": "clever",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "똑똑한",
+          "ex": "Eshan is very clever.",
+          "tip": ""
+        },
+        {
+          "en": "funny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "웃기는",
+          "ex": "Yann is very funny.",
+          "tip": ""
+        },
+        {
+          "en": "birthday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생일",
+          "ex": "Their birthdays are on the same day: February 8th!",
+          "tip": ""
+        },
+        {
+          "en": "blond",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "(모발이) 금발인",
+          "ex": "Her hair is blond.",
+          "tip": ""
+        },
+        {
+          "en": "beautiful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아름다운",
+          "ex": "She’s beautiful.",
+          "tip": ""
+        },
+        {
+          "en": "stupid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "어리석은",
+          "ex": "Sometimes, I do stupid things, but she says, \"It’s OK.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "아빠의 오래된 타자기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "thing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물건",
+          "ex": "Dad Sonja, I have a box of my old things.",
+          "tip": ""
+        },
+        {
+          "en": "puzzle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "퍼즐",
+          "ex": "Look, a puzzle!",
+          "tip": ""
+        },
+        {
+          "en": "piece",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각",
+          "ex": "It has 500 pieces.",
+          "tip": ""
+        },
+        {
+          "en": "video game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비디오 게임",
+          "ex": "I’m playing a video game.",
+          "tip": ""
+        },
+        {
+          "en": "typewriter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "타자기",
+          "ex": "My grandfather still uses a typewriter.",
+          "tip": ""
+        },
+        {
+          "en": "strange",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "낯선",
+          "ex": "It’s so strange!",
+          "tip": ""
+        },
+        {
+          "en": "touch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만지다",
+          "ex": "Can I touch it?",
+          "tip": ""
+        },
+        {
+          "en": "scared",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무서워하는",
+          "ex": "The dog is scared of thunder.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "재미있는 장난감",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "present",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선물",
+          "ex": "They’re great presents for your friends!",
+          "tip": ""
+        },
+        {
+          "en": "spider",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거미",
+          "ex": "Remote-Controlled Tarantula Is this a real spider?",
+          "tip": ""
+        },
+        {
+          "en": "moving",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "움직이는",
+          "ex": "It has eight moving legs.",
+          "tip": ""
+        },
+        {
+          "en": "globe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지구본",
+          "ex": "There’s a special pen with the globe.",
+          "tip": ""
+        },
+        {
+          "en": "country",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "국가",
+          "ex": "Touch a country with the pen.",
+          "tip": ""
+        },
+        {
+          "en": "coding",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코딩",
+          "ex": "Coding Board Game This is an exciting board game.",
+          "tip": ""
+        },
+        {
+          "en": "exciting",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "흥미진진한",
+          "ex": "Coding Board Game This is an exciting board game.",
+          "tip": ""
+        },
+        {
+          "en": "surfboard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "서핑 보드",
+          "ex": "Caster Board A caster board is like a skateboard, but it moves like a surfboard.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "당신이 가장 좋아하는 것은 무엇인가요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "comic book",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "만화책",
+          "ex": "I love Japanese comic books.",
+          "tip": ""
+        },
+        {
+          "en": "drawing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그림",
+          "ex": "I like the drawings and the stories in comic books.",
+          "tip": ""
+        },
+        {
+          "en": "favorite",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매우 좋아하는",
+          "ex": "It’s my favorite thing.",
+          "tip": ""
+        },
+        {
+          "en": "violin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바이올린",
+          "ex": "Amy, 14 My favorite thing is my violin.",
+          "tip": ""
+        },
+        {
+          "en": "lesson",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수업",
+          "ex": "I have lessons, and I’m quite good.",
+          "tip": ""
+        },
+        {
+          "en": "boat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배",
+          "ex": "Tom, 12 My family has a boat.",
+          "tip": ""
+        },
+        {
+          "en": "puppet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손가락 인형",
+          "ex": "Miranda, 7 My puppets are my favorite things.",
+          "tip": ""
+        },
+        {
+          "en": "have fun",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "즐기다",
+          "ex": "I have fun with them.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "세계 최고의 선생님",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "prize",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상",
+          "ex": "In March 2017, she was in Dubai at the Global Teacher Prize Ceremony.",
+          "tip": ""
+        },
+        {
+          "en": "ceremony",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의식",
+          "ex": "In March 2017, she was in Dubai at the Global Teacher Prize Ceremony.",
+          "tip": ""
+        },
+        {
+          "en": "the Arctic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북극",
+          "ex": "Polar bears live in the Arctic.",
+          "tip": ""
+        },
+        {
+          "en": "school subject",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교과",
+          "ex": "She teaches school subjects, but she does a lot more.",
+          "tip": ""
+        },
+        {
+          "en": "solution",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해결책",
+          "ex": "She finds solutions to her students’ problems.",
+          "tip": ""
+        },
+        {
+          "en": "problem",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문제",
+          "ex": "She finds solutions to her students’ problems.",
+          "tip": ""
+        },
+        {
+          "en": "fitness center",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "헬스장",
+          "ex": "So, Maggie opened a fitness center.",
+          "tip": ""
+        },
+        {
+          "en": "exercise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "운동하다",
+          "ex": "Now, her students can exercise.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "일본의 학교 생활",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cap",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(앞부분에 챙이 달린) 모자",
+          "ex": "They wear caps, hats, or helmets.",
+          "tip": ""
+        },
+        {
+          "en": "hat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모자",
+          "ex": "They wear caps, hats, or helmets.",
+          "tip": ""
+        },
+        {
+          "en": "helmet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "헬멧",
+          "ex": "They wear caps, hats, or helmets.",
+          "tip": ""
+        },
+        {
+          "en": "wear",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "입고 있다",
+          "ex": "They wear caps, hats, or helmets.",
+          "tip": ""
+        },
+        {
+          "en": "uniform",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교복",
+          "ex": "In some schools, they also wear uniforms.",
+          "tip": ""
+        },
+        {
+          "en": "spaghetti",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스파게티",
+          "ex": "They also eat things like spaghetti and meatballs.",
+          "tip": ""
+        },
+        {
+          "en": "musical instrument",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "악기",
+          "ex": "Some play sports or a musical instrument.",
+          "tip": ""
+        },
+        {
+          "en": "language",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "언어",
+          "ex": "Others learn a new language or go to art or science clubs.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "기숙 학교 생활",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "boarding school",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기숙학교",
+          "ex": "I want to tell you about *a secondary boarding school in Argentina.",
+          "tip": ""
+        },
+        {
+          "en": "learn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "배우다",
+          "ex": "They learn how to make jewelry and do arts and crafts.",
+          "tip": ""
+        },
+        {
+          "en": "vegetable",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "채소",
+          "ex": "They learn how to grow vegetables, and they learn how to take care of animals, like sheep!",
+          "tip": ""
+        },
+        {
+          "en": "take care of",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 돌보다",
+          "ex": "They learn how to grow vegetables, and they learn how to take care of animals, like sheep!",
+          "tip": ""
+        },
+        {
+          "en": "jewelry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장신구",
+          "ex": "They learn how to make jewelry and do arts and crafts.",
+          "tip": ""
+        },
+        {
+          "en": "arts and crafts",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공예",
+          "ex": "They learn how to make jewelry and do arts and crafts.",
+          "tip": ""
+        },
+        {
+          "en": "shower",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "샤워를 하다",
+          "ex": "I take a shower every morning.",
+          "tip": ""
+        },
+        {
+          "en": "break",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쉬는 시간",
+          "ex": "We have a short break after lunch.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "연 축제",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "복도",
+          "ex": "Wyatt and Eve meet in the hall at school.",
+          "tip": ""
+        },
+        {
+          "en": "kite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연",
+          "ex": "It’s my kite.",
+          "tip": ""
+        },
+        {
+          "en": "colorful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "(색이) 다채로운",
+          "ex": "It looks like a colorful bird.",
+          "tip": ""
+        },
+        {
+          "en": "festival",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축제",
+          "ex": "To the Kite Festival.",
+          "tip": ""
+        },
+        {
+          "en": "wait",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기다리다",
+          "ex": "I can’t wait to get my kite into the sky.",
+          "tip": ""
+        },
+        {
+          "en": "competition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대회",
+          "ex": "Is this a competition?",
+          "tip": ""
+        },
+        {
+          "en": "winner",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우승자",
+          "ex": "What does the winner get?",
+          "tip": ""
+        },
+        {
+          "en": "congratulations",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축하(인사)",
+          "ex": "Congratulations!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "루나파크에 오신 것을 환영합니다",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "popular",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "인기 있는",
+          "ex": "Luna Park is a very old and popular amusement park in Sydney, Australia.",
+          "tip": ""
+        },
+        {
+          "en": "amusement park",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "놀이공원",
+          "ex": "Luna Park is a very old and popular amusement park in Sydney, Australia.",
+          "tip": ""
+        },
+        {
+          "en": "tourist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관광객",
+          "ex": "Thousands of visitors and tourists come here every year.",
+          "tip": ""
+        },
+        {
+          "en": "entrance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "입구",
+          "ex": "At the entrance, there is a huge smiling face.",
+          "tip": ""
+        },
+        {
+          "en": "huge",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "At the entrance, there is a huge smiling face.",
+          "tip": ""
+        },
+        {
+          "en": "ride",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "놀이기구",
+          "ex": "On this ride, you can get a great view of Sydney harbor.",
+          "tip": ""
+        },
+        {
+          "en": "roller coaster",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "롤러코스터",
+          "ex": "There are many rides like the Wild Mouse roller coaster.",
+          "tip": ""
+        },
+        {
+          "en": "mirror",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거울",
+          "ex": "Your face and body look very funny in these mirrors.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "당신은 토요일에 무엇을 하나요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "meal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "식사",
+          "ex": "Then, I eat a big meal with my family.",
+          "tip": ""
+        },
+        {
+          "en": "bookstore",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "서점",
+          "ex": "Well, my dad has a bookstore.",
+          "tip": ""
+        },
+        {
+          "en": "help",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "돕다",
+          "ex": "On Saturday mornings, I help in the store.",
+          "tip": ""
+        },
+        {
+          "en": "go bowling",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "볼링을 치러 가다",
+          "ex": "Then, on Saturday evenings, I sometimes go bowling with my friends.",
+          "tip": ""
+        },
+        {
+          "en": "contest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대회",
+          "ex": "We also have bowling contests.",
+          "tip": ""
+        },
+        {
+          "en": "fantastic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "환상적인",
+          "ex": "That's fantastic!",
+          "tip": ""
+        },
+        {
+          "en": "water park",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "워터파크",
+          "ex": "There are lots of great water parks in Thailand, too!",
+          "tip": ""
+        },
+        {
+          "en": "visit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방문하다",
+          "ex": "Maybe you can come and visit one day!",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

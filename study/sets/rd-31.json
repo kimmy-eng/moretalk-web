@@ -1,0 +1,219 @@
+{
+  "id": "rd-31",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "똑같지만 다른 쌍둥이",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "twin", "ipa": "", "pos": "명사", "ko": "쌍둥이 중 하나", "ex": "The twins look the same.", "tip": "" },
+        { "en": "same", "ipa": "", "pos": "형용사", "ko": "똑같은", "ex": "We have the same bag.", "tip": "반대말: different" },
+        { "en": "alike", "ipa": "", "pos": "형용사", "ko": "(아주) 비슷한", "ex": "The two sisters look alike.", "tip": "" },
+        { "en": "different", "ipa": "", "pos": "형용사", "ko": "다른", "ex": "We are different in many ways.", "tip": "반대말: same" },
+        { "en": "look the same", "say": "look the same", "ipa": "", "pos": "표현", "ko": "똑같아 보이다", "ex": "The twins look the same.", "tip": "" },
+        { "en": "look alike", "say": "look alike", "ipa": "", "pos": "표현", "ko": "비슷해 보이다", "ex": "The dogs look alike.", "tip": "" },
+        { "en": "look different", "say": "look different", "ipa": "", "pos": "표현", "ko": "달라 보이다", "ex": "The hats look different.", "tip": "" },
+        { "en": "hair", "ipa": "", "pos": "명사", "ko": "머리카락", "ex": "She has long hair.", "tip": "" },
+        { "en": "loud", "ipa": "", "pos": "형용사", "ko": "시끄러운", "ex": "The boy has a loud voice.", "tip": "반대말: quiet" },
+        { "en": "pear", "ipa": "", "pos": "명사", "ko": "배", "ex": "One pear is green and the other is yellow.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "생일 축하",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "birthday", "ipa": "", "pos": "명사", "ko": "생일", "ex": "Today is my birthday.", "tip": "" },
+        { "en": "candle", "ipa": "", "pos": "명사", "ko": "양초", "ex": "There are ten candles.", "tip": "" },
+        { "en": "wish", "ipa": "", "pos": "명사", "ko": "소원", "ex": "Make a wish.", "tip": "" },
+        { "en": "present", "ipa": "", "pos": "명사", "ko": "선물", "ex": "This present is for you.", "tip": "비슷한 말: gift" },
+        { "en": "invite", "ipa": "", "pos": "동사", "ko": "초대하다", "ex": "I invite my friends.", "tip": "" },
+        { "en": "blow out", "say": "blow out the candles", "ipa": "", "pos": "표현", "ko": "~을 불어서 끄다", "ex": "Blow out the candles.", "tip": "" },
+        { "en": "make a wish", "say": "make a wish", "ipa": "", "pos": "표현", "ko": "소원을 빌다", "ex": "Make a wish and blow out the candles.", "tip": "" },
+        { "en": "get a present", "say": "get a present", "ipa": "", "pos": "표현", "ko": "선물을 받다", "ex": "I get a present from Mom.", "tip": "" },
+        { "en": "tomorrow", "ipa": "", "pos": "부사", "ko": "내일", "ex": "Tomorrow is my birthday.", "tip": "반대말: yesterday" },
+        { "en": "lots of", "say": "lots of presents", "ipa": "", "pos": "표현", "ko": "많은", "ex": "There are lots of presents.", "tip": "비슷한 말: many" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "달리기 경주",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "first", "ipa": "", "pos": "형용사", "ko": "첫 번째의; 첫 번째로", "ex": "He is the first in the race.", "tip": "" },
+        { "en": "second", "ipa": "", "pos": "형용사", "ko": "두 번째의; 두 번째로", "ex": "She comes in second.", "tip": "" },
+        { "en": "third", "ipa": "", "pos": "형용사", "ko": "세 번째의; 세 번째로", "ex": "I am the third runner.", "tip": "" },
+        { "en": "last", "ipa": "", "pos": "형용사", "ko": "마지막의; 마지막으로", "ex": "He is the last runner.", "tip": "" },
+        { "en": "cheer", "ipa": "", "pos": "동사", "ko": "응원하다", "ex": "We cheer for our friends.", "tip": "" },
+        { "en": "fall down", "say": "fall down", "ipa": "", "pos": "표현", "ko": "넘어지다", "ex": "Don't fall down!", "tip": "" },
+        { "en": "come in", "say": "come in first", "ipa": "", "pos": "표현", "ko": "(경주에서 몇 위로) 들어오다", "ex": "She comes in first.", "tip": "" },
+        { "en": "win", "ipa": "", "pos": "동사", "ko": "우승하다, 이기다", "ex": "I want to win.", "tip": "" },
+        { "en": "race", "ipa": "", "pos": "명사", "ko": "경주, 경기", "ex": "Let's run in the race.", "tip": "" },
+        { "en": "children", "ipa": "", "pos": "명사", "ko": "아이들 (child의 복수형)", "ex": "The children run fast.", "tip": "child의 복수형" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "꿈의 직업으로 변장",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "vet", "ipa": "", "pos": "명사", "ko": "수의사 (= veterinarian)", "ex": "I want to be a vet.", "tip": "" },
+        { "en": "soccer player", "ipa": "", "pos": "명사", "ko": "축구 선수", "ex": "He is a soccer player.", "tip": "" },
+        { "en": "dress up", "say": "dress up", "ipa": "", "pos": "표현", "ko": "가장하다, 차려 입다", "ex": "We dress up for Dress-Up Day.", "tip": "" },
+        { "en": "sick", "ipa": "", "pos": "형용사", "ko": "병든, 아픈", "ex": "The vet helps sick animals.", "tip": "" },
+        { "en": "chef", "ipa": "", "pos": "명사", "ko": "요리사", "ex": "She is a chef.", "tip": "" },
+        { "en": "cook", "ipa": "", "pos": "동사", "ko": "요리하다", "ex": "I cook for my family.", "tip": "" },
+        { "en": "help", "ipa": "", "pos": "동사", "ko": "돕다", "ex": "Can I help you?", "tip": "" },
+        { "en": "animal", "ipa": "", "pos": "명사", "ko": "동물", "ex": "I love animals.", "tip": "" },
+        { "en": "singer", "ipa": "", "pos": "명사", "ko": "가수", "ex": "The singer sings a song.", "tip": "" },
+        { "en": "play soccer", "say": "play soccer", "ipa": "", "pos": "표현", "ko": "축구를 하다", "ex": "Let's play soccer.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "예술가가 만든 음식",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "food", "ipa": "", "pos": "명사", "ko": "음식", "ex": "I love this food.", "tip": "" },
+        { "en": "vegetable", "ipa": "", "pos": "명사", "ko": "채소, 야채", "ex": "A vegetable is good for you.", "tip": "" },
+        { "en": "art", "ipa": "", "pos": "명사", "ko": "예술", "ex": "Food can be art.", "tip": "" },
+        { "en": "artist", "ipa": "", "pos": "명사", "ko": "예술가", "ex": "The artist makes a face.", "tip": "" },
+        { "en": "make", "ipa": "", "pos": "동사", "ko": "만들다", "ex": "I make a funny face.", "tip": "" },
+        { "en": "face", "ipa": "", "pos": "명사", "ko": "얼굴", "ex": "She makes a face with fruit.", "tip": "" },
+        { "en": "people", "ipa": "", "pos": "명사", "ko": "사람들", "ex": "Many people like the art.", "tip": "" },
+        { "en": "amazing", "ipa": "", "pos": "형용사", "ko": "놀라운, 멋진", "ex": "This is amazing art!", "tip": "" },
+        { "en": "real", "ipa": "", "pos": "형용사", "ko": "진짜의", "ex": "Is this a real face?", "tip": "반대말: fake" },
+        { "en": "try", "ipa": "", "pos": "동사", "ko": "~해 보다, 노력하다", "ex": "Try some of this.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "유리잔으로 연주하기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "glass", "ipa": "", "pos": "명사", "ko": "유리잔", "ex": "I fill the glass with water.", "tip": "" },
+        { "en": "sound", "ipa": "", "pos": "명사", "ko": "소리", "ex": "I hear a clear sound.", "tip": "" },
+        { "en": "water", "ipa": "", "pos": "명사", "ko": "물", "ex": "I put water in the glass.", "tip": "" },
+        { "en": "finger", "ipa": "", "pos": "명사", "ko": "손가락", "ex": "Dip your finger in the water.", "tip": "" },
+        { "en": "get", "ipa": "", "pos": "동사", "ko": "가져오다, 구하다", "ex": "Get two glasses.", "tip": "" },
+        { "en": "fill", "ipa": "", "pos": "동사", "ko": "채우다", "ex": "Fill the glass with water.", "tip": "" },
+        { "en": "dip", "ipa": "", "pos": "동사", "ko": "담그다", "ex": "Dip your finger in the water.", "tip": "" },
+        { "en": "move", "ipa": "", "pos": "동사", "ko": "움직이다", "ex": "Move your finger slowly.", "tip": "" },
+        { "en": "amount", "ipa": "", "pos": "명사", "ko": "양", "ex": "The amount of water is important.", "tip": "" },
+        { "en": "hear", "ipa": "", "pos": "동사", "ko": "듣다, 들리다", "ex": "I can hear the sound.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "계절의 변화",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "year", "ipa": "", "pos": "명사", "ko": "1년", "ex": "There are four seasons in a year.", "tip": "" },
+        { "en": "full", "ipa": "", "pos": "형용사", "ko": "가득한", "ex": "The box is full.", "tip": "반대말: empty" },
+        { "en": "sprout", "ipa": "", "pos": "동사", "ko": "싹트다", "ex": "New leaves sprout in spring.", "tip": "" },
+        { "en": "fall", "ipa": "", "pos": "동사", "ko": "떨어지다", "ex": "Leaves fall in fall.", "tip": "" },
+        { "en": "get warm", "say": "get warm", "ipa": "", "pos": "표현", "ko": "(날씨가) 따뜻해지다", "ex": "It gets warm in spring.", "tip": "get + 형용사" },
+        { "en": "get hot", "say": "get hot", "ipa": "", "pos": "표현", "ko": "(날씨가) 더워지다", "ex": "It gets hot in summer.", "tip": "" },
+        { "en": "get cool", "say": "get cool", "ipa": "", "pos": "표현", "ko": "(날씨가) 서늘해지다", "ex": "It gets cool in fall.", "tip": "" },
+        { "en": "get cold", "say": "get cold", "ipa": "", "pos": "표현", "ko": "(날씨가) 추워지다", "ex": "It gets cold in winter.", "tip": "" },
+        { "en": "season", "ipa": "", "pos": "명사", "ko": "계절", "ex": "Winter is my favorite season.", "tip": "" },
+        { "en": "leaves", "ipa": "", "pos": "명사", "ko": "나뭇잎들 (leaf의 복수형)", "ex": "The leaves are green in spring.", "tip": "leaf의 복수형" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "해와 지구",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "day", "ipa": "", "pos": "명사", "ko": "낮", "ex": "It is bright during the day.", "tip": "반대말: night" },
+        { "en": "night", "ipa": "", "pos": "명사", "ko": "밤", "ex": "The sun is not in the sky at night.", "tip": "반대말: day" },
+        { "en": "close", "ipa": "", "pos": "형용사", "ko": "가까운", "ex": "The sun looks close, but it is far away.", "tip": "반대말: far" },
+        { "en": "far away", "say": "far away", "ipa": "", "pos": "표현", "ko": "멀리 떨어져", "ex": "The sun is far away.", "tip": "" },
+        { "en": "rise", "ipa": "", "pos": "동사", "ko": "(해가) 뜨다", "ex": "The sun rises in the east.", "tip": "반대말: set" },
+        { "en": "shine", "ipa": "", "pos": "동사", "ko": "빛나다", "ex": "The sun shines in the sky.", "tip": "" },
+        { "en": "set", "ipa": "", "pos": "동사", "ko": "(해가) 지다", "ex": "The sun sets in the west.", "tip": "반대말: rise" },
+        { "en": "during", "say": "during the day", "ipa": "", "pos": "전치사", "ko": "~동안, ~(하는) 중에", "ex": "We play during the day.", "tip": "" },
+        { "en": "special", "ipa": "", "pos": "형용사", "ko": "특별한", "ex": "The sun is special to us.", "tip": "" },
+        { "en": "Earth", "ipa": "", "pos": "명사", "ko": "지구", "ex": "The Earth goes around the sun.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "신기한 식물들",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "grass", "ipa": "", "pos": "명사", "ko": "풀, 잔디", "ex": "The grass grows fast.", "tip": "" },
+        { "en": "bamboo", "ipa": "", "pos": "명사", "ko": "대나무", "ex": "Bamboo is a very tall grass.", "tip": "" },
+        { "en": "tall", "ipa": "", "pos": "형용사", "ko": "키가 큰", "ex": "The bamboo is tall.", "tip": "반대말: short" },
+        { "en": "wide", "ipa": "", "pos": "형용사", "ko": "폭이 ~인, 넓은", "ex": "The building is very wide.", "tip": "반대말: narrow" },
+        { "en": "grow", "ipa": "", "pos": "동사", "ko": "자라다", "ex": "Bamboo grows very fast.", "tip": "" },
+        { "en": "world", "ipa": "", "pos": "명사", "ko": "세계", "ex": "The tallest tree in the world is here.", "tip": "" },
+        { "en": "the Statue of Liberty", "ipa": "", "pos": "명사", "ko": "자유의 여신상", "ex": "The Statue of Liberty is in New York.", "tip": "" },
+        { "en": "giraffe", "ipa": "", "pos": "명사", "ko": "기린", "ex": "The giraffe is very tall.", "tip": "" },
+        { "en": "flower", "ipa": "", "pos": "명사", "ko": "꽃", "ex": "This flower is the biggest in the world.", "tip": "" },
+        { "en": "meter", "ipa": "", "pos": "명사", "ko": "미터(길이 단위)", "ex": "The tree is thirty meters tall.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "호박 키우기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "farmer", "ipa": "", "pos": "명사", "ko": "농부", "ex": "The farmer plants pumpkin seeds.", "tip": "" },
+        { "en": "pumpkin", "ipa": "", "pos": "명사", "ko": "호박", "ex": "The pumpkin is big and orange.", "tip": "" },
+        { "en": "sunlight", "ipa": "", "pos": "명사", "ko": "햇빛", "ex": "Plants need sunlight.", "tip": "" },
+        { "en": "seed", "ipa": "", "pos": "명사", "ko": "씨앗", "ex": "Plant the seed in the ground.", "tip": "" },
+        { "en": "plant", "say": "plant the seeds", "ipa": "", "pos": "동사", "ko": "심다; 식물", "ex": "We plant the seeds in spring.", "tip": "" },
+        { "en": "water", "say": "water the plant", "ipa": "", "pos": "동사", "ko": "물을 주다; 물", "ex": "I water the plant every day.", "tip": "" },
+        { "en": "take care of", "say": "take care of the garden", "ipa": "", "pos": "표현", "ko": "~을 돌보다", "ex": "We take care of the garden.", "tip": "비슷한 말: look after" },
+        { "en": "pick", "ipa": "", "pos": "동사", "ko": "따다", "ex": "We pick the pumpkin.", "tip": "" },
+        { "en": "grow", "ipa": "", "pos": "동사", "ko": "키우다, 자라다", "ex": "Pumpkins grow big.", "tip": "" },
+        { "en": "finally", "ipa": "", "pos": "부사", "ko": "마침내", "ex": "Finally, the pumpkin is big!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "동물의 한살이",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "baby", "ipa": "", "pos": "명사", "ko": "새끼, 아기", "ex": "A baby cat is called a kitten.", "tip": "" },
+        { "en": "adult", "ipa": "", "pos": "명사", "ko": "성체, 성인", "ex": "The adult dog is big.", "tip": "" },
+        { "en": "parents", "ipa": "", "pos": "명사", "ko": "부모", "ex": "The parents take care of the baby.", "tip": "" },
+        { "en": "life cycle", "ipa": "", "pos": "명사", "ko": "생애 주기", "ex": "A butterfly has a life cycle.", "tip": "" },
+        { "en": "be born", "say": "be born", "ipa": "", "pos": "표현", "ko": "태어나다", "ex": "The babies are born in spring.", "tip": "" },
+        { "en": "change", "ipa": "", "pos": "동사", "ko": "변하다", "ex": "The tadpole changes into a frog.", "tip": "" },
+        { "en": "become", "ipa": "", "pos": "동사", "ko": "~이 되다", "ex": "The chick will become a hen.", "tip": "" },
+        { "en": "die", "ipa": "", "pos": "동사", "ko": "죽다", "ex": "Plants die without water.", "tip": "반대말: live" },
+        { "en": "kitten", "ipa": "", "pos": "명사", "ko": "새끼 고양이", "ex": "The kitten drinks milk.", "tip": "" },
+        { "en": "bunny", "ipa": "", "pos": "명사", "ko": "새끼 토끼", "ex": "The bunny has long ears.", "tip": "" },
+        { "en": "cub", "ipa": "", "pos": "명사", "ko": "새끼 곰", "ex": "The bear cub is small.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "올챙이와 병아리",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "duckling", "ipa": "", "pos": "명사", "ko": "새끼 오리", "ex": "The duckling follows its mother.", "tip": "" },
+        { "en": "tadpole", "ipa": "", "pos": "명사", "ko": "올챙이", "ex": "The tadpole has a long tail.", "tip": "" },
+        { "en": "now", "ipa": "", "pos": "부사", "ko": "지금", "ex": "The tadpole is a frog now.", "tip": "" },
+        { "en": "before", "ipa": "", "pos": "부사", "ko": "전에", "ex": "It was a tadpole before.", "tip": "반대말: after" },
+        { "en": "break", "ipa": "", "pos": "동사", "ko": "깨다", "ex": "The chick breaks the egg.", "tip": "" },
+        { "en": "hatch", "ipa": "", "pos": "동사", "ko": "부화하다", "ex": "The eggs hatch in the nest.", "tip": "" },
+        { "en": "from", "say": "from an egg", "ipa": "", "pos": "전치사", "ko": "~에서, ~으로부터", "ex": "A chick comes from an egg.", "tip": "" },
+        { "en": "egg", "ipa": "", "pos": "명사", "ko": "알, 달걀", "ex": "The egg is white.", "tip": "" },
+        { "en": "these", "ipa": "", "pos": "대명사", "ko": "이것들 (this의 복수형)", "ex": "These are duck eggs.", "tip": "this의 복수형" },
+        { "en": "frog", "ipa": "", "pos": "명사", "ko": "개구리", "ex": "The frog can jump high.", "tip": "" }
+      ]
+    }
+  ]
+}

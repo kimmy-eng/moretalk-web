@@ -1,0 +1,886 @@
+{
+  "id": "rd-k2",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~16",
+  "title": "리딩 핵심 단어 (Unit 1~16)",
+  "short": "리딩 단어 16",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "양파의 세포",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sting",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "아프게 하다",
+          "ex": "You cannot see the gas, but it stings your eyes.",
+          "tip": ""
+        },
+        {
+          "en": "gas",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기체",
+          "ex": "Then, a gas comes out of the cells.",
+          "tip": ""
+        },
+        {
+          "en": "goggle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안경",
+          "ex": "Wear goggles!",
+          "tip": ""
+        },
+        {
+          "en": "break",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "깨지다",
+          "ex": "When you cut an onion, the cells break open.",
+          "tip": ""
+        },
+        {
+          "en": "cell",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세포",
+          "ex": "An onion is made up of many cells.",
+          "tip": ""
+        },
+        {
+          "en": "refrigerator",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "냉장고",
+          "ex": "Put the onion in the refrigerator, or cook the onion first.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "만리장성",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "protect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보호하다",
+          "ex": "The walls protect you from many things.",
+          "tip": ""
+        },
+        {
+          "en": "enemy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "적",
+          "ex": "They protect you from your enemies.",
+          "tip": ""
+        },
+        {
+          "en": "emperor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "황제",
+          "ex": "Many years ago, an emperor in China wanted to protect his country.",
+          "tip": ""
+        },
+        {
+          "en": "treasure",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보물",
+          "ex": "Now, it is the national treasure of China.",
+          "tip": ""
+        },
+        {
+          "en": "the longest wall in the world",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "세계에서 가장 긴 벽",
+          "ex": "It became the longest wall in the world.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "개미 농장 만들기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "place",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "놓다",
+          "ex": "Next, place a piece of damp paper on the earth.",
+          "tip": ""
+        },
+        {
+          "en": "fill",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "채우다",
+          "ex": "Next, fill the jar with earth.",
+          "tip": ""
+        },
+        {
+          "en": "dig up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "파내다",
+          "ex": "Then, dig up an ant nest outside.",
+          "tip": ""
+        },
+        {
+          "en": "tunnel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "터널",
+          "ex": "You can watch ants' tunnels in your room.",
+          "tip": ""
+        },
+        {
+          "en": "jar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "병",
+          "ex": "First, get a large, clear jar.",
+          "tip": ""
+        },
+        {
+          "en": "earth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흙",
+          "ex": "Next, place a piece of damp paper on the earth.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "유기동물 보호소",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bring",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "데려오다",
+          "ex": "People bring stray animals to animal shelters.",
+          "tip": ""
+        },
+        {
+          "en": "shelter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보호소",
+          "ex": "But animal shelters are small.",
+          "tip": ""
+        },
+        {
+          "en": "visit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방문하다",
+          "ex": "Visit an animal shelter near you.",
+          "tip": ""
+        },
+        {
+          "en": "homeless",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "집이 없는",
+          "ex": "Animal shelters are homes for homeless animals.",
+          "tip": ""
+        },
+        {
+          "en": "stray",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "길잃은",
+          "ex": "Stray animals get food and water there.",
+          "tip": ""
+        },
+        {
+          "en": "animal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동물",
+          "ex": "They are called stray animals.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "보석과 수집품",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "jewel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보석",
+          "ex": "At night, the stars look like white jewels.",
+          "tip": ""
+        },
+        {
+          "en": "billion",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "10억의",
+          "ex": "There are over 200 billion stars in our galaxy.",
+          "tip": ""
+        },
+        {
+          "en": "collection",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "집합체",
+          "ex": "A galaxy is a collection of stars, dust, and gas.",
+          "tip": ""
+        },
+        {
+          "en": "dust",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "먼지",
+          "ex": "A galaxy is a collection of stars, dust, and gas.",
+          "tip": ""
+        },
+        {
+          "en": "wheel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바퀴",
+          "ex": "It moves like a wheel.",
+          "tip": ""
+        },
+        {
+          "en": "watch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시계",
+          "ex": "The Milky way is round and looks like a big watch.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "여러 가지 모양",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "flat",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "납작한",
+          "ex": "Flat leaves are wide.",
+          "tip": ""
+        },
+        {
+          "en": "group",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "종류",
+          "ex": "But they can all be put into two groups.",
+          "tip": ""
+        },
+        {
+          "en": "different",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "다르게",
+          "ex": "Evergreens and broadleaf trees may look different.",
+          "tip": ""
+        },
+        {
+          "en": "need",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "필요하다",
+          "ex": "But they both need leaves to live.",
+          "tip": ""
+        },
+        {
+          "en": "long and thin",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "길고 얇은",
+          "ex": "One group of trees has long, thin leaves.",
+          "tip": ""
+        },
+        {
+          "en": "broad and wide",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "넓은",
+          "ex": "Evergreens and broad leaf trees may look different. Flat leaves are wide.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "벽에 부딪힌 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "yell",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "고함을 지르다",
+          "ex": "You yell in a loud voice:\"Yahoo!\"",
+          "tip": ""
+        },
+        {
+          "en": "cause",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~의 원인이 되다",
+          "ex": "So what causes an echo?",
+          "tip": ""
+        },
+        {
+          "en": "bounce",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "튕기다",
+          "ex": "Then, the sound bounces back.",
+          "tip": ""
+        },
+        {
+          "en": "throw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "던지다",
+          "ex": "Imagine you throw a ball against a wall.",
+          "tip": ""
+        },
+        {
+          "en": "mountain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "산",
+          "ex": "It may be a wall or a mountain.",
+          "tip": ""
+        },
+        {
+          "en": "against a wall",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "벽을 향해",
+          "ex": "Imagine you throw a ball against a wall.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "겨울 축제",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "carnival",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축제",
+          "ex": "Quebec City in Canada has Winter Carnival every year.",
+          "tip": ""
+        },
+        {
+          "en": "mascot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마스코트",
+          "ex": "He is the carnival mascot.",
+          "tip": ""
+        },
+        {
+          "en": "celebrate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "축하하다",
+          "ex": "And it celebrates winter.",
+          "tip": ""
+        },
+        {
+          "en": "course",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코스",
+          "ex": "The dogs pull a sled and run a course.",
+          "tip": ""
+        },
+        {
+          "en": "parade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "행진",
+          "ex": "In the evening, you can watch the night parade.",
+          "tip": ""
+        },
+        {
+          "en": "dogsled race",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개썰매 경주",
+          "ex": "You can watch the dogsled races.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "스컹크의 방어",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "stamp",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구르다",
+          "ex": "Before spraying, a skunk stamps its feet.",
+          "tip": ""
+        },
+        {
+          "en": "scared",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "겁먹은",
+          "ex": "But if you make them angry or scared, they spray a bad smell!",
+          "tip": ""
+        },
+        {
+          "en": "liquid",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "액체",
+          "ex": "Each pocket is filled with a smelly liquid.",
+          "tip": ""
+        },
+        {
+          "en": "spray",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뿜어내다",
+          "ex": "But if you make them angry or scared, they spray a bad smell!",
+          "tip": ""
+        },
+        {
+          "en": "tail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꼬리",
+          "ex": "Then, it raises its tail.",
+          "tip": ""
+        },
+        {
+          "en": "raise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "올리다",
+          "ex": "If a skunk raises its tail, start running fast!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "화석과 발자국",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "rock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돌",
+          "ex": "Fossils are special rocks.",
+          "tip": ""
+        },
+        {
+          "en": "cover",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "덮다",
+          "ex": "Then, mud or sand covers its bones, teeth, or footprints.",
+          "tip": ""
+        },
+        {
+          "en": "shape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "형태",
+          "ex": "You can see the bone shapes in the rock!",
+          "tip": ""
+        },
+        {
+          "en": "hard",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "단단한",
+          "ex": "Next, the mud or sand becomes hard.",
+          "tip": ""
+        },
+        {
+          "en": "fossil",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화석",
+          "ex": "Fossils are good teachers!",
+          "tip": ""
+        },
+        {
+          "en": "footprint",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발자국",
+          "ex": "Then, mud or sand covers its bones, teeth, or footprints.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "침팬지와 수화",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "mean",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "의미하다",
+          "ex": "That meant she wanted to see people's shoes.",
+          "tip": ""
+        },
+        {
+          "en": "remember",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기억되다",
+          "ex": "She will be remembered as a special chimpanzee.",
+          "tip": ""
+        },
+        {
+          "en": "sign language",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수화",
+          "ex": "They believed chimpanzees could learn sign language.",
+          "tip": ""
+        },
+        {
+          "en": "believe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "믿다",
+          "ex": "Many people still do not believe that chimpanzees can learn.",
+          "tip": ""
+        },
+        {
+          "en": "chimpanzee",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "침팬지",
+          "ex": "A special chimpanzee died in 2007.",
+          "tip": ""
+        },
+        {
+          "en": "human parents",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인간 부모",
+          "ex": "Washoe had human parents.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "얼음 위에서",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tie",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "묶다",
+          "ex": "But people still tied the skates to their shoes.",
+          "tip": ""
+        },
+        {
+          "en": "blade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날",
+          "ex": "In the 1500s, people made blades.",
+          "tip": ""
+        },
+        {
+          "en": "slippery",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "미끄러운",
+          "ex": "A long time ago, it was hard to walk on lakes in winter because frozen lakes were slippery.",
+          "tip": ""
+        },
+        {
+          "en": "edge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날카로움",
+          "ex": "They had edges.",
+          "tip": ""
+        },
+        {
+          "en": "bone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뼈",
+          "ex": "In the beginning, they tied animal bones to their feet.",
+          "tip": ""
+        },
+        {
+          "en": "boot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "신발",
+          "ex": "Finally, in America, a man named Jackson Haines put a blade on a boot in 1865.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "퇴비 만들기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "stir",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "섞다",
+          "ex": "Then, stir the pile.",
+          "tip": ""
+        },
+        {
+          "en": "scraps",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "먹다 남은것",
+          "ex": "Next, put some food scraps into the bin.",
+          "tip": ""
+        },
+        {
+          "en": "pass",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "내보내다",
+          "ex": "They pass its waste.",
+          "tip": ""
+        },
+        {
+          "en": "pile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "더미",
+          "ex": "This lets air into the pile.",
+          "tip": ""
+        },
+        {
+          "en": "fungi",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "균류",
+          "ex": "Bacteria and fungi eat the scraps.",
+          "tip": ""
+        },
+        {
+          "en": "bacteria",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "박테리아",
+          "ex": "Bacteria and fungi eat the scraps.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "수소 자동차",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fume",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "매연",
+          "ex": "The fumes make the air dirty.",
+          "tip": ""
+        },
+        {
+          "en": "cost",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "비용이 들다",
+          "ex": "Hydrogen costs a lot.",
+          "tip": ""
+        },
+        {
+          "en": "recharge",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재충전하다",
+          "ex": "So drivers must recharge them often.",
+          "tip": ""
+        },
+        {
+          "en": "last",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "유지하다",
+          "ex": "The batteries do not last long.",
+          "tip": ""
+        },
+        {
+          "en": "battery",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건전지",
+          "ex": "Some cars use very big batteries.",
+          "tip": ""
+        },
+        {
+          "en": "hydrogen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수소",
+          "ex": "Hydrogen cars do not make any fumes.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "손바닥 글자",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "blind",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "장님의",
+          "ex": "Helen became blind and deaf when she was a baby.",
+          "tip": ""
+        },
+        {
+          "en": "deaf",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "귀가 먼",
+          "ex": "Helen became blind and deaf when she was a baby.",
+          "tip": ""
+        },
+        {
+          "en": "have to",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "해야만 하다",
+          "ex": "So Helen had to learn it in a special way.",
+          "tip": ""
+        },
+        {
+          "en": "hope",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "희망",
+          "ex": "Helen's story gave hope to other blind and deaf people.",
+          "tip": ""
+        },
+        {
+          "en": "palm",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손바닥",
+          "ex": "She wrote letters on Helen's palm with her finger.",
+          "tip": ""
+        },
+        {
+          "en": "letter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "글자",
+          "ex": "She wrote letters on Helen's palm with her finger.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "희귀한 흰 동물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "rare",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "희귀한",
+          "ex": "White penguins are very rare.",
+          "tip": ""
+        },
+        {
+          "en": "grown-up",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성인",
+          "ex": "But this white penguin is a grown-up.",
+          "tip": ""
+        },
+        {
+          "en": "stand out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "눈에 띄다",
+          "ex": "They stand out because of their color.",
+          "tip": ""
+        },
+        {
+          "en": "answer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "풀다",
+          "ex": "He will answer questions about the other white animals.",
+          "tip": ""
+        },
+        {
+          "en": "white penguin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흰색 펭귄",
+          "ex": "White penguins are very rare.",
+          "tip": ""
+        },
+        {
+          "en": "white lion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흰색 사자",
+          "ex": "There are white lions.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

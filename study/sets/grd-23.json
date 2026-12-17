@@ -1,0 +1,866 @@
+{
+  "id": "grd-23",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "특이한 마을들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "village",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마을",
+          "ex": "These villages are anything but ordinary.",
+          "tip": ""
+        },
+        {
+          "en": "ordinary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "평범한",
+          "ex": "These villages are anything but ordinary.",
+          "tip": ""
+        },
+        {
+          "en": "town hall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시청",
+          "ex": "Even the church and the town hall are blue!",
+          "tip": ""
+        },
+        {
+          "en": "bank",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "은행",
+          "ex": "The bank does have a door, but there are no locks.",
+          "tip": ""
+        },
+        {
+          "en": "lock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자물쇠",
+          "ex": "The bank does have a door, but there are no locks.",
+          "tip": ""
+        },
+        {
+          "en": "crime",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "범죄",
+          "ex": "There’s very little crime in the village.",
+          "tip": ""
+        },
+        {
+          "en": "canal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "운하",
+          "ex": "This village only has canals, sidewalks, and bridges.",
+          "tip": ""
+        },
+        {
+          "en": "bridge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "다리",
+          "ex": "This village only has canals, sidewalks, and bridges.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "열기구의 역사",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "inventor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발명가",
+          "ex": "They were the inventors of the hot-air balloon.",
+          "tip": ""
+        },
+        {
+          "en": "hot-air balloon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "열기구",
+          "ex": "They were the inventors of the hot-air balloon.",
+          "tip": ""
+        },
+        {
+          "en": "smoke",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연기",
+          "ex": "They used smoke from a fire and filled a silk bag.",
+          "tip": ""
+        },
+        {
+          "en": "silk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비단",
+          "ex": "They used smoke from a fire and filled a silk bag.",
+          "tip": ""
+        },
+        {
+          "en": "tie",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "묶다",
+          "ex": "Then, they tied this bag to a basket.",
+          "tip": ""
+        },
+        {
+          "en": "basket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바구니",
+          "ex": "Then, they tied this bag to a basket.",
+          "tip": ""
+        },
+        {
+          "en": "flight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비행",
+          "ex": "The King of France watched this flight, too.",
+          "tip": ""
+        },
+        {
+          "en": "land",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "착륙하다",
+          "ex": "Then, it landed in a field.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "휴가의 즐거움",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "vacation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "휴가",
+          "ex": "Elsa, 10 (Mexico) We had a great vacation in Mexico last summer.",
+          "tip": ""
+        },
+        {
+          "en": "travel",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "여행하다",
+          "ex": "We traveled by car from our home in Texas, and we took our bikes with us!",
+          "tip": ""
+        },
+        {
+          "en": "cycling",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자전거 타기",
+          "ex": "Every day, we went swimming and cycling.",
+          "tip": ""
+        },
+        {
+          "en": "temple",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사원",
+          "ex": "We visited some very interesting museums and very old temples.",
+          "tip": ""
+        },
+        {
+          "en": "delicious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아주 맛있는",
+          "ex": "Mexican food is delicious.",
+          "tip": ""
+        },
+        {
+          "en": "expensive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비싼",
+          "ex": "The shops in New York are great, but some were very expensive!",
+          "tip": ""
+        },
+        {
+          "en": "cheap",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "싼",
+          "ex": "They were cheap.",
+          "tip": ""
+        },
+        {
+          "en": "play",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연극, 희곡",
+          "ex": "One evening, we saw a play at a theater on Broadway.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "특별한 영화 촬영소",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "film studio",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영화 제작소",
+          "ex": "It’s the largest film studio in Europe.",
+          "tip": ""
+        },
+        {
+          "en": "advertisement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "광고",
+          "ex": "At Cinecittà, people make movies, TV shows, and advertisements.",
+          "tip": ""
+        },
+        {
+          "en": "stage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무대",
+          "ex": "It has 22 stages, 21 makeup rooms, and more than 300 dressing rooms!",
+          "tip": ""
+        },
+        {
+          "en": "makeup",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "분장 도구",
+          "ex": "It has 22 stages, 21 makeup rooms, and more than 300 dressing rooms!",
+          "tip": ""
+        },
+        {
+          "en": "director",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감독",
+          "ex": "You may even see a famous actor or director during your visit.",
+          "tip": ""
+        },
+        {
+          "en": "refugee",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "난민",
+          "ex": "The refugee family found a new home.",
+          "tip": ""
+        },
+        {
+          "en": "set",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "촬영장",
+          "ex": "Today, you can visit the studios and walk around the sets.",
+          "tip": ""
+        },
+        {
+          "en": "autograph",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사인",
+          "ex": "If you do, be sure to get an autograph!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "스튜디오 지브리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "animated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "만화 영화로 된",
+          "ex": "Today, studios make more computer- animated movies.",
+          "tip": ""
+        },
+        {
+          "en": "company",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "회사",
+          "ex": "Studio Ghibli is a Japanese anime film company.",
+          "tip": ""
+        },
+        {
+          "en": "adventurous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "모험심이 강한",
+          "ex": "Anime movies often have adventurous characters and a lot of action.",
+          "tip": ""
+        },
+        {
+          "en": "character",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "등장인물",
+          "ex": "Artists draw anime characters by hand.",
+          "tip": ""
+        },
+        {
+          "en": "creative",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "창의적인",
+          "ex": "They are so fantastic and creative!",
+          "tip": ""
+        },
+        {
+          "en": "cartoon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "만화 영화",
+          "ex": "Anime is a style of Japanese cartoons.",
+          "tip": ""
+        },
+        {
+          "en": "award",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상",
+          "ex": "More than 3,000 movies were filmed there, and 47 of them received an Academy Award.",
+          "tip": ""
+        },
+        {
+          "en": "artist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화가, 예술가",
+          "ex": "Artists draw anime characters by hand.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "연극 학교",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "singer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가수",
+          "ex": "I'm here with a famous singer and actor, Dina Cho.",
+          "tip": ""
+        },
+        {
+          "en": "actor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배우",
+          "ex": "I'm here with a famous singer and actor, Dina Cho.",
+          "tip": ""
+        },
+        {
+          "en": "drama school",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연극 학교",
+          "ex": "Dina went to drama school several years ago.",
+          "tip": ""
+        },
+        {
+          "en": "audition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오디션",
+          "ex": "Did you have an audition?",
+          "tip": ""
+        },
+        {
+          "en": "nervous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "긴장되는",
+          "ex": "Were you nervous?",
+          "tip": ""
+        },
+        {
+          "en": "musical",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뮤지컬",
+          "ex": "I sang several songs from my favorite musicals.",
+          "tip": ""
+        },
+        {
+          "en": "improve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "향상하다",
+          "ex": "The teachers helped me improve my acting skills.",
+          "tip": ""
+        },
+        {
+          "en": "role",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "역할",
+          "ex": "Now, I have roles in several movies.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "코스타리카의 동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "spend",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(시간을) 보내다",
+          "ex": "First, we spent two days in the Barra Honda National Park.",
+          "tip": ""
+        },
+        {
+          "en": "insect",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곤충",
+          "ex": "Did you know that some bats can eat 1,000 insects in a single hour?",
+          "tip": ""
+        },
+        {
+          "en": "single",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "단 하나의",
+          "ex": "Did you know that some bats can eat 1,000 insects in a single hour?",
+          "tip": ""
+        },
+        {
+          "en": "south",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "남쪽",
+          "ex": "After leaving Barra Honda, we traveled south to Corcovado National Park.",
+          "tip": ""
+        },
+        {
+          "en": "species",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "종",
+          "ex": "Corcovado has many different species of animals: 220 different types of butterflies, 400 different types of birds.",
+          "tip": ""
+        },
+        {
+          "en": "macaw",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마코앵무새",
+          "ex": "I saw beautiful macaws flying in the park.",
+          "tip": ""
+        },
+        {
+          "en": "binoculars",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쌍안경",
+          "ex": "I used my binoculars to see them better.",
+          "tip": ""
+        },
+        {
+          "en": "coatimundi",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코아티; 긴코너구리",
+          "ex": "My favorite animal was the coatimundi!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "독특한 우정",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "friendship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우정",
+          "ex": "When people think of cats and dogs, they probably don't think of friendship.",
+          "tip": ""
+        },
+        {
+          "en": "cheetah",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "치타",
+          "ex": "Without a mother, the cheetah needs a friend to play with.",
+          "tip": ""
+        },
+        {
+          "en": "care for",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 돌보다",
+          "ex": "Sometimes, a cheetah has a mother who can't or won't care for it.",
+          "tip": ""
+        },
+        {
+          "en": "puppy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "강아지",
+          "ex": "In some zoos in the United States, this friend is a puppy.",
+          "tip": ""
+        },
+        {
+          "en": "cub",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(곰·사자·여우등의) 새끼",
+          "ex": "Take the story of Dayo, a puppy, and Pancake, a cheetah cub.",
+          "tip": ""
+        },
+        {
+          "en": "at first sight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "첫눈에",
+          "ex": "It was love at first sight!",
+          "tip": ""
+        },
+        {
+          "en": "unusual",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "특별한, 특이한",
+          "ex": "It was unusual to see Kasi without Mtani.",
+          "tip": ""
+        },
+        {
+          "en": "relax",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "안심하다",
+          "ex": "When they play with cheetahs, they help them relax and have fun.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "나의 가장 똑똑한 반려 동물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "count",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(수를) 세다",
+          "ex": "He can talk, and he can also count to five now.",
+          "tip": ""
+        },
+        {
+          "en": "shelter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보호소",
+          "ex": "My parents and I went to the shelter to get her.",
+          "tip": ""
+        },
+        {
+          "en": "understand",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이해하다",
+          "ex": "Nelly can understand her name.",
+          "tip": ""
+        },
+        {
+          "en": "trick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재주, 묘기",
+          "ex": "He can do some clever tricks.",
+          "tip": ""
+        },
+        {
+          "en": "bark",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "짖다",
+          "ex": "He can bark on command, and he can play dead.",
+          "tip": ""
+        },
+        {
+          "en": "command",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "명령",
+          "ex": "He can bark on command, and he can play dead.",
+          "tip": ""
+        },
+        {
+          "en": "brilliant",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "뛰어난",
+          "ex": "How brilliant!",
+          "tip": ""
+        },
+        {
+          "en": "chase",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뒤쫓다",
+          "ex": "One day, he chased another dog in the park, and we lost him.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "지오캐싱 보물 찾기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "look for",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찾다",
+          "ex": "Well, it's like looking for treasure.",
+          "tip": ""
+        },
+        {
+          "en": "treasure",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보물",
+          "ex": "It's not an actual treasure.",
+          "tip": ""
+        },
+        {
+          "en": "app",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "응용 프로그램",
+          "ex": "There's a smartphone app that shows you where the box is.",
+          "tip": ""
+        },
+        {
+          "en": "GPS",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "위성 위치 확인 시스템",
+          "ex": "Then, you use GPS to find it!",
+          "tip": ""
+        },
+        {
+          "en": "object",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물체",
+          "ex": "It's just a notebook and some objects in a box.",
+          "tip": ""
+        },
+        {
+          "en": "near",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가까운",
+          "ex": "Are there geocaches near us?",
+          "tip": ""
+        },
+        {
+          "en": "hidden",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "숨겨진",
+          "ex": "The app shows nine geocaches hidden in the forest near our house.",
+          "tip": ""
+        },
+        {
+          "en": "forest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숲",
+          "ex": "The app shows nine geocaches hidden in the forest near our house.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "지열 에너지",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "heat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "열",
+          "ex": "People can use this underground heat to make energy.",
+          "tip": ""
+        },
+        {
+          "en": "energy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "에너지",
+          "ex": "It's called geothermal energy.",
+          "tip": ""
+        },
+        {
+          "en": "measure",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "측정하다",
+          "ex": "Andrés measured a water temperature of 99°C (210°F)!",
+          "tip": ""
+        },
+        {
+          "en": "temperature",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "온도",
+          "ex": "Andrés measured a water temperature of 99°C (210°F)!",
+          "tip": ""
+        },
+        {
+          "en": "survive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "살아남다",
+          "ex": "Most animals that fall into the river do not survive.",
+          "tip": ""
+        },
+        {
+          "en": "cut down",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "베어 쓰러뜨리다",
+          "ex": "They don't want people to cut down trees and destroy the rain forest to make money.",
+          "tip": ""
+        },
+        {
+          "en": "destroy",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "파괴하다",
+          "ex": "They don't want people to cut down trees and destroy the rain forest to make money.",
+          "tip": ""
+        },
+        {
+          "en": "rain forest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "열대 우림",
+          "ex": "They don't want people to cut down trees and destroy the rain forest to make money.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "토네이도를 찾고 있어요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hobby",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "취미",
+          "ex": "Brett Jarvis has an unusual hobby: he likes watching tornadoes!",
+          "tip": ""
+        },
+        {
+          "en": "tornado",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토네이도",
+          "ex": "What is a tornado?",
+          "tip": ""
+        },
+        {
+          "en": "rotate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "회전하다",
+          "ex": "Very fast and powerful rotating winds reach from the sky down to the ground.",
+          "tip": ""
+        },
+        {
+          "en": "reach",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "닿다",
+          "ex": "Very fast and powerful rotating winds reach from the sky down to the ground.",
+          "tip": ""
+        },
+        {
+          "en": "ground",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "땅",
+          "ex": "Tornadoes can lift houses and cars off the ground!",
+          "tip": ""
+        },
+        {
+          "en": "lift",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "들어 올리다",
+          "ex": "Tornadoes can lift houses and cars off the ground!",
+          "tip": ""
+        },
+        {
+          "en": "follow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "따라가다",
+          "ex": "Are you going to follow it?",
+          "tip": ""
+        },
+        {
+          "en": "careful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "조심하는",
+          "ex": "I'll be careful!",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

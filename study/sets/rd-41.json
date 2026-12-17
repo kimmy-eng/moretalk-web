@@ -1,0 +1,230 @@
+{
+  "id": "rd-41",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "날지 못하는 새",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "feather", "ipa": "", "pos": "명사", "ko": "깃털", "ex": "The bird has soft feathers.", "tip": "" },
+        { "en": "beak", "ipa": "", "pos": "명사", "ko": "부리", "ex": "A bird eats with its beak.", "tip": "" },
+        { "en": "weigh", "ipa": "", "pos": "동사", "ko": "무게가 ~이다", "ex": "How much does it weigh?", "tip": "" },
+        { "en": "support", "ipa": "", "pos": "동사", "ko": "지지하다, 지탱하다", "ex": "Its strong legs support its body.", "tip": "" },
+        { "en": "strange-looking", "ipa": "", "pos": "형용사", "ko": "이상하게 생긴", "ex": "The ostrich is a strange-looking bird.", "tip": "" },
+        { "en": "ostrich", "ipa": "", "pos": "명사", "ko": "타조", "ex": "An ostrich is a big bird.", "tip": "" },
+        { "en": "world", "ipa": "", "pos": "명사", "ko": "세계", "ex": "The ostrich is the largest bird in the world.", "tip": "" },
+        { "en": "large", "ipa": "", "pos": "형용사", "ko": "크기가 큰", "ex": "The ostrich is large and heavy.", "tip": "반대말: small" },
+        { "en": "heavy", "ipa": "", "pos": "형용사", "ko": "무거운", "ex": "The bird is heavy.", "tip": "반대말: light" },
+        { "en": "tiny", "ipa": "", "pos": "형용사", "ko": "아주 작은", "ex": "The baby bird is tiny.", "tip": "비슷한 말: very small" },
+        { "en": "air", "ipa": "", "pos": "명사", "ko": "공기", "ex": "Birds fly in the air.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "날아오르는 펭귄",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "real", "ipa": "", "pos": "형용사", "ko": "진짜의, 실제의", "ex": "Are flying penguins real?", "tip": "반대말: fake" },
+        { "en": "thick", "ipa": "", "pos": "형용사", "ko": "숱이 많은, 빽빽한", "ex": "Penguins have thick feathers.", "tip": "" },
+        { "en": "fat", "ipa": "", "pos": "명사", "ko": "(몸 속의) 지방", "ex": "Fat keeps penguins warm.", "tip": "" },
+        { "en": "oil", "ipa": "", "pos": "명사", "ko": "기름", "ex": "The oil keeps the feathers dry.", "tip": "" },
+        { "en": "dive", "ipa": "", "pos": "동사", "ko": "(물 속으로) 뛰어들다", "ex": "Penguins dive into the water.", "tip": "" },
+        { "en": "show", "ipa": "", "pos": "동사", "ko": "보여주다", "ex": "The video shows amazing penguins.", "tip": "" },
+        { "en": "amazing", "ipa": "", "pos": "형용사", "ko": "놀라운, 멋진", "ex": "The penguins are amazing!", "tip": "" },
+        { "en": "believe", "ipa": "", "pos": "동사", "ko": "믿다", "ex": "I can't believe my eyes.", "tip": "" },
+        { "en": "of course", "say": "of course", "ipa": "", "pos": "표현", "ko": "물론", "ex": "Of course, penguins can fly in the movie.", "tip": "" },
+        { "en": "stay", "ipa": "", "pos": "동사", "ko": "(특정 상태를) 유지하다", "ex": "They stay warm in the water.", "tip": "stay + 형용사" },
+        { "en": "keep", "ipa": "", "pos": "동사", "ko": "(특정 상태를) 유지하게 하다", "ex": "The oil keeps them dry.", "tip": "keep + 목적어 + 형용사" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "동물의 서식지",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "shelter", "ipa": "", "pos": "명사", "ko": "은신처, 주거지", "ex": "A cave is a safe shelter.", "tip": "" },
+        { "en": "dry", "ipa": "", "pos": "형용사", "ko": "건조한", "ex": "Desert animals live in dry places.", "tip": "반대말: wet" },
+        { "en": "salt water", "ipa": "", "pos": "명사", "ko": "바닷물, 소금물", "ex": "Salt water is in the ocean.", "tip": "" },
+        { "en": "fresh water", "ipa": "", "pos": "명사", "ko": "민물, 담수", "ex": "Ducks live in fresh water.", "tip": "" },
+        { "en": "stay safe", "say": "stay safe", "ipa": "", "pos": "표현", "ko": "안전하게 머무르다", "ex": "The shelter helps them stay safe.", "tip": "" },
+        { "en": "get", "ipa": "", "pos": "동사", "ko": "얻다, 받다", "ex": "Plants get water from the ground.", "tip": "" },
+        { "en": "sunlight", "ipa": "", "pos": "명사", "ko": "햇빛", "ex": "Plants need sunlight.", "tip": "" },
+        { "en": "plant", "ipa": "", "pos": "명사", "ko": "식물", "ex": "A plant grows in the desert.", "tip": "" },
+        { "en": "desert", "ipa": "", "pos": "명사", "ko": "사막", "ex": "The desert is very dry.", "tip": "" },
+        { "en": "ocean", "ipa": "", "pos": "명사", "ko": "대양, 바다", "ex": "Fish live in the ocean.", "tip": "" },
+        { "en": "pond", "ipa": "", "pos": "명사", "ko": "연못", "ex": "Frogs live in a pond.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "사막의 식물과 동물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "stem", "ipa": "", "pos": "명사", "ko": "(식물의) 줄기", "ex": "The cactus has a thick stem.", "tip": "" },
+        { "en": "lizard", "ipa": "", "pos": "명사", "ko": "도마뱀", "ex": "A lizard lives in the desert.", "tip": "" },
+        { "en": "store", "ipa": "", "pos": "동사", "ko": "저장하다", "ex": "Desert plants store water in their stems.", "tip": "" },
+        { "en": "avoid", "ipa": "", "pos": "동사", "ko": "피하다", "ex": "The lizard avoids the hot sun.", "tip": "" },
+        { "en": "hide", "ipa": "", "pos": "동사", "ko": "숨다", "ex": "Animals hide in the shade.", "tip": "" },
+        { "en": "need", "ipa": "", "pos": "동사", "ko": "~을 필요로 하다", "ex": "Desert plants need very little water.", "tip": "" },
+        { "en": "thick", "ipa": "", "pos": "형용사", "ko": "굵은, 두꺼운", "ex": "The stem is thick.", "tip": "반대말: thin" },
+        { "en": "heat", "ipa": "", "pos": "명사", "ko": "열기", "ex": "The desert heat is strong.", "tip": "" },
+        { "en": "during", "say": "during the day", "ipa": "", "pos": "전치사", "ko": "~ 동안", "ex": "The lizard hides during the day.", "tip": "" },
+        { "en": "hare", "ipa": "", "pos": "명사", "ko": "토끼", "ex": "The hare has long ears.", "tip": "" },
+        { "en": "shade", "ipa": "", "pos": "명사", "ko": "그늘", "ex": "The hare rests in the shade.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "물건을 옮겨요",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "submarine", "ipa": "", "pos": "명사", "ko": "잠수함", "ex": "A submarine goes under the water.", "tip": "" },
+        { "en": "goods", "ipa": "", "pos": "명사", "ko": "상품, 제품", "ex": "The ship carries goods.", "tip": "" },
+        { "en": "travel", "ipa": "", "pos": "동사", "ko": "여행하다", "ex": "Goods travel across the sea.", "tip": "" },
+        { "en": "deliver", "ipa": "", "pos": "동사", "ko": "배달하다", "ex": "We deliver the boxes today.", "tip": "" },
+        { "en": "carry", "ipa": "", "pos": "동사", "ko": "나르다, 운반하다", "ex": "Trucks carry goods.", "tip": "" },
+        { "en": "move", "ipa": "", "pos": "동사", "ko": "움직이다, 옮기다", "ex": "We move the boxes by train.", "tip": "" },
+        { "en": "even", "ipa": "", "pos": "부사", "ko": "심지어", "ex": "Planes even carry cars.", "tip": "" },
+        { "en": "underwater", "ipa": "", "pos": "부사", "ko": "물속에서", "ex": "The submarine moves underwater.", "tip": "" },
+        { "en": "delivery", "ipa": "", "pos": "명사", "ko": "배달", "ex": "The delivery is fast.", "tip": "" },
+        { "en": "across", "say": "across the ocean", "ipa": "", "pos": "전치사", "ko": "가로질러, 건너서", "ex": "The ship sails across the ocean.", "tip": "" },
+        { "en": "cargo ship", "ipa": "", "pos": "명사", "ko": "화물선", "ex": "The cargo ship is very big.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "학교 가는 길",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "island", "ipa": "", "pos": "명사", "ko": "섬", "ex": "My home is on a small island.", "tip": "" },
+        { "en": "bridge", "ipa": "", "pos": "명사", "ko": "다리", "ex": "The bridge is over the river.", "tip": "" },
+        { "en": "take", "say": "take the bus", "ipa": "", "pos": "동사", "ko": "(교통수단을) 타다, 시간이 ~ 걸리다", "ex": "I take the bus to school.", "tip": "" },
+        { "en": "ride", "say": "ride my bike", "ipa": "", "pos": "동사", "ko": "(자전거나 차를) 타다", "ex": "I ride my bike to school.", "tip": "" },
+        { "en": "cross", "ipa": "", "pos": "동사", "ko": "건너다", "ex": "We cross the bridge every day.", "tip": "" },
+        { "en": "children", "ipa": "", "pos": "명사", "ko": "아이들 (child의 복수)", "ex": "The children walk to school.", "tip": "child의 복수형" },
+        { "en": "way", "ipa": "", "pos": "명사", "ko": "방법, 방식", "ex": "This is the only way to get to school.", "tip": "" },
+        { "en": "get", "ipa": "", "pos": "동사", "ko": "도착하다, 가다", "ex": "I get to school at eight.", "tip": "get to + 장소" },
+        { "en": "tightrope", "ipa": "", "pos": "명사", "ko": "(팽팽한) 줄", "ex": "The children cross the river on a tightrope.", "tip": "" },
+        { "en": "teach", "ipa": "", "pos": "동사", "ko": "가르치다", "ex": "My teacher teaches me many things.", "tip": "" },
+        { "en": "ferry", "ipa": "", "pos": "명사", "ko": "배, 연락선", "ex": "The ferry takes children to school.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "얼굴 그림 그리기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "tradition", "ipa": "", "pos": "명사", "ko": "전통", "ex": "Face painting is a tradition.", "tip": "" },
+        { "en": "fan", "ipa": "", "pos": "명사", "ko": "팬, 지지자", "ex": "He is a big soccer fan.", "tip": "" },
+        { "en": "important", "ipa": "", "pos": "형용사", "ko": "중요한", "ex": "The game is very important.", "tip": "" },
+        { "en": "religious", "ipa": "", "pos": "형용사", "ko": "종교의", "ex": "Face painting has a religious meaning.", "tip": "" },
+        { "en": "try", "ipa": "", "pos": "동사", "ko": "시도하다, 해 보다", "ex": "Let's try face painting.", "tip": "" },
+        { "en": "face", "ipa": "", "pos": "명사", "ko": "얼굴", "ex": "I paint my face.", "tip": "" },
+        { "en": "hunting", "ipa": "", "pos": "명사", "ko": "사냥", "ex": "Face painting started with hunting.", "tip": "" },
+        { "en": "reason", "ipa": "", "pos": "명사", "ko": "이유", "ex": "There are many reasons for it.", "tip": "" },
+        { "en": "lots of", "say": "lots of people", "ipa": "", "pos": "표현", "ko": "수많은", "ex": "Lots of people paint their faces.", "tip": "비슷한 말: many" },
+        { "en": "people", "ipa": "", "pos": "명사", "ko": "사람들", "ex": "Many people love the game.", "tip": "" },
+        { "en": "for fun", "say": "for fun", "ipa": "", "pos": "표현", "ko": "재미로", "ex": "We paint our faces for fun.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "악기의 종류",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "percussion", "ipa": "", "pos": "명사", "ko": "타악기", "ex": "Drums are percussion instruments.", "tip": "" },
+        { "en": "string", "ipa": "", "pos": "명사", "ko": "(악기의) 현, 줄", "ex": "The guitar has six strings.", "tip": "" },
+        { "en": "keyboard", "ipa": "", "pos": "명사", "ko": "건반, 건반 악기", "ex": "The piano is a keyboard instrument.", "tip": "" },
+        { "en": "brass", "ipa": "", "pos": "명사", "ko": "금관악기", "ex": "The trumpet is a brass instrument.", "tip": "" },
+        { "en": "blow", "ipa": "", "pos": "동사", "ko": "(입으로) 불다", "ex": "You blow into a trumpet.", "tip": "" },
+        { "en": "have something in common", "say": "have something in common", "ipa": "", "pos": "표현", "ko": "공통점이 있다", "ex": "The instruments have something in common.", "tip": "" },
+        { "en": "hit", "ipa": "", "pos": "동사", "ko": "치다, 때리다", "ex": "You hit a drum with a stick.", "tip": "" },
+        { "en": "bow", "ipa": "", "pos": "명사", "ko": "(현악기의) 활", "ex": "You play the violin with a bow.", "tip": "" },
+        { "en": "wind instrument", "ipa": "", "pos": "명사", "ko": "(목)관악기", "ex": "The flute is a wind instrument.", "tip": "" },
+        { "en": "be made of", "say": "be made of wood", "ipa": "", "pos": "표현", "ko": "~으로 만들어지다", "ex": "The flute is made of wood.", "tip": "be made of + 재료" },
+        { "en": "both", "ipa": "", "pos": "한정사", "ko": "둘 다", "ex": "Both of them are instruments.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "소방관",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "protect", "ipa": "", "pos": "동사", "ko": "보호하다", "ex": "Firefighters protect us.", "tip": "" },
+        { "en": "breathe", "ipa": "", "pos": "동사", "ko": "호흡하다", "ex": "The mask helps them breathe.", "tip": "" },
+        { "en": "block", "ipa": "", "pos": "동사", "ko": "막다, 차단하다", "ex": "The smoke blocks the way.", "tip": "" },
+        { "en": "tool", "ipa": "", "pos": "명사", "ko": "도구, 연장", "ex": "An axe is a tool.", "tip": "" },
+        { "en": "equipment", "ipa": "", "pos": "명사", "ko": "장비, 용품", "ex": "The firefighters have special equipment.", "tip": "" },
+        { "en": "put out", "say": "put out the fire", "ipa": "", "pos": "표현", "ko": "(불을) 끄다", "ex": "They put out the fire.", "tip": "" },
+        { "en": "dangerous", "ipa": "", "pos": "형용사", "ko": "위험한", "ex": "The fire is dangerous.", "tip": "" },
+        { "en": "turnout gear", "ipa": "", "pos": "명사", "ko": "방화복", "ex": "They wear turnout gear.", "tip": "" },
+        { "en": "flame", "ipa": "", "pos": "명사", "ko": "불길, 불꽃", "ex": "The flames are very hot.", "tip": "" },
+        { "en": "carry", "ipa": "", "pos": "동사", "ko": "휴대하다, 가지고 다니다", "ex": "They carry a hose.", "tip": "" },
+        { "en": "break", "ipa": "", "pos": "동사", "ko": "깨다, 부수다", "ex": "Tools break down walls.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "신기한 우주복",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "spacesuit", "ipa": "", "pos": "명사", "ko": "우주복", "ex": "An astronaut wears a spacesuit.", "tip": "" },
+        { "en": "spacecraft", "ipa": "", "pos": "명사", "ko": "우주선", "ex": "The spacecraft flies to the moon.", "tip": "" },
+        { "en": "astronaut", "ipa": "", "pos": "명사", "ko": "우주 비행사", "ex": "The astronaut walks in space.", "tip": "" },
+        { "en": "visor", "ipa": "", "pos": "명사", "ko": "(헬멧의) 햇빛 가리개", "ex": "The visor protects her eyes.", "tip": "" },
+        { "en": "float away", "say": "float away", "ipa": "", "pos": "표현", "ko": "떠서 가버리다", "ex": "The hat can float away in space.", "tip": "" },
+        { "en": "suit", "ipa": "", "pos": "명사", "ko": "옷", "ex": "The suit is white and big.", "tip": "" },
+        { "en": "heat", "ipa": "", "pos": "명사", "ko": "열기", "ex": "The suit keeps out the heat.", "tip": "" },
+        { "en": "cold", "ipa": "", "pos": "명사", "ko": "추위", "ex": "The suit protects him from the cold.", "tip": "" },
+        { "en": "hold", "ipa": "", "pos": "동사", "ko": "가지고 있다, 보유하다", "ex": "The suit holds air inside.", "tip": "" },
+        { "en": "cord", "ipa": "", "pos": "명사", "ko": "끈, 줄", "ex": "The cord holds the astronaut.", "tip": "" },
+        { "en": "keep ~ from …", "say": "keep him from floating away", "ipa": "", "pos": "표현", "ko": "~가 …하지 못하게 하다", "ex": "The suit keeps him from floating away.", "tip": "keep + 목적어 + from + 동명사" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "별과 별자리",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "North Star", "ipa": "", "pos": "명사", "ko": "북극성", "ex": "The North Star is very bright.", "tip": "" },
+        { "en": "bright", "ipa": "", "pos": "형용사", "ko": "(빛이) 밝은", "ex": "Stars are bright at night.", "tip": "" },
+        { "en": "dipper", "ipa": "", "pos": "명사", "ko": "국자", "ex": "The Big Dipper looks like a dipper.", "tip": "" },
+        { "en": "point", "ipa": "", "pos": "동사", "ko": "가리키다", "ex": "The North Star points north.", "tip": "" },
+        { "en": "find", "ipa": "", "pos": "동사", "ko": "찾다", "ex": "We can find the North Star.", "tip": "" },
+        { "en": "famous", "ipa": "", "pos": "형용사", "ko": "유명한", "ex": "The Big Dipper is famous.", "tip": "" },
+        { "en": "shape", "ipa": "", "pos": "동사", "ko": "~한 모양으로 만들다", "ex": "The stars shape a big dipper.", "tip": "" },
+        { "en": "handle", "ipa": "", "pos": "명사", "ko": "손잡이", "ex": "The dipper has a handle.", "tip": "" },
+        { "en": "bowl", "ipa": "", "pos": "명사", "ko": "오목한 부분", "ex": "The bowl is at the end of the handle.", "tip": "" },
+        { "en": "last", "ipa": "", "pos": "형용사", "ko": "마지막의", "ex": "Look at the last star in the handle.", "tip": "" },
+        { "en": "use", "ipa": "", "pos": "동사", "ko": "이용하다", "ex": "Sailors use the North Star.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "망원경",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "planet", "ipa": "", "pos": "명사", "ko": "행성", "ex": "Saturn is a planet.", "tip": "" },
+        { "en": "galaxy", "ipa": "", "pos": "명사", "ko": "은하계", "ex": "There are many stars in our galaxy.", "tip": "" },
+        { "en": "telescope", "ipa": "", "pos": "명사", "ko": "망원경", "ex": "We see stars through a telescope.", "tip": "" },
+        { "en": "far away", "say": "far away", "ipa": "", "pos": "표현", "ko": "멀리 떨어져", "ex": "The stars are far away.", "tip": "" },
+        { "en": "study", "ipa": "", "pos": "동사", "ko": "연구하다", "ex": "Scientists study the stars.", "tip": "" },
+        { "en": "bright", "ipa": "", "pos": "형용사", "ko": "밝은", "ex": "The light is very bright.", "tip": "" },
+        { "en": "too ~ to …", "say": "too far to see", "ipa": "", "pos": "표현", "ko": "너무 ~해서 …할 수 없다", "ex": "The star is too far to see.", "tip": "too + 형용사 + to + 동사원형" },
+        { "en": "close", "ipa": "", "pos": "형용사", "ko": "가까운", "ex": "The moon looks close.", "tip": "반대말: far" },
+        { "en": "send", "ipa": "", "pos": "동사", "ko": "보내다, 전송하다", "ex": "Telescopes send us pictures.", "tip": "" },
+        { "en": "scientist", "ipa": "", "pos": "명사", "ko": "과학자", "ex": "The scientist looks at the sky.", "tip": "" },
+        { "en": "learn", "ipa": "", "pos": "동사", "ko": "배우다", "ex": "We learn about space.", "tip": "" }
+      ]
+    }
+  ]
+}

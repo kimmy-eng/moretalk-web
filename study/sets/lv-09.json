@@ -1,0 +1,1458 @@
+{
+ "id": "lv-09",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "학교 갈 시간",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sleep",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(잠을) 자다",
+     "ex": "I sleep eight hours every night.",
+     "tip": ""
+    },
+    {
+     "en": "wake up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(잠에서) 깨어나다",
+     "ex": "I wake up at seven.",
+     "tip": ""
+    },
+    {
+     "en": "hand",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(시계의) 바늘",
+     "ex": "The short hand shows the hour.",
+     "tip": ""
+    },
+    {
+     "en": "o’clock",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "~시 (정각)",
+     "ex": "The class begins at nine o’clock.",
+     "tip": ""
+    },
+    {
+     "en": "late",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "늦은",
+     "ex": "I am late for school.",
+     "tip": ""
+    },
+    {
+     "en": "get dressed",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "옷을 입다",
+     "ex": "He gets dressed and grabs his backpack.",
+     "tip": ""
+    },
+    {
+     "en": "nine o’clock",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "9시 정각",
+     "ex": "I go to bed at nine o’clock.",
+     "tip": ""
+    },
+    {
+     "en": "nine oh five",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "9시 5분",
+     "ex": "The bus comes at nine oh five.",
+     "tip": ""
+    },
+    {
+     "en": "nine fifteen (=a quarter past nine)",
+     "say": "nine fifteen",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "9시 15분",
+     "ex": "Our class starts at nine fifteen.",
+     "tip": ""
+    },
+    {
+     "en": "nine thirty (=half past nine)",
+     "say": "nine thirty",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "9시 30분",
+     "ex": "We have a break at nine thirty.",
+     "tip": ""
+    },
+    {
+     "en": "nine forty-five (=a quarter to ten)",
+     "say": "nine forty-five",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "9시 45분",
+     "ex": "The train leaves at nine forty-five.",
+     "tip": ""
+    },
+    {
+     "en": "nine fifty-five (=five to ten)",
+     "say": "nine fifty-five",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "9시 55분",
+     "ex": "I run to school at nine fifty-five.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "여름 방학",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "vacation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "방학, 휴가",
+     "ex": "What are your vacation plans?",
+     "tip": ""
+    },
+    {
+     "en": "plan",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "계획, 예정",
+     "ex": "What are your vacation plans?",
+     "tip": ""
+    },
+    {
+     "en": "week",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주, 일주일",
+     "ex": "Sumi Dear Sumi, My vacation begins next week.",
+     "tip": ""
+    },
+    {
+     "en": "learn Chinese",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "중국어를 배우다",
+     "ex": "During vacation, I’ll learn Chinese.",
+     "tip": ""
+    },
+    {
+     "en": "travel",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "여행하다",
+     "ex": "My family will travel to China next year.",
+     "tip": ""
+    },
+    {
+     "en": "exercise",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "운동하다",
+     "ex": "I’ll exercise every day, too.",
+     "tip": ""
+    },
+    {
+     "en": "visit my grandparents",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조부모님 댁을 방문하다",
+     "ex": "We visit my grandparents every weekend.",
+     "tip": ""
+    },
+    {
+     "en": "travel with my family",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "가족과 여행하다",
+     "ex": "I travel with my family in summer.",
+     "tip": ""
+    },
+    {
+     "en": "read many books",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "책을 많이 읽다",
+     "ex": "I’ll read many books, too.",
+     "tip": ""
+    },
+    {
+     "en": "go to the beach",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "해변에 가다",
+     "ex": "Let us go to the beach today.",
+     "tip": ""
+    },
+    {
+     "en": "go to the museum",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "박물관에 가다",
+     "ex": "We go to the museum on rainy days.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "스포츠 클럽",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sports club",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "스포츠 클럽",
+     "ex": "What sports club are you in?",
+     "tip": ""
+    },
+    {
+     "en": "kick the ball",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "공을 차다",
+     "ex": "I grab and kick the ball.",
+     "tip": ""
+    },
+    {
+     "en": "soccer player",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "축구 선수",
+     "ex": "Most soccer players cannot use their hands.",
+     "tip": ""
+    },
+    {
+     "en": "inline skating",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인라인스케이트 타기",
+     "ex": "I’m in the inline skating club.",
+     "tip": ""
+    },
+    {
+     "en": "wheel",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "바퀴",
+     "ex": "Can you balance on wheels?",
+     "tip": ""
+    },
+    {
+     "en": "fall down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "넘어지다",
+     "ex": "I often fall down.",
+     "tip": ""
+    },
+    {
+     "en": "basketball",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "농구",
+     "ex": "I play basketball with my friends.",
+     "tip": ""
+    },
+    {
+     "en": "baseball",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "야구",
+     "ex": "My dad and I watch baseball games.",
+     "tip": ""
+    },
+    {
+     "en": "ice hockey",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "아이스하키",
+     "ex": "They play ice hockey in winter.",
+     "tip": ""
+    },
+    {
+     "en": "soccer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "축구",
+     "ex": "I’m in the soccer club.",
+     "tip": ""
+    },
+    {
+     "en": "badminton",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "배드민턴",
+     "ex": "We play badminton in the park.",
+     "tip": ""
+    },
+    {
+     "en": "golf",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "골프",
+     "ex": "My dad plays golf on Sundays.",
+     "tip": ""
+    },
+    {
+     "en": "volleyball",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "배구",
+     "ex": "She plays volleyball after school.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "올바른 스포츠맨 정신",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "win",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "우승하다, 이기다",
+     "ex": "We all want to win a game.",
+     "tip": ""
+    },
+    {
+     "en": "lose",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "지다, 패하다",
+     "ex": "Nobody wants to lose.",
+     "tip": ""
+    },
+    {
+     "en": "cheat",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "부정행위를 하다, 속이다",
+     "ex": "Never cheat in a game.",
+     "tip": ""
+    },
+    {
+     "en": "teammate",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "팀원, 동료 선수",
+     "ex": "Cheer for your teammates.",
+     "tip": ""
+    },
+    {
+     "en": "blame",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 탓하다, 비난하다",
+     "ex": "Do not blame your sister.",
+     "tip": ""
+    },
+    {
+     "en": "shake hands",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "악수하다",
+     "ex": "Shake hands after the game.",
+     "tip": ""
+    },
+    {
+     "en": "fight",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "싸우다",
+     "ex": "The two boys fight over the ball.",
+     "tip": ""
+    },
+    {
+     "en": "break the rules",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "규칙을 어기다",
+     "ex": "Players must not break the rules.",
+     "tip": ""
+    },
+    {
+     "en": "argue with the referee",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "심판과 논쟁하다",
+     "ex": "He argues with the referee.",
+     "tip": ""
+    },
+    {
+     "en": "give up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "포기하다",
+     "ex": "Do not give up. Try again.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "공짜는 없어요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "do the laundry",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "세탁하다, 빨래하다",
+     "ex": "I’m doing the laundry.",
+     "tip": ""
+    },
+    {
+     "en": "take out the garbage",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "쓰레기를 내다 버리다",
+     "ex": "Take out the garbage, please.",
+     "tip": ""
+    },
+    {
+     "en": "free",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무료의, 공짜의",
+     "ex": "The tickets are free today.",
+     "tip": ""
+    },
+    {
+     "en": "cook dinner",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "저녁 식사를 준비하다",
+     "ex": "My dad cooks dinner every Friday.",
+     "tip": ""
+    },
+    {
+     "en": "set the table",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "식탁을 차리다",
+     "ex": "Will you set the table, Claire?",
+     "tip": ""
+    },
+    {
+     "en": "bill",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "계산서, 청구서",
+     "ex": "Can I have the bill, please?",
+     "tip": ""
+    },
+    {
+     "en": "make the bed",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "침대를 정돈하다",
+     "ex": "I make the bed every morning.",
+     "tip": ""
+    },
+    {
+     "en": "wash the dishes",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "설거지를 하다",
+     "ex": "I wash the dishes after dinner.",
+     "tip": ""
+    },
+    {
+     "en": "vacuum the floor",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "진공 청소기로 바닥을 청소 하다",
+     "ex": "My father vacuums the floor.",
+     "tip": ""
+    },
+    {
+     "en": "dust the furniture",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "가구의 먼지를 털다",
+     "ex": "She dusts the furniture every week.",
+     "tip": ""
+    },
+    {
+     "en": "water the plants",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "화분에 물을 주다",
+     "ex": "Please water the plants.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "엄마를 위한 쇼핑",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "go shopping",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "쇼핑하러 가다",
+     "ex": "Jacob goes shopping for his mother.",
+     "tip": ""
+    },
+    {
+     "en": "necklace",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목걸이",
+     "ex": "I like this necklace.",
+     "tip": ""
+    },
+    {
+     "en": "on sale",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "할인 판매 중인",
+     "ex": "It was thirty dollars, but it’s on sale.",
+     "tip": ""
+    },
+    {
+     "en": "earrings",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "귀걸이",
+     "ex": "How much are these star earrings?",
+     "tip": ""
+    },
+    {
+     "en": "wallet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지갑",
+     "ex": "Jacob opens his wallet.",
+     "tip": ""
+    },
+    {
+     "en": "pay",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "지불하다",
+     "ex": "How much will Jacob pay in all?",
+     "tip": ""
+    },
+    {
+     "en": "ring",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "반지",
+     "ex": "This ring is from my grandmother.",
+     "tip": ""
+    },
+    {
+     "en": "bracelet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "팔찌",
+     "ex": "She has a silver bracelet.",
+     "tip": ""
+    },
+    {
+     "en": "hair pin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "머리핀",
+     "ex": "My hair pin is pink.",
+     "tip": ""
+    },
+    {
+     "en": "perfume",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "향수",
+     "ex": "The perfume smells sweet.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "학교 음악 밴드",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "bulletin board",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "게시판",
+     "ex": "Amy and Frank are looking at the bulletin board.",
+     "tip": ""
+    },
+    {
+     "en": "school band",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "학교 음악 밴드",
+     "ex": "I want to join the school band!",
+     "tip": ""
+    },
+    {
+     "en": "march",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "행진하다",
+     "ex": "They’ll march in the parade.",
+     "tip": ""
+    },
+    {
+     "en": "join",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "참여하다, 가입하다",
+     "ex": "Do you want to join, too?",
+     "tip": ""
+    },
+    {
+     "en": "musical instrument",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "악기",
+     "ex": "What musical instrument can you play?",
+     "tip": ""
+    },
+    {
+     "en": "play the trumpet",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "트럼펫을 연주하다",
+     "ex": "I can play the trumpet.",
+     "tip": ""
+    },
+    {
+     "en": "violin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "바이올린",
+     "ex": "She plays the violin well.",
+     "tip": ""
+    },
+    {
+     "en": "cello",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "첼로",
+     "ex": "The cello is bigger than the violin.",
+     "tip": ""
+    },
+    {
+     "en": "tambourine",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "탬버린",
+     "ex": "Shake the tambourine to the music.",
+     "tip": ""
+    },
+    {
+     "en": "triangle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "트라이앵글",
+     "ex": "He plays the triangle in the band.",
+     "tip": ""
+    },
+    {
+     "en": "xylophone",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "실로폰",
+     "ex": "The xylophone makes a high sound.",
+     "tip": ""
+    },
+    {
+     "en": "trumpet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "트럼펫",
+     "ex": "I can play the trumpet.",
+     "tip": ""
+    },
+    {
+     "en": "melodeon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "멜로디언",
+     "ex": "I play the melodeon at school.",
+     "tip": ""
+    },
+    {
+     "en": "flute",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "플루트",
+     "ex": "She plays the flute every morning.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "축제에 와요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "invite",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "초대하다",
+     "ex": "We invite you to Greenwood School Festival.",
+     "tip": ""
+    },
+    {
+     "en": "festival",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "축제",
+     "ex": "Don’t miss Greenwood School Festival!",
+     "tip": ""
+    },
+    {
+     "en": "July",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "7월",
+     "ex": "We go to the festival in July.",
+     "tip": ""
+    },
+    {
+     "en": "arts and crafts",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "미술 공예",
+     "ex": "You can also have fun with games, arts and crafts, and face painting.",
+     "tip": ""
+    },
+    {
+     "en": "face painting",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "페이스 페인팅",
+     "ex": "You can also have fun with games, arts and crafts, and face painting.",
+     "tip": ""
+    },
+    {
+     "en": "miss",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "놓치다",
+     "ex": "Don’t miss Greenwood School Festival!",
+     "tip": ""
+    },
+    {
+     "en": "January",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "1월",
+     "ex": "January is the first month of the year.",
+     "tip": ""
+    },
+    {
+     "en": "February",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "2월",
+     "ex": "My birthday is in February.",
+     "tip": ""
+    },
+    {
+     "en": "March",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "3월",
+     "ex": "Flowers start to bloom in March.",
+     "tip": ""
+    },
+    {
+     "en": "April",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "4월",
+     "ex": "It rains a lot in April.",
+     "tip": ""
+    },
+    {
+     "en": "May",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "5월",
+     "ex": "We have a school trip in May.",
+     "tip": ""
+    },
+    {
+     "en": "June",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "6월",
+     "ex": "Summer begins in June.",
+     "tip": ""
+    },
+    {
+     "en": "July",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "7월",
+     "ex": "We go to the festival in July.",
+     "tip": ""
+    },
+    {
+     "en": "August",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "8월",
+     "ex": "It is very hot in August.",
+     "tip": ""
+    },
+    {
+     "en": "September",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "9월",
+     "ex": "School starts in September.",
+     "tip": ""
+    },
+    {
+     "en": "October",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "10월",
+     "ex": "The leaves turn red in October.",
+     "tip": ""
+    },
+    {
+     "en": "November",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "11월",
+     "ex": "November is cool and windy.",
+     "tip": ""
+    },
+    {
+     "en": "December",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "12월",
+     "ex": "Christmas is in December.",
+     "tip": ""
+    },
+    {
+     "en": "1st (first)",
+     "say": "first",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "1일, 첫 번째의",
+     "ex": "January 1st is New Year’s Day.",
+     "tip": ""
+    },
+    {
+     "en": "2nd (second)",
+     "say": "second",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "2일, 두 번째의",
+     "ex": "My sister’s birthday is on May 2nd.",
+     "tip": ""
+    },
+    {
+     "en": "3rd (third)",
+     "say": "third",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "3일, 세 번째의",
+     "ex": "We have a test on June 3rd.",
+     "tip": ""
+    },
+    {
+     "en": "4th (fourth)",
+     "say": "fourth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "4일, 네 번째의",
+     "ex": "The party is on July 4th.",
+     "tip": ""
+    },
+    {
+     "en": "5th (fifth)",
+     "say": "fifth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "5일, 다섯 번째의",
+     "ex": "My first day of school is March 5th.",
+     "tip": ""
+    },
+    {
+     "en": "6th (sixth)",
+     "say": "sixth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "6일, 여섯 번째의",
+     "ex": "Tomorrow is August 6th.",
+     "tip": ""
+    },
+    {
+     "en": "7th (seventh)",
+     "say": "seventh",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "7일, 일곱 번째의",
+     "ex": "We will go camping on May 7th.",
+     "tip": ""
+    },
+    {
+     "en": "8th (eighth)",
+     "say": "eighth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "8일, 여덟 번째의",
+     "ex": "Her birthday is April 8th.",
+     "tip": ""
+    },
+    {
+     "en": "9th (ninth)",
+     "say": "ninth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "9일, 아홉 번째의",
+     "ex": "I have a piano lesson on September 9th.",
+     "tip": ""
+    },
+    {
+     "en": "10th (tenth)",
+     "say": "tenth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "10일, 열 번째의",
+     "ex": "The concert is on October 10th.",
+     "tip": ""
+    },
+    {
+     "en": "11th (eleventh)",
+     "say": "eleventh",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "11일, 열 한 번째의",
+     "ex": "Dad comes back on November 11th.",
+     "tip": ""
+    },
+    {
+     "en": "12th (twelfth)",
+     "say": "twelfth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "12일, 열 두 번째의",
+     "ex": "The show opens on December 12th.",
+     "tip": ""
+    },
+    {
+     "en": "13th (thirteenth)",
+     "say": "thirteenth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "13일, 열 세 번째의",
+     "ex": "My father’s birthday is on February 13th.",
+     "tip": ""
+    },
+    {
+     "en": "14th (fourteenth)",
+     "say": "fourteenth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "14일, 열 네 번째의",
+     "ex": "We have a school festival on May 14th.",
+     "tip": ""
+    },
+    {
+     "en": "20th (twentieth)",
+     "say": "twentieth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "20일, 스무 번째의",
+     "ex": "The meeting is on June 20th.",
+     "tip": ""
+    },
+    {
+     "en": "21st (twenty-first)",
+     "say": "twenty-first",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "21일, 스물 한 번째의",
+     "ex": "My cousin was born on April 21st.",
+     "tip": ""
+    },
+    {
+     "en": "22nd (twenty-second)",
+     "say": "twenty-second",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "22일, 스물 두 번째의",
+     "ex": "The trip starts on July 22nd.",
+     "tip": ""
+    },
+    {
+     "en": "23rd (twenty-third)",
+     "say": "twenty-third",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "23일, 스물 세 번째의",
+     "ex": "Her piano test is on August 23rd.",
+     "tip": ""
+    },
+    {
+     "en": "30th (thirtieth)",
+     "say": "thirtieth",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "30일, 서른 번째의",
+     "ex": "The month ends on September 30th.",
+     "tip": ""
+    },
+    {
+     "en": "31st (thirty-first)",
+     "say": "thirty-first",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "31일, 서른 한 번째의",
+     "ex": "Halloween is on October 31st.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "지구를 구해요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "earth",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지구",
+     "ex": "The earth is sick.",
+     "tip": ""
+    },
+    {
+     "en": "street",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거리, 길",
+     "ex": "For the Land We can pick up trash on the street.",
+     "tip": ""
+    },
+    {
+     "en": "plastic bag",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "비닐 봉지",
+     "ex": "We can try not to use plastic bags.",
+     "tip": ""
+    },
+    {
+     "en": "take a shower",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "샤워를 하다",
+     "ex": "I take a shower every night.",
+     "tip": ""
+    },
+    {
+     "en": "air conditioner",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "에어컨",
+     "ex": "We can try not to use air conditioners.",
+     "tip": ""
+    },
+    {
+     "en": "save",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "구하다, 살리다",
+     "ex": "A small change can save the earth!",
+     "tip": ""
+    },
+    {
+     "en": "turn off the lights",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "전등을 끄다",
+     "ex": "Turn off the lights when you leave.",
+     "tip": ""
+    },
+    {
+     "en": "plant young trees",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "묘목을 심다",
+     "ex": "We plant young trees every spring.",
+     "tip": ""
+    },
+    {
+     "en": "bike to school",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "자전거를 타고 학교에 가다",
+     "ex": "I bike to school when it is sunny.",
+     "tip": ""
+    },
+    {
+     "en": "use cloth shopping bags",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "천으로 된 쇼핑백을 사용하 다",
+     "ex": "We use cloth shopping bags at the store.",
+     "tip": ""
+    },
+    {
+     "en": "recycle bottles and cans",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "병과 캔을 재활용하다",
+     "ex": "We recycle bottles and cans at home.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "가족 캠핑",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "go camping",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "캠핑 가다",
+     "ex": "We hike to the mountain to go camping.",
+     "tip": ""
+    },
+    {
+     "en": "pick flowers",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "꽃을 따다",
+     "ex": "No, don’t pick flowers.",
+     "tip": ""
+    },
+    {
+     "en": "nature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자연",
+     "ex": "We enjoy nature on the mountain.",
+     "tip": ""
+    },
+    {
+     "en": "set up a tent",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "텐트를 치다",
+     "ex": "We set up a tent and have some food.",
+     "tip": ""
+    },
+    {
+     "en": "trash bin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "쓰레기통",
+     "ex": "Put the paper in the trash bin.",
+     "tip": ""
+    },
+    {
+     "en": "take",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "가지고 가다",
+     "ex": "Please take this bag home.",
+     "tip": ""
+    },
+    {
+     "en": "take a walk",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "산책하다",
+     "ex": "We take a walk after dinner.",
+     "tip": ""
+    },
+    {
+     "en": "go fishing",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "낚시하러 가다",
+     "ex": "My dad and I go fishing on Sundays.",
+     "tip": ""
+    },
+    {
+     "en": "have a barbecue",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "바비큐를 하다",
+     "ex": "We have a barbecue in the park.",
+     "tip": ""
+    },
+    {
+     "en": "make a campfire",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "모닥불을 피우다",
+     "ex": "They make a campfire near the tent.",
+     "tip": ""
+    },
+    {
+     "en": "watch the stars",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "별을 보다",
+     "ex": "We watch the stars at night.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "꿈의 직업",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "dream job",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "장래 희망, 꿈의 직업",
+     "ex": "We are talking about our dream jobs in class.",
+     "tip": ""
+    },
+    {
+     "en": "pitcher",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "투수",
+     "ex": "He wants to be a pitcher.",
+     "tip": ""
+    },
+    {
+     "en": "famous",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "유명한",
+     "ex": "Her father is a famous writer.",
+     "tip": ""
+    },
+    {
+     "en": "writer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "작가",
+     "ex": "She wants to be a writer, too.",
+     "tip": ""
+    },
+    {
+     "en": "housewife",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주부",
+     "ex": "The housewife waters the plants on her balcony.",
+     "tip": ""
+    },
+    {
+     "en": "take care of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 돌보다",
+     "ex": "She takes care of her little brother.",
+     "tip": ""
+    },
+    {
+     "en": "movie director",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "영화감독",
+     "ex": "My uncle is a movie director.",
+     "tip": ""
+    },
+    {
+     "en": "scientist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "과학자",
+     "ex": "The scientist studies plants.",
+     "tip": ""
+    },
+    {
+     "en": "architect",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "건축가",
+     "ex": "An architect designs buildings.",
+     "tip": ""
+    },
+    {
+     "en": "nurse",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "간호사",
+     "ex": "The nurse is very kind.",
+     "tip": ""
+    },
+    {
+     "en": "dentist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "치과 의사",
+     "ex": "I go to the dentist every year.",
+     "tip": ""
+    },
+    {
+     "en": "reporter",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기자",
+     "ex": "The reporter interviews people.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "사무엘의 소원",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "wish",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "바라는 것, 소망, 소원",
+     "ex": "Do you know about Make-A-Wish?",
+     "tip": ""
+    },
+    {
+     "en": "fire station",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "소방서",
+     "ex": "On that day, Samuel goes to a fire station.",
+     "tip": ""
+    },
+    {
+     "en": "uniform",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "제복, 유니폼",
+     "ex": "He wears a uniform and a hat.",
+     "tip": ""
+    },
+    {
+     "en": "fire engine",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "소방차",
+     "ex": "He rides on a fire engine.",
+     "tip": ""
+    },
+    {
+     "en": "spray water",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "물을 뿌리다",
+     "ex": "Samuel sprays water and puts out the fire.",
+     "tip": ""
+    },
+    {
+     "en": "put out the fire",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "불을 끄다",
+     "ex": "Samuel sprays water and puts out the fire.",
+     "tip": ""
+    },
+    {
+     "en": "Make-A-Wish",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "소원 들어주기 재단",
+     "ex": "Thanks to Make-A-Wish, Samuel’s wish comes true!",
+     "tip": ""
+    },
+    {
+     "en": "UNICEF",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "유엔 아동 기금",
+     "ex": "UNICEF helps children around the world.",
+     "tip": ""
+    },
+    {
+     "en": "Meals on Wheels",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "식사 배달 봉사단체",
+     "ex": "Meals on Wheels delivers food to old people.",
+     "tip": ""
+    },
+    {
+     "en": "International Animal Rescue",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "국제 동물 구조단체",
+     "ex": "International Animal Rescue saves animals.",
+     "tip": ""
+    },
+    {
+     "en": "help children in need",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "어려움에 처한 어린이들을 돕다",
+     "ex": "They help children in need.",
+     "tip": ""
+    },
+    {
+     "en": "make sick children’s wishes come true",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "아픈 어린이들의 소원을 성 취시켜 주다",
+     "ex": "The group makes sick children’s wishes come true.",
+     "tip": ""
+    },
+    {
+     "en": "deliver meals to old people",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "노인들에게 식사를 배달하다",
+     "ex": "Volunteers deliver meals to old people.",
+     "tip": ""
+    },
+    {
+     "en": "rescue animals in danger",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "위험에 빠진 동물들을 구조 하다",
+     "ex": "They rescue animals in danger.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

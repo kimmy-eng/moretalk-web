@@ -1,0 +1,674 @@
+{
+  "id": "kid-11",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "멋진 소녀",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "girl",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소녀",
+          "ex": "The girl has a red ball.",
+          "tip": ""
+        },
+        {
+          "en": "strong",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "강한",
+          "ex": "My dad is very strong.",
+          "tip": ""
+        },
+        {
+          "en": "fast",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "빠른",
+          "ex": "The car is very fast.",
+          "tip": ""
+        },
+        {
+          "en": "smart",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "똑똑한",
+          "ex": "My sister is smart.",
+          "tip": ""
+        },
+        {
+          "en": "kind",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "친절한",
+          "ex": "My teacher is kind.",
+          "tip": ""
+        },
+        {
+          "en": "happy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "행복한",
+          "ex": "I am happy today.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "너와 나",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "boy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소년",
+          "ex": "The boy is my friend.",
+          "tip": ""
+        },
+        {
+          "en": "small",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "작은",
+          "ex": "The cat is small.",
+          "tip": ""
+        },
+        {
+          "en": "tall",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "키가 큰",
+          "ex": "My brother is tall.",
+          "tip": ""
+        },
+        {
+          "en": "blue",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "파란색",
+          "ex": "My bag is blue.",
+          "tip": ""
+        },
+        {
+          "en": "pink",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "분홍색",
+          "ex": "The flower is pink.",
+          "tip": ""
+        },
+        {
+          "en": "friend",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "친구",
+          "ex": "She is my friend.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "우리 가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "family",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가족",
+          "ex": "I love my family.",
+          "tip": ""
+        },
+        {
+          "en": "grandpa",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "할아버지",
+          "ex": "My grandpa is old.",
+          "tip": ""
+        },
+        {
+          "en": "grandma",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "할머니",
+          "ex": "My grandma makes cookies.",
+          "tip": ""
+        },
+        {
+          "en": "sister",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "언니, 누나, 여동생",
+          "ex": "My sister is five.",
+          "tip": ""
+        },
+        {
+          "en": "dad",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아빠",
+          "ex": "My dad is a cook.",
+          "tip": ""
+        },
+        {
+          "en": "mom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "엄마",
+          "ex": "My mom is kind.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "우리 가족이 좋아요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "he",
+          "ipa": "",
+          "pos": "대명사",
+          "ko": "그는",
+          "ex": "He is my brother.",
+          "tip": ""
+        },
+        {
+          "en": "she",
+          "ipa": "",
+          "pos": "대명사",
+          "ko": "그녀는",
+          "ex": "She is my teacher.",
+          "tip": ""
+        },
+        {
+          "en": "brother",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "형, 오빠, 남동생",
+          "ex": "My brother plays with me.",
+          "tip": ""
+        },
+        {
+          "en": "firefighter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소방관",
+          "ex": "A firefighter is brave.",
+          "tip": ""
+        },
+        {
+          "en": "teacher",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선생님",
+          "ex": "My teacher is happy.",
+          "tip": ""
+        },
+        {
+          "en": "student",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "학생",
+          "ex": "I am a student.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "아이들의 놀이",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "play",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "놀다",
+          "ex": "Let's play in the room.",
+          "tip": ""
+        },
+        {
+          "en": "hide-and-seek",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숨바꼭질",
+          "ex": "We play hide-and-seek.",
+          "tip": ""
+        },
+        {
+          "en": "rock-paper-scissors",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가위바위보",
+          "ex": "Let's play rock-paper-scissors.",
+          "tip": ""
+        },
+        {
+          "en": "tag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "술래잡기",
+          "ex": "We run and play tag.",
+          "tip": ""
+        },
+        {
+          "en": "jump rope",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "줄넘기",
+          "ex": "I can do jump rope.",
+          "tip": ""
+        },
+        {
+          "en": "hopscotch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사방치기",
+          "ex": "She draws hopscotch on the ground.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "놀이터에서",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "playground",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "놀이터",
+          "ex": "The playground is big.",
+          "tip": ""
+        },
+        {
+          "en": "see-saw",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시소",
+          "ex": "I play on the see-saw.",
+          "tip": ""
+        },
+        {
+          "en": "slide",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미끄럼틀",
+          "ex": "The slide is fun.",
+          "tip": ""
+        },
+        {
+          "en": "merry-go-round",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "회전판, 회전목마",
+          "ex": "We ride the merry-go-round.",
+          "tip": ""
+        },
+        {
+          "en": "up",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "위로",
+          "ex": "The cat goes up.",
+          "tip": ""
+        },
+        {
+          "en": "down",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "아래로",
+          "ex": "The ball comes down.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "정글 속으로",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "jungle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정글",
+          "ex": "The jungle is green.",
+          "tip": ""
+        },
+        {
+          "en": "monkey",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "원숭이",
+          "ex": "A monkey is in the tree.",
+          "tip": ""
+        },
+        {
+          "en": "lizard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도마뱀",
+          "ex": "The lizard is small.",
+          "tip": ""
+        },
+        {
+          "en": "crocodile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "악어",
+          "ex": "The crocodile has big teeth.",
+          "tip": ""
+        },
+        {
+          "en": "snake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뱀",
+          "ex": "The snake is long.",
+          "tip": ""
+        },
+        {
+          "en": "see",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보다",
+          "ex": "I see a monkey.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "배고픈 동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hungry",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "배고픈",
+          "ex": "The dog is hungry.",
+          "tip": ""
+        },
+        {
+          "en": "grass",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "풀",
+          "ex": "The cow eats grass.",
+          "tip": ""
+        },
+        {
+          "en": "leaf",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나뭇잎",
+          "ex": "A leaf is green.",
+          "tip": ""
+        },
+        {
+          "en": "fly",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파리",
+          "ex": "A fly is on the cake.",
+          "tip": ""
+        },
+        {
+          "en": "meat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고기",
+          "ex": "The lion eats meat.",
+          "tip": ""
+        },
+        {
+          "en": "worm",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌레",
+          "ex": "The bird eats a worm.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "이것은 무엇일까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "monitor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모니터",
+          "ex": "The monitor is big.",
+          "tip": ""
+        },
+        {
+          "en": "mouse",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마우스",
+          "ex": "I use a mouse.",
+          "tip": ""
+        },
+        {
+          "en": "keyboard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "키보드",
+          "ex": "This keyboard is white.",
+          "tip": ""
+        },
+        {
+          "en": "speaker",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스피커",
+          "ex": "The speaker is loud.",
+          "tip": ""
+        },
+        {
+          "en": "headset",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "헤드셋",
+          "ex": "I put on my headset.",
+          "tip": ""
+        },
+        {
+          "en": "computer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "컴퓨터",
+          "ex": "My computer is new.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "어디에나 있는 직사각형",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "rectangle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직사각형",
+          "ex": "A book is a rectangle.",
+          "tip": ""
+        },
+        {
+          "en": "picture",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그림",
+          "ex": "I draw a picture.",
+          "tip": ""
+        },
+        {
+          "en": "book",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책",
+          "ex": "This book is fun.",
+          "tip": ""
+        },
+        {
+          "en": "clock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시계",
+          "ex": "The clock is on the wall.",
+          "tip": ""
+        },
+        {
+          "en": "TV",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "텔레비전",
+          "ex": "We watch TV.",
+          "tip": ""
+        },
+        {
+          "en": "table",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탁자",
+          "ex": "My bag is on the table.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "무지개 과일",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "strawberry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "딸기",
+          "ex": "I like strawberries.",
+          "tip": ""
+        },
+        {
+          "en": "orange",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오렌지",
+          "ex": "The orange is sweet.",
+          "tip": ""
+        },
+        {
+          "en": "banana",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바나나",
+          "ex": "A banana is yellow.",
+          "tip": ""
+        },
+        {
+          "en": "kiwi",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "키위",
+          "ex": "The kiwi is green.",
+          "tip": ""
+        },
+        {
+          "en": "blueberry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "블루베리",
+          "ex": "A blueberry is small.",
+          "tip": ""
+        },
+        {
+          "en": "grape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포도",
+          "ex": "I eat a grape.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "물을 주세요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sweet",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "달콤한",
+          "ex": "The cake is sweet.",
+          "tip": ""
+        },
+        {
+          "en": "sour",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "신, 시큼한",
+          "ex": "The lemon is sour.",
+          "tip": ""
+        },
+        {
+          "en": "salty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "짠, 짭짤한",
+          "ex": "The soup is salty.",
+          "tip": ""
+        },
+        {
+          "en": "bitter",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "쓴",
+          "ex": "This coffee is bitter.",
+          "tip": ""
+        },
+        {
+          "en": "spicy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매운, 자극적인 맛의",
+          "ex": "The food is spicy.",
+          "tip": ""
+        },
+        {
+          "en": "pepper",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고추",
+          "ex": "A pepper is red.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

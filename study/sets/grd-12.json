@@ -1,0 +1,866 @@
+{
+  "id": "grd-12",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "나를 봐요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "smile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미소",
+          "ex": "I have a big smile on my face.",
+          "tip": ""
+        },
+        {
+          "en": "face",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "얼굴",
+          "ex": "I have a big smile on my face.",
+          "tip": ""
+        },
+        {
+          "en": "hand",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손",
+          "ex": "My hands are on the tree branch.",
+          "tip": ""
+        },
+        {
+          "en": "leg",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "다리",
+          "ex": "My legs are around the tree branch, too.",
+          "tip": ""
+        },
+        {
+          "en": "foot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발",
+          "ex": "My feet are above the tree branch.",
+          "tip": ""
+        },
+        {
+          "en": "climb",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "오르다",
+          "ex": "I can climb a tree!",
+          "tip": ""
+        },
+        {
+          "en": "branch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나뭇가지",
+          "ex": "I’m hanging on a tree branch.",
+          "tip": ""
+        },
+        {
+          "en": "tree",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나무",
+          "ex": "I can climb a tree!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "페이스 페인팅",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "eye",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "눈",
+          "ex": "This girl has brown eyes.",
+          "tip": ""
+        },
+        {
+          "en": "nose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코",
+          "ex": "There’s black paint on her nose, too.",
+          "tip": ""
+        },
+        {
+          "en": "mouth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "입",
+          "ex": "She has pink and black paint on her mouth.",
+          "tip": ""
+        },
+        {
+          "en": "ear",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "귀",
+          "ex": "She doesn’t have any paint on her ears.",
+          "tip": ""
+        },
+        {
+          "en": "hair",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "머리카락",
+          "ex": "She has long hair.",
+          "tip": ""
+        },
+        {
+          "en": "ribbon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "리본, 끈",
+          "ex": "She has purple, orange, and white ribbons in her hair.",
+          "tip": ""
+        },
+        {
+          "en": "black",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "검은",
+          "ex": "There’s black paint around her eyes.",
+          "tip": ""
+        },
+        {
+          "en": "long",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "긴",
+          "ex": "She has long hair.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "동물의 신체 부위들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꼬리",
+          "ex": "Does the shark have a tail, Lara?",
+          "tip": ""
+        },
+        {
+          "en": "paw",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(동물의) 발",
+          "ex": "It has four paws.",
+          "tip": ""
+        },
+        {
+          "en": "tooth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이, 이빨",
+          "ex": "It has about 50 teeth.",
+          "tip": ""
+        },
+        {
+          "en": "fin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지느러미",
+          "ex": "It has fins, too.",
+          "tip": ""
+        },
+        {
+          "en": "wing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날개",
+          "ex": "It has two red wings.",
+          "tip": ""
+        },
+        {
+          "en": "two",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "둘",
+          "ex": "It has two red wings.",
+          "tip": ""
+        },
+        {
+          "en": "three",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "셋",
+          "ex": "One, two, three, four.",
+          "tip": ""
+        },
+        {
+          "en": "four",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "넷",
+          "ex": "It has four paws.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "교복들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "skirt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "치마",
+          "ex": "Our skirts are blue.",
+          "tip": ""
+        },
+        {
+          "en": "pants",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바지",
+          "ex": "We don’t wear pants.",
+          "tip": ""
+        },
+        {
+          "en": "blouse",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "블라우스",
+          "ex": "Our blouses are white.",
+          "tip": ""
+        },
+        {
+          "en": "T-shirt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "티셔츠",
+          "ex": "We don’t wear T-shirts.",
+          "tip": ""
+        },
+        {
+          "en": "socks",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양말",
+          "ex": "Our socks are white.",
+          "tip": ""
+        },
+        {
+          "en": "shoes",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "신발",
+          "ex": "Our shoes are black.",
+          "tip": ""
+        },
+        {
+          "en": "elementary school",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "초등학교",
+          "ex": "We are elementary school students.",
+          "tip": ""
+        },
+        {
+          "en": "school uniform",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교복",
+          "ex": "We have school uniforms.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "겨울 의복",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "warm",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "따뜻한",
+          "ex": "Her clothes are warm.",
+          "tip": ""
+        },
+        {
+          "en": "coat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "외투, 코트",
+          "ex": "Her coat keeps her warm.",
+          "tip": ""
+        },
+        {
+          "en": "boots",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부츠",
+          "ex": "Her boots are brown.",
+          "tip": ""
+        },
+        {
+          "en": "hat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모자",
+          "ex": "She has a hat on her head.",
+          "tip": ""
+        },
+        {
+          "en": "sweater",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스웨터",
+          "ex": "She wears her coat with a sweater and warm pants.",
+          "tip": ""
+        },
+        {
+          "en": "dress",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "드레스",
+          "ex": "She doesn’t wear a dress.",
+          "tip": ""
+        },
+        {
+          "en": "clothes",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "옷",
+          "ex": "Her clothes are warm.",
+          "tip": ""
+        },
+        {
+          "en": "cold",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "추운",
+          "ex": "It’s too cold for a dress!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "여름 의복",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "new",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "새로운",
+          "ex": "I have a new bag.",
+          "tip": ""
+        },
+        {
+          "en": "small",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "작은",
+          "ex": "My blue hat is too small.",
+          "tip": ""
+        },
+        {
+          "en": "big",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "큰",
+          "ex": "A big, yellow hat?",
+          "tip": ""
+        },
+        {
+          "en": "shorts",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "반바지",
+          "ex": "You also have nice shorts.",
+          "tip": ""
+        },
+        {
+          "en": "pretty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "예쁜",
+          "ex": "It’s a pretty color.",
+          "tip": ""
+        },
+        {
+          "en": "old",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "낡은, 오래된",
+          "ex": "I have an old blue coat.",
+          "tip": ""
+        },
+        {
+          "en": "yellow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "노란",
+          "ex": "A big, yellow hat?",
+          "tip": ""
+        },
+        {
+          "en": "bag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가방",
+          "ex": "I have a new bag.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "제이슨이 무엇을 할 수 있나요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "read",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "읽다",
+          "ex": "He can read and speak English.",
+          "tip": ""
+        },
+        {
+          "en": "speak English",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "영어를 말하다",
+          "ex": "He can read and speak English.",
+          "tip": ""
+        },
+        {
+          "en": "write",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쓰다",
+          "ex": "He uses his hands to write.",
+          "tip": ""
+        },
+        {
+          "en": "cook",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "요리하다",
+          "ex": "He can cook.",
+          "tip": ""
+        },
+        {
+          "en": "swim",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수영하다",
+          "ex": "He uses his arms and legs to swim.",
+          "tip": ""
+        },
+        {
+          "en": "listen to music",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "음악을 듣다",
+          "ex": "He can listen to music.",
+          "tip": ""
+        },
+        {
+          "en": "pool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수영장",
+          "ex": "Jason is in the pool.",
+          "tip": ""
+        },
+        {
+          "en": "room",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "방",
+          "ex": "Jason is in his room.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "특별한 화가",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "paint",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "그림을 그리다",
+          "ex": "Pockets can paint with his hands and feet.",
+          "tip": ""
+        },
+        {
+          "en": "color",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "색칠하다",
+          "ex": "He can’t color between the lines.",
+          "tip": ""
+        },
+        {
+          "en": "draw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "그리다",
+          "ex": "He can’t draw.",
+          "tip": ""
+        },
+        {
+          "en": "sing",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "노래하다",
+          "ex": "He can’t sing.",
+          "tip": ""
+        },
+        {
+          "en": "dance",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "춤을 추다",
+          "ex": "He can’t dance or speak!",
+          "tip": ""
+        },
+        {
+          "en": "buy",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사다",
+          "ex": "People can buy his paintings.",
+          "tip": ""
+        },
+        {
+          "en": "artist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화가",
+          "ex": "He is an artist.",
+          "tip": ""
+        },
+        {
+          "en": "line",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선",
+          "ex": "He can’t color between the lines.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "나의 음악 밴드",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "band",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밴드",
+          "ex": "We want new friends in our band.",
+          "tip": ""
+        },
+        {
+          "en": "guitar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기타",
+          "ex": "I can sing and play the guitar.",
+          "tip": ""
+        },
+        {
+          "en": "trumpet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "트럼펫",
+          "ex": "My sister Jacinta can play the trumpet.",
+          "tip": ""
+        },
+        {
+          "en": "drum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북, 드럼",
+          "ex": "Our friend Bea can play the drums.",
+          "tip": ""
+        },
+        {
+          "en": "piano",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "피아노",
+          "ex": "Can you play the piano?",
+          "tip": ""
+        },
+        {
+          "en": "recorder",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "리코더",
+          "ex": "Can you play the recorder?",
+          "tip": ""
+        },
+        {
+          "en": "music",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "음악",
+          "ex": "We can play great music!",
+          "tip": ""
+        },
+        {
+          "en": "join",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "함께 하다",
+          "ex": "So come and join us!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "축구하기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "play",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(…와 특정 경기를) 하다",
+          "ex": "We can’t play hockey.",
+          "tip": ""
+        },
+        {
+          "en": "baseball",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "야구",
+          "ex": "We can’t play baseball.",
+          "tip": ""
+        },
+        {
+          "en": "basketball",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "농구",
+          "ex": "We can’t play basketball.",
+          "tip": ""
+        },
+        {
+          "en": "hockey",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "하키",
+          "ex": "We can’t play hockey.",
+          "tip": ""
+        },
+        {
+          "en": "tennis",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "테니스",
+          "ex": "We can’t play tennis.",
+          "tip": ""
+        },
+        {
+          "en": "soccer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축구",
+          "ex": "We are playing soccer.",
+          "tip": ""
+        },
+        {
+          "en": "number",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(번호가 붙어 있는 것의) …번",
+          "ex": "I’m number three.",
+          "tip": ""
+        },
+        {
+          "en": "time",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시간",
+          "ex": "We are having a good time!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "보사볼 하기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "jump",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뛰다, 점프하다",
+          "ex": "He’s jumping and kicking the ball.",
+          "tip": ""
+        },
+        {
+          "en": "hit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "때리다, 치다",
+          "ex": "Bossaball players can jump and hit the ball with their hands.",
+          "tip": ""
+        },
+        {
+          "en": "kick",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "차다",
+          "ex": "He’s jumping and kicking the ball.",
+          "tip": ""
+        },
+        {
+          "en": "throw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "던지다",
+          "ex": "The players aren’t throwing the ball.",
+          "tip": ""
+        },
+        {
+          "en": "run",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "달리다",
+          "ex": "They aren’t running or catching it.",
+          "tip": ""
+        },
+        {
+          "en": "catch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잡다",
+          "ex": "They aren’t running or catching it.",
+          "tip": ""
+        },
+        {
+          "en": "sport",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스포츠",
+          "ex": "Bossaball is a cool, new sport.",
+          "tip": ""
+        },
+        {
+          "en": "player",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선수",
+          "ex": "The players aren’t throwing the ball.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "내가 가장 좋아하는 팀",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "watch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보다",
+          "ex": "Are you watching the soccer game?",
+          "tip": ""
+        },
+        {
+          "en": "game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경기",
+          "ex": "Are you watching the soccer game?",
+          "tip": ""
+        },
+        {
+          "en": "team",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "팀",
+          "ex": "The team isn’t playing well.",
+          "tip": ""
+        },
+        {
+          "en": "win",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이기다",
+          "ex": "Are they winning?",
+          "tip": ""
+        },
+        {
+          "en": "lose",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지다",
+          "ex": "They’re losing—seven to three.",
+          "tip": ""
+        },
+        {
+          "en": "best",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "최고의",
+          "ex": "Is their best player playing?",
+          "tip": ""
+        },
+        {
+          "en": "soccer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축구",
+          "ex": "Are you watching the soccer game?",
+          "tip": ""
+        },
+        {
+          "en": "go out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "나가다",
+          "ex": "Come on, let’s go out and play soccer with me!",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

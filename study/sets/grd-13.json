@@ -1,0 +1,866 @@
+{
+  "id": "grd-13",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "아일랜드의 장소들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "library",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도서관",
+          "ex": "They are at the library.",
+          "tip": ""
+        },
+        {
+          "en": "read a book",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "책을 읽다",
+          "ex": "I read a book before bed.",
+          "tip": ""
+        },
+        {
+          "en": "building",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건물",
+          "ex": "Look at the old building.",
+          "tip": ""
+        },
+        {
+          "en": "place",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장소",
+          "ex": "What is this place?",
+          "tip": ""
+        },
+        {
+          "en": "movie theater",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영화관",
+          "ex": "It is a movie theater.",
+          "tip": ""
+        },
+        {
+          "en": "zoo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동물원",
+          "ex": "We are at the zoo.",
+          "tip": ""
+        },
+        {
+          "en": "animal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동물",
+          "ex": "Look at the animals.",
+          "tip": ""
+        },
+        {
+          "en": "people",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사람들",
+          "ex": "Where are the people?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "나의 동네",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "town",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마을",
+          "ex": "My town is great.",
+          "tip": ""
+        },
+        {
+          "en": "park",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공원",
+          "ex": "There are nice parks and markets.",
+          "tip": ""
+        },
+        {
+          "en": "market",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시장",
+          "ex": "There are nice parks and markets.",
+          "tip": ""
+        },
+        {
+          "en": "toy shop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장난감 가게",
+          "ex": "That is a cool toy shop.",
+          "tip": ""
+        },
+        {
+          "en": "pool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수영장",
+          "ex": "There’s also a big pool!",
+          "tip": ""
+        },
+        {
+          "en": "playground",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "놀이터, 운동장",
+          "ex": "My favorite place is the playground.",
+          "tip": ""
+        },
+        {
+          "en": "lots of",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "수많은",
+          "ex": "It has lots of toys and games.",
+          "tip": ""
+        },
+        {
+          "en": "different",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "다른",
+          "ex": "There are lots of different colors.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "런던의 장소들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "dancer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무용가, 댄서",
+          "ex": "We can listen to music and watch dancers at the theater.",
+          "tip": ""
+        },
+        {
+          "en": "look at",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 보다",
+          "ex": "Look at that big clock!",
+          "tip": ""
+        },
+        {
+          "en": "have fun",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "즐거운 시간을 보내다",
+          "ex": "We can play and have fun at the park!",
+          "tip": ""
+        },
+        {
+          "en": "take a picture",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사진을 찍다",
+          "ex": "Let's take a picture of Big Ben.",
+          "tip": ""
+        },
+        {
+          "en": "eat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "먹다",
+          "ex": "Let’s eat and drink at the café!",
+          "tip": ""
+        },
+        {
+          "en": "drink",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "마시다",
+          "ex": "Let’s eat and drink at the café!",
+          "tip": ""
+        },
+        {
+          "en": "cafe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "카페",
+          "ex": "Let’s eat and drink at the café!",
+          "tip": ""
+        },
+        {
+          "en": "painting",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그림",
+          "ex": "We can look at pretty paintings there!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "토마토 축제",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "strawberry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "딸기",
+          "ex": "Are they throwing strawberries?",
+          "tip": ""
+        },
+        {
+          "en": "mango",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "망고",
+          "ex": "Are they throwing mangoes?",
+          "tip": ""
+        },
+        {
+          "en": "tomato",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토마토",
+          "ex": "They are throwing tomatoes!",
+          "tip": ""
+        },
+        {
+          "en": "festival",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축제",
+          "ex": "It’s the Tomato Festival in Spain.",
+          "tip": ""
+        },
+        {
+          "en": "street",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거리",
+          "ex": "The streets and people need cleaning.",
+          "tip": ""
+        },
+        {
+          "en": "clean",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "청소하다",
+          "ex": "The streets and people need cleaning.",
+          "tip": ""
+        },
+        {
+          "en": "hose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호스",
+          "ex": "The firefighters use their hoses to wash down the streets and people.",
+          "tip": ""
+        },
+        {
+          "en": "firefighter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소방관",
+          "ex": "The firefighters use their hoses to wash down the streets and people.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "세계의 음식들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cheese",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "치즈",
+          "ex": "They make cheese with milk.",
+          "tip": ""
+        },
+        {
+          "en": "milk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우유",
+          "ex": "They make cheese with milk.",
+          "tip": ""
+        },
+        {
+          "en": "bread",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빵",
+          "ex": "Many people eat cheese with bread.",
+          "tip": ""
+        },
+        {
+          "en": "meat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고기",
+          "ex": "Many people eat meat and chicken with rice in Singapore.",
+          "tip": ""
+        },
+        {
+          "en": "chicken",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "닭, 닭고기",
+          "ex": "There’s a popular dish called Hainanese Chicken Rice.",
+          "tip": ""
+        },
+        {
+          "en": "juice",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주스",
+          "ex": "It’s drinking some juice!",
+          "tip": ""
+        },
+        {
+          "en": "rice",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쌀, 밥",
+          "ex": "There’s a popular dish called Hainanese Chicken Rice.",
+          "tip": ""
+        },
+        {
+          "en": "fruit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과일",
+          "ex": "There are many fruits like mangoes!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "사탕 가게",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "candy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사탕, 캔디",
+          "ex": "Let’s get candy instead.",
+          "tip": ""
+        },
+        {
+          "en": "store",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가게",
+          "ex": "Let’s go to the candy store!",
+          "tip": ""
+        },
+        {
+          "en": "ice cream",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아이스크림",
+          "ex": "Mmm … ice cream.",
+          "tip": ""
+        },
+        {
+          "en": "chocolate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "초콜릿",
+          "ex": "Let’s see … Is there any chocolate?",
+          "tip": ""
+        },
+        {
+          "en": "lemonade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "레모네이드",
+          "ex": "No, but there’s lemonade.",
+          "tip": ""
+        },
+        {
+          "en": "cookie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쿠키, 과자",
+          "ex": "Let’s just have some cookies.",
+          "tip": ""
+        },
+        {
+          "en": "apple",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사과",
+          "ex": "Are there any apple or orange candy?",
+          "tip": ""
+        },
+        {
+          "en": "orange",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오렌지",
+          "ex": "Are there any apple or orange candy?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "암벽 등반",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "climb",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "오르다",
+          "ex": "Can you climb a tree?",
+          "tip": ""
+        },
+        {
+          "en": "rock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바위, 암벽",
+          "ex": "The rock is huge.",
+          "tip": ""
+        },
+        {
+          "en": "tree",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나무",
+          "ex": "Can you climb a tree?",
+          "tip": ""
+        },
+        {
+          "en": "flower",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꽃",
+          "ex": "There are no trees and flowers.",
+          "tip": ""
+        },
+        {
+          "en": "river",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "강",
+          "ex": "He can see the river.",
+          "tip": ""
+        },
+        {
+          "en": "water",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물",
+          "ex": "He drinks some water.",
+          "tip": ""
+        },
+        {
+          "en": "huge",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "큰, 거대한",
+          "ex": "The rock is huge.",
+          "tip": ""
+        },
+        {
+          "en": "top",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정상, 꼭대기",
+          "ex": "He is climbing to the top.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "고비사막",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hot",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "더운",
+          "ex": "That’s hot!",
+          "tip": ""
+        },
+        {
+          "en": "cold",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "추운",
+          "ex": "That’s cold!",
+          "tip": ""
+        },
+        {
+          "en": "sunny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "화창한",
+          "ex": "Today, it’s sunny and dry in the desert.",
+          "tip": ""
+        },
+        {
+          "en": "dry",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "건조한",
+          "ex": "These animals like dry places.",
+          "tip": ""
+        },
+        {
+          "en": "rainy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비가 오는",
+          "ex": "It’s not rainy.",
+          "tip": ""
+        },
+        {
+          "en": "wet",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "습한",
+          "ex": "They don’t like wet places.",
+          "tip": ""
+        },
+        {
+          "en": "desert",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사막",
+          "ex": "Camels like the desert.",
+          "tip": ""
+        },
+        {
+          "en": "camel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "낙타",
+          "ex": "Camels like the desert.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "사계절",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "season",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "계절",
+          "ex": "What’s your favorite season?",
+          "tip": ""
+        },
+        {
+          "en": "spring",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "봄",
+          "ex": "In spring, I like looking at the pretty flowers.",
+          "tip": ""
+        },
+        {
+          "en": "summer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여름",
+          "ex": "In summer, I don’t play inside.",
+          "tip": ""
+        },
+        {
+          "en": "autumn",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가을",
+          "ex": "In autumn, it’s not hot.",
+          "tip": ""
+        },
+        {
+          "en": "winter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "겨울",
+          "ex": "In winter, it’s cold outside.",
+          "tip": ""
+        },
+        {
+          "en": "stay at home",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "집에 머무르다",
+          "ex": "We stay at home.",
+          "tip": ""
+        },
+        {
+          "en": "inside",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안에, 내부에",
+          "ex": "In summer, I don’t play inside.",
+          "tip": ""
+        },
+        {
+          "en": "outside",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밖에",
+          "ex": "In winter, it’s cold outside.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "페드로의 일주일 스케줄",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "Monday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "월요일",
+          "ex": "He has art lessons on Mondays.",
+          "tip": ""
+        },
+        {
+          "en": "Tuesday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화요일",
+          "ex": "He plays basketball on Tuesdays and Thursdays.",
+          "tip": ""
+        },
+        {
+          "en": "Wednesday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수요일",
+          "ex": "He has music lessons on Wednesdays.",
+          "tip": ""
+        },
+        {
+          "en": "Thursday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목요일",
+          "ex": "He plays basketball on Tuesdays and Thursdays.",
+          "tip": ""
+        },
+        {
+          "en": "Friday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "금요일",
+          "ex": "So he can listen to music on Friday nights.",
+          "tip": ""
+        },
+        {
+          "en": "Saturday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토요일",
+          "ex": "He can play with his friends on Saturdays and Sundays!",
+          "tip": ""
+        },
+        {
+          "en": "week",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주중, 평일",
+          "ex": "Pedro is busy during the week.",
+          "tip": ""
+        },
+        {
+          "en": "weekend",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주말",
+          "ex": "What do you do on the weekends?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "황의 하루",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "get up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "일어나다",
+          "ex": "When do you get up?",
+          "tip": ""
+        },
+        {
+          "en": "get dressed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "옷을 입다",
+          "ex": "Every day, Huang gets up and gets dressed.",
+          "tip": ""
+        },
+        {
+          "en": "have breakfast",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "아침을 먹다",
+          "ex": "He has breakfast with his family.",
+          "tip": ""
+        },
+        {
+          "en": "have lunch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "점심을 먹다",
+          "ex": "Then, he has lunch with his friends.",
+          "tip": ""
+        },
+        {
+          "en": "have dinner",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "저녁을 먹다",
+          "ex": "Then, they have dinner together.",
+          "tip": ""
+        },
+        {
+          "en": "go to bed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잠자리에 들다, 자다",
+          "ex": "Finally, Huang goes to bed.",
+          "tip": ""
+        },
+        {
+          "en": "go to school",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "학교에 가다",
+          "ex": "Then, he goes to school in his mom’s car.",
+          "tip": ""
+        },
+        {
+          "en": "go home",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "집에 가다",
+          "ex": "After school, Huang goes home.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "키라의 바쁜 하루",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "in the morning",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아침에",
+          "ex": "In the morning, we’re having breakfast at Luna Café.",
+          "tip": ""
+        },
+        {
+          "en": "at midday",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정오에",
+          "ex": "At midday, we’re going to the museum to see the new paintings.",
+          "tip": ""
+        },
+        {
+          "en": "in the afternoon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오후에",
+          "ex": "Then, in the afternoon, we’re going to the park.",
+          "tip": ""
+        },
+        {
+          "en": "in the evening",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "저녁에",
+          "ex": "In the evening, we can have dinner.",
+          "tip": ""
+        },
+        {
+          "en": "at night",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밤에",
+          "ex": "We can come home at night.",
+          "tip": ""
+        },
+        {
+          "en": "at midnight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "한밤중에, 자정에",
+          "ex": "The party started at midnight.",
+          "tip": ""
+        },
+        {
+          "en": "museum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "박물관",
+          "ex": "At midday, we’re going to the museum to see the new paintings.",
+          "tip": ""
+        },
+        {
+          "en": "sleepy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "졸리는",
+          "ex": "I’m so sleepy!",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

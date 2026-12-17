@@ -1,0 +1,206 @@
+{
+  "id": "rd-21",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "꿈속 바다",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "sea", "ipa": "", "pos": "명사", "ko": "바다", "ex": "I swim in the sea.", "tip": "비슷한 말: ocean" },
+        { "en": "fish", "ipa": "", "pos": "명사", "ko": "물고기", "ex": "A fish swims in the sea.", "tip": "" },
+        { "en": "shark", "ipa": "", "pos": "명사", "ko": "상어", "ex": "A shark has sharp teeth.", "tip": "" },
+        { "en": "coral", "ipa": "", "pos": "명사", "ko": "산호", "ex": "The coral is in the sea.", "tip": "" },
+        { "en": "scary", "ipa": "", "pos": "형용사", "ko": "무서운", "ex": "The shark looks scary.", "tip": "비슷한 말: frightening" },
+        { "en": "dream", "ipa": "", "pos": "명사", "ko": "꿈", "ex": "I saw a shark in my dream.", "tip": "" },
+        { "en": "swim", "ipa": "", "pos": "동사", "ko": "헤엄치다", "ex": "I can swim fast.", "tip": "" },
+        { "en": "pretty", "ipa": "", "pos": "형용사", "ko": "예쁜", "ex": "The coral is pretty.", "tip": "비슷한 말: beautiful" },
+        { "en": "phew", "ipa": "", "pos": "감탄사", "ko": "휴 (안도감을 나타내는 소리)", "ex": "Phew! It was only a dream.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "내 강아지의 하루",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "wake up", "say": "wake up", "ipa": "", "pos": "표현", "ko": "(잠에서) 깨다", "ex": "I wake up at seven.", "tip": "" },
+        { "en": "eat", "ipa": "", "pos": "동사", "ko": "먹다", "ex": "I eat breakfast with my pup.", "tip": "" },
+        { "en": "sing", "ipa": "", "pos": "동사", "ko": "노래하다", "ex": "The bird can sing.", "tip": "" },
+        { "en": "play ball", "say": "play ball", "ipa": "", "pos": "표현", "ko": "공놀이를 하다", "ex": "Let's play ball in the park.", "tip": "" },
+        { "en": "go to bed", "say": "go to bed", "ipa": "", "pos": "표현", "ko": "잠자리에 들다", "ex": "I go to bed at nine.", "tip": "반대말: wake up" },
+        { "en": "breakfast", "ipa": "", "pos": "명사", "ko": "아침 식사", "ex": "Breakfast is ready.", "tip": "" },
+        { "en": "with", "say": "with my pup", "ipa": "", "pos": "전치사", "ko": "~와 함께", "ex": "I play with my pup.", "tip": "" },
+        { "en": "song", "ipa": "", "pos": "명사", "ko": "노래", "ex": "This song is about a dog.", "tip": "" },
+        { "en": "good night", "ipa": "", "pos": "표현", "ko": "잘 자", "ex": "Good night, Mom!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "우리 가족 소개",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "tall", "ipa": "", "pos": "형용사", "ko": "키가 큰", "ex": "My father is tall.", "tip": "반대말: short" },
+        { "en": "thin", "ipa": "", "pos": "형용사", "ko": "마른", "ex": "My aunt is thin.", "tip": "반대말: fat" },
+        { "en": "cute", "ipa": "", "pos": "형용사", "ko": "귀여운", "ex": "The baby is cute.", "tip": "" },
+        { "en": "handsome", "ipa": "", "pos": "형용사", "ko": "잘생긴", "ex": "My uncle is handsome.", "tip": "" },
+        { "en": "grandmother", "ipa": "", "pos": "명사", "ko": "할머니", "ex": "My grandmother bakes cookies.", "tip": "" },
+        { "en": "grandfather", "ipa": "", "pos": "명사", "ko": "할아버지", "ex": "My grandfather tells funny stories.", "tip": "" },
+        { "en": "meet", "ipa": "", "pos": "동사", "ko": "만나다", "ex": "Come and meet my family.", "tip": "" },
+        { "en": "great", "ipa": "", "pos": "형용사", "ko": "멋진", "ex": "That is a great picture.", "tip": "" },
+        { "en": "family", "ipa": "", "pos": "명사", "ko": "가족", "ex": "This is my family.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "아빠와 나",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "wash", "ipa": "", "pos": "동사", "ko": "씻다, 닦다", "ex": "I wash the car with Dad.", "tip": "" },
+        { "en": "paint", "ipa": "", "pos": "동사", "ko": "페인트칠하다", "ex": "We paint the fence white.", "tip": "" },
+        { "en": "read", "ipa": "", "pos": "동사", "ko": "읽다", "ex": "Dad and I read a book.", "tip": "" },
+        { "en": "take a nap", "say": "take a nap", "ipa": "", "pos": "표현", "ko": "낮잠을 자다", "ex": "We take a nap in the afternoon.", "tip": "" },
+        { "en": "fence", "ipa": "", "pos": "명사", "ko": "울타리", "ex": "The fence is white.", "tip": "" },
+        { "en": "car", "ipa": "", "pos": "명사", "ko": "자동차", "ex": "The car is in the yard.", "tip": "" },
+        { "en": "like", "ipa": "", "pos": "동사", "ko": "좋아하다", "ex": "I like Sundays.", "tip": "" },
+        { "en": "best", "ipa": "", "pos": "부사", "ko": "가장, 제일 좋은", "ex": "I like Saturday best.", "tip": "like ~ best: ~을 가장 좋아하다" },
+        { "en": "too", "ipa": "", "pos": "부사", "ko": "~도, ~ 또한", "ex": "I like pizza, too.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "쌍둥이 헨리와 해리",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "twin", "ipa": "", "pos": "명사", "ko": "쌍둥이 중의 하나", "ex": "Henry is a twin.", "tip": "" },
+        { "en": "bat", "ipa": "", "pos": "명사", "ko": "(야구) 방망이", "ex": "I have a new bat.", "tip": "" },
+        { "en": "glove", "ipa": "", "pos": "명사", "ko": "(야구) 글러브", "ex": "Harry has a big glove.", "tip": "" },
+        { "en": "scooter", "ipa": "", "pos": "명사", "ko": "킥보드", "ex": "They ride a scooter.", "tip": "" },
+        { "en": "tent", "ipa": "", "pos": "명사", "ko": "텐트", "ex": "We sleep in a tent.", "tip": "" },
+        { "en": "bunk bed", "ipa": "", "pos": "명사", "ko": "2층 침대", "ex": "Henry sleeps in a bunk bed.", "tip": "" },
+        { "en": "everything", "ipa": "", "pos": "명사", "ko": "모든 것", "ex": "They share everything.", "tip": "" },
+        { "en": "sleep", "ipa": "", "pos": "동사", "ko": "잠을 자다", "ex": "The twins sleep at nine.", "tip": "" },
+        { "en": "they", "ipa": "", "pos": "대명사", "ko": "그들, 그것들", "ex": "They are brothers.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "좋아하는 운동",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "sports", "ipa": "", "pos": "명사", "ko": "스포츠, 운동", "ex": "I like sports.", "tip": "" },
+        { "en": "baseball", "ipa": "", "pos": "명사", "ko": "야구", "ex": "We play baseball on Saturdays.", "tip": "" },
+        { "en": "basketball", "ipa": "", "pos": "명사", "ko": "농구", "ex": "Basketball is fun.", "tip": "" },
+        { "en": "soccer", "ipa": "", "pos": "명사", "ko": "축구", "ex": "Let's play soccer after school.", "tip": "" },
+        { "en": "tennis", "ipa": "", "pos": "명사", "ko": "테니스", "ex": "She plays tennis well.", "tip": "" },
+        { "en": "catch", "ipa": "", "pos": "명사", "ko": "캐치볼 놀이", "ex": "Let's play catch.", "tip": "play catch: 캐치볼을 하다" },
+        { "en": "love", "ipa": "", "pos": "동사", "ko": "아주 좋아하다", "ex": "We love sports.", "tip": "like보다 더 좋아하는 느낌" },
+        { "en": "play", "ipa": "", "pos": "동사", "ko": "(놀이·경기 등을) 하다", "ex": "I play ball with my friends.", "tip": "" },
+        { "en": "we", "ipa": "", "pos": "대명사", "ko": "우리", "ex": "We play together every day.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "동물들의 재주",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "swim", "ipa": "", "pos": "동사", "ko": "헤엄치다", "ex": "Seals swim fast.", "tip": "" },
+        { "en": "hop", "ipa": "", "pos": "동사", "ko": "깡충 뛰다", "ex": "Rabbits hop in the grass.", "tip": "" },
+        { "en": "climb", "ipa": "", "pos": "동사", "ko": "오르다", "ex": "Monkeys climb trees.", "tip": "" },
+        { "en": "fast", "ipa": "", "pos": "부사", "ko": "빨리", "ex": "The cheetah runs fast.", "tip": "반대말: slowly" },
+        { "en": "high", "ipa": "", "pos": "부사", "ko": "높이", "ex": "The eagle flies high.", "tip": "" },
+        { "en": "scared", "ipa": "", "pos": "형용사", "ko": "무서워하는", "ex": "The little bird is scared.", "tip": "비슷한 말: afraid" },
+        { "en": "see", "ipa": "", "pos": "동사", "ko": "보다", "ex": "Do you see me?", "tip": "" },
+        { "en": "fly", "ipa": "", "pos": "동사", "ko": "날다", "ex": "Birds fly in the sky.", "tip": "" },
+        { "en": "help", "ipa": "", "pos": "동사", "ko": "돕다", "ex": "Can you help me?", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "동물이 사는 곳",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "forest", "ipa": "", "pos": "명사", "ko": "숲", "ex": "Bears live in the forest.", "tip": "" },
+        { "en": "desert", "ipa": "", "pos": "명사", "ko": "사막", "ex": "Camels live in the desert.", "tip": "" },
+        { "en": "ocean", "ipa": "", "pos": "명사", "ko": "바다", "ex": "Sharks live in the ocean.", "tip": "" },
+        { "en": "pond", "ipa": "", "pos": "명사", "ko": "연못", "ex": "Ducks live in the pond.", "tip": "" },
+        { "en": "camel", "ipa": "", "pos": "명사", "ko": "낙타", "ex": "The camel lives in the desert.", "tip": "" },
+        { "en": "live", "ipa": "", "pos": "동사", "ko": "살다", "ex": "Where do bears live?", "tip": "" },
+        { "en": "bear", "ipa": "", "pos": "명사", "ko": "곰", "ex": "The bear sleeps in winter.", "tip": "" },
+        { "en": "shark", "ipa": "", "pos": "명사", "ko": "상어", "ex": "A shark swims in the ocean.", "tip": "" },
+        { "en": "duck", "ipa": "", "pos": "명사", "ko": "오리", "ex": "The duck swims in the pond.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "변장 놀이",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "put on", "say": "put on your mask", "ipa": "", "pos": "표현", "ko": "~을 입다[쓰다/끼다/걸치다]", "ex": "Put on your mask.", "tip": "" },
+        { "en": "cape", "ipa": "", "pos": "명사", "ko": "망토", "ex": "The witch has a black cape.", "tip": "" },
+        { "en": "eye patch", "ipa": "", "pos": "명사", "ko": "안대", "ex": "The pirate has an eye patch.", "tip": "" },
+        { "en": "witch", "ipa": "", "pos": "명사", "ko": "마녀", "ex": "The witch has a funny hat.", "tip": "" },
+        { "en": "pirate", "ipa": "", "pos": "명사", "ko": "해적", "ex": "The pirate says hello.", "tip": "" },
+        { "en": "ghost", "ipa": "", "pos": "명사", "ko": "유령", "ex": "I am a ghost!", "tip": "" },
+        { "en": "mask", "ipa": "", "pos": "명사", "ko": "가면", "ex": "Put on your mask.", "tip": "" },
+        { "en": "bed sheet", "ipa": "", "pos": "명사", "ko": "침대보", "ex": "A bed sheet can be a ghost.", "tip": "" },
+        { "en": "Halloween", "ipa": "", "pos": "명사", "ko": "핼러윈", "ex": "We dress up on Halloween.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "자라서 커요",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "too small", "say": "too small", "ipa": "", "pos": "표현", "ko": "너무 작은", "ex": "My shoes are too small.", "tip": "too + 형용사" },
+        { "en": "just right", "say": "just right", "ipa": "", "pos": "표현", "ko": "딱 맞는", "ex": "This shirt is just right.", "tip": "" },
+        { "en": "new", "ipa": "", "pos": "형용사", "ko": "새로운", "ex": "I have a new hat.", "tip": "반대말: old" },
+        { "en": "shirt", "ipa": "", "pos": "명사", "ko": "셔츠", "ex": "This shirt is blue.", "tip": "" },
+        { "en": "shoes", "ipa": "", "pos": "명사", "ko": "신발", "ex": "My new shoes are white.", "tip": "" },
+        { "en": "grow up", "say": "grow up", "ipa": "", "pos": "표현", "ko": "자라다", "ex": "I grow up every day.", "tip": "" },
+        { "en": "wear", "ipa": "", "pos": "동사", "ko": "입고[쓰고/신고] 있다", "ex": "I wear a red shirt.", "tip": "" },
+        { "en": "every day", "say": "every day", "ipa": "", "pos": "표현", "ko": "매일", "ex": "I eat breakfast every day.", "tip": "" },
+        { "en": "can't", "say": "can't", "ipa": "", "pos": "조동사", "ko": "~할 수 없는 (cannot)", "ex": "I can't wear my old shoes.", "tip": "can의 부정형" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "세계의 모자",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "wear", "ipa": "", "pos": "동사", "ko": "입고[쓰고/신고] 있다", "ex": "They wear funny hats.", "tip": "" },
+        { "en": "Mexico", "ipa": "", "pos": "명사", "ko": "멕시코", "ex": "This hat is from Mexico.", "tip": "" },
+        { "en": "America", "ipa": "", "pos": "명사", "ko": "미국", "ex": "This hat is from America.", "tip": "" },
+        { "en": "England", "ipa": "", "pos": "명사", "ko": "영국", "ex": "This hat is from England.", "tip": "" },
+        { "en": "Vietnam", "ipa": "", "pos": "명사", "ko": "베트남", "ex": "This hat is from Vietnam.", "tip": "" },
+        { "en": "Korea", "ipa": "", "pos": "명사", "ko": "한국", "ex": "This hat is from Korea.", "tip": "" },
+        { "en": "funny", "ipa": "", "pos": "형용사", "ko": "재미있는", "ex": "It is a funny hat.", "tip": "" },
+        { "en": "hat", "ipa": "", "pos": "명사", "ko": "모자", "ex": "I like the big hat.", "tip": "" },
+        { "en": "from", "say": "from Korea", "ipa": "", "pos": "전치사", "ko": "~에서", "ex": "This hat is from Korea.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "여러 가지 집",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "wood", "ipa": "", "pos": "명사", "ko": "나무, 목재", "ex": "The house is made of wood.", "tip": "" },
+        { "en": "brick", "ipa": "", "pos": "명사", "ko": "벽돌", "ex": "The house is made of brick.", "tip": "" },
+        { "en": "mud", "ipa": "", "pos": "명사", "ko": "진흙", "ex": "The house is made of mud.", "tip": "" },
+        { "en": "rock", "ipa": "", "pos": "명사", "ko": "암석, 바위", "ex": "The house is made of rock.", "tip": "" },
+        { "en": "ice", "ipa": "", "pos": "명사", "ko": "얼음", "ex": "The house is made of ice.", "tip": "" },
+        { "en": "igloo", "ipa": "", "pos": "명사", "ko": "이글루", "ex": "An igloo is made of snow.", "tip": "" },
+        { "en": "tree", "ipa": "", "pos": "명사", "ko": "나무", "ex": "The bird lives in the tree.", "tip": "" },
+        { "en": "made of", "say": "made of wood", "ipa": "", "pos": "표현", "ko": "~으로 만든", "ex": "The house is made of wood.", "tip": "be made of + 재료" },
+        { "en": "snow", "ipa": "", "pos": "명사", "ko": "눈", "ex": "The igloo is made of snow.", "tip": "" }
+      ]
+    }
+  ]
+}

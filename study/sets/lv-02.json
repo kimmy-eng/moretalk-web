@@ -1,0 +1,706 @@
+{
+ "id": "lv-02",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "나를 보세요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "long",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(길이가) 긴",
+     "ex": "I have long legs.",
+     "tip": ""
+    },
+    {
+     "en": "sharp",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "날카로운",
+     "ex": "And I have sharp teeth.",
+     "tip": ""
+    },
+    {
+     "en": "foot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "발(한 짝)",
+     "ex": "My foot hurts after the long walk.",
+     "tip": "복수형: feet"
+    },
+    {
+     "en": "tooth",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "이, 이빨(한 개)",
+     "ex": "I lost a tooth today.",
+     "tip": "복수형: teeth"
+    },
+    {
+     "en": "shark",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "상어",
+     "ex": "The shark swims in the sea.",
+     "tip": ""
+    },
+    {
+     "en": "watch out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조심하다, 조심해라",
+     "ex": "Watch out! The car is coming.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "잭은 애완동물을 가지고 있어요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "pet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "애완동물",
+     "ex": "He has many pets.",
+     "tip": ""
+    },
+    {
+     "en": "parrot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "앵무새",
+     "ex": "He has four parrots.",
+     "tip": ""
+    },
+    {
+     "en": "snake",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뱀",
+     "ex": "He has three snakes.",
+     "tip": ""
+    },
+    {
+     "en": "iguana",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "이구아나",
+     "ex": "Jack has seven cats, nine iguanas, and ten hamsters!",
+     "tip": ""
+    },
+    {
+     "en": "goldfish",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "금붕어",
+     "ex": "He has five goldfish.",
+     "tip": ""
+    },
+    {
+     "en": "hamster",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "햄스터",
+     "ex": "Jack has seven cats, nine iguanas, and ten hamsters!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "놀이터에서",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "go up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "올라가다",
+     "ex": "We go up and down.",
+     "tip": ""
+    },
+    {
+     "en": "go down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "내려가다",
+     "ex": "Let us go down the stairs.",
+     "tip": ""
+    },
+    {
+     "en": "go round",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "돌다",
+     "ex": "The wheel goes round and round.",
+     "tip": ""
+    },
+    {
+     "en": "play",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "놀다",
+     "ex": "Let’s play on the slide.",
+     "tip": ""
+    },
+    {
+     "en": "slide",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "미끄럼틀",
+     "ex": "Let’s play on the slide.",
+     "tip": ""
+    },
+    {
+     "en": "swing",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "그네",
+     "ex": "Let’s play on the swing.",
+     "tip": ""
+    },
+    {
+     "en": "merry-go-round",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "회전목마, 회전 놀이기구",
+     "ex": "Let’s play on the merry-go-round.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "샐러드를 만들자",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "fruit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "과일",
+     "ex": "We like fruit salads.",
+     "tip": ""
+    },
+    {
+     "en": "salad",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "샐러드",
+     "ex": "Let’s make a salad.",
+     "tip": ""
+    },
+    {
+     "en": "grape",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "포도",
+     "ex": "I like purple grapes, too.",
+     "tip": ""
+    },
+    {
+     "en": "kiwi",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "키위",
+     "ex": "I like green kiwis.",
+     "tip": ""
+    },
+    {
+     "en": "blueberry",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "블루베리",
+     "ex": "I like blue blueberries, too.",
+     "tip": ""
+    },
+    {
+     "en": "make",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "만들다",
+     "ex": "Let’s make a salad.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "나의 나무 위 집에 온 것을 환영해요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "bedroom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "침실",
+     "ex": "It has a bedroom.",
+     "tip": ""
+    },
+    {
+     "en": "bathroom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "욕실, 화장실",
+     "ex": "It has a bathroom.",
+     "tip": ""
+    },
+    {
+     "en": "living room",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거실",
+     "ex": "It has a living room.",
+     "tip": ""
+    },
+    {
+     "en": "kitchen",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "부엌",
+     "ex": "It has a kitchen.",
+     "tip": ""
+    },
+    {
+     "en": "swimming pool",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수영장",
+     "ex": "And it has a swimming pool!",
+     "tip": ""
+    },
+    {
+     "en": "live",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "살다, 거주하다",
+     "ex": "I live in a tree house.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "그들은 어디 있을까요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "grandmother",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "할머니",
+     "ex": "Where is my grandmother?",
+     "tip": ""
+    },
+    {
+     "en": "grandfather",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "할아버지",
+     "ex": "Where is my grandfather?",
+     "tip": ""
+    },
+    {
+     "en": "garden",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "정원",
+     "ex": "They are in the garden.",
+     "tip": ""
+    },
+    {
+     "en": "doghouse",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "개집",
+     "ex": "He is in the doghouse!",
+     "tip": ""
+    },
+    {
+     "en": "he",
+     "ipa": "",
+     "pos": "대명사",
+     "ko": "그, 그 남자",
+     "ex": "He is in the kitchen.",
+     "tip": ""
+    },
+    {
+     "en": "she",
+     "ipa": "",
+     "pos": "대명사",
+     "ko": "그녀, 그 여자",
+     "ex": "She is in the living room.",
+     "tip": ""
+    },
+    {
+     "en": "they",
+     "ipa": "",
+     "pos": "대명사",
+     "ko": "그들",
+     "ex": "They are in the garden.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "그것은 어디 있어요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "on",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~ 위에",
+     "ex": "It is on the leaf.",
+     "tip": ""
+    },
+    {
+     "en": "in",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~ 안에",
+     "ex": "It is in the web.",
+     "tip": ""
+    },
+    {
+     "en": "caterpillar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "애벌레",
+     "ex": "Where is the caterpillar?",
+     "tip": ""
+    },
+    {
+     "en": "leaf",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "잎, 잎사귀",
+     "ex": "It is on the leaf.",
+     "tip": ""
+    },
+    {
+     "en": "spider",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거미",
+     "ex": "A spider is on the wall.",
+     "tip": ""
+    },
+    {
+     "en": "web",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거미집",
+     "ex": "It is in the web.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "동물 집",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "nest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(새의) 둥지",
+     "ex": "They live in a nest.",
+     "tip": ""
+    },
+    {
+     "en": "hive",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "벌집",
+     "ex": "They live in a hive.",
+     "tip": ""
+    },
+    {
+     "en": "den",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(야생동물이 사는) 굴",
+     "ex": "They live in a den.",
+     "tip": ""
+    },
+    {
+     "en": "bee",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "벌",
+     "ex": "Where do bees live?",
+     "tip": ""
+    },
+    {
+     "en": "house",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "집, 주택",
+     "ex": "They live in a house.",
+     "tip": ""
+    },
+    {
+     "en": "home",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "집, 가정",
+     "ex": "I go home after school.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "나의 교실",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "board",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "칠판",
+     "ex": "There is a board on the wall.",
+     "tip": ""
+    },
+    {
+     "en": "clock",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시계",
+     "ex": "There is a clock on the wall.",
+     "tip": ""
+    },
+    {
+     "en": "map",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지도",
+     "ex": "There is a map on the wall.",
+     "tip": ""
+    },
+    {
+     "en": "globe",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지구본",
+     "ex": "There is a globe on the table.",
+     "tip": ""
+    },
+    {
+     "en": "wall",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "벽",
+     "ex": "There is a map on the wall.",
+     "tip": ""
+    },
+    {
+     "en": "classroom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "교실",
+     "ex": "My classroom is a lot of fun.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "모양을 찾아봐요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "circle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "원형, 동그라미",
+     "ex": "The sun looks like a circle.",
+     "tip": ""
+    },
+    {
+     "en": "oval",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "타원형, 계란형",
+     "ex": "An egg has an oval shape.",
+     "tip": ""
+    },
+    {
+     "en": "square",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "정사각형",
+     "ex": "This box is a square.",
+     "tip": ""
+    },
+    {
+     "en": "rectangle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "직사각형",
+     "ex": "The door is a rectangle.",
+     "tip": ""
+    },
+    {
+     "en": "triangle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "삼각형",
+     "ex": "A triangle has three sides.",
+     "tip": ""
+    },
+    {
+     "en": "shape",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "모양, 형태",
+     "ex": "There are many shapes.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "날씨가 어때요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sun",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "해, 태양",
+     "ex": "We can see the sun.",
+     "tip": ""
+    },
+    {
+     "en": "sunny",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "해가 쨍쨍한, 화창한",
+     "ex": "It is sunny today.",
+     "tip": ""
+    },
+    {
+     "en": "cloud",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구름",
+     "ex": "We can see the clouds.",
+     "tip": ""
+    },
+    {
+     "en": "cloudy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "구름이 많은, 흐린",
+     "ex": "The sky is cloudy this morning.",
+     "tip": ""
+    },
+    {
+     "en": "rain",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "비",
+     "ex": "We can see the rain.",
+     "tip": ""
+    },
+    {
+     "en": "rainy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "비가 많이 오는, 비 오는",
+     "ex": "It is a rainy day.",
+     "tip": ""
+    },
+    {
+     "en": "snow",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "눈",
+     "ex": "We can see the snow.",
+     "tip": ""
+    },
+    {
+     "en": "snowy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "눈이 많이 오는, 눈 오는",
+     "ex": "The mountain is snowy in winter.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "눈 오는 날",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "ski",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "스키를 타다",
+     "ex": "I like to ski.",
+     "tip": ""
+    },
+    {
+     "en": "skate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "스케이트를 타다",
+     "ex": "I like to skate.",
+     "tip": ""
+    },
+    {
+     "en": "sled",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "썰매를 타다",
+     "ex": "I like to sled.",
+     "tip": ""
+    },
+    {
+     "en": "play",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "놀다",
+     "ex": "I don’t like to play outside.",
+     "tip": ""
+    },
+    {
+     "en": "make a snowman",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "눈사람을 만들다",
+     "ex": "I like to make a snowman.",
+     "tip": ""
+    },
+    {
+     "en": "cold",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "추운",
+     "ex": "It is cold outside today.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

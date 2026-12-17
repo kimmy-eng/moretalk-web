@@ -1,0 +1,1442 @@
+{
+  "id": "grd-36",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "가장 행복한 직업들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "similarity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유사점, 닮은 점",
+          "ex": "There is a clear similarity between the two pictures.",
+          "tip": ""
+        },
+        {
+          "en": "salary",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "급여, 연봉",
+          "ex": "You might be surprised at some of the results, such as the fact that earning a high salary doesn’t necessarily make people happier.",
+          "tip": ""
+        },
+        {
+          "en": "rate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "평가하다",
+          "ex": "Teachers rate their jobs highly.",
+          "tip": ""
+        },
+        {
+          "en": "moment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "순간",
+          "ex": "Working with young children, there are funny moments every day.",
+          "tip": ""
+        },
+        {
+          "en": "dismiss",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "해고하다",
+          "ex": "He explained, I was dismissed from my job in finance.",
+          "tip": ""
+        },
+        {
+          "en": "finance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재무, 재정",
+          "ex": "He explained, I was dismissed from my job in finance.",
+          "tip": ""
+        },
+        {
+          "en": "retrain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재교육을 받다",
+          "ex": "Retrained as a teacher.",
+          "tip": ""
+        },
+        {
+          "en": "humorous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "재미있는",
+          "ex": "His humorous story made everyone laugh.",
+          "tip": ""
+        },
+        {
+          "en": "grateful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "고마워하는, 감사하는",
+          "ex": "People are so grateful for what you do for them.",
+          "tip": ""
+        },
+        {
+          "en": "construction",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건설, 공사",
+          "ex": "Builders Susana works in construction too, but as a builder creating new homes.",
+          "tip": ""
+        },
+        {
+          "en": "interview",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "인터뷰를 하다",
+          "ex": "We interviewed people doing the happiest jobs to find out.",
+          "tip": ""
+        },
+        {
+          "en": "economics",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경제학",
+          "ex": "George, who teaches economics to high school students, told us teaching was not his first career.",
+          "tip": ""
+        },
+        {
+          "en": "teaching hospital",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의과대학 부속 병원",
+          "ex": "Doctors and nurses Sonia is a doctor in a busy teaching hospital.",
+          "tip": ""
+        },
+        {
+          "en": "patient",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "환자",
+          "ex": "She says it’s hard work, but the patients are so interesting, and it’s great to be able to improve their lives.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "얼 박사의 해양 생물에 대한 사랑",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "laboratory",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "실험실",
+          "ex": "Earle asked if she could take part in a research expedition in an underwater laboratory.",
+          "tip": ""
+        },
+        {
+          "en": "outstanding",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "뛰어난, 걸출한",
+          "ex": "Her outstanding work at sea includes leading around 70 expeditions and spending over 6,500 hours underwater.",
+          "tip": ""
+        },
+        {
+          "en": "property",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부동산, 토지, 소유지",
+          "ex": "Their property has a small lake behind the house.",
+          "tip": ""
+        },
+        {
+          "en": "scholarship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장학금",
+          "ex": "Later, she won scholarships to study botany.",
+          "tip": ""
+        },
+        {
+          "en": "botany",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "식물학",
+          "ex": "Later, she won scholarships to study botany.",
+          "tip": ""
+        },
+        {
+          "en": "enroll",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "등록하다",
+          "ex": "While at university, she first enrolled in scuba diving courses and decided to devote herself to marine biology.",
+          "tip": ""
+        },
+        {
+          "en": "devote",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 헌신하다, 전념하다",
+          "ex": "While at university, she first enrolled in scuba diving courses and decided to devote herself to marine biology.",
+          "tip": ""
+        },
+        {
+          "en": "expertise",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전문 지식",
+          "ex": "Earle’s work, and she is highly respected for her expertise in this field.",
+          "tip": ""
+        },
+        {
+          "en": "enlist",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(협조∙참여를) 요청하다",
+          "ex": "The school enlisted parents to help with the fair.",
+          "tip": ""
+        },
+        {
+          "en": "vocation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "천직, 소명",
+          "ex": "Earle extra special is that she doesn’t look upon her work as a job but as her vocation in life.",
+          "tip": ""
+        },
+        {
+          "en": "depth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "깊이",
+          "ex": "At that depth, the pressure is equal to a weight of one ton being placed on the end of your finger.",
+          "tip": ""
+        },
+        {
+          "en": "waterfront",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해안가",
+          "ex": "We had dinner at a waterfront restaurant.",
+          "tip": ""
+        },
+        {
+          "en": "marsh",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "습지",
+          "ex": "Many birds live in the marsh.",
+          "tip": ""
+        },
+        {
+          "en": "character",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성격, 기질",
+          "ex": "It was this decision and her determined character that led her to have a truly remarkable career.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "루크의 첫 근무일들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "assistant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "점원",
+          "ex": "This is Luke, the new assistant.",
+          "tip": ""
+        },
+        {
+          "en": "at ease",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "마음이 편안한",
+          "ex": "Quigley’s kind words put him at ease right away.",
+          "tip": ""
+        },
+        {
+          "en": "employee",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직원, 종업원",
+          "ex": "He said that Henry was a good friend and an excellent employee, and he promised to introduce him to Luke when he arrived at 10 o’clock.",
+          "tip": ""
+        },
+        {
+          "en": "wallet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지갑",
+          "ex": "Put that wallet down and get out of my shop!",
+          "tip": ""
+        },
+        {
+          "en": "stammer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "말을 더듬다",
+          "ex": "He stammered when he was nervous.",
+          "tip": ""
+        },
+        {
+          "en": "regret",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "후회하다",
+          "ex": "“Keep your mouth shut, or you’ll regret it!” said Henry nastily.",
+          "tip": ""
+        },
+        {
+          "en": "nastily",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "못되게, 불쾌하게",
+          "ex": "“Keep your mouth shut, or you’ll regret it!” said Henry nastily.",
+          "tip": ""
+        },
+        {
+          "en": "turmoil",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "혼란, 동요",
+          "ex": "Luke began to back away, his mind in turmoil.",
+          "tip": ""
+        },
+        {
+          "en": "familiar",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "익숙한",
+          "ex": "Then, he heard a familiar voice behind him.",
+          "tip": ""
+        },
+        {
+          "en": "threaten",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "협박하다, 위협하다",
+          "ex": "I know you threatened Luke.",
+          "tip": ""
+        },
+        {
+          "en": "fit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 어울리다",
+          "ex": "Quigley welcomed him warmly, saying, “I’m sure you’ll fit in nicely, Luke,” and Luke smiled back at him eagerly.",
+          "tip": ""
+        },
+        {
+          "en": "introduce",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소개하다",
+          "ex": "He said that Henry was a good friend and an excellent employee, and he promised to introduce him to Luke when he arrived at 10 o’clock.",
+          "tip": ""
+        },
+        {
+          "en": "cash register",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "금전 등록기, 계산대",
+          "ex": "The man was taking money out of the cash register and putting it into his wallet.",
+          "tip": ""
+        },
+        {
+          "en": "swing",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휙 돌다, 휙 움직이다",
+          "ex": "The car swung to the left.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "시 소방국 주간 일지",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "blaze",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(대형) 화재",
+          "ex": "Monday, April 13th A call was received at 10:06 a.m. about a blaze in a warehouse by the harbor.",
+          "tip": ""
+        },
+        {
+          "en": "tackle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(문제 등을) 다루다",
+          "ex": "The fire was tackled using jets and was fully extinguished within 25 minutes.",
+          "tip": ""
+        },
+        {
+          "en": "extinguish",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(불을) 끄다, 진화하다",
+          "ex": "The fire was tackled using jets and was fully extinguished within 25 minutes.",
+          "tip": ""
+        },
+        {
+          "en": "conduct",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수행하다, 실시하다",
+          "ex": "An investigation into the cause of the fire is now being conducted by the City Fire Department.",
+          "tip": ""
+        },
+        {
+          "en": "rescue",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구하다, 구조하다",
+          "ex": "They were given the task of rescuing passengers from a two-car collision.",
+          "tip": ""
+        },
+        {
+          "en": "collision",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "충돌 (사고)",
+          "ex": "They were given the task of rescuing passengers from a two-car collision.",
+          "tip": ""
+        },
+        {
+          "en": "paramedic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "긴급 의료원, 구급대원",
+          "ex": "Paramedics were also at the scene to provide medical assistance, and the city police were put in charge of traffic management.",
+          "tip": ""
+        },
+        {
+          "en": "casualty",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사상자",
+          "ex": "Removing casualties safely from the scene of an accident.",
+          "tip": ""
+        },
+        {
+          "en": "hoax",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거짓말, 속임수",
+          "ex": "One of the children said, It’s stupid to make hoax calls.",
+          "tip": ""
+        },
+        {
+          "en": "prank",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장난",
+          "ex": "The prank was clearly played by several people because the calls were made from different mobile phones.",
+          "tip": ""
+        },
+        {
+          "en": "beltway",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "순환 도로",
+          "ex": "Wednesday, April 15th At 12 p.m., a road crash rescue training drill took place on the city beltway.",
+          "tip": ""
+        },
+        {
+          "en": "free",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구출하다, 풀어주다",
+          "ex": "They used cutting equipment to free the passengers, who were actually firefighters from City Fire Station.",
+          "tip": ""
+        },
+        {
+          "en": "capable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유능한, ~을 할 수 있는",
+          "ex": "Today’s firefighters showed they are more than capable of responding quickly to emergency calls.",
+          "tip": ""
+        },
+        {
+          "en": "on standby",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대기하고 있는",
+          "ex": "Two fire trucks were sent immediately, and two other trucks were put on standby.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "모래 폭풍이 시드니를 강타하다",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "visibility",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가시도, 눈에 보이는 정도",
+          "ex": "Visibility was reduced, and a thick blanket of red dust covered buildings and vehicles.",
+          "tip": ""
+        },
+        {
+          "en": "phenomenon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현상",
+          "ex": "A rainbow is a natural phenomenon.",
+          "tip": ""
+        },
+        {
+          "en": "sweep",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휩쓸고 가다",
+          "ex": "A strong wind swept across the desert.",
+          "tip": ""
+        },
+        {
+          "en": "consequence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "결과",
+          "ex": "For others, though, the consequences were more serious.",
+          "tip": ""
+        },
+        {
+          "en": "pollution",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오염, 공해",
+          "ex": "With the pollution in Sydney’s air being the highest on record, many people had breathing difficulties.",
+          "tip": ""
+        },
+        {
+          "en": "treat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "치료하다",
+          "ex": "One hospital had to treat many patients with respiratory problems.",
+          "tip": ""
+        },
+        {
+          "en": "respiratory",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "호흡의, 호흡 기관의",
+          "ex": "One hospital had to treat many patients with respiratory problems.",
+          "tip": ""
+        },
+        {
+          "en": "particle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "입자",
+          "ex": "However, many of these were false alarms, caused by fire alarms being activated by the dust particles in the air.",
+          "tip": ""
+        },
+        {
+          "en": "normal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정상, 보통",
+          "ex": "By the next day, the skies over Sydney were back to normal.",
+          "tip": ""
+        },
+        {
+          "en": "souvenir",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기념품",
+          "ex": "Some interesting photos as souvenirs.",
+          "tip": ""
+        },
+        {
+          "en": "vehicle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "차량",
+          "ex": "Visibility was reduced, and a thick blanket of red dust covered buildings and vehicles.",
+          "tip": ""
+        },
+        {
+          "en": "inconvenience",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불편",
+          "ex": "For most people, the dust storm caused no more inconvenience than having to wash their cars and windows several times.",
+          "tip": ""
+        },
+        {
+          "en": "asthma",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "천식",
+          "ex": "People with asthma were advised to stay indoors with their windows closed.",
+          "tip": ""
+        },
+        {
+          "en": "spokesperson",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대변인",
+          "ex": "“This is certainly an extraordinary event for us,” said a spokesperson from the fire department.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "킹스 파크에서 또 발생한 소란",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "injured",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "부상을 입은, 다친",
+          "ex": "More than 30 injured fans were taken to the hospital following trouble at yesterday’s soccer game between King’s Park United.",
+          "tip": ""
+        },
+        {
+          "en": "separate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가르다, 분리하다",
+          "ex": "In spite of police efforts, a group of hooligans from King’s Park managed to climb over a fence separating rival fans.",
+          "tip": ""
+        },
+        {
+          "en": "insult",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모욕(적인 말행동)",
+          "ex": "They then angered Coxton supporters by shouting insults and throwing objects in their direction.",
+          "tip": ""
+        },
+        {
+          "en": "retreat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "철수하다, 물러서다",
+          "ex": "Though some fans were able to retreat to safety, many were unable to leave the area due to blocked exits.",
+          "tip": ""
+        },
+        {
+          "en": "conflict",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "갈등, 충돌",
+          "ex": "Coxton Town are longtime rivals, conflict between fans is a common occurrence.",
+          "tip": ""
+        },
+        {
+          "en": "numerous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "많은",
+          "ex": "Police have had to step in numerous times at previous games to break up fights.",
+          "tip": ""
+        },
+        {
+          "en": "anonymous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "익명인",
+          "ex": "An anonymous caller told police that a group of King’s Park fans were planning to attack Coxton fans.",
+          "tip": ""
+        },
+        {
+          "en": "undercover",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "위장한, 잠복한",
+          "ex": "They also placed more uniformed and undercover police officers around the stadium and among the fans.",
+          "tip": ""
+        },
+        {
+          "en": "disturbance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소란, 소동",
+          "ex": "The loud music caused a disturbance at night.",
+          "tip": ""
+        },
+        {
+          "en": "violence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폭행, 폭력",
+          "ex": "She added that this is the second time this season that King’s Park supporters have been involved in violence at a game.",
+          "tip": ""
+        },
+        {
+          "en": "hooligan",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "훌리건",
+          "ex": "In spite of police efforts, a group of hooligans from King’s Park managed to climb over a fence separating rival fans.",
+          "tip": ""
+        },
+        {
+          "en": "incident",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사건",
+          "ex": "Additionally, police were warned before yesterday’s game that an incident would occur.",
+          "tip": ""
+        },
+        {
+          "en": "install",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "설치하다",
+          "ex": "As a result, police installed a fence between the two teams’ fan zones.",
+          "tip": ""
+        },
+        {
+          "en": "eyewitness",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목격자, 증인",
+          "ex": "An eyewitness said, It was frightening.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "스트리트 스타일 사진 촬영",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "approach",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "접근법",
+          "ex": "However, I’m not quite convinced about your new approach.",
+          "tip": ""
+        },
+        {
+          "en": "fed up",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지긋지긋한, 신물 난",
+          "ex": "Our readers informed us that they’re fed up with seeing stick-thin models on the catwalks, wearing clothes that are ridiculously expensive.",
+          "tip": ""
+        },
+        {
+          "en": "catwalk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(패션쇼장의) 무대",
+          "ex": "Mai That’s all true, but your readers are interested in fashion, so if you’re not covering the catwalk, what will you focus on instead?",
+          "tip": ""
+        },
+        {
+          "en": "trendy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "최신 유행의",
+          "ex": "Those clothes might be trendy, but they really don’t look comfortable to wear.",
+          "tip": ""
+        },
+        {
+          "en": "improvise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "즉석에서 하다",
+          "ex": "Everyday people are free to improvise.",
+          "tip": ""
+        },
+        {
+          "en": "fabric",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직물, 천",
+          "ex": "This shirt is made of soft fabric.",
+          "tip": ""
+        },
+        {
+          "en": "concern",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우려, 걱정",
+          "ex": "Others in the fashion industry have expressed concerns on their social media platforms about your magazine’s new direction.",
+          "tip": ""
+        },
+        {
+          "en": "predictor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "예측 변수",
+          "ex": "However, we’ve actually found that what trendy people are wearing on the streets is a better predictor of what’s up.",
+          "tip": ""
+        },
+        {
+          "en": "convinced",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "확신에 찬",
+          "ex": "However, I’m not quite convinced about your new approach.",
+          "tip": ""
+        },
+        {
+          "en": "portfolio",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "작품집, 포트폴리오",
+          "ex": "Take a look at our latest portfolio.",
+          "tip": ""
+        },
+        {
+          "en": "coverage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "취재 범위",
+          "ex": "That your magazine has decided to take a new approach to its fashion coverage.",
+          "tip": ""
+        },
+        {
+          "en": "snap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사진을 찍다",
+          "ex": "About to snap some of the latest trends on the streets.",
+          "tip": ""
+        },
+        {
+          "en": "random",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무작위의, 임의로",
+          "ex": "Are photographs of random people on the city streets as exciting as those of professional fashion models?",
+          "tip": ""
+        },
+        {
+          "en": "request",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "요청하다",
+          "ex": "Most people are delighted when we request permission to add them to our magazine’s pages!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "그리스 비트",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "uplifting",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "희망을 주는",
+          "ex": "There’s something uplifting about listening to live music.",
+          "tip": ""
+        },
+        {
+          "en": "compose",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "작곡하다",
+          "ex": "For thousands of years, people have been composing, playing, and listening to music.",
+          "tip": ""
+        },
+        {
+          "en": "diverse",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "다양한",
+          "ex": "In fact, it is extremely diverse.",
+          "tip": ""
+        },
+        {
+          "en": "distinctive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "독특한",
+          "ex": "Many regions also proudly produce their own distinctive sounds.",
+          "tip": ""
+        },
+        {
+          "en": "indication",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "표시, 암시",
+          "ex": "Another indication of the diversity in Greek music is the numerous instruments used in creating it.",
+          "tip": ""
+        },
+        {
+          "en": "spontaneous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "즉흥적인, 자연스러운",
+          "ex": "One of the real beauties of live Greek music, however, is that it is often spontaneous and improvised.",
+          "tip": ""
+        },
+        {
+          "en": "popularity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인기, 평판",
+          "ex": "In recent years, the popularity of modern music, including electronic music, has risen greatly in Greece.",
+          "tip": ""
+        },
+        {
+          "en": "contemporary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "동시대의, 현대의",
+          "ex": "Greek artists to present a wide range of contemporary music through performances, workshops.",
+          "tip": ""
+        },
+        {
+          "en": "enthusiasm",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "열정, 열광",
+          "ex": "She talked about her project with great enthusiasm.",
+          "tip": ""
+        },
+        {
+          "en": "harmony",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조화, 화합",
+          "ex": "Greece is truly a country where tradition and innovation in music live in harmony.",
+          "tip": ""
+        },
+        {
+          "en": "live",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "라이브의, 실황인",
+          "ex": "There’s something uplifting about listening to live music.",
+          "tip": ""
+        },
+        {
+          "en": "folk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "민속[전통] 음악",
+          "ex": "There are several genres including folk, nisiotika (songs from the islands), new wave, hip-hop, rock, and pop.",
+          "tip": ""
+        },
+        {
+          "en": "percussion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "타악기",
+          "ex": "There are many types of traditional and modern string instruments, wind instruments, and percussion.",
+          "tip": ""
+        },
+        {
+          "en": "showcase",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공개 행사",
+          "ex": "The Reworks Festival, which takes place in Thessaloniki each year, is a showcase for this.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "101가지 상징적인 패션 순간들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "subtitle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부제",
+          "ex": "This was what I told myself when I read the subtitle of the latest book by fashion expert Luca Roccatelli.",
+          "tip": ""
+        },
+        {
+          "en": "superb",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "최상의, 대단히 훌륭한",
+          "ex": "Only a few pages in, the superb photographs and illustrations and captivating subject matter had me well and truly hooked.",
+          "tip": ""
+        },
+        {
+          "en": "globe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세계",
+          "ex": "People around the globe watched the game.",
+          "tip": ""
+        },
+        {
+          "en": "celebrity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유명 인사",
+          "ex": "Features the fashion of well-known celebrities.",
+          "tip": ""
+        },
+        {
+          "en": "appropriate",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "적절한",
+          "ex": "Fascinating light, as well as cartoon-style illustrations by the author, with appropriate comments on the text.",
+          "tip": ""
+        },
+        {
+          "en": "criticism",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비판, 비평",
+          "ex": "If I have any criticism about the book, it is that perhaps the author has tried to tackle too much in one book.",
+          "tip": ""
+        },
+        {
+          "en": "must-have",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "필수품, 꼭 가져야 할 물건",
+          "ex": "Well, for anyone with an interest in fashion, this book is a must-have.",
+          "tip": ""
+        },
+        {
+          "en": "spark",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "촉발시키다, 유발하다",
+          "ex": "I enjoyed showing the pictures to my 12-year-old niece, sparking some lively discussion.",
+          "tip": ""
+        },
+        {
+          "en": "laughter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "웃음",
+          "ex": "A lot of laughter at some of the fashion worn by earlier generations.",
+          "tip": ""
+        },
+        {
+          "en": "enchanting",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매혹적인, 고혹적인",
+          "ex": "This beautifully presented, enchanting book deserves a place on your coffee table.",
+          "tip": ""
+        },
+        {
+          "en": "illustration",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "삽화",
+          "ex": "The photos and illustrations take up such a large part of the book that there is a lack of text in places.",
+          "tip": ""
+        },
+        {
+          "en": "subject matter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주제",
+          "ex": "Only a few pages in, the superb photographs and illustrations and captivating subject matter had me well and truly hooked.",
+          "tip": ""
+        },
+        {
+          "en": "royal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "왕족",
+          "ex": "Royals as well as how ordinary people dress.",
+          "tip": ""
+        },
+        {
+          "en": "embarrassing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "당혹스러운, 난처한",
+          "ex": "Oh, and unfortunately there were a couple of embarrassing punctuation and spelling mistakes in the first few pages of the book.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "수사 중",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "detective",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탐정, 수사관",
+          "ex": "Pacific Heights’ famous detective pair, Poppy and Pat, arrived at a mansion belonging to the soccer player Emil Ngombo.",
+          "tip": ""
+        },
+        {
+          "en": "tiara",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "티아라, 작은 왕관",
+          "ex": "We’re confident you’ll find the tiara...",
+          "tip": ""
+        },
+        {
+          "en": "safe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "금고",
+          "ex": "I saw the tiara in its box at three, but it was gone when I went to put it back in the safe at four o’clock!",
+          "tip": ""
+        },
+        {
+          "en": "insist on",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 고집하다",
+          "ex": "He insisted on showing me the lovely birthday cake he’d made with pink icing.",
+          "tip": ""
+        },
+        {
+          "en": "rest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쉬다, 휴식을 취하다",
+          "ex": "I wanted to rest.",
+          "tip": ""
+        },
+        {
+          "en": "lavish",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "호화로운",
+          "ex": "As Jacqueline led the way up the stairs, Pat looked around the lavish mansion.",
+          "tip": ""
+        },
+        {
+          "en": "insurance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보험",
+          "ex": "Pat wondered if either Emil or Jacqueline had hidden the tiara for the insurance money.",
+          "tip": ""
+        },
+        {
+          "en": "inspect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "점검하다, 조사하다",
+          "ex": "Pat went over to inspect it, noticing immediately that in the space next to the box the dust had been disturbed by something circular.",
+          "tip": ""
+        },
+        {
+          "en": "sniff",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "냄새를 맡다",
+          "ex": "He sniffed and tasted the substance, which turned out to be sweet.",
+          "tip": ""
+        },
+        {
+          "en": "tedious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지루한",
+          "ex": "It’s rather tedious, but it’s the only place I get a good signal.",
+          "tip": ""
+        },
+        {
+          "en": "mansion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대저택",
+          "ex": "As Jacqueline led the way up the stairs, Pat looked around the lavish mansion.",
+          "tip": ""
+        },
+        {
+          "en": "exclaim",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소리치다",
+          "ex": "Jacqueline exclaimed.",
+          "tip": ""
+        },
+        {
+          "en": "icing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(케이크 장식용) 아이싱, 당의",
+          "ex": "“It’s icing,” Pat whispered.",
+          "tip": ""
+        },
+        {
+          "en": "thief",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도둑, 절도범",
+          "ex": "“And you’ll find that there are two thieves, not just one.”",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "모래의 비밀들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "depict",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "묘사하다",
+          "ex": "It depicts a creature with a human head and a lion’s body.",
+          "tip": ""
+        },
+        {
+          "en": "occupant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거주자, 점유자",
+          "ex": "It is also possible that the artists were Tenerians, occupants of the area 7,000 years ago when there was rainfall in the Sahara.",
+          "tip": ""
+        },
+        {
+          "en": "engrave",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "새기다",
+          "ex": "The creators used techniques such as engraving and scraping the sandstone as well as making parts of it smooth.",
+          "tip": ""
+        },
+        {
+          "en": "scrape",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "긁다, 긁어내다",
+          "ex": "The creators used techniques such as engraving and scraping the sandstone as well as making parts of it smooth.",
+          "tip": ""
+        },
+        {
+          "en": "visible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "보이는, 알아볼 수 있는",
+          "ex": "The petroglyph is only visible by climbing up on top of the rock and looking down on it.",
+          "tip": ""
+        },
+        {
+          "en": "capability",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "능력, 역량",
+          "ex": "Were giraffes carved to pay respect to these capabilities?",
+          "tip": ""
+        },
+        {
+          "en": "declare",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "선언하다, 공표하다",
+          "ex": "The city declared the old building a monument.",
+          "tip": ""
+        },
+        {
+          "en": "secure",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "안전하게 지키다, 보호하다",
+          "ex": "However, the site has now been secured, and experts have made copies of the carvings to exhibit in public places.",
+          "tip": ""
+        },
+        {
+          "en": "exhibit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "전시하다",
+          "ex": "However, the site has now been secured, and experts have made copies of the carvings to exhibit in public places.",
+          "tip": ""
+        },
+        {
+          "en": "conceal",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨기다, 감추다",
+          "ex": "For the time being, all they can do is wonder what other secrets the desert is concealing.",
+          "tip": ""
+        },
+        {
+          "en": "carving",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각품, 조각물",
+          "ex": "Nearby, there are hundreds of smaller carvings of other giraffes, animals, and humans.",
+          "tip": ""
+        },
+        {
+          "en": "life-sized",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "실물 크기의",
+          "ex": "The strange petroglyph, or stone carving, depicts two life-sized giraffes with lines coming down from their mouths.",
+          "tip": ""
+        },
+        {
+          "en": "puzzle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "당황하게 하다",
+          "ex": "What really puzzles scientists, though, is what the giraffe scene might have meant to its creators.",
+          "tip": ""
+        },
+        {
+          "en": "uncover",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(비밀 등을) 알아내다",
+          "ex": "Scientists have been working hard for years to do more to uncover the history of the region.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "우리의 마법 같은 휴가",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "relief",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안도, 안심",
+          "ex": "I was worried it might have gotten lost in the mail, so hearing that you received it was such a relief.",
+          "tip": ""
+        },
+        {
+          "en": "stunning",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "굉장히 아름다운",
+          "ex": "Isn’t the picture on the postcard absolutely stunning?",
+          "tip": ""
+        },
+        {
+          "en": "capture",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(사진 등으로) 기록하다",
+          "ex": "No matter where we were or what we were doing, I had my camera out, ready to capture the moment.",
+          "tip": ""
+        },
+        {
+          "en": "attraction",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "명소",
+          "ex": "She told us the “Magic Road” was one of the most famous tourist attractions in the area.",
+          "tip": ""
+        },
+        {
+          "en": "rent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "빌리다",
+          "ex": "My sister and I were pretty interested and talked Dad into renting a car for the day to go there.",
+          "tip": ""
+        },
+        {
+          "en": "winding",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "구불구불한",
+          "ex": "We drove for about an hour through green valleys and down winding roads.",
+          "tip": ""
+        },
+        {
+          "en": "slight",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "약간의, 경미한",
+          "ex": "We were going down a slight hill when we suddenly saw a big rock with the words “Magic Road” on it.",
+          "tip": ""
+        },
+        {
+          "en": "instruct",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알려주다, 지시하다",
+          "ex": "Dad stopped the car, but he didn’t put the parking brake on, just as the owner had instructed.",
+          "tip": ""
+        },
+        {
+          "en": "optical illusion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "착시",
+          "ex": "The “Magic Road” is actually an optical illusion.",
+          "tip": ""
+        },
+        {
+          "en": "weird",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "기묘한, 기이한",
+          "ex": "It’s so weird!",
+          "tip": ""
+        },
+        {
+          "en": "postcard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그림엽서, 엽서",
+          "ex": "Isn’t the picture on the postcard absolutely stunning?",
+          "tip": ""
+        },
+        {
+          "en": "exactly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "정확히",
+          "ex": "She didn’t tell us exactly why it was.",
+          "tip": ""
+        },
+        {
+          "en": "valley",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "계곡, 골짜기",
+          "ex": "We drove for about an hour through green valleys and down winding roads.",
+          "tip": ""
+        },
+        {
+          "en": "fairy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요정",
+          "ex": "Then, we drove until we saw the “Fairy Tree,” which was the place the hotel owner had told us to stop—the bottom of the hill.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

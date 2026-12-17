@@ -1,0 +1,252 @@
+{
+  "id": "rd-61",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "겨울을 나는 동물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "hibernate", "ipa": "", "pos": "동사", "ko": "동면하다", "ex": "Bears hibernate in winter.", "tip": "" },
+        { "en": "migrate", "ipa": "", "pos": "동사", "ko": "이동하다", "ex": "Birds migrate south in fall.", "tip": "" },
+        { "en": "store", "ipa": "", "pos": "동사", "ko": "저장하다", "ex": "Squirrels store food for winter.", "tip": "" },
+        { "en": "beat", "ipa": "", "pos": "동사", "ko": "(심장이) 뛰다", "ex": "The bear's heart beats slowly.", "tip": "" },
+        { "en": "freezing", "ipa": "", "pos": "명사", "ko": "빙점, 어는 점", "ex": "The temperature is below freezing.", "tip": "below freezing: 영하의" },
+        { "en": "breathing", "ipa": "", "pos": "명사", "ko": "호흡", "ex": "Breathing slows down in winter.", "tip": "" },
+        { "en": "hibernation", "ipa": "", "pos": "명사", "ko": "겨울잠", "ex": "Hibernation helps animals save energy.", "tip": "" },
+        { "en": "migration", "ipa": "", "pos": "명사", "ko": "이동, 이주", "ex": "The bird migration starts in fall.", "tip": "" },
+        { "en": "live off", "say": "live off their stored fat", "ipa": "", "pos": "표현", "ko": "…로 살아나가다", "ex": "Bears live off their stored fat.", "tip": "" },
+        { "en": "barely", "ipa": "", "pos": "부사", "ko": "간신히, 가까스로", "ex": "The bear barely moves all winter.", "tip": "비슷한 말: hardly" },
+        { "en": "immediately", "ipa": "", "pos": "부사", "ko": "즉각, 곧", "ex": "The bear wakes up immediately when spring comes.", "tip": "" },
+        { "en": "normal", "ipa": "", "pos": "명사", "ko": "정상", "ex": "Its body returns to normal.", "tip": "return to normal: 정상으로 돌아오다" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "붉은 게들의 이동",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "journey", "ipa": "", "pos": "명사", "ko": "여행, 여정", "ex": "The crabs go on a long journey.", "tip": "" },
+        { "en": "incredible", "ipa": "", "pos": "형용사", "ko": "(믿기 어려울 만큼) 놀라운", "ex": "The journey is incredible.", "tip": "비슷한 말: amazing" },
+        { "en": "steep", "ipa": "", "pos": "형용사", "ko": "가파른, 급격한", "ex": "They climb a steep hill.", "tip": "" },
+        { "en": "cliff", "ipa": "", "pos": "명사", "ko": "(바닷가) 절벽", "ex": "The crabs climb down the cliff.", "tip": "" },
+        { "en": "breed", "ipa": "", "pos": "동사", "ko": "새끼를 낳다", "ex": "They go to the sea to breed.", "tip": "" },
+        { "en": "release", "ipa": "", "pos": "동사", "ko": "놓아주다, 방출하다", "ex": "The mother releases her eggs into the sea.", "tip": "" },
+        { "en": "march", "ipa": "", "pos": "동사", "ko": "행진하다", "ex": "Millions of crabs march together.", "tip": "" },
+        { "en": "dig", "ipa": "", "pos": "동사", "ko": "(구멍을) 파다", "ex": "They dig holes in the sand.", "tip": "" },
+        { "en": "mate", "ipa": "", "pos": "동사", "ko": "(동물이) 짝짓기를 하다", "ex": "The crabs mate on the way.", "tip": "" },
+        { "en": "return", "ipa": "", "pos": "동사", "ko": "돌아오다[가다]", "ex": "They return to the forest.", "tip": "" },
+        { "en": "as soon as", "say": "as soon as the eggs hatch", "ipa": "", "pos": "접속사", "ko": "…하자마자", "ex": "As soon as the eggs hatch, the babies go back.", "tip": "" },
+        { "en": "by instinct", "say": "by instinct", "ipa": "", "pos": "표현", "ko": "본능적으로", "ex": "They know the way by instinct.", "tip": "" },
+        { "en": "hatch", "ipa": "", "pos": "동사", "ko": "부화하다", "ex": "The eggs hatch in the sea.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "화산: 불의 산",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "volcano", "ipa": "", "pos": "명사", "ko": "화산", "ex": "The volcano is a mountain of fire.", "tip": "" },
+        { "en": "surface", "ipa": "", "pos": "명사", "ko": "표면, 지면", "ex": "Hot rock comes to the surface.", "tip": "" },
+        { "en": "crack", "ipa": "", "pos": "명사", "ko": "갈라진 금, 틈", "ex": "Magma pushes up through a crack.", "tip": "" },
+        { "en": "melt", "ipa": "", "pos": "동사", "ko": "녹이다, 녹다", "ex": "The rock melts under the ground.", "tip": "" },
+        { "en": "burst", "ipa": "", "pos": "동사", "ko": "터지다, 폭발하다", "ex": "The top of the mountain bursts open.", "tip": "" },
+        { "en": "erupt", "ipa": "", "pos": "동사", "ko": "(화산이) 분출하다", "ex": "The volcano can erupt at any time.", "tip": "" },
+        { "en": "magma", "ipa": "", "pos": "명사", "ko": "마그마", "ex": "Magma is hot liquid rock inside the volcano.", "tip": "" },
+        { "en": "lava", "ipa": "", "pos": "명사", "ko": "용암", "ex": "Lava flows down the mountain.", "tip": "" },
+        { "en": "pile up", "say": "pile up over time", "ipa": "", "pos": "표현", "ko": "쌓이다", "ex": "Lava and rock pile up over time.", "tip": "" },
+        { "en": "active", "ipa": "", "pos": "형용사", "ko": "활동 중인", "ex": "An active volcano erupts often.", "tip": "" },
+        { "en": "dormant", "ipa": "", "pos": "형용사", "ko": "휴식 상태에 있는", "ex": "A dormant volcano is sleeping.", "tip": "" },
+        { "en": "extinct", "ipa": "", "pos": "형용사", "ko": "활동을 멈춘", "ex": "An extinct volcano will not erupt again.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "묻혀 버린 도시 폼페이",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "ruins", "ipa": "", "pos": "명사", "ko": "유적, 잔해, 폐허", "ex": "People visit the ruins of Pompeii.", "tip": "" },
+        { "en": "layer", "ipa": "", "pos": "명사", "ko": "막, 층, 겹", "ex": "A thick layer of ash covered the city.", "tip": "" },
+        { "en": "destructive", "ipa": "", "pos": "형용사", "ko": "파괴적인", "ex": "The eruption was destructive.", "tip": "" },
+        { "en": "explode", "ipa": "", "pos": "동사", "ko": "터지다, 폭발하다", "ex": "The mountain exploded.", "tip": "" },
+        { "en": "spew", "ipa": "", "pos": "동사", "ko": "분출하다, 내뿜다", "ex": "The volcano spewed hot ash.", "tip": "" },
+        { "en": "bury", "ipa": "", "pos": "동사", "ko": "묻다", "ex": "The ash buried the city.", "tip": "" },
+        { "en": "forget", "ipa": "", "pos": "동사", "ko": "잊다", "ex": "People forgot the city for years.", "tip": "" },
+        { "en": "rediscover", "ipa": "", "pos": "동사", "ko": "재발견하다", "ex": "People rediscovered the city later.", "tip": "" },
+        { "en": "capture", "ipa": "", "pos": "동사", "ko": "포착하다, 담아내다", "ex": "The ash captured the shape of the city.", "tip": "" },
+        { "en": "recent", "ipa": "", "pos": "형용사", "ko": "최근의", "ex": "Recent studies tell us more.", "tip": "" },
+        { "en": "resort", "ipa": "", "pos": "명사", "ko": "휴양지", "ex": "Pompeii was a resort town.", "tip": "" },
+        { "en": "surprisingly", "ipa": "", "pos": "부사", "ko": "놀랍게도", "ex": "Surprisingly, the bread is still there.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "나일강의 선물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "civilization", "ipa": "", "pos": "명사", "ko": "문명", "ex": "Egypt was an old civilization.", "tip": "" },
+        { "en": "pharaoh", "ipa": "", "pos": "명사", "ko": "파라오", "ex": "The pharaoh ruled Egypt.", "tip": "" },
+        { "en": "tomb", "ipa": "", "pos": "명사", "ko": "무덤", "ex": "The tomb is full of gold.", "tip": "" },
+        { "en": "hieroglyphics", "ipa": "", "pos": "명사", "ko": "상형 문자 표기법", "ex": "Hieroglyphics are picture writing.", "tip": "" },
+        { "en": "temple", "ipa": "", "pos": "명사", "ko": "신전", "ex": "People prayed at the temple.", "tip": "" },
+        { "en": "carve", "ipa": "", "pos": "동사", "ko": "새기다", "ex": "They carve pictures on the wall.", "tip": "" },
+        { "en": "pyramid", "ipa": "", "pos": "명사", "ko": "피라미드", "ex": "The pyramid is the tomb of a pharaoh.", "tip": "" },
+        { "en": "Sphinx", "ipa": "", "pos": "명사", "ko": "스핑크스", "ex": "The Sphinx has a lion's body.", "tip": "" },
+        { "en": "settle", "ipa": "", "pos": "동사", "ko": "정착하다", "ex": "People settled near the river.", "tip": "" },
+        { "en": "enormous", "ipa": "", "pos": "형용사", "ko": "거대한", "ex": "The pyramid is enormous.", "tip": "비슷한 말: huge" },
+        { "en": "construct", "ipa": "", "pos": "동사", "ko": "건설하다", "ex": "They constructed the great pyramids.", "tip": "비슷한 말: build" },
+        { "en": "rule", "ipa": "", "pos": "동사", "ko": "통치하다, 다스리다", "ex": "The pharaoh ruled the country.", "tip": "" },
+        { "en": "flood", "ipa": "", "pos": "동사", "ko": "범람하다", "ex": "The Nile floods every year.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "미라",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "mummy", "ipa": "", "pos": "명사", "ko": "미라", "ex": "The mummy is thousands of years old.", "tip": "" },
+        { "en": "afterlife", "ipa": "", "pos": "명사", "ko": "사후 세계", "ex": "The Egyptians believed in an afterlife.", "tip": "" },
+        { "en": "treasure", "ipa": "", "pos": "명사", "ko": "보물", "ex": "The tomb is full of treasure.", "tip": "" },
+        { "en": "preserve", "ipa": "", "pos": "동사", "ko": "보존하다", "ex": "They preserve the bodies.", "tip": "" },
+        { "en": "wrap", "ipa": "", "pos": "동사", "ko": "싸다[둘러싸다]", "ex": "They wrap the body in cloth.", "tip": "" },
+        { "en": "archaeologist", "ipa": "", "pos": "명사", "ko": "고고학자", "ex": "The archaeologist found the tomb.", "tip": "" },
+        { "en": "tomb", "ipa": "", "pos": "명사", "ko": "무덤", "ex": "The tomb is under the sand.", "tip": "" },
+        { "en": "the Valley of the Kings", "ipa": "", "pos": "명사", "ko": "왕가의 골짜기", "ex": "Many pharaohs are buried in the Valley of the Kings.", "tip": "" },
+        { "en": "peek into", "say": "peek into the tomb", "ipa": "", "pos": "표현", "ko": "…의 안을 엿보다", "ex": "We peek into the tomb.", "tip": "" },
+        { "en": "put a curse on", "say": "put a curse on the tomb", "ipa": "", "pos": "표현", "ko": "저주를 내리다", "ex": "People said a curse was put on the tomb.", "tip": "" },
+        { "en": "discover", "ipa": "", "pos": "동사", "ko": "발견하다", "ex": "They discovered the tomb in 1922.", "tip": "" },
+        { "en": "priceless", "ipa": "", "pos": "형용사", "ko": "값을 매길 수 없는", "ex": "The mask is priceless.", "tip": "" },
+        { "en": "mask", "ipa": "", "pos": "명사", "ko": "마스크", "ex": "The gold mask is beautiful.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "서양 문명의 발생지",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "birthplace", "ipa": "", "pos": "명사", "ko": "발생지", "ex": "Greece is the birthplace of Western civilization.", "tip": "" },
+        { "en": "warrior", "ipa": "", "pos": "명사", "ko": "전사", "ex": "The warriors fought for their city.", "tip": "" },
+        { "en": "architect", "ipa": "", "pos": "명사", "ko": "건축가", "ex": "The architect designed the temple.", "tip": "" },
+        { "en": "influence", "ipa": "", "pos": "동사", "ko": "영향을 주다", "ex": "Greek ideas influence the world.", "tip": "" },
+        { "en": "worship", "ipa": "", "pos": "동사", "ko": "숭배하다", "ex": "They worship many gods.", "tip": "" },
+        { "en": "pass down", "say": "pass down stories", "ipa": "", "pos": "표현", "ko": "물려주다", "ex": "They pass down stories to children.", "tip": "" },
+        { "en": "god", "ipa": "", "pos": "명사", "ko": "남신, 신", "ex": "Zeus is a Greek god.", "tip": "" },
+        { "en": "goddess", "ipa": "", "pos": "명사", "ko": "여신", "ex": "Athena is a Greek goddess.", "tip": "" },
+        { "en": "myths", "ipa": "", "pos": "명사", "ko": "신화", "ex": "Greek myths tell about heroes.", "tip": "" },
+        { "en": "art", "ipa": "", "pos": "명사", "ko": "예술, 미술", "ex": "Greek art is famous.", "tip": "" },
+        { "en": "artist", "ipa": "", "pos": "명사", "ko": "예술가", "ex": "The artist carved a statue.", "tip": "" },
+        { "en": "architecture", "ipa": "", "pos": "명사", "ko": "건축학[술]", "ex": "Greek architecture is still copied today.", "tip": "" },
+        { "en": "politics", "ipa": "", "pos": "명사", "ko": "정치", "ex": "They talked about politics in the city.", "tip": "" },
+        { "en": "politician", "ipa": "", "pos": "명사", "ko": "정치인, 정치가", "ex": "He was a great politician.", "tip": "" },
+        { "en": "philosophy", "ipa": "", "pos": "명사", "ko": "철학", "ex": "Socrates taught philosophy.", "tip": "" },
+        { "en": "thinker (philosopher)", "ipa": "", "pos": "명사", "ko": "사상가, 철학자", "ex": "The thinker asked many questions.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "최초의 올림픽",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "athlete", "ipa": "", "pos": "명사", "ko": "운동선수", "ex": "The athletes ran in the stadium.", "tip": "" },
+        { "en": "chariot", "ipa": "", "pos": "명사", "ko": "전차, 마차", "ex": "The chariots raced around the track.", "tip": "" },
+        { "en": "wreath", "ipa": "", "pos": "명사", "ko": "화관", "ex": "The winner got a wreath of leaves.", "tip": "" },
+        { "en": "individual", "ipa": "", "pos": "명사", "ko": "개인", "ex": "Each individual ran alone.", "tip": "" },
+        { "en": "compete", "ipa": "", "pos": "동사", "ko": "겨루다, 참가하다", "ex": "Athletes compete in many sports.", "tip": "" },
+        { "en": "take place", "say": "take place", "ipa": "", "pos": "표현", "ko": "개최되다, 열리다", "ex": "The Games took place every four years.", "tip": "" },
+        { "en": "winner", "ipa": "", "pos": "명사", "ko": "우승자", "ex": "The winner was a hero.", "tip": "" },
+        { "en": "hold", "ipa": "", "pos": "동사", "ko": "개최하다", "ex": "They held the Games in Olympia.", "tip": "" },
+        { "en": "allow", "ipa": "", "pos": "동사", "ko": "허락하다, 용납하다", "ex": "They allow only men to compete.", "tip": "allow + 목적어 + to + 동사원형" },
+        { "en": "honor", "ipa": "", "pos": "동사", "ko": "숭배하다", "ex": "They honor the gods.", "tip": "" },
+        { "en": "medal", "ipa": "", "pos": "명사", "ko": "메달", "ex": "Now winners get a gold medal.", "tip": "" },
+        { "en": "instead", "ipa": "", "pos": "부사", "ko": "대신에", "ex": "They gave a wreath instead.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "입체 예술 조각",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "sculpture", "ipa": "", "pos": "명사", "ko": "조각품", "ex": "This sculpture is made of stone.", "tip": "" },
+        { "en": "sculptor", "ipa": "", "pos": "명사", "ko": "조각가", "ex": "The sculptor carved a man.", "tip": "" },
+        { "en": "material", "ipa": "", "pos": "명사", "ko": "재료, 소재", "ex": "Stone is a good material for art.", "tip": "" },
+        { "en": "bronze", "ipa": "", "pos": "명사", "ko": "청동", "ex": "The statue is made of bronze.", "tip": "" },
+        { "en": "mobile", "ipa": "", "pos": "명사", "ko": "움직이는 조각, 모빌", "ex": "The mobile moves in the wind.", "tip": "" },
+        { "en": "monument", "ipa": "", "pos": "명사", "ko": "기념물, 건축물", "ex": "The monument is very big.", "tip": "" },
+        { "en": "three-dimensional", "ipa": "", "pos": "형용사", "ko": "삼차원의", "ex": "Sculpture is three-dimensional art.", "tip": "length, width, height가 모두 있는" },
+        { "en": "stand still", "say": "stand still", "ipa": "", "pos": "표현", "ko": "가만히 있다", "ex": "This sculpture cannot stand still.", "tip": "" },
+        { "en": "flat", "ipa": "", "pos": "형용사", "ko": "평평한", "ex": "A painting is flat.", "tip": "" },
+        { "en": "long-lasting", "ipa": "", "pos": "형용사", "ko": "오래가는, 오래 지속되는", "ex": "Bronze makes a long-lasting sculpture.", "tip": "" },
+        { "en": "well-known", "ipa": "", "pos": "형용사", "ko": "잘 알려진, 유명한", "ex": "The statue is well-known.", "tip": "비슷한 말: famous" },
+        { "en": "outdoor", "ipa": "", "pos": "형용사", "ko": "야외의, 옥외의", "ex": "The outdoor sculpture is in the park.", "tip": "반대말: indoor" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "현대적인 미술관",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "renowned", "ipa": "", "pos": "형용사", "ko": "유명한, 명성 있는", "ex": "The museum is renowned.", "tip": "비슷한 말: famous" },
+        { "en": "amazed", "ipa": "", "pos": "형용사", "ko": "놀란, 경탄한", "ex": "We are amazed by the art.", "tip": "" },
+        { "en": "work of art", "ipa": "", "pos": "명사", "ko": "미술품, 예술품", "ex": "This is a great work of art.", "tip": "" },
+        { "en": "spiral", "ipa": "", "pos": "형용사", "ko": "나선형의, 소용돌이꼴의", "ex": "The museum has a spiral shape.", "tip": "" },
+        { "en": "domed", "ipa": "", "pos": "형용사", "ko": "반구형의, 둥근 천장의", "ex": "The domed roof is white.", "tip": "" },
+        { "en": "skylight", "ipa": "", "pos": "명사", "ko": "(천장의) 채광창", "ex": "The skylight lets in sunlight.", "tip": "" },
+        { "en": "silhouette", "ipa": "", "pos": "명사", "ko": "실루엣, 검은 윤곽", "ex": "You see the silhouette of the tower.", "tip": "" },
+        { "en": "unique", "ipa": "", "pos": "형용사", "ko": "특별한, 독특한", "ex": "The design is unique.", "tip": "" },
+        { "en": "icon", "ipa": "", "pos": "명사", "ko": "아이콘", "ex": "The building is an icon of the city.", "tip": "" },
+        { "en": "sketch", "ipa": "", "pos": "명사", "ko": "스케치", "ex": "The first sketch is on the wall.", "tip": "" },
+        { "en": "separate", "ipa": "", "pos": "형용사", "ko": "분리된", "ex": "The museum has two separate buildings.", "tip": "" },
+        { "en": "ramp", "ipa": "", "pos": "명사", "ko": "경사로, 램프", "ex": "A long ramp goes up.", "tip": "" },
+        { "en": "on display", "say": "on display", "ipa": "", "pos": "표현", "ko": "전시[진열]된", "ex": "Many paintings are on display.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "하늘을 나는 물체",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "meteor", "ipa": "", "pos": "명사", "ko": "유성, 별똥별", "ex": "I saw a meteor last night.", "tip": "" },
+        { "en": "comet", "ipa": "", "pos": "명사", "ko": "혜성", "ex": "A comet has a long tail.", "tip": "" },
+        { "en": "atmosphere", "ipa": "", "pos": "명사", "ko": "(지구의) 대기", "ex": "The atmosphere is around the Earth.", "tip": "" },
+        { "en": "burn up", "say": "burn up", "ipa": "", "pos": "표현", "ko": "전소되다", "ex": "Meteors burn up in the atmosphere.", "tip": "" },
+        { "en": "orbit", "ipa": "", "pos": "동사", "ko": "궤도를 돌다", "ex": "Comets orbit the sun.", "tip": "" },
+        { "en": "glow", "ipa": "", "pos": "동사", "ko": "빛나다, 타다", "ex": "The comet glows in the sky.", "tip": "" },
+        { "en": "a streak of", "say": "a streak of light", "ipa": "", "pos": "표현", "ko": "한 줄기의", "ex": "We see a streak of light.", "tip": "" },
+        { "en": "light", "ipa": "", "pos": "명사", "ko": "빛, 광선", "ex": "The light moves fast.", "tip": "" },
+        { "en": "a bit of", "say": "a bit of the rock", "ipa": "", "pos": "표현", "ko": "한 조각의, 소량의", "ex": "A bit of the rock falls to Earth.", "tip": "" },
+        { "en": "rock", "ipa": "", "pos": "명사", "ko": "바위, 암석, 돌", "ex": "The rock is from space.", "tip": "" },
+        { "en": "a chunk of", "say": "a chunk of ice", "ipa": "", "pos": "표현", "ko": "덩어리의", "ex": "A chunk of ice is in the comet.", "tip": "" },
+        { "en": "ice", "ipa": "", "pos": "명사", "ko": "얼음", "ex": "The comet is made of ice.", "tip": "" },
+        { "en": "dust", "ipa": "", "pos": "명사", "ko": "먼지", "ex": "Dust makes the tail.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "별이 빛나는 밤",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "constellation", "ipa": "", "pos": "명사", "ko": "별자리", "ex": "Orion is a famous constellation.", "tip": "" },
+        { "en": "hemisphere", "ipa": "", "pos": "명사", "ko": "(지구의) 반구", "ex": "Each hemisphere sees different stars.", "tip": "" },
+        { "en": "rotation", "ipa": "", "pos": "명사", "ko": "자전", "ex": "The rotation of the Earth takes a day.", "tip": "" },
+        { "en": "imaginary", "ipa": "", "pos": "형용사", "ko": "상상의, 가상의", "ex": "Constellations are imaginary pictures.", "tip": "" },
+        { "en": "recognizable", "ipa": "", "pos": "형용사", "ko": "(쉽게) 알아볼 수 있는", "ex": "The Big Dipper is easily recognizable.", "tip": "" },
+        { "en": "connect", "ipa": "", "pos": "동사", "ko": "잇다, 연결하다", "ex": "Connect the stars with lines.", "tip": "" },
+        { "en": "visible", "ipa": "", "pos": "형용사", "ko": "(눈에) 보이는", "ex": "The stars are visible at night.", "tip": "반대말: invisible" },
+        { "en": "look for", "say": "look for the North Star", "ipa": "", "pos": "표현", "ko": "찾다", "ex": "Look for the North Star.", "tip": "" },
+        { "en": "appear to", "say": "appear to move", "ipa": "", "pos": "표현", "ko": "(…처럼) 보이다", "ex": "The stars appear to move.", "tip": "비슷한 말: seem to" },
+        { "en": "due to", "say": "due to the Earth's rotation", "ipa": "", "pos": "표현", "ko": "…때문에", "ex": "The stars seem to move due to the Earth's rotation.", "tip": "비슷한 말: because of" },
+        { "en": "divide into", "say": "divide the stars into groups", "ipa": "", "pos": "표현", "ko": "…으로 나누다", "ex": "They divide the stars into groups.", "tip": "" },
+        { "en": "astronomer", "ipa": "", "pos": "명사", "ko": "천문학자", "ex": "The astronomer studies the stars.", "tip": "" },
+        { "en": "hunter", "ipa": "", "pos": "명사", "ko": "사냥꾼", "ex": "Orion is a great hunter.", "tip": "" }
+      ]
+    }
+  ]
+}

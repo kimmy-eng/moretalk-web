@@ -1,0 +1,230 @@
+{
+  "id": "rd-42",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "식물의 부분",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "leaf", "ipa": "", "pos": "명사", "ko": "잎, 나뭇잎", "ex": "A leaf is green.", "tip": "복수형: leaves" },
+        { "en": "stem", "ipa": "", "pos": "명사", "ko": "(식물의) 줄기", "ex": "The stem holds the plant up.", "tip": "" },
+        { "en": "soil", "ipa": "", "pos": "명사", "ko": "흙, 토양", "ex": "The plant grows in the soil.", "tip": "" },
+        { "en": "nutrient", "ipa": "", "pos": "명사", "ko": "영양소, 영양분", "ex": "Soil has nutrients for plants.", "tip": "" },
+        { "en": "hold", "ipa": "", "pos": "동사", "ko": "잡고 있다, 지탱하다", "ex": "The stem holds the leaves.", "tip": "" },
+        { "en": "take in", "say": "take in water", "ipa": "", "pos": "표현", "ko": "흡수하다", "ex": "Roots take in water.", "tip": "비슷한 말: absorb" },
+        { "en": "hold up", "say": "hold up the plant", "ipa": "", "pos": "표현", "ko": "떠받치다", "ex": "The stem holds up the plant.", "tip": "" },
+        { "en": "grow", "ipa": "", "pos": "동사", "ko": "자라다", "ex": "Plants grow in the garden.", "tip": "" },
+        { "en": "leaves", "ipa": "", "pos": "명사", "ko": "잎들 (leaf의 복수형)", "ex": "The leaves are green.", "tip": "leaf의 복수형" },
+        { "en": "fruit", "ipa": "", "pos": "명사", "ko": "열매", "ex": "An apple is a fruit.", "tip": "" },
+        { "en": "seed", "ipa": "", "pos": "명사", "ko": "씨앗, 씨", "ex": "Each fruit has a seed.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "씨앗에서 식물로",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "ground", "ipa": "", "pos": "명사", "ko": "땅, 토양", "ex": "We plant the seed in the ground.", "tip": "" },
+        { "en": "seedling", "ipa": "", "pos": "명사", "ko": "묘목", "ex": "A tiny seedling comes up.", "tip": "" },
+        { "en": "plant", "say": "plant the seed", "ipa": "", "pos": "동사", "ko": "(씨앗을) 심다", "ex": "I plant the seed.", "tip": "" },
+        { "en": "bloom", "ipa": "", "pos": "동사", "ko": "꽃이 피다", "ex": "The flower blooms in spring.", "tip": "" },
+        { "en": "fall", "ipa": "", "pos": "동사", "ko": "떨어지다", "ex": "The seeds fall to the ground.", "tip": "" },
+        { "en": "most", "ipa": "", "pos": "한정사", "ko": "대부분의", "ex": "Most plants start as seeds.", "tip": "" },
+        { "en": "day by day", "say": "day by day", "ipa": "", "pos": "표현", "ko": "나날이, 서서히, 날마다", "ex": "The seedling grows day by day.", "tip": "" },
+        { "en": "as", "say": "as it grows", "ipa": "", "pos": "접속사", "ko": "~하는 동안에, ~하면서", "ex": "As it grows, it makes leaves.", "tip": "" },
+        { "en": "inside", "ipa": "", "pos": "부사", "ko": "안에, 속에", "ex": "The seed is inside the fruit.", "tip": "반대말: outside" },
+        { "en": "soon", "ipa": "", "pos": "부사", "ko": "곧, 머지않아", "ex": "Soon the flower will bloom.", "tip": "" },
+        { "en": "cycle", "ipa": "", "pos": "명사", "ko": "순환", "ex": "A plant's life is a cycle.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "동물의 한살이",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "cub", "ipa": "", "pos": "명사", "ko": "(곰, 사자의) 새끼", "ex": "The bear cub drinks milk.", "tip": "" },
+        { "en": "chick", "ipa": "", "pos": "명사", "ko": "새끼 새, 병아리", "ex": "The chick comes out of the egg.", "tip": "" },
+        { "en": "nest", "ipa": "", "pos": "명사", "ko": "둥지", "ex": "The bird sits in the nest.", "tip": "" },
+        { "en": "hatch", "ipa": "", "pos": "동사", "ko": "부화하다", "ex": "The eggs hatch in the nest.", "tip": "" },
+        { "en": "continue", "ipa": "", "pos": "동사", "ko": "계속되다", "ex": "The life cycle continues.", "tip": "" },
+        { "en": "be born", "say": "be born", "ipa": "", "pos": "표현", "ko": "태어나다", "ex": "The baby animals are born in spring.", "tip": "" },
+        { "en": "lay eggs", "say": "lay eggs", "ipa": "", "pos": "표현", "ko": "알을 낳다", "ex": "Frogs lay eggs in the water.", "tip": "" },
+        { "en": "take care of", "say": "take care of her babies", "ipa": "", "pos": "표현", "ko": "~을 돌보다", "ex": "The mother takes care of her babies.", "tip": "비슷한 말: look after" },
+        { "en": "drink", "ipa": "", "pos": "동사", "ko": "마시다", "ex": "The kitten drinks milk.", "tip": "" },
+        { "en": "adult", "ipa": "", "pos": "형용사", "ko": "다 자란, 어른의", "ex": "The adult frog is big.", "tip": "" },
+        { "en": "begin", "ipa": "", "pos": "동사", "ko": "시작하다", "ex": "A new life cycle begins.", "tip": "비슷한 말: start" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "동물의 감각",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "storm", "ipa": "", "pos": "명사", "ko": "폭풍", "ex": "A storm is coming.", "tip": "" },
+        { "en": "super", "ipa": "", "pos": "형용사", "ko": "굉장히 좋은, 대단한", "ex": "Dogs have a super sense of smell.", "tip": "" },
+        { "en": "whisker", "ipa": "", "pos": "명사", "ko": "(고양이, 쥐 등의) 수염", "ex": "The cat has long whiskers.", "tip": "" },
+        { "en": "taste buds", "ipa": "", "pos": "명사", "ko": "(혀의) 미뢰", "ex": "Taste buds are on the tongue.", "tip": "" },
+        { "en": "sense", "ipa": "", "pos": "동사", "ko": "감지하다, 느끼다, 감각", "ex": "Animals sense danger.", "tip": "" },
+        { "en": "sight", "ipa": "", "pos": "명사", "ko": "시력", "ex": "Eagles have great sight.", "tip": "" },
+        { "en": "hearing", "ipa": "", "pos": "명사", "ko": "청력", "ex": "Dogs have good hearing.", "tip": "" },
+        { "en": "smell", "ipa": "", "pos": "명사", "ko": "후각, 냄새를 맡다", "ex": "Dogs have a good sense of smell.", "tip": "" },
+        { "en": "taste", "ipa": "", "pos": "명사", "ko": "미각, 맛보다", "ex": "Taste helps animals find food.", "tip": "" },
+        { "en": "touch", "ipa": "", "pos": "명사", "ko": "촉각, 만지다", "ex": "Our skin helps us touch.", "tip": "" },
+        { "en": "away", "ipa": "", "pos": "부사", "ko": "(공간이) 떨어져", "ex": "A shark can smell blood from far away.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "건강한 음식",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "bone", "ipa": "", "pos": "명사", "ko": "뼈", "ex": "Milk helps your bones.", "tip": "" },
+        { "en": "muscle", "ipa": "", "pos": "명사", "ko": "근육", "ex": "Fish is good for your muscles.", "tip": "" },
+        { "en": "slice", "ipa": "", "pos": "명사", "ko": "조각, 부분", "ex": "I eat a slice of bread.", "tip": "a slice of ~" },
+        { "en": "oil", "ipa": "", "pos": "명사", "ko": "기름, 식용유", "ex": "Add a little oil.", "tip": "" },
+        { "en": "contain", "ipa": "", "pos": "동사", "ko": "~이 들어 있다", "ex": "Nuts contain good oil.", "tip": "" },
+        { "en": "meal", "ipa": "", "pos": "명사", "ko": "식사", "ex": "Breakfast is an important meal.", "tip": "" },
+        { "en": "balanced", "ipa": "", "pos": "형용사", "ko": "균형 잡힌", "ex": "We need a balanced meal.", "tip": "" },
+        { "en": "diet", "ipa": "", "pos": "명사", "ko": "식습관, 음식", "ex": "A healthy diet has many foods.", "tip": "" },
+        { "en": "important", "ipa": "", "pos": "형용사", "ko": "중요한", "ex": "Vegetables are important for us.", "tip": "" },
+        { "en": "grain", "ipa": "", "pos": "명사", "ko": "곡물", "ex": "Rice is a grain.", "tip": "" },
+        { "en": "amount", "ipa": "", "pos": "명사", "ko": "양", "ex": "Eat a small amount of sugar.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "집에서 버터 만들기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "lid", "ipa": "", "pos": "명사", "ko": "뚜껑", "ex": "Close the lid.", "tip": "" },
+        { "en": "halfway", "ipa": "", "pos": "부사", "ko": "중간에, 가운데에, 반의", "ex": "Fill the jar halfway.", "tip": "" },
+        { "en": "whipping cream", "ipa": "", "pos": "명사", "ko": "휘핑용 크림", "ex": "We need whipping cream.", "tip": "" },
+        { "en": "whipped cream", "ipa": "", "pos": "명사", "ko": "생크림, 휘프트 크림", "ex": "The whipped cream is soft.", "tip": "" },
+        { "en": "pour", "ipa": "", "pos": "동사", "ko": "붓다, 따르다", "ex": "Pour the cream into the jar.", "tip": "" },
+        { "en": "glass", "ipa": "", "pos": "명사", "ko": "유리", "ex": "The jar is made of glass.", "tip": "" },
+        { "en": "jar", "ipa": "", "pos": "명사", "ko": "병", "ex": "Put the cream in a jar.", "tip": "" },
+        { "en": "shake", "ipa": "", "pos": "동사", "ko": "흔들다", "ex": "Shake the jar.", "tip": "" },
+        { "en": "thick", "ipa": "", "pos": "형용사", "ko": "걸쭉한", "ex": "The butter is thick.", "tip": "" },
+        { "en": "keep -ing", "say": "keep shaking the jar", "ipa": "", "pos": "표현", "ko": "계속해서 ~하다", "ex": "Keep shaking the jar.", "tip": "keep + 동명사" },
+        { "en": "rinse", "ipa": "", "pos": "동사", "ko": "헹구다, 씻어내다", "ex": "Rinse the jar with water.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "곤충 올림픽",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "carry", "ipa": "", "pos": "동사", "ko": "들고 나르다", "ex": "Ants can carry big things.", "tip": "" },
+        { "en": "flap", "ipa": "", "pos": "동사", "ko": "(날개를) 퍼덕이다", "ex": "The dragonfly flaps its wings.", "tip": "" },
+        { "en": "weigh", "ipa": "", "pos": "동사", "ko": "무게가 ~이다", "ex": "The insect weighs very little.", "tip": "" },
+        { "en": "30 times", "say": "thirty times", "ipa": "", "pos": "표현", "ko": "30번", "ex": "The ant can carry 30 times its weight.", "tip": "" },
+        { "en": "1,000 times", "say": "a thousand times", "ipa": "", "pos": "표현", "ko": "1,000배", "ex": "The sound is 1,000 times louder.", "tip": "" },
+        { "en": "cockroach", "ipa": "", "pos": "명사", "ko": "바퀴벌레", "ex": "A cockroach can run fast.", "tip": "" },
+        { "en": "second", "ipa": "", "pos": "명사", "ko": "초, 1초", "ex": "It can run in one second.", "tip": "" },
+        { "en": "dragonfly", "ipa": "", "pos": "명사", "ko": "잠자리", "ex": "A dragonfly has four wings.", "tip": "" },
+        { "en": "cicada", "ipa": "", "pos": "명사", "ko": "매미", "ex": "The cicada makes a loud sound.", "tip": "" },
+        { "en": "insect", "ipa": "", "pos": "명사", "ko": "곤충", "ex": "A bee is an insect.", "tip": "" },
+        { "en": "weight", "ipa": "", "pos": "명사", "ko": "무게, 체중", "ex": "What is the weight of the ant?", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "바쁜 꿀벌",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "honeycomb", "ipa": "", "pos": "명사", "ko": "벌집", "ex": "Bees make a honeycomb.", "tip": "" },
+        { "en": "collect", "ipa": "", "pos": "동사", "ko": "모으다, 수집하다", "ex": "Bees collect nectar.", "tip": "" },
+        { "en": "male", "ipa": "", "pos": "형용사", "ko": "수컷의", "ex": "The male bee is big.", "tip": "" },
+        { "en": "female", "ipa": "", "pos": "형용사", "ko": "암컷의", "ex": "The female bee lays eggs.", "tip": "" },
+        { "en": "mate", "ipa": "", "pos": "동사", "ko": "짝짓기를 하다", "ex": "The bees mate in the air.", "tip": "" },
+        { "en": "lay", "ipa": "", "pos": "동사", "ko": "(알을) 낳다", "ex": "The queen bee lays eggs.", "tip": "" },
+        { "en": "clean", "ipa": "", "pos": "동사", "ko": "청소하다", "ex": "The bees clean the hive.", "tip": "" },
+        { "en": "protect", "ipa": "", "pos": "동사", "ko": "보호하다", "ex": "Bees protect their hive.", "tip": "" },
+        { "en": "sweet", "ipa": "", "pos": "형용사", "ko": "달콤한", "ex": "Honey is sweet.", "tip": "" },
+        { "en": "nectar", "ipa": "", "pos": "명사", "ko": "(꽃의) 꿀, 화밀", "ex": "Bees get nectar from flowers.", "tip": "" },
+        { "en": "turn into", "say": "turn into honey", "ipa": "", "pos": "표현", "ko": "~으로 변하다", "ex": "Nectar turns into honey.", "tip": "비슷한 말: become" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "나라의 국기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "national flag", "ipa": "", "pos": "명사", "ko": "국기", "ex": "Every country has a national flag.", "tip": "" },
+        { "en": "popular", "ipa": "", "pos": "형용사", "ko": "인기 있는", "ex": "The flag is popular.", "tip": "" },
+        { "en": "similar", "ipa": "", "pos": "형용사", "ko": "비슷한", "ex": "Many flags are similar.", "tip": "반대말: different" },
+        { "en": "represent", "ipa": "", "pos": "동사", "ko": "대표하다", "ex": "The flag represents the country.", "tip": "" },
+        { "en": "appear", "ipa": "", "pos": "동사", "ko": "나타나다", "ex": "Stars appear on many flags.", "tip": "" },
+        { "en": "symbol", "ipa": "", "pos": "명사", "ko": "상징, 기호", "ex": "The circle is a symbol of the sun.", "tip": "" },
+        { "en": "meaning", "ipa": "", "pos": "명사", "ko": "의미", "ex": "What is the meaning of the symbol?", "tip": "" },
+        { "en": "stripe", "ipa": "", "pos": "명사", "ko": "줄무늬", "ex": "The flag has red and white stripes.", "tip": "" },
+        { "en": "cross", "ipa": "", "pos": "명사", "ko": "십자 모양", "ex": "There is a cross on the flag.", "tip": "" },
+        { "en": "common", "ipa": "", "pos": "형용사", "ko": "흔한", "ex": "Red and white are common colors.", "tip": "" },
+        { "en": "rectangular", "ipa": "", "pos": "형용사", "ko": "직사각형의", "ex": "The flag is rectangular.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "에펠탑과 자유의 여신상",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "statue", "ipa": "", "pos": "명사", "ko": "조각상", "ex": "The Statue of Liberty is a famous statue.", "tip": "" },
+        { "en": "freedom", "ipa": "", "pos": "명사", "ko": "자유", "ex": "The statue is a symbol of freedom.", "tip": "" },
+        { "en": "step", "ipa": "", "pos": "명사", "ko": "계단", "ex": "There are many steps.", "tip": "" },
+        { "en": "torch", "ipa": "", "pos": "명사", "ko": "횃불", "ex": "She holds a torch in her hand.", "tip": "" },
+        { "en": "crown", "ipa": "", "pos": "명사", "ko": "왕관", "ex": "The crown has many points.", "tip": "" },
+        { "en": "symbol", "ipa": "", "pos": "명사", "ko": "상징", "ex": "The statue is a symbol of America.", "tip": "" },
+        { "en": "iron", "ipa": "", "pos": "명사", "ko": "철", "ex": "The Eiffel Tower is made of iron.", "tip": "" },
+        { "en": "build", "ipa": "", "pos": "동사", "ko": "짓다, 건축하다", "ex": "They build the tower in two years.", "tip": "" },
+        { "en": "World's Fair", "ipa": "", "pos": "표현", "ko": "만국 박람회", "ex": "People built it for the World's Fair.", "tip": "" },
+        { "en": "finish", "ipa": "", "pos": "동사", "ko": "끝내다, 완성하다", "ex": "They finish the tower.", "tip": "" },
+        { "en": "gift", "ipa": "", "pos": "명사", "ko": "선물", "ex": "France gave it as a gift.", "tip": "비슷한 말: present" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "달 모양의 변화",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "moonlight", "ipa": "", "pos": "명사", "ko": "달빛", "ex": "Moonlight is soft and white.", "tip": "" },
+        { "en": "crescent", "ipa": "", "pos": "명사", "ko": "초승달 모양", "ex": "The moon looks like a crescent.", "tip": "" },
+        { "en": "orbit", "ipa": "", "pos": "동사", "ko": "궤도를 돌다", "ex": "The moon orbits the Earth.", "tip": "" },
+        { "en": "shine", "ipa": "", "pos": "동사", "ko": "비추다", "ex": "The moon shines at night.", "tip": "" },
+        { "en": "light up", "say": "light up the night sky", "ipa": "", "pos": "표현", "ko": "(빛으로) 환하게 만들다, 밝히다", "ex": "The moon lights up the night sky.", "tip": "" },
+        { "en": "change", "ipa": "", "pos": "동사", "ko": "변하다, 달라지다", "ex": "The moon's shape changes every night.", "tip": "" },
+        { "en": "shape", "ipa": "", "pos": "명사", "ko": "모양", "ex": "The moon has a round shape.", "tip": "" },
+        { "en": "actually", "ipa": "", "pos": "부사", "ko": "사실은, 실제로", "ex": "Actually, the moon is always round.", "tip": "" },
+        { "en": "own", "ipa": "", "pos": "형용사", "ko": "자신의", "ex": "The moon has no light of its own.", "tip": "of one's own" },
+        { "en": "seem", "ipa": "", "pos": "동사", "ko": "~인 것처럼 보이다", "ex": "The moon seems to change.", "tip": "seem to + 동사원형" },
+        { "en": "phase", "ipa": "", "pos": "명사", "ko": "주기적으로 변하는 달의 모습, 위상", "ex": "A full moon is one phase.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "보름달의 이름",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "harvest", "ipa": "", "pos": "명사", "ko": "추수, 수확", "ex": "The harvest moon comes in fall.", "tip": "" },
+        { "en": "pick", "ipa": "", "pos": "동사", "ko": "(과일을) 따다", "ex": "We pick apples in fall.", "tip": "" },
+        { "en": "related", "ipa": "", "pos": "형용사", "ko": "연관된", "ex": "The name is related to farming.", "tip": "be related to ~" },
+        { "en": "traditionally", "ipa": "", "pos": "부사", "ko": "전통적으로", "ex": "Full moons are traditionally named by season.", "tip": "" },
+        { "en": "rarely", "ipa": "", "pos": "부사", "ko": "드물게, 좀처럼 ~하지 않는", "ex": "Some moons rarely happen.", "tip": "" },
+        { "en": "full moon", "ipa": "", "pos": "명사", "ko": "보름달", "ex": "A full moon is round and bright.", "tip": "" },
+        { "en": "once", "ipa": "", "pos": "부사", "ko": "한 번", "ex": "The moon is full once a month.", "tip": "" },
+        { "en": "still", "ipa": "", "pos": "부사", "ko": "아직도, 여전히", "ex": "The old names are still used.", "tip": "" },
+        { "en": "snow", "ipa": "", "pos": "동사", "ko": "눈이 내리다", "ex": "It snows in winter.", "tip": "" },
+        { "en": "twice", "ipa": "", "pos": "부사", "ko": "두 번", "ex": "I see my friends twice a week.", "tip": "" },
+        { "en": "happen", "ipa": "", "pos": "동사", "ko": "(일이) 발생하다, 일어나다", "ex": "A full moon happens every month.", "tip": "" }
+      ]
+    }
+  ]
+}

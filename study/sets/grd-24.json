@@ -1,0 +1,866 @@
+{
+  "id": "grd-24",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "겨울 계획",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sleep in",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "늦잠 자다",
+          "ex": "It’s nice to sleep in.",
+          "tip": ""
+        },
+        {
+          "en": "wool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양털",
+          "ex": "It’s great to be with my uncle’s family, and my uncle shows me how to cut off the sheep’s wool.",
+          "tip": ""
+        },
+        {
+          "en": "sheepdog",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양치기 개",
+          "ex": "Sometimes, I feed the sheep, take care of the sheepdogs, and clean the barn.",
+          "tip": ""
+        },
+        {
+          "en": "barn",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "헛간",
+          "ex": "Sometimes, I feed the sheep, take care of the sheepdogs, and clean the barn.",
+          "tip": ""
+        },
+        {
+          "en": "challenging",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "힘든, 간단하지 않은",
+          "ex": "It’s challenging, but it’s fun.",
+          "tip": ""
+        },
+        {
+          "en": "waste",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "낭비하다",
+          "ex": "We can’t waste any time being lazy.",
+          "tip": ""
+        },
+        {
+          "en": "lazy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "게으른",
+          "ex": "We can’t waste any time being lazy.",
+          "tip": ""
+        },
+        {
+          "en": "bored",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지루한",
+          "ex": "You won’t be bored at all.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "위험에 처해있는 대형 고양이들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "carnivore",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "육식 동물",
+          "ex": "These big cats are carnivores.",
+          "tip": ""
+        },
+        {
+          "en": "starve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "굶주리다",
+          "ex": "They are starving to death.",
+          "tip": ""
+        },
+        {
+          "en": "livestock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가축",
+          "ex": "In some places, hungry cats hunt livestock, like cows and goats.",
+          "tip": ""
+        },
+        {
+          "en": "conservationist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "환경 보호 활동가",
+          "ex": "Dereck and Beverly Joubert are conservationists.",
+          "tip": ""
+        },
+        {
+          "en": "initiative",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(특정한 문제 해결·목적 달성을 위한 새로운) 계획",
+          "ex": "The Big Cats Initiative works hard for both big cats and farmers.",
+          "tip": ""
+        },
+        {
+          "en": "fence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "울타리",
+          "ex": "They are helping farmers build high, strong fences.",
+          "tip": ""
+        },
+        {
+          "en": "spread",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "퍼뜨리다",
+          "ex": "They want to spread information about big cats.",
+          "tip": ""
+        },
+        {
+          "en": "peacefully",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "평화롭게",
+          "ex": "They hope big cats and people can live near each other peacefully.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "나의 가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "spare time",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여가 시간",
+          "ex": "When I have spare time, I play the flute.",
+          "tip": ""
+        },
+        {
+          "en": "flute",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "플루트",
+          "ex": "I have flute lessons every Saturday.",
+          "tip": ""
+        },
+        {
+          "en": "awesome",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멋진, 좋은",
+          "ex": "It’s awesome!",
+          "tip": ""
+        },
+        {
+          "en": "graduation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "졸업",
+          "ex": "Next week, I’m going to play the flute at my cousin’s graduation party.",
+          "tip": ""
+        },
+        {
+          "en": "beanie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비니",
+          "ex": "I’m sitting on the grass with my beanie on.",
+          "tip": ""
+        },
+        {
+          "en": "tease",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "놀리다",
+          "ex": "He’s a good brother, but he sometimes teases me!",
+          "tip": ""
+        },
+        {
+          "en": "miss",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "그리워하다",
+          "ex": "I miss him so much.",
+          "tip": ""
+        },
+        {
+          "en": "diving",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잠수",
+          "ex": "She really loves swimming and diving.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "나의 새 침실",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "awful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "끔찍한",
+          "ex": "It was so awful before!",
+          "tip": ""
+        },
+        {
+          "en": "allow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "허락하다",
+          "ex": "For many years, my parents didn’t allow me to repaint the room.",
+          "tip": ""
+        },
+        {
+          "en": "allowance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "용돈",
+          "ex": "Why don’t you save your allowance for six months?",
+          "tip": ""
+        },
+        {
+          "en": "plan",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "계획하다",
+          "ex": "I planned how to decorate the room first.",
+          "tip": ""
+        },
+        {
+          "en": "decorate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "장식하다",
+          "ex": "Look at my newly decorated bedroom.",
+          "tip": ""
+        },
+        {
+          "en": "save money",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "돈을 모으다",
+          "ex": "I saved money for paint and a new rug.",
+          "tip": ""
+        },
+        {
+          "en": "rug",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양탄자",
+          "ex": "I saved money for paint and a new rug.",
+          "tip": ""
+        },
+        {
+          "en": "write",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(곡을) 쓰다",
+          "ex": "One wall is a chalkboard, so I can write on it.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "특이한 집들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "recycle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재활용하다",
+          "ex": "Recycle it?",
+          "tip": ""
+        },
+        {
+          "en": "impressive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "인상적인",
+          "ex": "Some people are reusing bottles in a very impressive way.",
+          "tip": ""
+        },
+        {
+          "en": "construct",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "건설하다",
+          "ex": "They construct houses out of them.",
+          "tip": ""
+        },
+        {
+          "en": "ecological",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "환경 친화적인",
+          "ex": "In Puerto Iguazú, Argentina, an artist named Alfredo Santa Cruz and his family built the Ecological Bottle House.",
+          "tip": ""
+        },
+        {
+          "en": "decide",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "결심하다",
+          "ex": "Seventy-two- year-old María decided to build a new house.",
+          "tip": ""
+        },
+        {
+          "en": "complete",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "완료하다",
+          "ex": "It took her four years to complete the house.",
+          "tip": ""
+        },
+        {
+          "en": "discard",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "버리다",
+          "ex": "She made it out of discarded garbage!",
+          "tip": ""
+        },
+        {
+          "en": "bottle cap",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "병마개",
+          "ex": "The walls and roof are plastic bottles, and the floor is made from bottle caps.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "나의 집",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "houseboat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선상 가옥",
+          "ex": "Myla, 10 My family and I live in a houseboat.",
+          "tip": ""
+        },
+        {
+          "en": "stove",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(요리용) 레인지",
+          "ex": "There’s also a stove for cooking.",
+          "tip": ""
+        },
+        {
+          "en": "washing machine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세탁기",
+          "ex": "It even has a washing machine.",
+          "tip": ""
+        },
+        {
+          "en": "modern",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "현대적인",
+          "ex": "So, last year, we moved into a small, modern house with a garage.",
+          "tip": ""
+        },
+        {
+          "en": "garage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "차고",
+          "ex": "So, last year, we moved into a small, modern house with a garage.",
+          "tip": ""
+        },
+        {
+          "en": "cozy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아늑한",
+          "ex": "It’s cozy!",
+          "tip": ""
+        },
+        {
+          "en": "attic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "다락방",
+          "ex": "It has seven bedrooms, three bathrooms, two living rooms, and one attic.",
+          "tip": ""
+        },
+        {
+          "en": "only child",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "외동",
+          "ex": "I’m an only child, so we don’t use all the rooms.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "다이빙 배우기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "explore",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "탐험하다",
+          "ex": "Are you ready to explore the sea?",
+          "tip": ""
+        },
+        {
+          "en": "underwater",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "수중의",
+          "ex": "You see beautiful underwater plants and animals up close.",
+          "tip": ""
+        },
+        {
+          "en": "equipment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장비",
+          "ex": "The divers checked their equipment before the dive.",
+          "tip": ""
+        },
+        {
+          "en": "wreck",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "난파선",
+          "ex": "The wreck of the ship lies under the sea.",
+          "tip": ""
+        },
+        {
+          "en": "navigation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "항해",
+          "ex": "The sailors used the stars for navigation.",
+          "tip": ""
+        },
+        {
+          "en": "comfortable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "편안한",
+          "ex": "If you are not comfortable with a deep water environment, just ask for some assistance.",
+          "tip": ""
+        },
+        {
+          "en": "assistance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도움",
+          "ex": "If you are not comfortable with a deep water environment, just ask for some assistance.",
+          "tip": ""
+        },
+        {
+          "en": "wondrous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "경이로운",
+          "ex": "Call Midtown Scuba today and dive into the wondrous sea! 1-555-SCUBA-NOW.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "스노보드를 타자!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "slide",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "미끄러지다",
+          "ex": "Snowboarders slide down a hill just like skiers do.",
+          "tip": ""
+        },
+        {
+          "en": "hill",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "언덕",
+          "ex": "Snowboarders slide down a hill just like skiers do.",
+          "tip": ""
+        },
+        {
+          "en": "pull",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끌다, 당기다",
+          "ex": "Then, he pulled them with a rope.",
+          "tip": ""
+        },
+        {
+          "en": "rope",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밧줄",
+          "ex": "Then, he pulled them with a rope.",
+          "tip": ""
+        },
+        {
+          "en": "combine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "결합하다",
+          "ex": "His wife called the new activity snurfing, combining the words snow and surfing.",
+          "tip": ""
+        },
+        {
+          "en": "surfing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "서핑",
+          "ex": "His wife called the new activity snurfing, combining the words snow and surfing.",
+          "tip": ""
+        },
+        {
+          "en": "trick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "묘기",
+          "ex": "Shaun can do many cool snowboard tricks.",
+          "tip": ""
+        },
+        {
+          "en": "goggles",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고글",
+          "ex": "With a helmet, goggles, a board, a big hill.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "5년 동안",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "blog",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "블로그를 기록하다",
+          "ex": "Now, I blog all the time.",
+          "tip": ""
+        },
+        {
+          "en": "board game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보드 게임",
+          "ex": "I used to play with my toys and play board games with my friends.",
+          "tip": ""
+        },
+        {
+          "en": "code",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(프로그램을) 코드화하다",
+          "ex": "Now, I know how to code.",
+          "tip": ""
+        },
+        {
+          "en": "post",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(웹사이트에 정보·사진을) 올리다",
+          "ex": "COMMENTS Ron Great post, Jimin!",
+          "tip": ""
+        },
+        {
+          "en": "link",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "링크",
+          "ex": "Next week, I’m going to post a link for you to try out my game Robot Round-Up.",
+          "tip": ""
+        },
+        {
+          "en": "ice skating",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빙상 스케이트",
+          "ex": "For example, I used to go ice skating, and I still do.",
+          "tip": ""
+        },
+        {
+          "en": "comment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의견; 댓글",
+          "ex": "Write your comments below.",
+          "tip": ""
+        },
+        {
+          "en": "below",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아래에",
+          "ex": "Write your comments below.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "멕시칸 부페",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "buffet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뷔페",
+          "ex": "The hotel restaurant has a huge breakfast buffet.",
+          "tip": ""
+        },
+        {
+          "en": "hang on",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잠깐 (기다려)",
+          "ex": "Hang on!",
+          "tip": ""
+        },
+        {
+          "en": "unbelievable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "믿기 어려울 정도로 좋은",
+          "ex": "It’s unbelievable!",
+          "tip": ""
+        },
+        {
+          "en": "sauce",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소스",
+          "ex": "Those eggs with tomato sauce look great.",
+          "tip": ""
+        },
+        {
+          "en": "tortilla",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토르티야",
+          "ex": "I’m having some tortillas with my eggs.",
+          "tip": ""
+        },
+        {
+          "en": "full",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "배부른",
+          "ex": "You’ll be full before you eat other food.",
+          "tip": ""
+        },
+        {
+          "en": "smoothie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스무디",
+          "ex": "I’ll have a mango smoothie.",
+          "tip": ""
+        },
+        {
+          "en": "squeeze",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "짜내다",
+          "ex": "I’ll have freshly squeezed orange juice.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "핫팟",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "traditional",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "전통적인",
+          "ex": "To really enjoy traditional Chinese food, you must travel to China.",
+          "tip": ""
+        },
+        {
+          "en": "hot pot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "핫팟",
+          "ex": "Hot pot is delicious, healthy, and fun to make.",
+          "tip": ""
+        },
+        {
+          "en": "raw",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "날것의",
+          "ex": "At a hot pot restaurant, the food comes out raw.",
+          "tip": ""
+        },
+        {
+          "en": "boil",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끓다",
+          "ex": "You add these ingredients to a pot of boiling soup one at a time to cook.",
+          "tip": ""
+        },
+        {
+          "en": "seafood",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해산물",
+          "ex": "You get a large bowl of boiling soup, noodles, vegetables, and raw meat or seafood.",
+          "tip": ""
+        },
+        {
+          "en": "ingredient",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재료",
+          "ex": "You add these ingredients to a pot of boiling soup one at a time to cook.",
+          "tip": ""
+        },
+        {
+          "en": "dip",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "살짝 담그다",
+          "ex": "When the food is cooked, you dip it in any of the sauces you have on the table.",
+          "tip": ""
+        },
+        {
+          "en": "healthy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "건강에 좋은",
+          "ex": "Hot pot is delicious, healthy, and fun to make.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "맛있는 핫초콜릿",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "recipe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요리법",
+          "ex": "This isn’t the ordinary sweet hot chocolate recipe.",
+          "tip": ""
+        },
+        {
+          "en": "grown-up",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "어른",
+          "ex": "This is for grown-ups.",
+          "tip": ""
+        },
+        {
+          "en": "chili",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고추",
+          "ex": "Put the sugar, cocoa powder, and chili powder in a pan. 2.",
+          "tip": ""
+        },
+        {
+          "en": "sliced",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "얇게 썬",
+          "ex": "With a touch of chili powder and sliced pepper, this distinctive recipe gives you tangy and absolutely tasty hot chocolate.",
+          "tip": ""
+        },
+        {
+          "en": "distinctive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "독특한",
+          "ex": "With a touch of chili powder and sliced pepper, this distinctive recipe gives you tangy and absolutely tasty hot chocolate.",
+          "tip": ""
+        },
+        {
+          "en": "tangy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "풍미가 강한",
+          "ex": "With a touch of chili powder and sliced pepper, this distinctive recipe gives you tangy and absolutely tasty hot chocolate.",
+          "tip": ""
+        },
+        {
+          "en": "thinly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "얇게",
+          "ex": "Cut the bread thinly.",
+          "tip": ""
+        },
+        {
+          "en": "pour",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "붓다",
+          "ex": "Pour into mugs and serve.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

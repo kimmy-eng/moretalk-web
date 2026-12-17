@@ -1,0 +1,858 @@
+{
+  "id": "grd-15",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "슈퍼문(초대형 달)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sky",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "하늘",
+          "ex": "They are looking at the sky.",
+          "tip": ""
+        },
+        {
+          "en": "wind",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바람",
+          "ex": "There isn’t any wind tonight.",
+          "tip": ""
+        },
+        {
+          "en": "cloud",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구름",
+          "ex": "There aren’t any clouds in the sky.",
+          "tip": ""
+        },
+        {
+          "en": "moon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "달",
+          "ex": "It is a full moon.",
+          "tip": ""
+        },
+        {
+          "en": "bright",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "밝은",
+          "ex": "The moon is big and bright.",
+          "tip": ""
+        },
+        {
+          "en": "watch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보다",
+          "ex": "We are watching the supermoon!",
+          "tip": ""
+        },
+        {
+          "en": "east",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동쪽",
+          "ex": "The moon starts to rise in the east.",
+          "tip": ""
+        },
+        {
+          "en": "west",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "서쪽",
+          "ex": "The sun goes down in the west.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "아르헨티나의 계절들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "ride",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "타다",
+          "ex": "He’s learning to ride horses.",
+          "tip": ""
+        },
+        {
+          "en": "school",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "학교",
+          "ex": "School starts in March.",
+          "tip": ""
+        },
+        {
+          "en": "vacation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "방학",
+          "ex": "It’s summer vacation!",
+          "tip": ""
+        },
+        {
+          "en": "cold",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "추운",
+          "ex": "It isn’t cold.",
+          "tip": ""
+        },
+        {
+          "en": "month",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "달",
+          "ex": "July and August are winter months, too.",
+          "tip": ""
+        },
+        {
+          "en": "start",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "시작하다",
+          "ex": "School starts in March.",
+          "tip": ""
+        },
+        {
+          "en": "January",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "1월",
+          "ex": "Today is January 5th.",
+          "tip": ""
+        },
+        {
+          "en": "June",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "6월",
+          "ex": "In Argentina, winter starts in June.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "비 오는 날에",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "watch TV",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "TV를 시청하다",
+          "ex": "Are you watching TV?",
+          "tip": ""
+        },
+        {
+          "en": "watch a movie",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "영화를 보다",
+          "ex": "I’m watching a movie.",
+          "tip": ""
+        },
+        {
+          "en": "study",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "공부하다",
+          "ex": "Aren’t you studying?",
+          "tip": ""
+        },
+        {
+          "en": "rainy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비가 오는",
+          "ex": "It’s so windy and rainy outside!",
+          "tip": ""
+        },
+        {
+          "en": "play video games",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "비디오 게임을 하다",
+          "ex": "Let’s play video games now.",
+          "tip": ""
+        },
+        {
+          "en": "think",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "생각하다",
+          "ex": "What do you think?",
+          "tip": ""
+        },
+        {
+          "en": "arcade game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아케이드 게임",
+          "ex": "He plays an arcade game after school.",
+          "tip": ""
+        },
+        {
+          "en": "mobile game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모바일 게임",
+          "ex": "My brother plays a mobile game on the bus.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "겨울 스포츠",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "ski",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스키",
+          "ex": "I am a good skier.",
+          "tip": ""
+        },
+        {
+          "en": "jump",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뛰다, 점프하다",
+          "ex": "I can jump on my skis.",
+          "tip": ""
+        },
+        {
+          "en": "mountain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "산",
+          "ex": "I can ride down the mountain fast.",
+          "tip": ""
+        },
+        {
+          "en": "snowboard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스노보드",
+          "ex": "I can snowboard, too.",
+          "tip": ""
+        },
+        {
+          "en": "play ice hockey",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "아이스 하키를 하다",
+          "ex": "I can play ice hockey, too.",
+          "tip": ""
+        },
+        {
+          "en": "ice skate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "스케이트를 타다",
+          "ex": "If you can ice skate, you can also play ice hockey.",
+          "tip": ""
+        },
+        {
+          "en": "helmet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "헬멧",
+          "ex": "You need a helmet, knee pads, a puck, and a stick.",
+          "tip": ""
+        },
+        {
+          "en": "stick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스틱",
+          "ex": "You need a helmet, knee pads, a puck, and a stick.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "바하 캘리포니아",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "go camping",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "캠핑 가다",
+          "ex": "There are many places to go camping.",
+          "tip": ""
+        },
+        {
+          "en": "tent",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "텐트",
+          "ex": "You can put up your tent next to the sea.",
+          "tip": ""
+        },
+        {
+          "en": "fire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불",
+          "ex": "At night, you can make a fire.",
+          "tip": ""
+        },
+        {
+          "en": "bring",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가져오다",
+          "ex": "You must also bring a sleeping bag.",
+          "tip": ""
+        },
+        {
+          "en": "flashlight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손전등",
+          "ex": "If you go camping, you must bring a flashlight.",
+          "tip": ""
+        },
+        {
+          "en": "sleeping bag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "침낭",
+          "ex": "You must also bring a sleeping bag.",
+          "tip": ""
+        },
+        {
+          "en": "sea",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바다",
+          "ex": "The wind from the sea can be cold.",
+          "tip": ""
+        },
+        {
+          "en": "forest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숲",
+          "ex": "People like to camp in the mountains, in the forest, or near the sea.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "밖으로 나가요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "go hiking",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "하이킹하러 가다",
+          "ex": "So, let’s go hiking.",
+          "tip": ""
+        },
+        {
+          "en": "beach",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해변",
+          "ex": "Can we go to the beach?",
+          "tip": ""
+        },
+        {
+          "en": "have a picnic",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소풍 가다",
+          "ex": "Then, let’s have a picnic in the backyard.",
+          "tip": ""
+        },
+        {
+          "en": "backyard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뒷마당",
+          "ex": "Then, let’s have a picnic in the backyard.",
+          "tip": ""
+        },
+        {
+          "en": "ride a bike",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "자전거를 타다",
+          "ex": "I ride a bike to the park.",
+          "tip": ""
+        },
+        {
+          "en": "forest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숲",
+          "ex": "After the picnic, let’s ride our bikes in the forest.",
+          "tip": ""
+        },
+        {
+          "en": "inside",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안에",
+          "ex": "It is cold, so we play inside.",
+          "tip": ""
+        },
+        {
+          "en": "outside",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밖에",
+          "ex": "Marc, let’s go outside today!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "흥미로운 직업들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "job",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직업",
+          "ex": "David loves his job!",
+          "tip": ""
+        },
+        {
+          "en": "photographer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사진작가",
+          "ex": "Joel is a photographer.",
+          "tip": ""
+        },
+        {
+          "en": "chef",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요리사",
+          "ex": "Paula is a popular American chef.",
+          "tip": ""
+        },
+        {
+          "en": "doctor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의사",
+          "ex": "Sharon is a doctor.",
+          "tip": ""
+        },
+        {
+          "en": "deliveryman",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상품 배달원",
+          "ex": "Jack is a deliveryman.",
+          "tip": ""
+        },
+        {
+          "en": "scientist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과학자",
+          "ex": "You can be a scientist, too.",
+          "tip": ""
+        },
+        {
+          "en": "take pictures",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사진을 찍다",
+          "ex": "He takes pictures of wild animals.",
+          "tip": ""
+        },
+        {
+          "en": "help sick people",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "아픈 사람들을 돕다",
+          "ex": "She helps sick people.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "데이비드의 특이한 직업",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "unusual",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "특이한",
+          "ex": "David Lang has an unusual job.",
+          "tip": ""
+        },
+        {
+          "en": "famous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유명한",
+          "ex": "He isn’t a famous soccer player, either.",
+          "tip": ""
+        },
+        {
+          "en": "robot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "로봇",
+          "ex": "The robots make videos.",
+          "tip": ""
+        },
+        {
+          "en": "money",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돈",
+          "ex": "They don’t cost a lot of money.",
+          "tip": ""
+        },
+        {
+          "en": "excited",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "신이 난",
+          "ex": "People are excited to study plants and animals in the water.",
+          "tip": ""
+        },
+        {
+          "en": "love",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사랑하다, 좋아하다",
+          "ex": "David loves his job!",
+          "tip": ""
+        },
+        {
+          "en": "river",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "강",
+          "ex": "They can see what’s under the water in rivers, lakes, and seas.",
+          "tip": ""
+        },
+        {
+          "en": "ocean",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바다",
+          "ex": "They help people learn about the ocean.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "희망 직업들 (장래 희망)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pilot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조종사, 파일럿",
+          "ex": "My mom is a pilot.",
+          "tip": ""
+        },
+        {
+          "en": "astronaut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주 비행사",
+          "ex": "I want to be an astronaut or a nurse.",
+          "tip": ""
+        },
+        {
+          "en": "nurse",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "간호사",
+          "ex": "I want to be an astronaut or a nurse.",
+          "tip": ""
+        },
+        {
+          "en": "vet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수의사",
+          "ex": "My uncle is a vet.",
+          "tip": ""
+        },
+        {
+          "en": "actor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배우",
+          "ex": "My uncle is an actor.",
+          "tip": ""
+        },
+        {
+          "en": "firefighter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소방관",
+          "ex": "He’s a firefighter on TV.",
+          "tip": ""
+        },
+        {
+          "en": "cool",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멋진",
+          "ex": "That game looks cool.",
+          "tip": ""
+        },
+        {
+          "en": "awesome",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멋진, 대단한",
+          "ex": "The show last night was awesome!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "오늘날의 기술",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "laptop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노트북",
+          "ex": "He often uses his laptop all day long.",
+          "tip": ""
+        },
+        {
+          "en": "screen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화면",
+          "ex": "He looks at the screen.",
+          "tip": ""
+        },
+        {
+          "en": "keyboard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "키보드",
+          "ex": "He types on the keyboard.",
+          "tip": ""
+        },
+        {
+          "en": "email",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전자 우편, 이메일",
+          "ex": "He sometimes checks his emails and answers them.",
+          "tip": ""
+        },
+        {
+          "en": "smartphone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스마트폰",
+          "ex": "At lunchtime, he is always on his smartphone or tablet.",
+          "tip": ""
+        },
+        {
+          "en": "tablet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "태블릿",
+          "ex": "He sometimes watches movies on his tablet.",
+          "tip": ""
+        },
+        {
+          "en": "mobile devices",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모바일 기기",
+          "ex": "Many students use mobile devices at school.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "숙제 앱들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "busy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바쁜",
+          "ex": "Today’s students are busier than ever.",
+          "tip": ""
+        },
+        {
+          "en": "easy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "쉬운",
+          "ex": "Can homework get easier?",
+          "tip": ""
+        },
+        {
+          "en": "app",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "앱, 응용프로그램",
+          "ex": "The app teaches you how to do it.",
+          "tip": ""
+        },
+        {
+          "en": "math",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수학",
+          "ex": "There’s an app for math homework.",
+          "tip": ""
+        },
+        {
+          "en": "difficult",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "어려운",
+          "ex": "Take a picture of a difficult problem.",
+          "tip": ""
+        },
+        {
+          "en": "slow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "느린",
+          "ex": "People are slower than computers, but they can teach better.",
+          "tip": ""
+        },
+        {
+          "en": "teach",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가르치다, 알려주다",
+          "ex": "The app teaches you how to do it.",
+          "tip": ""
+        },
+        {
+          "en": "learn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "학습하다, 배우다",
+          "ex": "Students say that the apps help them learn.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "내 새 태블릿",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "touch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만지다, 터치하다",
+          "ex": "First, touch the screen.",
+          "tip": ""
+        },
+        {
+          "en": "password",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비밀번호",
+          "ex": "Think of a password.",
+          "tip": ""
+        },
+        {
+          "en": "need",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "필요하다",
+          "ex": "Do I need a password?",
+          "tip": ""
+        },
+        {
+          "en": "safe",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "안전한",
+          "ex": "Yes, it’s the best way to stay safe online.",
+          "tip": ""
+        },
+        {
+          "en": "send",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보내다",
+          "ex": "Now, send it to your mom!",
+          "tip": ""
+        },
+        {
+          "en": "share",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "공유하다",
+          "ex": "Share your coolest pictures with me, please.",
+          "tip": ""
+        },
+        {
+          "en": "login",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "로그인",
+          "ex": "I can't find the login button.",
+          "tip": ""
+        },
+        {
+          "en": "download",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(데이터)를 다운로드하다",
+          "ex": "I download one song every day.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

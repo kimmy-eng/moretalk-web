@@ -1,0 +1,732 @@
+{
+  "id": "snd-33",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "🔤",
+  "soft": "var(--mint-soft)",
+  "tag": "Phonics Unit 1~10",
+  "title": "파닉스 핵심 단어 (Unit 1~10)",
+  "short": "파닉스 단어 10",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "매직 e (cap → cape)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cap",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(챙이 달린) 모자",
+          "ex": "He wears a red cap.",
+          "tip": ""
+        },
+        {
+          "en": "cape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "망토",
+          "ex": "The hero has a cape.",
+          "tip": ""
+        },
+        {
+          "en": "pin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "핀",
+          "ex": "The pin is small.",
+          "tip": ""
+        },
+        {
+          "en": "pine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소나무",
+          "ex": "A pine is a tall tree.",
+          "tip": ""
+        },
+        {
+          "en": "hop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "한 발로 깡충깡충 뛰다",
+          "ex": "The rabbit can hop.",
+          "tip": ""
+        },
+        {
+          "en": "hope",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "희망하다",
+          "ex": "I hope you feel better.",
+          "tip": ""
+        },
+        {
+          "en": "cub",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(사자 등의) 새끼",
+          "ex": "The cub stays with its mom.",
+          "tip": ""
+        },
+        {
+          "en": "cube",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정육면체",
+          "ex": "The box is a cube.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "장모음 a (-ake, -ame, -ane)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bake",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "굽다",
+          "ex": "We bake cookies at home.",
+          "tip": ""
+        },
+        {
+          "en": "cake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "케이크",
+          "ex": "We have cake today.",
+          "tip": ""
+        },
+        {
+          "en": "lake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호수",
+          "ex": "We swim in the lake.",
+          "tip": ""
+        },
+        {
+          "en": "game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "게임",
+          "ex": "Let us play a game.",
+          "tip": ""
+        },
+        {
+          "en": "name",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이름",
+          "ex": "Write your name here.",
+          "tip": ""
+        },
+        {
+          "en": "same",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "같은, 동일한",
+          "ex": "We have the same bag.",
+          "tip": ""
+        },
+        {
+          "en": "cane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지팡이",
+          "ex": "My grandpa walks with a cane.",
+          "tip": ""
+        },
+        {
+          "en": "lane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도로, 길",
+          "ex": "A car is in the lane.",
+          "tip": ""
+        },
+        {
+          "en": "mane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "갈기",
+          "ex": "The lion has a big mane.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "장모음 a (-ape, -ase, -ate, -ave)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "망토",
+          "ex": "My cape is red.",
+          "tip": ""
+        },
+        {
+          "en": "tape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "테이프",
+          "ex": "I fix the box with tape.",
+          "tip": ""
+        },
+        {
+          "en": "case",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "케이스",
+          "ex": "My glasses are in the case.",
+          "tip": ""
+        },
+        {
+          "en": "vase",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꽃병",
+          "ex": "The flowers are in the vase.",
+          "tip": ""
+        },
+        {
+          "en": "gate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대문",
+          "ex": "The gate is open.",
+          "tip": ""
+        },
+        {
+          "en": "late",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "늦은",
+          "ex": "I am late for school.",
+          "tip": ""
+        },
+        {
+          "en": "cave",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동굴",
+          "ex": "A bear lives in the cave.",
+          "tip": ""
+        },
+        {
+          "en": "wave",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파도",
+          "ex": "A big wave comes to the beach.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "장모음 i (-ide, -ike, -ime, -ine)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hide",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨다",
+          "ex": "I hide behind the tree.",
+          "tip": ""
+        },
+        {
+          "en": "ride",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "타다",
+          "ex": "I ride my bike to school.",
+          "tip": ""
+        },
+        {
+          "en": "bike",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자전거",
+          "ex": "My bike is new.",
+          "tip": ""
+        },
+        {
+          "en": "like",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "좋아하다",
+          "ex": "I like apples.",
+          "tip": ""
+        },
+        {
+          "en": "dime",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "10센트 동전",
+          "ex": "I have one dime.",
+          "tip": ""
+        },
+        {
+          "en": "time",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시간",
+          "ex": "What time is it now?",
+          "tip": ""
+        },
+        {
+          "en": "nine",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "아홉, 9",
+          "ex": "I have nine pens.",
+          "tip": ""
+        },
+        {
+          "en": "pine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소나무",
+          "ex": "The pine is green.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "장모음 i (-ipe, -ire, -ite, -ive)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pipe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배관, 파이프",
+          "ex": "Water runs in the pipe.",
+          "tip": ""
+        },
+        {
+          "en": "wipe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "닦다",
+          "ex": "Wipe the table with a cloth.",
+          "tip": ""
+        },
+        {
+          "en": "fire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불, 화재",
+          "ex": "The fire is very hot.",
+          "tip": ""
+        },
+        {
+          "en": "wire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "철사, 전선",
+          "ex": "The wire is on the floor.",
+          "tip": ""
+        },
+        {
+          "en": "bite",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "베어 물다",
+          "ex": "Do not bite your nails.",
+          "tip": ""
+        },
+        {
+          "en": "kite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연",
+          "ex": "We fly a kite in the park.",
+          "tip": ""
+        },
+        {
+          "en": "dive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "다이빙하다",
+          "ex": "I can dive in the pool.",
+          "tip": ""
+        },
+        {
+          "en": "hive",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌집",
+          "ex": "Many bees are in the hive.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "장모음 o (-ole, -one, -ope, -ose)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hole",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구멍",
+          "ex": "The mouse runs into a hole.",
+          "tip": ""
+        },
+        {
+          "en": "mole",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "두더지",
+          "ex": "A mole lives under the ground.",
+          "tip": ""
+        },
+        {
+          "en": "bone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뼈",
+          "ex": "The dog has a bone.",
+          "tip": ""
+        },
+        {
+          "en": "cone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "원뿔",
+          "ex": "The ice cream is on a cone.",
+          "tip": ""
+        },
+        {
+          "en": "hope",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "희망하다",
+          "ex": "We hope for snow.",
+          "tip": ""
+        },
+        {
+          "en": "rope",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밧줄, 로프",
+          "ex": "Pull the rope hard.",
+          "tip": ""
+        },
+        {
+          "en": "hose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호스",
+          "ex": "Dad waters the plants with a hose.",
+          "tip": ""
+        },
+        {
+          "en": "rose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장미",
+          "ex": "The rose is red.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "장모음 u (-ube, -ute, -une, -uge)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cube",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정육면체",
+          "ex": "The ice cube is cold.",
+          "tip": ""
+        },
+        {
+          "en": "tube",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "튜브",
+          "ex": "The water goes through the tube.",
+          "tip": ""
+        },
+        {
+          "en": "cute",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "귀여운",
+          "ex": "The puppy is very cute.",
+          "tip": ""
+        },
+        {
+          "en": "mute",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무언의, 말없는",
+          "ex": "The phone is on mute.",
+          "tip": ""
+        },
+        {
+          "en": "dune",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모래 언덕",
+          "ex": "We walk up the sand dune.",
+          "tip": ""
+        },
+        {
+          "en": "tune",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선율, 곡조",
+          "ex": "This song has a nice tune.",
+          "tip": ""
+        },
+        {
+          "en": "huge",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "The truck is huge.",
+          "tip": ""
+        },
+        {
+          "en": "mule",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노새",
+          "ex": "The mule carries a bag.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "장모음 a (-ail, -ain, -ait, -ay)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "mail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우편물",
+          "ex": "The mail is in the box.",
+          "tip": ""
+        },
+        {
+          "en": "rain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비",
+          "ex": "The rain is cold.",
+          "tip": ""
+        },
+        {
+          "en": "snail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "달팽이",
+          "ex": "A snail is on the leaf.",
+          "tip": ""
+        },
+        {
+          "en": "wait",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기다리다",
+          "ex": "Wait for me here.",
+          "tip": ""
+        },
+        {
+          "en": "bay",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "만",
+          "ex": "Boats are in the bay.",
+          "tip": ""
+        },
+        {
+          "en": "day",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "낮, 하루",
+          "ex": "It is a sunny day.",
+          "tip": ""
+        },
+        {
+          "en": "hay",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건초",
+          "ex": "The horse eats hay.",
+          "tip": ""
+        },
+        {
+          "en": "say",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "말하다",
+          "ex": "Say your name aloud.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "장모음 i (-ie, -y)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lie",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "거짓말하다",
+          "ex": "Do not lie to your mom.",
+          "tip": ""
+        },
+        {
+          "en": "pie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파이",
+          "ex": "The apple pie is hot.",
+          "tip": ""
+        },
+        {
+          "en": "tie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "넥타이",
+          "ex": "Dad wears a tie.",
+          "tip": ""
+        },
+        {
+          "en": "untie",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "풀다",
+          "ex": "Untie your shoes here.",
+          "tip": ""
+        },
+        {
+          "en": "cry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "울다",
+          "ex": "The baby cries for milk.",
+          "tip": ""
+        },
+        {
+          "en": "fly",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "날다",
+          "ex": "Birds fly in the sky.",
+          "tip": ""
+        },
+        {
+          "en": "fry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(기름에) 튀기다",
+          "ex": "We fry eggs in a pan.",
+          "tip": ""
+        },
+        {
+          "en": "sky",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "하늘",
+          "ex": "The sky is clear.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "장모음 o (-oa, -ow)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "boat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배, 보트",
+          "ex": "The boat is on the lake.",
+          "tip": ""
+        },
+        {
+          "en": "coat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "외투, 코트",
+          "ex": "Put on your coat. It is cold.",
+          "tip": ""
+        },
+        {
+          "en": "goat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "염소",
+          "ex": "The goat eats grass.",
+          "tip": ""
+        },
+        {
+          "en": "toad",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "두꺼비",
+          "ex": "A toad sits on a stone.",
+          "tip": ""
+        },
+        {
+          "en": "bow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "활",
+          "ex": "He has a bow and arrow.",
+          "tip": ""
+        },
+        {
+          "en": "bowl",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(우묵한) 그릇, 통",
+          "ex": "The soup is in the bowl.",
+          "tip": ""
+        },
+        {
+          "en": "slow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "느린",
+          "ex": "The turtle is slow.",
+          "tip": ""
+        },
+        {
+          "en": "snow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "눈",
+          "ex": "The snow is white.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "id": "grd-26",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "트레저 파인드",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "design",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "설계하다",
+          "ex": "We design each Treasure Find to help you explore a city.",
+          "tip": ""
+        },
+        {
+          "en": "track",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "추적하다",
+          "ex": "The phone will track your location through GPS.",
+          "tip": ""
+        },
+        {
+          "en": "location",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "위치, 장소",
+          "ex": "The phone will track your location through GPS.",
+          "tip": ""
+        },
+        {
+          "en": "directions",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "길 안내",
+          "ex": "Follow the directions to your first destination.",
+          "tip": ""
+        },
+        {
+          "en": "destination",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목적지",
+          "ex": "Follow the directions to your first destination.",
+          "tip": ""
+        },
+        {
+          "en": "landmark",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "랜드마크, 주요 지형지물",
+          "ex": "They’re usually important landmarks, statues, or public parks.",
+          "tip": ""
+        },
+        {
+          "en": "tricky",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "까다로운",
+          "ex": "If you don’t pass the test, the directions can get quite tricky.",
+          "tip": ""
+        },
+        {
+          "en": "record",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기록하다",
+          "ex": "The app records your time.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "뉴욕시",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bay",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "만",
+          "ex": "For example, you can enjoy New York Bay on the Staten Island Ferry.",
+          "tip": ""
+        },
+        {
+          "en": "ferry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연락선, 여객선",
+          "ex": "For example, you can enjoy New York Bay on the Staten Island Ferry.",
+          "tip": ""
+        },
+        {
+          "en": "skyscraper",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고층 건물",
+          "ex": "The tour takes you around the bay, so you can see the Statue of Liberty and the island of Manhattan as well as all its famous skyscrapers.",
+          "tip": ""
+        },
+        {
+          "en": "massive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "You can also visit Central Park, a massive green space in the middle of Manhattan.",
+          "tip": ""
+        },
+        {
+          "en": "exhibition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전시회",
+          "ex": "It doesn’t cost much for students, and there are lots of fantastic exhibitions and activities for people of all ages.",
+          "tip": ""
+        },
+        {
+          "en": "fossil",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화석",
+          "ex": "You can see collections of fossils, dinosaur bones, and mummies, or you can learn about outer space and the oceans.",
+          "tip": ""
+        },
+        {
+          "en": "outer space",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(대기권 외) 우주 공간",
+          "ex": "You can see collections of fossils, dinosaur bones, and mummies, or you can learn about outer space and the oceans.",
+          "tip": ""
+        },
+        {
+          "en": "bargain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "할인, 특가품",
+          "ex": "This jacket was a real bargain at half price.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "시티 가이드에게 보내는 편지",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "coastline",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해안선, 해안지대",
+          "ex": "It has a coastline that stretches to 4.5 km with great beaches for tourists.",
+          "tip": ""
+        },
+        {
+          "en": "stretch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "펼쳐지다, 이어지다",
+          "ex": "It has a coastline that stretches to 4.5 km with great beaches for tourists.",
+          "tip": ""
+        },
+        {
+          "en": "fascinating",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매력적인",
+          "ex": "I love living in Melbourne because you can meet so many fascinating people.",
+          "tip": ""
+        },
+        {
+          "en": "cuisine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요리",
+          "ex": "I also like the fact that you can get lots of different kinds of cuisine.",
+          "tip": ""
+        },
+        {
+          "en": "capital",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수도",
+          "ex": "Paul Bell Dear City Guide, Buenos Aires is the capital city of Argentina.",
+          "tip": ""
+        },
+        {
+          "en": "botanical garden",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "식물원",
+          "ex": "I especially love the Botanical Garden.",
+          "tip": ""
+        },
+        {
+          "en": "unique",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "독특한",
+          "ex": "You can buy unique souvenirs from the outdoor markets as well.",
+          "tip": ""
+        },
+        {
+          "en": "souvenir",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기념품",
+          "ex": "You can buy unique souvenirs from the outdoor markets as well.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "그때와 지금",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "roll",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "두루마리, 통",
+          "ex": "First, I buy a roll of film and put it into the camera.",
+          "tip": ""
+        },
+        {
+          "en": "scrapbook",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스크랩북",
+          "ex": "Sometimes, I make a scrapbook.",
+          "tip": ""
+        },
+        {
+          "en": "paste",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(풀로) 붙이다",
+          "ex": "I cut and paste the pictures, decorate them with stickers or fabric, and write some comments next to the pictures.",
+          "tip": ""
+        },
+        {
+          "en": "fabric",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "천",
+          "ex": "I cut and paste the pictures, decorate them with stickers or fabric, and write some comments next to the pictures.",
+          "tip": ""
+        },
+        {
+          "en": "selfie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "셀피, 자신의 모습을 직접 찍은 사진",
+          "ex": "I might even just take a selfie when I don’t have anything else to take pictures of.",
+          "tip": ""
+        },
+        {
+          "en": "edit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "편집하다",
+          "ex": "After I take a picture, I can edit it.",
+          "tip": ""
+        },
+        {
+          "en": "satisfied",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "만족하는",
+          "ex": "When I’m satisfied with the picture, I share it with others.",
+          "tip": ""
+        },
+        {
+          "en": "pastime",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "취미",
+          "ex": "Sharing pictures is my favorite pastime.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "시청합시다!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "entertain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "즐겁게 해 주다",
+          "ex": "TV programs and movies have always entertained us.",
+          "tip": ""
+        },
+        {
+          "en": "electronic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "전자의",
+          "ex": "The first electronic black and white television was invented in the 1920s.",
+          "tip": ""
+        },
+        {
+          "en": "invent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발명하다",
+          "ex": "The first electronic black and white television was invented in the 1920s.",
+          "tip": ""
+        },
+        {
+          "en": "broadcast",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방송하다",
+          "ex": "In those days, TV programs were broadcast only at certain times.",
+          "tip": ""
+        },
+        {
+          "en": "scheduled",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "예정된",
+          "ex": "You had to be sure you turned on the TV at the scheduled time, or you would miss your program.",
+          "tip": ""
+        },
+        {
+          "en": "videocassette",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비디오 카세트",
+          "ex": "The VCR (videocassette recorder) was invented in the 1950s, and it became popular in the 1970s and 1980s.",
+          "tip": ""
+        },
+        {
+          "en": "deliver",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "배달하다",
+          "ex": "By 1997, you could order a DVD from the Internet, and it was delivered to your house by mail.",
+          "tip": ""
+        },
+        {
+          "en": "improve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "개선되다",
+          "ex": "Technology continues to improve.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "인터넷 스타",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "talent",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재능",
+          "ex": "Some might show videos of their pets’ special talents.",
+          "tip": ""
+        },
+        {
+          "en": "follower",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "팔로워, 구독자",
+          "ex": "As of 2021, his online channel has over 6.7 million followers.",
+          "tip": ""
+        },
+        {
+          "en": "review",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "평가, 리뷰",
+          "ex": "It was Evan’s toy reviews that made him famous.",
+          "tip": ""
+        },
+        {
+          "en": "voice actor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성우",
+          "ex": "Evan and Jillian have even acted as voice actors for cartoon characters.",
+          "tip": ""
+        },
+        {
+          "en": "earn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(돈을) 벌다",
+          "ex": "Evan saves everything he earns for college, and he donates most of the toys he reviews.",
+          "tip": ""
+        },
+        {
+          "en": "donate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기부하다",
+          "ex": "Evan saves everything he earns for college, and he donates most of the toys he reviews.",
+          "tip": ""
+        },
+        {
+          "en": "generous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "후한, 너그러운",
+          "ex": "Evan is a smart, generous, and funny boy.",
+          "tip": ""
+        },
+        {
+          "en": "fame",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "명성",
+          "ex": "Evan’s fame is not surprising at all!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "차가 없는 도시?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "traffic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(특정 시간에 도로상의) 차량들",
+          "ex": "In Los Angeles, USA, people spend 90 hours a year in traffic.",
+          "tip": ""
+        },
+        {
+          "en": "resident",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주민, 거주자",
+          "ex": "Residents there lose over 200 hours each year.",
+          "tip": ""
+        },
+        {
+          "en": "urban",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "도시의",
+          "ex": "Urban planners in Helsinki, Finland want to make owning a car less necessary.",
+          "tip": ""
+        },
+        {
+          "en": "electric scooter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전동 스쿠터",
+          "ex": "I ride an electric scooter to school.",
+          "tip": ""
+        },
+        {
+          "en": "unlimited",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무제한의",
+          "ex": "Users pay for their transportation right in the app, and there are even unlimited travel plans.",
+          "tip": ""
+        },
+        {
+          "en": "lane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도로",
+          "ex": "Helsinki also has more than 1,200 km of bike lanes.",
+          "tip": ""
+        },
+        {
+          "en": "tram",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전차",
+          "ex": "There are trams and subways.",
+          "tip": ""
+        },
+        {
+          "en": "pedestrian",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보행자",
+          "ex": "In addition, many of the roads downtown are for pedestrians only, so no traffic is allowed.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "지하로 다니기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "underground",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지하의",
+          "ex": "However, the busiest underground railway is in Tokyo.",
+          "tip": ""
+        },
+        {
+          "en": "metro",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지하철",
+          "ex": "The metro in Athens opened in 2000.",
+          "tip": ""
+        },
+        {
+          "en": "the planet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지구",
+          "ex": "In fact, there are more than 150 underground train systems on the planet.",
+          "tip": ""
+        },
+        {
+          "en": "display",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "전시하다, 진열하다",
+          "ex": "Some of the stations are like mini museums because there are ancient objects displayed inside.",
+          "tip": ""
+        },
+        {
+          "en": "chandelier",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "샹들리에",
+          "ex": "In Moscow, stations look like castles with large chandeliers and artwork.",
+          "tip": ""
+        },
+        {
+          "en": "gallery",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미술관, 화랑",
+          "ex": "This train is a moving gallery.",
+          "tip": ""
+        },
+        {
+          "en": "mosaic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모자이크",
+          "ex": "That is because 90 of its 100 stations have paintings, mosaics, or sculptures.",
+          "tip": ""
+        },
+        {
+          "en": "sculpture",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각품",
+          "ex": "That is because 90 of its 100 stations have paintings, mosaics, or sculptures.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "독특한 교통수단",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "valid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유효한",
+          "ex": "You can get a single-trip ticket—a ticket valid for 75 minutes.",
+          "tip": ""
+        },
+        {
+          "en": "pass",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탑승권",
+          "ex": "You can get a weekly pass.",
+          "tip": ""
+        },
+        {
+          "en": "gondola",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곤돌라(베니스에서 운하를 오가는 기다란 배)",
+          "ex": "The vaporettos and the water taxis aren’t as romantic as gondolas.",
+          "tip": ""
+        },
+        {
+          "en": "romantic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "낭만적인",
+          "ex": "The vaporettos and the water taxis aren’t as romantic as gondolas.",
+          "tip": ""
+        },
+        {
+          "en": "hilly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "언덕이 많은",
+          "ex": "Some people think that walking in the city is difficult because it’s very hilly.",
+          "tip": ""
+        },
+        {
+          "en": "steep",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가파른",
+          "ex": "Cable cars are a fun way to go up and down the city’s steep hills!",
+          "tip": ""
+        },
+        {
+          "en": "aquarium",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수족관",
+          "ex": "People come for the museums, gardens, and its huge aquarium.",
+          "tip": ""
+        },
+        {
+          "en": "inexpensive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비싸지 않은",
+          "ex": "The tickets are very inexpensive, too!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "특이한 직업들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "waterslide",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "워터 슬라이드",
+          "ex": "Waterslide Tester If you like waterslides, this might be the job for you.",
+          "tip": ""
+        },
+        {
+          "en": "safety",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안전, 안전성",
+          "ex": "The job sounds easy and fun, but testers are also checking for safety.",
+          "tip": ""
+        },
+        {
+          "en": "opinion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의견",
+          "ex": "After each test, you must post your opinion about the slide on social media.",
+          "tip": ""
+        },
+        {
+          "en": "excitement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흥분",
+          "ex": "To get this job, you must love excitement and be crazy about water parks!",
+          "tip": ""
+        },
+        {
+          "en": "patient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "참을성 있는",
+          "ex": "Line Sitter Are you a very patient person?",
+          "tip": ""
+        },
+        {
+          "en": "customer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고객",
+          "ex": "One line sitter in Italy earns 10€ (US $12) an hour patiently waiting in lines for his customers.",
+          "tip": ""
+        },
+        {
+          "en": "desire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "욕망",
+          "ex": "\"I am the person who will wait in line for those who don’t have the time or desire,\" he says.",
+          "tip": ""
+        },
+        {
+          "en": "flavor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "맛",
+          "ex": "One ice cream taster says she tastes about 250 flavors in a day.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "리박사의 많은 직업들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "planetary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "행성의",
+          "ex": "Lee is more than just a planetary scientist.",
+          "tip": ""
+        },
+        {
+          "en": "the Arctic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북극",
+          "ex": "Since 1997, he and his team have been working for some time on Devon Island in the Arctic.",
+          "tip": ""
+        },
+        {
+          "en": "rover",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탐사선",
+          "ex": "On the island, they’re testing equipment like rovers, spacesuits, tools, greenhouses, and even shelters.",
+          "tip": ""
+        },
+        {
+          "en": "spacesuit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주복",
+          "ex": "The spacesuits normally weigh around 140 kg.",
+          "tip": ""
+        },
+        {
+          "en": "greenhouse",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "온실",
+          "ex": "On the island, they’re testing equipment like rovers, spacesuits, tools, greenhouses, and even shelters.",
+          "tip": ""
+        },
+        {
+          "en": "toxic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유독성의",
+          "ex": "Because there’s toxic dust.",
+          "tip": ""
+        },
+        {
+          "en": "instructor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "강사",
+          "ex": "Lee is also a part-time helicopter pilot and flight instructor.",
+          "tip": ""
+        },
+        {
+          "en": "author",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "작가",
+          "ex": "He’s an author, too.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "당신은 무엇이 되고 싶습니까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "detective",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "형사, 탐정",
+          "ex": "I used to think about getting a job as a police officer or a detective, but I don’t think I’m brave enough.",
+          "tip": ""
+        },
+        {
+          "en": "professional",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "프로 (선수)",
+          "ex": "I enjoy playing soccer, but I’m not good enough to be a professional.",
+          "tip": ""
+        },
+        {
+          "en": "staff",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직원",
+          "ex": "I’m going to buy a restaurant and have lots of staff to help me!",
+          "tip": ""
+        },
+        {
+          "en": "veterinarian",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수의사",
+          "ex": "I’ve wanted to be a veterinarian since I was ten.",
+          "tip": ""
+        },
+        {
+          "en": "grade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성적, 학점",
+          "ex": "You have to study for about seven years, and you have to be very clever and get good grades on all your exams.",
+          "tip": ""
+        },
+        {
+          "en": "experience",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경험",
+          "ex": "You must have work experience with animals, too.",
+          "tip": ""
+        },
+        {
+          "en": "concern",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "걱정, 우려",
+          "ex": "My only concern is that seeing so many sick animals might make me heartbroken.",
+          "tip": ""
+        },
+        {
+          "en": "heartbroken",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "슬픔에 잠긴",
+          "ex": "My only concern is that seeing so many sick animals might make me heartbroken.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

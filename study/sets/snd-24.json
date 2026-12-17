@@ -1,0 +1,606 @@
+{
+  "id": "snd-24",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "🔤",
+  "soft": "var(--mint-soft)",
+  "tag": "Phonics Unit 1~8",
+  "title": "파닉스 핵심 단어 (Unit 1~8)",
+  "short": "파닉스 단어 8",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "cl · gl · pl",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "clam",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조개",
+          "ex": "A clam lives in the sand.",
+          "tip": ""
+        },
+        {
+          "en": "clip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "클립",
+          "ex": "I hold the paper with a clip.",
+          "tip": ""
+        },
+        {
+          "en": "clock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시계",
+          "ex": "The clock is on the wall.",
+          "tip": ""
+        },
+        {
+          "en": "globe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지구본",
+          "ex": "The globe is on the desk.",
+          "tip": ""
+        },
+        {
+          "en": "glass",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유리컵",
+          "ex": "I drink water from a glass.",
+          "tip": ""
+        },
+        {
+          "en": "glue",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "풀",
+          "ex": "Use glue for the paper.",
+          "tip": ""
+        },
+        {
+          "en": "plum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자두",
+          "ex": "A plum is small and sweet.",
+          "tip": ""
+        },
+        {
+          "en": "plane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비행기",
+          "ex": "The plane is in the sky.",
+          "tip": ""
+        },
+        {
+          "en": "plate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "접시",
+          "ex": "The cake is on a plate.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "br · dr · gr",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bride",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "신부",
+          "ex": "The bride wears a white dress.",
+          "tip": ""
+        },
+        {
+          "en": "brave",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "용감한",
+          "ex": "The brave dog helps me.",
+          "tip": ""
+        },
+        {
+          "en": "brick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벽돌",
+          "ex": "The house is made of brick.",
+          "tip": ""
+        },
+        {
+          "en": "drum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "북",
+          "ex": "He plays the drum.",
+          "tip": ""
+        },
+        {
+          "en": "dress",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "드레스",
+          "ex": "Her dress is pink.",
+          "tip": ""
+        },
+        {
+          "en": "drive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "운전하다",
+          "ex": "My dad drives to work.",
+          "tip": ""
+        },
+        {
+          "en": "grape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포도",
+          "ex": "I eat one grape.",
+          "tip": ""
+        },
+        {
+          "en": "grass",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잔디",
+          "ex": "The grass is green.",
+          "tip": ""
+        },
+        {
+          "en": "green",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "녹색",
+          "ex": "The leaf is green.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "sm · sn · st",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "smile",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "미소 짓다",
+          "ex": "Smile for the photo.",
+          "tip": ""
+        },
+        {
+          "en": "smell",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "냄새를 맡다",
+          "ex": "I smell a flower.",
+          "tip": ""
+        },
+        {
+          "en": "smoke",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연기",
+          "ex": "Smoke comes from the fire.",
+          "tip": ""
+        },
+        {
+          "en": "snake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뱀",
+          "ex": "A snake is in the grass.",
+          "tip": ""
+        },
+        {
+          "en": "snack",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "간식",
+          "ex": "I eat a snack after school.",
+          "tip": ""
+        },
+        {
+          "en": "snow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "눈",
+          "ex": "The snow is white.",
+          "tip": ""
+        },
+        {
+          "en": "stop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "멈춤",
+          "ex": "Stop here, please.",
+          "tip": ""
+        },
+        {
+          "en": "stamp",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도장",
+          "ex": "I put a stamp on the letter.",
+          "tip": ""
+        },
+        {
+          "en": "stone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돌",
+          "ex": "The stone is heavy.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "c · g의 두 가지 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "carrot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "당근",
+          "ex": "A rabbit eats a carrot.",
+          "tip": ""
+        },
+        {
+          "en": "cop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경찰",
+          "ex": "The cop helps the children.",
+          "tip": ""
+        },
+        {
+          "en": "city",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도시",
+          "ex": "The city is big and busy.",
+          "tip": ""
+        },
+        {
+          "en": "celery",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "셀러리",
+          "ex": "I eat celery in my salad.",
+          "tip": ""
+        },
+        {
+          "en": "gum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "껌",
+          "ex": "I have gum in my mouth.",
+          "tip": ""
+        },
+        {
+          "en": "gold",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "금",
+          "ex": "The ring is made of gold.",
+          "tip": ""
+        },
+        {
+          "en": "giraffe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기린",
+          "ex": "The giraffe has a long neck.",
+          "tip": ""
+        },
+        {
+          "en": "gem",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보석",
+          "ex": "The gem is in the ring.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "ch · sh",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "chin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "턱",
+          "ex": "He has a cut on his chin.",
+          "tip": ""
+        },
+        {
+          "en": "chick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "병아리",
+          "ex": "The chick is very small.",
+          "tip": ""
+        },
+        {
+          "en": "lunch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "점심",
+          "ex": "We eat lunch at noon.",
+          "tip": ""
+        },
+        {
+          "en": "ostrich",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "타조",
+          "ex": "The ostrich runs very fast.",
+          "tip": ""
+        },
+        {
+          "en": "ship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배",
+          "ex": "The ship is very big.",
+          "tip": ""
+        },
+        {
+          "en": "shark",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상어",
+          "ex": "The shark has sharp teeth.",
+          "tip": ""
+        },
+        {
+          "en": "brush",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "붓, 솔",
+          "ex": "I clean my hair with a brush.",
+          "tip": ""
+        },
+        {
+          "en": "trash",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기",
+          "ex": "Put the trash in the bin.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "th의 두 가지 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "thin",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "얇은",
+          "ex": "The ice is thin.",
+          "tip": ""
+        },
+        {
+          "en": "thick",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "두꺼운",
+          "ex": "The book is thick.",
+          "tip": ""
+        },
+        {
+          "en": "bath",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목욕",
+          "ex": "I take a bath every night.",
+          "tip": ""
+        },
+        {
+          "en": "math",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수학",
+          "ex": "Math is fun for me.",
+          "tip": ""
+        },
+        {
+          "en": "this",
+          "ipa": "",
+          "pos": "대명사",
+          "ko": "이것",
+          "ex": "This is my hat.",
+          "tip": ""
+        },
+        {
+          "en": "that",
+          "ipa": "",
+          "pos": "대명사",
+          "ko": "저것",
+          "ex": "That is my bike.",
+          "tip": ""
+        },
+        {
+          "en": "mother",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "엄마",
+          "ex": "My mother makes good soup.",
+          "tip": ""
+        },
+        {
+          "en": "father",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아빠",
+          "ex": "My father reads a book.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "ng · nk",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "wing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날개",
+          "ex": "The bird has one wing up.",
+          "tip": ""
+        },
+        {
+          "en": "long",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "긴",
+          "ex": "The snake is long.",
+          "tip": ""
+        },
+        {
+          "en": "swing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그네",
+          "ex": "She plays on the swing.",
+          "tip": ""
+        },
+        {
+          "en": "strong",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "튼튼한, 강한",
+          "ex": "He is very strong.",
+          "tip": ""
+        },
+        {
+          "en": "pink",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "분홍색",
+          "ex": "My dress is pink.",
+          "tip": ""
+        },
+        {
+          "en": "wink",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "윙크",
+          "ex": "He winks at me.",
+          "tip": ""
+        },
+        {
+          "en": "bank",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "은행",
+          "ex": "The bank is next to the shop.",
+          "tip": ""
+        },
+        {
+          "en": "skunk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스컹크",
+          "ex": "The skunk is black and white.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "kn · mb (묵음)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "knit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뜨개질하다",
+          "ex": "My mom can knit a hat.",
+          "tip": ""
+        },
+        {
+          "en": "knife",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "칼",
+          "ex": "The knife is sharp.",
+          "tip": ""
+        },
+        {
+          "en": "knock",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "노크를 하다",
+          "ex": "Knock on the door, please.",
+          "tip": ""
+        },
+        {
+          "en": "knee",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무릎",
+          "ex": "My knee is wet.",
+          "tip": ""
+        },
+        {
+          "en": "bomb",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폭탄",
+          "ex": "The old bomb is in a box.",
+          "tip": ""
+        },
+        {
+          "en": "comb",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빗",
+          "ex": "I use a comb every morning.",
+          "tip": ""
+        },
+        {
+          "en": "lamb",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "어린 양",
+          "ex": "The lamb is with its mother.",
+          "tip": ""
+        },
+        {
+          "en": "thumb",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "엄지손가락",
+          "ex": "My thumb is small.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

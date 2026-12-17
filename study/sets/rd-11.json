@@ -1,0 +1,194 @@
+{
+  "id": "rd-11",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "인사 이야기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "girl", "ipa": "", "pos": "명사", "ko": "여자아이", "ex": "The girl has a red hat.", "tip": "" },
+        { "en": "boy", "ipa": "", "pos": "명사", "ko": "남자아이", "ex": "The boy is my friend.", "tip": "" },
+        { "en": "dog", "ipa": "", "pos": "명사", "ko": "개", "ex": "My dog likes to run.", "tip": "" },
+        { "en": "magic", "ipa": "", "pos": "형용사", "ko": "마법의", "ex": "The magic hat is big.", "tip": "" },
+        { "en": "Aladdin", "ipa": "", "pos": "명사", "ko": "알라딘", "ex": "Aladdin has a magic lamp.", "tip": "" },
+        { "en": "hello", "ipa": "", "pos": "표현", "ko": "안녕", "ex": "Hello, I am Minsu.", "tip": "" },
+        { "en": "welcome", "ipa": "", "pos": "동사", "ko": "환영하다", "ex": "We welcome our new friend.", "tip": "" },
+        { "en": "world", "ipa": "", "pos": "명사", "ko": "세계", "ex": "I want to see the world.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "우리 가족",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "mom", "ipa": "", "pos": "명사", "ko": "엄마", "ex": "My mom cooks dinner.", "tip": "" },
+        { "en": "dad", "ipa": "", "pos": "명사", "ko": "아빠", "ex": "My dad reads a book at night.", "tip": "" },
+        { "en": "brother", "ipa": "", "pos": "명사", "ko": "형, 오빠, 남동생", "ex": "My brother plays with me.", "tip": "" },
+        { "en": "sister", "ipa": "", "pos": "명사", "ko": "언니, 누나, 여동생", "ex": "My sister is tall.", "tip": "" },
+        { "en": "family", "ipa": "", "pos": "명사", "ko": "가족", "ex": "I love my family.", "tip": "" },
+        { "en": "this", "ipa": "", "pos": "대명사", "ko": "이 사람, 이것", "ex": "This is my grandma.", "tip": "" },
+        { "en": "my", "ipa": "", "pos": "대명사", "ko": "나의", "ex": "This is my bag.", "tip": "" },
+        { "en": "love", "ipa": "", "pos": "동사", "ko": "사랑하다", "ex": "I love my mom and dad.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "움직임을 나타내는 말",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "walk", "ipa": "", "pos": "동사", "ko": "걷다", "ex": "I walk to the park.", "tip": "" },
+        { "en": "run", "ipa": "", "pos": "동사", "ko": "달리다", "ex": "Let's run in the yard.", "tip": "" },
+        { "en": "jump", "ipa": "", "pos": "동사", "ko": "뛰어오르다", "ex": "The frog can jump high.", "tip": "" },
+        { "en": "swim", "ipa": "", "pos": "동사", "ko": "헤엄치다", "ex": "Fish swim in the water.", "tip": "" },
+        { "en": "fly", "ipa": "", "pos": "동사", "ko": "날다", "ex": "Birds fly in the sky.", "tip": "" },
+        { "en": "look", "ipa": "", "pos": "동사", "ko": "보다", "ex": "Look at that big bird.", "tip": "" },
+        { "en": "can", "ipa": "", "pos": "조동사", "ko": "~할 수 있다", "ex": "I can ride a bike.", "tip": "" },
+        { "en": "wow", "ipa": "", "pos": "감탄사", "ko": "와", "ex": "Wow, what a big dog!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "농장 동물과 달리기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "pig", "ipa": "", "pos": "명사", "ko": "돼지", "ex": "The pig is pink and fat.", "tip": "" },
+        { "en": "duck", "ipa": "", "pos": "명사", "ko": "오리", "ex": "A duck swims in the pond.", "tip": "" },
+        { "en": "wolf", "ipa": "", "pos": "명사", "ko": "늑대", "ex": "The wolf runs in the woods.", "tip": "" },
+        { "en": "sheep", "ipa": "", "pos": "명사", "ko": "양", "ex": "The sheep has soft wool.", "tip": "단수·복수 모양이 같음" },
+        { "en": "tree", "ipa": "", "pos": "명사", "ko": "나무", "ex": "A big tree is in the yard.", "tip": "" },
+        { "en": "see", "ipa": "", "pos": "동사", "ko": "보다", "ex": "I see two birds.", "tip": "비슷한 말: look at" },
+        { "en": "run", "ipa": "", "pos": "동사", "ko": "달리다", "ex": "Run fast to the tree!", "tip": "" },
+        { "en": "oh", "ipa": "", "pos": "감탄사", "ko": "오, 이런", "ex": "Oh, it is a big pig!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "색깔과 무지개",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "red", "ipa": "", "pos": "명사", "ko": "빨간색", "ex": "The apple is red.", "tip": "" },
+        { "en": "orange", "ipa": "", "pos": "명사", "ko": "주황색", "ex": "My cat is orange.", "tip": "" },
+        { "en": "yellow", "ipa": "", "pos": "명사", "ko": "노란색", "ex": "The sun is yellow.", "tip": "" },
+        { "en": "green", "ipa": "", "pos": "명사", "ko": "초록색", "ex": "Leaves are green in spring.", "tip": "" },
+        { "en": "blue", "ipa": "", "pos": "명사", "ko": "파란색", "ex": "The sky is blue today.", "tip": "" },
+        { "en": "purple", "ipa": "", "pos": "명사", "ko": "보라색", "ex": "I like the purple flower.", "tip": "" },
+        { "en": "rainbow", "ipa": "", "pos": "명사", "ko": "무지개", "ex": "A rainbow is in the sky.", "tip": "" },
+        { "en": "color", "ipa": "", "pos": "명사", "ko": "색깔", "ex": "What color is your bag?", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "과일 색깔",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "fruit", "ipa": "", "pos": "명사", "ko": "과일", "ex": "Fruit is good for you.", "tip": "" },
+        { "en": "apple", "ipa": "", "pos": "명사", "ko": "사과", "ex": "I eat an apple every day.", "tip": "" },
+        { "en": "kiwi", "ipa": "", "pos": "명사", "ko": "키위", "ex": "The kiwi is brown outside.", "tip": "" },
+        { "en": "blueberry", "ipa": "", "pos": "명사", "ko": "블루베리", "ex": "This blueberry is very sweet.", "tip": "" },
+        { "en": "plum", "ipa": "", "pos": "명사", "ko": "자두", "ex": "The plum is purple and small.", "tip": "" },
+        { "en": "banana", "ipa": "", "pos": "명사", "ko": "바나나", "ex": "The banana is yellow.", "tip": "" },
+        { "en": "yummy", "ipa": "", "pos": "형용사", "ko": "아주 맛있는", "ex": "This fruit is yummy!", "tip": "비슷한 말: delicious" },
+        { "en": "we", "ipa": "", "pos": "대명사", "ko": "우리", "ex": "We like apples and bananas.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "할 수 있는 일",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "sing", "ipa": "", "pos": "동사", "ko": "노래하다", "ex": "I can sing a song.", "tip": "" },
+        { "en": "dance", "ipa": "", "pos": "동사", "ko": "춤을 추다", "ex": "Let's dance to the music.", "tip": "" },
+        { "en": "read", "ipa": "", "pos": "동사", "ko": "읽다", "ex": "I read a book every night.", "tip": "" },
+        { "en": "draw", "ipa": "", "pos": "동사", "ko": "그리다", "ex": "I can draw a cat.", "tip": "" },
+        { "en": "write", "ipa": "", "pos": "동사", "ko": "쓰다", "ex": "Write your name here.", "tip": "" },
+        { "en": "can't", "say": "can't", "ipa": "", "pos": "조동사", "ko": "~할 수 없다", "ex": "I can't swim, but I can run.", "tip": "can의 부정형" },
+        { "en": "your", "ipa": "", "pos": "대명사", "ko": "너의", "ex": "What is your name?", "tip": "" },
+        { "en": "name", "ipa": "", "pos": "명사", "ko": "이름", "ex": "My name is Mina.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "만들기와 미술 도구",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "pencil", "ipa": "", "pos": "명사", "ko": "연필", "ex": "I have a yellow pencil.", "tip": "" },
+        { "en": "crayon", "ipa": "", "pos": "명사", "ko": "크레용", "ex": "I draw with a red crayon.", "tip": "" },
+        { "en": "scissors", "ipa": "", "pos": "명사", "ko": "가위", "ex": "Be careful with scissors.", "tip": "항상 복수형 scissors" },
+        { "en": "mask", "ipa": "", "pos": "명사", "ko": "가면", "ex": "I wear a lion mask.", "tip": "" },
+        { "en": "color", "say": "color the apple", "ipa": "", "pos": "동사", "ko": "색칠하다", "ex": "Color the apple red.", "tip": "" },
+        { "en": "cut", "ipa": "", "pos": "동사", "ko": "자르다", "ex": "Cut the paper with scissors.", "tip": "" },
+        { "en": "have", "ipa": "", "pos": "동사", "ko": "가지고 있다", "ex": "I have a blue crayon.", "tip": "" },
+        { "en": "ta-da", "ipa": "", "pos": "감탄사", "ko": "짠", "ex": "Ta-da! Here is my picture!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "무엇일까요?",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "big", "ipa": "", "pos": "형용사", "ko": "큰", "ex": "The elephant is big.", "tip": "반대말: little" },
+        { "en": "little", "ipa": "", "pos": "형용사", "ko": "작은", "ex": "The chick is little.", "tip": "반대말: big" },
+        { "en": "hen", "ipa": "", "pos": "명사", "ko": "암탉", "ex": "The hen has an egg.", "tip": "" },
+        { "en": "chick", "ipa": "", "pos": "명사", "ko": "병아리", "ex": "A little chick is yellow.", "tip": "" },
+        { "en": "baby", "ipa": "", "pos": "명사", "ko": "아기", "ex": "The baby is sleeping.", "tip": "" },
+        { "en": "it", "ipa": "", "pos": "대명사", "ko": "그것", "ex": "It is a little cat.", "tip": "" },
+        { "en": "what", "ipa": "", "pos": "대명사", "ko": "무엇", "ex": "What is this?", "tip": "" },
+        { "en": "mother", "ipa": "", "pos": "명사", "ko": "어머니", "ex": "My mother loves me.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "얼굴과 몸",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "eye", "ipa": "", "pos": "명사", "ko": "눈", "ex": "I have two eyes.", "tip": "" },
+        { "en": "nose", "ipa": "", "pos": "명사", "ko": "코", "ex": "My nose is small.", "tip": "" },
+        { "en": "ear", "ipa": "", "pos": "명사", "ko": "귀", "ex": "The rabbit has long ears.", "tip": "" },
+        { "en": "hand", "ipa": "", "pos": "명사", "ko": "손", "ex": "Put your hand up.", "tip": "" },
+        { "en": "smile", "ipa": "", "pos": "명사", "ko": "미소", "ex": "She has a big smile.", "tip": "" },
+        { "en": "clown", "ipa": "", "pos": "명사", "ko": "광대", "ex": "The clown has a red nose.", "tip": "" },
+        { "en": "mouth", "ipa": "", "pos": "명사", "ko": "입", "ex": "Open your mouth wide.", "tip": "" },
+        { "en": "leg", "ipa": "", "pos": "명사", "ko": "다리", "ex": "The dog has four legs.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "오늘의 날씨",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "sunny", "ipa": "", "pos": "형용사", "ko": "화창한", "ex": "It is sunny today.", "tip": "" },
+        { "en": "rainy", "ipa": "", "pos": "형용사", "ko": "비가 오는", "ex": "It is a rainy day.", "tip": "" },
+        { "en": "snowy", "ipa": "", "pos": "형용사", "ko": "눈이 내리는", "ex": "Today is snowy and cold.", "tip": "" },
+        { "en": "windy", "ipa": "", "pos": "형용사", "ko": "바람이 부는", "ex": "It is windy at the park.", "tip": "" },
+        { "en": "weather", "ipa": "", "pos": "명사", "ko": "날씨", "ex": "How is the weather today?", "tip": "" },
+        { "en": "yes", "ipa": "", "pos": "감탄사", "ko": "예", "ex": "Yes, I like the snow.", "tip": "" },
+        { "en": "no", "ipa": "", "pos": "감탄사", "ko": "아니요", "ex": "No, it is not sunny.", "tip": "" },
+        { "en": "how", "ipa": "", "pos": "부사", "ko": "어떤", "ex": "How is the weather?", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "위아래와 겨울 놀이",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "up", "ipa": "", "pos": "부사", "ko": "위로", "ex": "Look up at the sky.", "tip": "반대말: down" },
+        { "en": "down", "ipa": "", "pos": "부사", "ko": "아래로", "ex": "Go down the hill.", "tip": "반대말: up" },
+        { "en": "hill", "ipa": "", "pos": "명사", "ko": "언덕", "ex": "We slide down the hill.", "tip": "" },
+        { "en": "winter", "ipa": "", "pos": "명사", "ko": "겨울", "ex": "Winter is cold and white.", "tip": "" },
+        { "en": "fun", "ipa": "", "pos": "형용사", "ko": "재미있는", "ex": "The snow is fun!", "tip": "" },
+        { "en": "hooray", "ipa": "", "pos": "감탄사", "ko": "만세", "ex": "Hooray! Let's play in the snow.", "tip": "" },
+        { "en": "snowy", "ipa": "", "pos": "형용사", "ko": "눈이 쌓인, 눈이 내리는", "ex": "The hill is snowy in winter.", "tip": "" },
+        { "en": "go", "ipa": "", "pos": "동사", "ko": "가다", "ex": "Let's go to the hill.", "tip": "" }
+      ]
+    }
+  ]
+}

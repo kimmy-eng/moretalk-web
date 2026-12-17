@@ -1,0 +1,674 @@
+{
+  "id": "kid-23",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "나는 언제 죽을까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "doctor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의사",
+          "ex": "My mom is a doctor.",
+          "tip": ""
+        },
+        {
+          "en": "ask",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "물어보다",
+          "ex": "I ask my teacher a question.",
+          "tip": ""
+        },
+        {
+          "en": "answer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "대답하다",
+          "ex": "Please answer my question.",
+          "tip": ""
+        },
+        {
+          "en": "shocked",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "충격을 받은",
+          "ex": "I am shocked at the news.",
+          "tip": ""
+        },
+        {
+          "en": "curious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "궁금한, 호기심이 많은",
+          "ex": "The cat is curious about the box.",
+          "tip": ""
+        },
+        {
+          "en": "die",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "죽다",
+          "ex": "My old fish will die soon.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "청소하는 날",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sweep",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쓸다",
+          "ex": "I sweep the floor.",
+          "tip": ""
+        },
+        {
+          "en": "wipe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "닦다",
+          "ex": "I wipe the table.",
+          "tip": ""
+        },
+        {
+          "en": "do the laundry",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "빨래하다",
+          "ex": "My mom does the laundry.",
+          "tip": ""
+        },
+        {
+          "en": "do the dishes",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "설거지하다",
+          "ex": "I do the dishes after dinner.",
+          "tip": ""
+        },
+        {
+          "en": "bathroom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화장실",
+          "ex": "The bathroom is clean.",
+          "tip": ""
+        },
+        {
+          "en": "garbage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기",
+          "ex": "The garbage is in the bag.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "특별한 로봇들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "scientist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과학자",
+          "ex": "A scientist studies the sea.",
+          "tip": ""
+        },
+        {
+          "en": "street sweeper",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "환경미화원",
+          "ex": "A street sweeper cleans the road.",
+          "tip": ""
+        },
+        {
+          "en": "fisherman",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "어부",
+          "ex": "The fisherman has a small boat.",
+          "tip": ""
+        },
+        {
+          "en": "builder",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건축업자, 집 짓는 사람",
+          "ex": "The builder makes a house.",
+          "tip": ""
+        },
+        {
+          "en": "special",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "특별한",
+          "ex": "Today is a special day.",
+          "tip": ""
+        },
+        {
+          "en": "homework",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숙제",
+          "ex": "I do my homework after school.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "냄새나는 시계",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "alarm clock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "알람시계",
+          "ex": "The alarm clock rings at seven.",
+          "tip": ""
+        },
+        {
+          "en": "wake up",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "잠에서 깨어나다",
+          "ex": "I wake up early.",
+          "tip": ""
+        },
+        {
+          "en": "breakfast",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아침 식사",
+          "ex": "I eat breakfast with my family.",
+          "tip": ""
+        },
+        {
+          "en": "pancake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "팬케이크",
+          "ex": "We eat a pancake in the morning.",
+          "tip": ""
+        },
+        {
+          "en": "bacon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "베이컨",
+          "ex": "The bacon is very hot.",
+          "tip": ""
+        },
+        {
+          "en": "sausage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소시지",
+          "ex": "I like sausage with eggs.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "우주비행사 윌리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "astronaut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주비행사",
+          "ex": "The astronaut goes to space.",
+          "tip": ""
+        },
+        {
+          "en": "planet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "행성",
+          "ex": "Earth is a planet.",
+          "tip": ""
+        },
+        {
+          "en": "spacesuit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주복",
+          "ex": "He wears a spacesuit.",
+          "tip": ""
+        },
+        {
+          "en": "spaceship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주선",
+          "ex": "The spaceship is very fast.",
+          "tip": ""
+        },
+        {
+          "en": "alien",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "외계인",
+          "ex": "The alien is green.",
+          "tip": ""
+        },
+        {
+          "en": "Earth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지구",
+          "ex": "We live on Earth.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "나의 외계인 친구들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "striped",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "줄무늬가 있는",
+          "ex": "He has a striped shirt.",
+          "tip": ""
+        },
+        {
+          "en": "zigzag",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지그재그의",
+          "ex": "The line is zigzag.",
+          "tip": ""
+        },
+        {
+          "en": "dotted",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "점으로 뒤덮인",
+          "ex": "Her dress is dotted.",
+          "tip": ""
+        },
+        {
+          "en": "hundred",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "백",
+          "ex": "There are a hundred stars.",
+          "tip": ""
+        },
+        {
+          "en": "older",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~보다 늙은",
+          "ex": "My sister is older than me.",
+          "tip": ""
+        },
+        {
+          "en": "younger",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~보다 어린",
+          "ex": "My brother is younger than me.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "쓰레기 수거차",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "truck",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "트럭",
+          "ex": "The truck is red.",
+          "tip": ""
+        },
+        {
+          "en": "collect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "모으다, 수집하다",
+          "ex": "We collect old bottles.",
+          "tip": ""
+        },
+        {
+          "en": "can",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "캔",
+          "ex": "I have an empty can.",
+          "tip": ""
+        },
+        {
+          "en": "bottle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "병",
+          "ex": "The bottle is blue.",
+          "tip": ""
+        },
+        {
+          "en": "plastic bag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비닐봉투",
+          "ex": "Put the fruit in a plastic bag.",
+          "tip": ""
+        },
+        {
+          "en": "recycling center",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재활용센터",
+          "ex": "The truck goes to the recycling center.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "오염을 멈출 수 있어요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "land",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "땅",
+          "ex": "The land is dry.",
+          "tip": ""
+        },
+        {
+          "en": "pollution",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오염, 공해",
+          "ex": "We want to stop pollution.",
+          "tip": ""
+        },
+        {
+          "en": "hurt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "다치게 하다",
+          "ex": "The smoke can hurt your eyes.",
+          "tip": ""
+        },
+        {
+          "en": "turn off",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "끄다",
+          "ex": "Please turn off the light.",
+          "tip": ""
+        },
+        {
+          "en": "trash",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기",
+          "ex": "Do not throw trash on the land.",
+          "tip": ""
+        },
+        {
+          "en": "plant",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "심다",
+          "ex": "We plant a tree every spring.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "구멍 속에는 무엇이 있을까?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tiny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아주 작은",
+          "ex": "The pea is tiny.",
+          "tip": ""
+        },
+        {
+          "en": "bumpy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "울퉁불퉁한",
+          "ex": "The ground is bumpy.",
+          "tip": ""
+        },
+        {
+          "en": "slippery",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "미끄러운",
+          "ex": "The wet floor is slippery.",
+          "tip": ""
+        },
+        {
+          "en": "pea",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "완두콩",
+          "ex": "A pea is green and small.",
+          "tip": ""
+        },
+        {
+          "en": "cucumber",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오이",
+          "ex": "The cucumber is long.",
+          "tip": ""
+        },
+        {
+          "en": "mushroom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "버섯",
+          "ex": "A mushroom is in the garden.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "채소 수프 만들기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cabbage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양배추",
+          "ex": "We buy a big cabbage.",
+          "tip": ""
+        },
+        {
+          "en": "peel",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "껍질을 벗기다",
+          "ex": "I peel the onion for the soup.",
+          "tip": ""
+        },
+        {
+          "en": "chop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "썰다, 다지다",
+          "ex": "Please chop the carrots.",
+          "tip": ""
+        },
+        {
+          "en": "add",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "넣다, 추가하다",
+          "ex": "Add some salt to the soup.",
+          "tip": ""
+        },
+        {
+          "en": "salt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소금",
+          "ex": "I add a little salt.",
+          "tip": ""
+        },
+        {
+          "en": "boil",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끓이다",
+          "ex": "The soup is boiling.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "모든 것에는 에너지가 필요해",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "energy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "에너지",
+          "ex": "The sun gives us energy.",
+          "tip": ""
+        },
+        {
+          "en": "grow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "자라다, 성장하다",
+          "ex": "Plants grow in the sun.",
+          "tip": ""
+        },
+        {
+          "en": "mongoose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "몽구스",
+          "ex": "A mongoose eats snakes.",
+          "tip": ""
+        },
+        {
+          "en": "fat",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "뚱뚱한",
+          "ex": "The fat cat sleeps all day.",
+          "tip": ""
+        },
+        {
+          "en": "hawk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "매",
+          "ex": "A hawk has big wings.",
+          "tip": ""
+        },
+        {
+          "en": "start",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "시작하다",
+          "ex": "We start class at nine.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "물건과 물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뜨다",
+          "ex": "The boat can float on the water.",
+          "tip": ""
+        },
+        {
+          "en": "melt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "녹다",
+          "ex": "The ice can melt in the sun.",
+          "tip": ""
+        },
+        {
+          "en": "sink",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가라앉다",
+          "ex": "A stone will sink in water.",
+          "tip": ""
+        },
+        {
+          "en": "cork",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코르크",
+          "ex": "The cork can float.",
+          "tip": ""
+        },
+        {
+          "en": "drop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떨어뜨리다",
+          "ex": "Don't drop the glass.",
+          "tip": ""
+        },
+        {
+          "en": "stone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돌",
+          "ex": "The stone is heavy.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

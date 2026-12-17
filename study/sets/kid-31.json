@@ -1,0 +1,638 @@
+{
+  "id": "kid-31",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~16",
+  "title": "리딩 핵심 단어 (Unit 1~16)",
+  "short": "리딩 단어 16",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "몸을 움직여요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "run",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "달리다",
+          "ex": "I can run fast.",
+          "tip": ""
+        },
+        {
+          "en": "jump",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "높이 뛰다",
+          "ex": "I can jump high.",
+          "tip": ""
+        },
+        {
+          "en": "catch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잡다",
+          "ex": "Catch the ball!",
+          "tip": ""
+        },
+        {
+          "en": "throw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "던지다",
+          "ex": "Throw the ball to me.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "손과 발",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hands",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손들",
+          "ex": "I have two hands.",
+          "tip": "hand의 복수형"
+        },
+        {
+          "en": "gloves",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장갑들",
+          "ex": "I have two gloves.",
+          "tip": "glove의 복수형"
+        },
+        {
+          "en": "feet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발들",
+          "ex": "I have two feet.",
+          "tip": "foot의 복수형"
+        },
+        {
+          "en": "socks",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양말들",
+          "ex": "I have two socks.",
+          "tip": "sock의 복수형"
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "내 방",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "room",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "방",
+          "ex": "This is my room.",
+          "tip": ""
+        },
+        {
+          "en": "desk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책상",
+          "ex": "There is a desk.",
+          "tip": ""
+        },
+        {
+          "en": "bed",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "침대",
+          "ex": "My bed is soft.",
+          "tip": ""
+        },
+        {
+          "en": "lamp",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전등",
+          "ex": "Where is my other lamp?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "가족과 키",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "name",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이름",
+          "ex": "My name is Jack.",
+          "tip": ""
+        },
+        {
+          "en": "dad",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아빠",
+          "ex": "My dad is Jack, too.",
+          "tip": ""
+        },
+        {
+          "en": "short",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "키가 작은",
+          "ex": "I am short.",
+          "tip": ""
+        },
+        {
+          "en": "tall",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "키가 큰",
+          "ex": "He is tall.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "맛있는 과일",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "apple",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사과",
+          "ex": "Apples are red.",
+          "tip": ""
+        },
+        {
+          "en": "fruit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과일",
+          "ex": "I like red fruit.",
+          "tip": ""
+        },
+        {
+          "en": "banana",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바나나",
+          "ex": "Bananas are yellow.",
+          "tip": ""
+        },
+        {
+          "en": "peach",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "복숭아",
+          "ex": "It is a peach!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "케이크 만들기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "케이크",
+          "ex": "We make her a cake.",
+          "tip": ""
+        },
+        {
+          "en": "pour",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "붓다, 따르다",
+          "ex": "I pour the milk.",
+          "tip": ""
+        },
+        {
+          "en": "milk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우유",
+          "ex": "I pour the milk.",
+          "tip": ""
+        },
+        {
+          "en": "mix",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "섞다",
+          "ex": "My brother mixes it.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "간식과 배고픔",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hungry",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "배고픈",
+          "ex": "I am so hungry.",
+          "tip": ""
+        },
+        {
+          "en": "candy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사탕",
+          "ex": "It's made of candy and cookies.",
+          "tip": ""
+        },
+        {
+          "en": "cookie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과자",
+          "ex": "I want a cookie.",
+          "tip": ""
+        },
+        {
+          "en": "yummy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "맛있는",
+          "ex": "It looks yummy!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "여러 가지 맛",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sweet",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "단",
+          "ex": "The cake is sweet.",
+          "tip": ""
+        },
+        {
+          "en": "sour",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "신",
+          "ex": "The lemon is sour.",
+          "tip": ""
+        },
+        {
+          "en": "spicy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매운",
+          "ex": "The soup is spicy.",
+          "tip": ""
+        },
+        {
+          "en": "pepper",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고추",
+          "ex": "It is a hot red pepper!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "동물과 잠",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고양이",
+          "ex": "My cat is big.",
+          "tip": ""
+        },
+        {
+          "en": "dog",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개",
+          "ex": "My dog is big.",
+          "tip": ""
+        },
+        {
+          "en": "pig",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돼지",
+          "ex": "My pig is big, too.",
+          "tip": ""
+        },
+        {
+          "en": "sleep",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "자다",
+          "ex": "I need to sleep!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "빠른 것과 느린 것",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fast",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "빠른",
+          "ex": "I am fast.",
+          "tip": ""
+        },
+        {
+          "en": "slow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "느린",
+          "ex": "You are too slow.",
+          "tip": ""
+        },
+        {
+          "en": "win",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이기다",
+          "ex": "I will try to win.",
+          "tip": ""
+        },
+        {
+          "en": "race",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경주",
+          "ex": "I lost the race!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "농장 동물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "duck",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오리",
+          "ex": "The ducks are asleep.",
+          "tip": ""
+        },
+        {
+          "en": "cow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "암소, 젖소",
+          "ex": "The cows are asleep.",
+          "tip": ""
+        },
+        {
+          "en": "horse",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "말",
+          "ex": "The horses are asleep.",
+          "tip": ""
+        },
+        {
+          "en": "rooster",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수탉",
+          "ex": "But the rooster isn't asleep.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "앵무새와 간식",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "parrot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "앵무새",
+          "ex": "It's a parrot.",
+          "tip": ""
+        },
+        {
+          "en": "talk",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "말하다",
+          "ex": "It can talk.",
+          "tip": ""
+        },
+        {
+          "en": "snack",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "간식",
+          "ex": "Here is a snack.",
+          "tip": ""
+        },
+        {
+          "en": "nice",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "착한",
+          "ex": "Be nice, parrot.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "그림 그리기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "draw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "그리다",
+          "ex": "I can draw a cat.",
+          "tip": ""
+        },
+        {
+          "en": "color",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "색칠하다",
+          "ex": "I can color the sky.",
+          "tip": ""
+        },
+        {
+          "en": "paint",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "칠하다",
+          "ex": "I can paint with water.",
+          "tip": ""
+        },
+        {
+          "en": "brush",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "붓",
+          "ex": "Harry helps me use the brush.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "여러 가지 모양",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "square",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정사각형",
+          "ex": "I draw a square.",
+          "tip": ""
+        },
+        {
+          "en": "rectangle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직사각형",
+          "ex": "I draw some rectangles.",
+          "tip": ""
+        },
+        {
+          "en": "circle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동그라미",
+          "ex": "I draw three circles.",
+          "tip": ""
+        },
+        {
+          "en": "triangle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "삼각형",
+          "ex": "And I draw a triangle.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "함께 보기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "watch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보다",
+          "ex": "We watch them.",
+          "tip": ""
+        },
+        {
+          "en": "sit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "앉다",
+          "ex": "We sit on them.",
+          "tip": ""
+        },
+        {
+          "en": "read",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "읽다",
+          "ex": "We read them.",
+          "tip": ""
+        },
+        {
+          "en": "find",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찾다, 발견하다",
+          "ex": "Let's find them all!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "알록달록 색깔",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "blue",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "파란색의",
+          "ex": "I color the sky blue.",
+          "tip": ""
+        },
+        {
+          "en": "red",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "빨간",
+          "ex": "I color the bird red.",
+          "tip": ""
+        },
+        {
+          "en": "green",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "초록색",
+          "ex": "But I don't have green.",
+          "tip": ""
+        },
+        {
+          "en": "yellow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노란색",
+          "ex": "I'll mix blue and yellow.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

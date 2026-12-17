@@ -1,0 +1,1407 @@
+{
+ "id": "lv-17",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~16",
+ "title": "리딩 핵심 단어 (Unit 1~16)",
+ "short": "리딩 단어 16",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "끝내주는 음식",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "edible",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "먹을 수 있는, 식용의",
+     "ex": "Fried grasshoppers, crickets, and other edible bugs are popular snacks in Thailand and Mexico.",
+     "tip": ""
+    },
+    {
+     "en": "nutritious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "영양분이 많은, 영양가가 높은",
+     "ex": "That makes them nutritious foods.",
+     "tip": ""
+    },
+    {
+     "en": "available",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "구할[이용할] 수 있는",
+     "ex": "Cricket powder, insect pasta, and insect candy are available, too.",
+     "tip": ""
+    },
+    {
+     "en": "protein",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "단백질",
+     "ex": "First of all, they are high in protein.",
+     "tip": ""
+    },
+    {
+     "en": "product",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "상품, 제품",
+     "ex": "For example, in Sweden and Finland, many people are interested in insect food products.",
+     "tip": ""
+    },
+    {
+     "en": "squash",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "짓누르다, 으깨다",
+     "ex": "So the next time you catch a bug, don’t squash it.",
+     "tip": ""
+    },
+    {
+     "en": "afford",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~할 형편이[여유가] 되다",
+     "ex": "In addition, people in some poor countries often cannot afford to buy meat.",
+     "tip": ""
+    },
+    {
+     "en": "get upset",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "당황하다, 화가 나다",
+     "ex": "You would probably get upset, wouldn’t you?",
+     "tip": ""
+    },
+    {
+     "en": "roasted",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(오븐이나 불에) 구운",
+     "ex": "In Columbia, people enjoy roasted ants.",
+     "tip": ""
+    },
+    {
+     "en": "source",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "원천, 공급원",
+     "ex": "Insects can be a cheap source of protein.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "미슐랭 가이드",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "gas station",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주유소",
+     "ex": "The books provided useful information to drivers, such as maps, hotels, restaurants, and gas stations throughout France.",
+     "tip": ""
+    },
+    {
+     "en": "inspector",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조사관",
+     "ex": "The stars are given by secret reviewers called inspectors.",
+     "tip": ""
+    },
+    {
+     "en": "exceptional",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "이례적일 정도로 우수한",
+     "ex": "She is an exceptional student.",
+     "tip": ""
+    },
+    {
+     "en": "publish",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "출판하다",
+     "ex": "The first guidebook was published in 1900.",
+     "tip": ""
+    },
+    {
+     "en": "rate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "등급[순위]을 매기다",
+     "ex": "We rate the food from one to five.",
+     "tip": ""
+    },
+    {
+     "en": "provide",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "제공하다",
+     "ex": "The books provided useful information to drivers, such as maps, hotels, restaurants, and gas stations throughout France.",
+     "tip": ""
+    },
+    {
+     "en": "hand out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "나눠 주다, 배포하다",
+     "ex": "So the company decided to hand out free trip guidebooks.",
+     "tip": ""
+    },
+    {
+     "en": "be eager to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~하기를 간절히 바라다",
+     "ex": "Chefs around the world are eager to receive stars from Michelin.",
+     "tip": ""
+    },
+    {
+     "en": "be considered",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~로 여겨지다[간주되다]",
+     "ex": "If a restaurant gets a Michelin star, it is considered the best of the best.",
+     "tip": ""
+    },
+    {
+     "en": "cuisine",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(독특한) 요리, 요리법",
+     "ex": "Korean cuisine is famous around the world.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "번지점프의 기원",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "vine",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "덩굴 식물, 덩굴",
+     "ex": "As he falls to the ground, the vines stop him.",
+     "tip": ""
+    },
+    {
+     "en": "harvest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수확(기), 추수(기)",
+     "ex": "It is a harvest ceremony.",
+     "tip": ""
+    },
+    {
+     "en": "equipment",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "장비, 용품",
+     "ex": "They do not use any safety equipment.",
+     "tip": ""
+    },
+    {
+     "en": "extreme sport",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "극한 스포츠",
+     "ex": "Today, it is one of the most popular extreme sports in the world.",
+     "tip": ""
+    },
+    {
+     "en": "ceremony",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "의식, 식, 예식",
+     "ex": "It is a harvest ceremony.",
+     "tip": ""
+    },
+    {
+     "en": "leap off",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에서 뛰어내리다",
+     "ex": "He leaped off a bridge in New Zealand.",
+     "tip": ""
+    },
+    {
+     "en": "get injured",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "다치다, 부상당하다",
+     "ex": "So many land divers can get injured or even die while diving.",
+     "tip": ""
+    },
+    {
+     "en": "bring attention to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 관심을 가져오다",
+     "ex": "His actions brought attention to the sport.",
+     "tip": ""
+    },
+    {
+     "en": "fall",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "떨어지다",
+     "ex": "As he falls to the ground, the vines stop him.",
+     "tip": ""
+    },
+    {
+     "en": "century",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "세기, 100년",
+     "ex": "The men there have done land diving for centuries.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "가장 달콤한 날",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "employee",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "종업원, 직원",
+     "ex": "He was an employee at a candy company in Cleveland, Ohio.",
+     "tip": ""
+    },
+    {
+     "en": "orphan",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "고아",
+     "ex": "He felt bad for the orphans and poor children in the city.",
+     "tip": ""
+    },
+    {
+     "en": "fortunate",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "운이 좋은",
+     "ex": "It is a day to remember those who are less fortunate.",
+     "tip": ""
+    },
+    {
+     "en": "in need",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "어려움에 처한, 궁핍한",
+     "ex": "Now, many people celebrate the day to think about others, like the elderly, the sick, and those in need.",
+     "tip": ""
+    },
+    {
+     "en": "observe",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기념하다, (관습 등을) 지키다",
+     "ex": "At first, it was observed in the Midwest in America.",
+     "tip": ""
+    },
+    {
+     "en": "spread",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "퍼지다, 확산되다",
+     "ex": "Over time, however, it spread throughout the country.",
+     "tip": ""
+    },
+    {
+     "en": "get involved",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(~에) 관여하다, 참여하다",
+     "ex": "Some other people heard about this event, so they got involved, too.",
+     "tip": ""
+    },
+    {
+     "en": "distribute",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "나눠 주다, 분배하다",
+     "ex": "Kingston and his friends distributed candy and small gifts to kids.",
+     "tip": ""
+    },
+    {
+     "en": "feel bad for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 불쌍히 여기다",
+     "ex": "He felt bad for the orphans and poor children in the city.",
+     "tip": ""
+    },
+    {
+     "en": "organize",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조직하다",
+     "ex": "With the help of some friends, Kingston organized community groups to hand out candy to poor children.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "옛 애니메이션과 새 애니메이션",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "animated",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "만화 영화로 된",
+     "ex": "When was the first animated movie made?",
+     "tip": ""
+    },
+    {
+     "en": "frame",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(영화의) 한 장면, 프레임",
+     "ex": "Every frame of this movie was completely drawn by hand.",
+     "tip": ""
+    },
+    {
+     "en": "method",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "방법",
+     "ex": "Disney’s method was the most common way to make animated movies for decades.",
+     "tip": ""
+    },
+    {
+     "en": "full-length",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무삭제의, 장편의",
+     "ex": "It was the first full-length animated movie in color.",
+     "tip": ""
+    },
+    {
+     "en": "completely",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "완전히",
+     "ex": "For the first time ever, an animated movie was completely made by computers.",
+     "tip": ""
+    },
+    {
+     "en": "wonder",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "궁금해하다",
+     "ex": "Have you ever wondered how animation is made?",
+     "tip": ""
+    },
+    {
+     "en": "appear",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~처럼 보이다, ~인 듯하다",
+     "ex": "Animation shows pictures very fast to make the images appear as if they are moving.",
+     "tip": ""
+    },
+    {
+     "en": "release",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "공개하다, 개봉하다",
+     "ex": "Then, in 1995, Toy Story was released by Pixar.",
+     "tip": ""
+    },
+    {
+     "en": "slightly",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "약간",
+     "ex": "Each image is just slightly different from the one before.",
+     "tip": ""
+    },
+    {
+     "en": "decade",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "10년",
+     "ex": "Disney’s method was the most common way to make animated movies for decades.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "특수 효과",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "audience",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "청중, 관객",
+     "ex": "The audience watching the movie is relieved.",
+     "tip": ""
+    },
+    {
+     "en": "special effects",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "특수 효과",
+     "ex": "Nowadays, computers create most special effects.",
+     "tip": ""
+    },
+    {
+     "en": "fake",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가짜의",
+     "ex": "Even fake blood and makeup are kinds of special effects.",
+     "tip": ""
+    },
+    {
+     "en": "alien",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "외계인",
+     "ex": "For a scene with aliens or monsters, the actors perform their scenes first.",
+     "tip": ""
+    },
+    {
+     "en": "film",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "촬영하다, 찍다",
+     "ex": "Then, the models were flooded or blown up as they were being filmed.",
+     "tip": ""
+    },
+    {
+     "en": "relieved",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "안도하는",
+     "ex": "The audience watching the movie is relieved.",
+     "tip": ""
+    },
+    {
+     "en": "pretend",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~인 척하다",
+     "ex": "They pretend they are acting with the creatures, but they are really acting in front of a large green screen.",
+     "tip": ""
+    },
+    {
+     "en": "computer-generated",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "컴퓨터로 만들어진",
+     "ex": "This picture is computer-generated.",
+     "tip": ""
+    },
+    {
+     "en": "barely",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "간신히, 가까스로",
+     "ex": "They barely run past trees while the dinosaur steps on the trees.",
+     "tip": ""
+    },
+    {
+     "en": "realistic",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "현실적인, 사실적인",
+     "ex": "Thanks to special effects, it looks realistic.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "왼손잡이와 오른손잡이",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "lefty",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "왼손잡이",
+     "ex": "Do lefties have any advantages?",
+     "tip": ""
+    },
+    {
+     "en": "righty",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "오른손잡이",
+     "ex": "Are you a lefty or righty?",
+     "tip": ""
+    },
+    {
+     "en": "tool",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "도구, 연장",
+     "ex": "So lefties often have trouble using tools like scissors.",
+     "tip": ""
+    },
+    {
+     "en": "creative",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "창의적인",
+     "ex": "Some research shows that lefties are more creative than righties.",
+     "tip": ""
+    },
+    {
+     "en": "advantage",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "이점, 장점",
+     "ex": "Do lefties have any advantages?",
+     "tip": ""
+    },
+    {
+     "en": "multitask",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "동시에 여러 일을 하다, 멀티태 스크를 하다",
+     "ex": "They can also multitask better than righties.",
+     "tip": ""
+    },
+    {
+     "en": "recover",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "회복되다",
+     "ex": "Lefties also recover from illnesses faster than many righties.",
+     "tip": ""
+    },
+    {
+     "en": "tend to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~하는 경향이 있다",
+     "ex": "Many people think that lefties tend to be smarter than righties.",
+     "tip": ""
+    },
+    {
+     "en": "population",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인구",
+     "ex": "Almost 90% of the population is right-handed.",
+     "tip": ""
+    },
+    {
+     "en": "be good at",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 잘하다",
+     "ex": "They are good at art and music.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "폰 쌓기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "addictive",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "중독성이 있는",
+     "ex": "But they are too addictive.",
+     "tip": ""
+    },
+    {
+     "en": "solution",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "해결(책)",
+     "ex": "A new game called \"phone stacking\" offers an amusing solution for the problem.",
+     "tip": ""
+    },
+    {
+     "en": "constantly",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "끊임없이",
+     "ex": "They constantly check their messages and answer their phones throughout the meal.",
+     "tip": ""
+    },
+    {
+     "en": "stack",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "쌓다, 포개다",
+     "ex": "At the beginning of the meal, everyone stacks their phones at the center of the table.",
+     "tip": ""
+    },
+    {
+     "en": "pick up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 집다, (전화를) 받다",
+     "ex": "If no one picks up a phone, then everyone pays for themselves.",
+     "tip": ""
+    },
+    {
+     "en": "pay attention to",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~에 주의를 기울이다",
+     "ex": "But instead of talking to you, your friends pay attention to their phones.",
+     "tip": ""
+    },
+    {
+     "en": "ignore",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "무시하다, 못 본 척하다",
+     "ex": "Everyone must ignore them.",
+     "tip": ""
+    },
+    {
+     "en": "focus on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 집중하다",
+     "ex": "So people can focus on conversations with their friends.",
+     "tip": ""
+    },
+    {
+     "en": "amusing",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "재미있는, 즐거운",
+     "ex": "A new game called \"phone stacking\" offers an amusing solution for the problem.",
+     "tip": ""
+    },
+    {
+     "en": "pay for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 대한 값을 내다",
+     "ex": "If someone picks up a phone, that person must pay for the meal.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "침대에서 일하기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "participant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "참가자",
+     "ex": "Many participants in the experiment get bored very quickly.",
+     "tip": ""
+    },
+    {
+     "en": "weightless",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무게가 없는, 무중력의",
+     "ex": "Everything is weightless, so it affects the human body a lot.",
+     "tip": ""
+    },
+    {
+     "en": "lie",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "눕다, 누워 있다",
+     "ex": "How about if you lie in bed all day and get paid?",
+     "tip": ""
+    },
+    {
+     "en": "get paid",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "돈을 받다, 보수를 받다",
+     "ex": "How about if you lie in bed all day and get paid?",
+     "tip": ""
+    },
+    {
+     "en": "react",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "반응하다",
+     "ex": "So NASA is doing the study called “bed rest studies” to see how the body reacts to zero gravity.",
+     "tip": ""
+    },
+    {
+     "en": "get out of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에서 나오다",
+     "ex": "What if you cannot get out of bed?",
+     "tip": ""
+    },
+    {
+     "en": "get bored",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "지루해지다, 따분해지다",
+     "ex": "Many participants in the experiment get bored very quickly.",
+     "tip": ""
+    },
+    {
+     "en": "tilt down",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "아래로 기울이다",
+     "ex": "Tilt down the bottle slowly.",
+     "tip": ""
+    },
+    {
+     "en": "gravity",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "중력",
+     "ex": "In space, there is no gravity.",
+     "tip": ""
+    },
+    {
+     "en": "affect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영향을 끼치다",
+     "ex": "Everything is weightless, so it affects the human body a lot.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "모험을 떠날 시간",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "severe",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가혹한, 혹독한",
+     "ex": "With the best tornado forecasters, we can guide you to this amazing, severe weather.",
+     "tip": ""
+    },
+    {
+     "en": "forecaster",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "예측하는 사람, 일기 예보관",
+     "ex": "With the best tornado forecasters, we can guide you to this amazing, severe weather.",
+     "tip": ""
+    },
+    {
+     "en": "up-to-date",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "최신의",
+     "ex": "Our vehicles are equipped with mobile broadband data connections and up-to-date radar equipment.",
+     "tip": ""
+    },
+    {
+     "en": "connection",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연결, 접속",
+     "ex": "Our vehicles are equipped with mobile broadband data connections and up-to-date radar equipment.",
+     "tip": ""
+    },
+    {
+     "en": "chase",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "뒤쫓다, 추적하다",
+     "ex": "The dog chases the cat.",
+     "tip": ""
+    },
+    {
+     "en": "encounter",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "맞닥뜨리다, 마주치다",
+     "ex": "Then, you will be ready to encounter an amazing tornado.",
+     "tip": ""
+    },
+    {
+     "en": "guarantee",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보장하다, 약속하다",
+     "ex": "We guarantee you will have the thrill of a lifetime.",
+     "tip": ""
+    },
+    {
+     "en": "be equipped with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 갖추고 있다, ~이 장착되어 있다",
+     "ex": "Our vehicles are equipped with mobile broadband data connections and up-to-date radar equipment.",
+     "tip": ""
+    },
+    {
+     "en": "head",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~로 가다[향하다]",
+     "ex": "When a tornado forms, everyone heads for shelter.",
+     "tip": ""
+    },
+    {
+     "en": "offer",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "제공하다",
+     "ex": "We have been offering storm-chasing tours in Tornado Alley for two decades.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "환영들로 가득한 하늘",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "time travel",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시간 여행",
+     "ex": "Time travel is one of my favorite topics.",
+     "tip": ""
+    },
+    {
+     "en": "documentary",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "다큐멘터리, 기록물",
+     "ex": "I watched an interesting documentary television series called Cosmos yesterday.",
+     "tip": ""
+    },
+    {
+     "en": "light year",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "광년(빛이 1년에 나아가는 거 리)",
+     "ex": "Imagine a star that is 1,000 light years away from the Earth.",
+     "tip": ""
+    },
+    {
+     "en": "far away",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "멀리 떨어져",
+     "ex": "Some stars are so far away that it takes eons for their light to get to the Earth.",
+     "tip": ""
+    },
+    {
+     "en": "eon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "영겁, 억겁",
+     "ex": "Some stars are so far away that it takes eons for their light to get to the Earth.",
+     "tip": ""
+    },
+    {
+     "en": "fascinating",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "아주 흥미로운",
+     "ex": "I learned some fascinating facts about stars and light from it.",
+     "tip": ""
+    },
+    {
+     "en": "infinitely",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "무한히, 한없이",
+     "ex": "Space is infinitely large.",
+     "tip": ""
+    },
+    {
+     "en": "perish",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "죽다, 소멸되다",
+     "ex": "We see their light, but their bodies perished long, long ago.",
+     "tip": ""
+    },
+    {
+     "en": "possible",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가능한",
+     "ex": "It is possible to look into the past.",
+     "tip": ""
+    },
+    {
+     "en": "reach",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "도달하다, 이르다",
+     "ex": "It takes time for their light to reach us.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "핼리 혜성 이야기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "astronomer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "천문학자",
+     "ex": "After that, astronomers went back through historical records.",
+     "tip": ""
+    },
+    {
+     "en": "comet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "혜성",
+     "ex": "The comet appears about every 75 years.",
+     "tip": ""
+    },
+    {
+     "en": "light up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "밝게 하다, 환하게 만들다",
+     "ex": "The candles light up the room.",
+     "tip": ""
+    },
+    {
+     "en": "conclude",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "결론을 내리다",
+     "ex": "He concluded that these three comets were actually the same one returning over and over again.",
+     "tip": ""
+    },
+    {
+     "en": "in honor of",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~을 기리기 위하여",
+     "ex": "The comet was named Halley’s Comet in honor of him.",
+     "tip": ""
+    },
+    {
+     "en": "predict",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "예측하다, 예견하다",
+     "ex": "Halley predicted that the comet would return in 1758.",
+     "tip": ""
+    },
+    {
+     "en": "record",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기록하다",
+     "ex": "They learned that the ancient Greeks saw it in 466 B.C. while the Chinese first recorded seeing it in 239 B.C.",
+     "tip": ""
+    },
+    {
+     "en": "go back through",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 다시 살펴보다",
+     "ex": "After that, astronomers went back through historical records.",
+     "tip": ""
+    },
+    {
+     "en": "appear",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "나타나다",
+     "ex": "All year long, people waited for it to appear.",
+     "tip": ""
+    },
+    {
+     "en": "historical",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "역사적, 역사에 관한",
+     "ex": "After that, astronomers went back through historical records.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 13",
+   "name": "얼마나 놀라운 일인지!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "wonder",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "경의로운 것, 불가사의",
+     "ex": "It is called one of the Seven Wonders of the Ancient World.",
+     "tip": ""
+    },
+    {
+     "en": "tomb",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "무덤",
+     "ex": "They were tombs for the pharaohs, the kings of ancient Egypt.",
+     "tip": ""
+    },
+    {
+     "en": "structure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구조물, 건축물",
+     "ex": "They are giant structures located in the middle of the desert.",
+     "tip": ""
+    },
+    {
+     "en": "pharaoh",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "파라오(고대 이집트의 왕)",
+     "ex": "The Great Pyramid of Giza was the tomb of the pharaoh Khufu.",
+     "tip": ""
+    },
+    {
+     "en": "quarry",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "채석장",
+     "ex": "To build the pyramid, workers had to bring the huge stones from the quarry to the pyramid site.",
+     "tip": ""
+    },
+    {
+     "en": "sandy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "모래의, 모래로 뒤덮인",
+     "ex": "They crossed the hot, sandy desert again and again to do this.",
+     "tip": ""
+    },
+    {
+     "en": "located",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "~에 위치한",
+     "ex": "They are giant structures located in the middle of the desert.",
+     "tip": ""
+    },
+    {
+     "en": "drag",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "끌다, 끌고 가다",
+     "ex": "So the workers dragged the stones by using ropes and sleds.",
+     "tip": ""
+    },
+    {
+     "en": "weigh",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "무게가 ~이다",
+     "ex": "And each block of stone weighs 2.5 tons!",
+     "tip": ""
+    },
+    {
+     "en": "carry",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "나르다, 운반하다",
+     "ex": "The stones were too heavy to carry.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 14",
+   "name": "스노우 하우스",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "Inuit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "이누이트 족",
+     "ex": "This is how the Inuit build an igloo.",
+     "tip": ""
+    },
+    {
+     "en": "crack",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "갈라진 틈, 균열, 빈틈",
+     "ex": "Then, they fill the cracks with more snow.",
+     "tip": ""
+    },
+    {
+     "en": "fluffy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "솜털의, 솜털 같은",
+     "ex": "When snow falls, it is soft and fluffy.",
+     "tip": ""
+    },
+    {
+     "en": "vast",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "광대한, 방대한",
+     "ex": "During the winter, they have to move across vast areas of snow and ice to hunt.",
+     "tip": ""
+    },
+    {
+     "en": "curved",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "곡선의, 굽은",
+     "ex": "Then, they stack the blocks into a curved shape.",
+     "tip": ""
+    },
+    {
+     "en": "dome-shaped",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "돔 모양의",
+     "ex": "It makes the house dome-shaped.",
+     "tip": ""
+    },
+    {
+     "en": "let ~ through",
+     "say": "let it through",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 통과시키다",
+     "ex": "Please let me through.",
+     "tip": ""
+    },
+    {
+     "en": "get compacted",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "압축되다, 굳어지다",
+     "ex": "Snow is strong when it gets compacted, and it does not let cold air through.",
+     "tip": ""
+    },
+    {
+     "en": "nonsense",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "터무니없는 말[생각]",
+     "ex": "Do you think it is nonsense because snow is cold?",
+     "tip": ""
+    },
+    {
+     "en": "region",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지방, 지역",
+     "ex": "The region is extremely cold and snowy in winter.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 15",
+   "name": "안내견",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "car accident",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자동차 사고",
+     "ex": "It was about a guide dog that saved its owner’s life in a car accident.",
+     "tip": ""
+    },
+    {
+     "en": "owner",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주인, 소유자",
+     "ex": "Guide dogs learn not to walk ahead of their owners.",
+     "tip": ""
+    },
+    {
+     "en": "loyal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "충실한, 충성스러운",
+     "ex": "Did you know Labradors are loyal and smart, so they are often raised as guide dogs?",
+     "tip": ""
+    },
+    {
+     "en": "ahead of",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~ 앞에",
+     "ex": "Guide dogs learn not to walk ahead of their owners.",
+     "tip": ""
+    },
+    {
+     "en": "lead",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이끌다, 안내하다",
+     "ex": "Thanks to the training, it can lead blind people where they need to go.",
+     "tip": ""
+    },
+    {
+     "en": "raise",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기르다, 키우다",
+     "ex": "Did you know Labradors are loyal and smart, so they are often raised as guide dogs?",
+     "tip": ""
+    },
+    {
+     "en": "save",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "구하다",
+     "ex": "It was about a guide dog that saved its owner’s life in a car accident.",
+     "tip": ""
+    },
+    {
+     "en": "go through",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(절차 등을) 거치다",
+     "ex": "To be a guide dog, a dog goes through many steps.",
+     "tip": ""
+    },
+    {
+     "en": "train",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "훈련시키다",
+     "ex": "They are trained to wait for food, too.",
+     "tip": ""
+    },
+    {
+     "en": "traffic lights",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "교통 신호등",
+     "ex": "It learns how to travel on buses and trains and how to find traffic lights.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 16",
+   "name": "놀라운 여정",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "journey",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(멀리 가는) 여행, 여정, 이동",
+     "ex": "Then, they swim across the Atlantic Ocean and start their long journey.",
+     "tip": ""
+    },
+    {
+     "en": "female",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "여성, 암컷",
+     "ex": "In fact, females always return to the same beach where they were born.",
+     "tip": ""
+    },
+    {
+     "en": "migration",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(대규모) 이주, 이동",
+     "ex": "The journey is among the longest and most spectacular migrations in the animal kingdom.",
+     "tip": ""
+    },
+    {
+     "en": "predator",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "포식자, 포식 동물",
+     "ex": "They cover their holes with sand to hide the eggs from predators.",
+     "tip": ""
+    },
+    {
+     "en": "birthplace",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "출생지, 태어난 곳",
+     "ex": "Some of them swim around 8,000 miles to return to their birthplace.",
+     "tip": ""
+    },
+    {
+     "en": "kingdom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(생물을 분류하는) -계",
+     "ex": "The journey is among the longest and most spectacular migrations in the animal kingdom.",
+     "tip": ""
+    },
+    {
+     "en": "hatch",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "부화하다",
+     "ex": "Warmed by the sun, tiny turtles hatch in about 50 to 60 days.",
+     "tip": ""
+    },
+    {
+     "en": "crawl",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기다, 기어가다",
+     "ex": "In late spring, huge loggerhead sea turtles crawl onto the beach in Florida, USA.",
+     "tip": ""
+    },
+    {
+     "en": "dig a hole",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "구멍을 파다",
+     "ex": "There, each turtle digs a hole in the sand and lays about 100 eggs.",
+     "tip": ""
+    },
+    {
+     "en": "return",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "돌아오다, 돌아가다",
+     "ex": "But they return to land to lay eggs.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

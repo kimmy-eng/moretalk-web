@@ -1,0 +1,1663 @@
+{
+ "id": "lv-20",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~16",
+ "title": "리딩 핵심 단어 (Unit 1~16)",
+ "short": "리딩 단어 16",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "동물의 의사소통",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "verbal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "말의, 언어의",
+     "ex": "Animals can communicate in verbal and nonverbal ways as well.",
+     "tip": ""
+    },
+    {
+     "en": "warning",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "경고",
+     "ex": "Animals use sounds to make greetings, to give warnings, to express hostility, and to attract other animals.",
+     "tip": ""
+    },
+    {
+     "en": "hostility",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "적의, 적대감",
+     "ex": "Animals use sounds to make greetings, to give warnings, to express hostility, and to attract other animals.",
+     "tip": ""
+    },
+    {
+     "en": "predator",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "포식 동물, 포식자",
+     "ex": "Tigers and many other predators mark their territory by urinating in certain places.",
+     "tip": ""
+    },
+    {
+     "en": "territory",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "영역, 영토",
+     "ex": "Tigers and many other predators mark their territory by urinating in certain places.",
+     "tip": ""
+    },
+    {
+     "en": "facial expression",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "얼굴 표정",
+     "ex": "Chimpanzees are capable of making a wide variety of facial expressions to communicate with other chimps.",
+     "tip": ""
+    },
+    {
+     "en": "chemical",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "화학의, 화학적인",
+     "ex": "Some animals also communicate by using chemical signals known as pheromones.",
+     "tip": ""
+    },
+    {
+     "en": "pheromone",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "페로몬(동종 유인 호르몬)",
+     "ex": "Bees also use pheromones in a similar manner.",
+     "tip": ""
+    },
+    {
+     "en": "urinate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "소변을 보다",
+     "ex": "The baby urinates many times a day.",
+     "tip": ""
+    },
+    {
+     "en": "release",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "방출하다",
+     "ex": "They can release certain chemicals to show other ants where food sources are.",
+     "tip": ""
+    },
+    {
+     "en": "nonverbal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "비언어적인",
+     "ex": "Animals also communicate nonverbally.",
+     "tip": ""
+    },
+    {
+     "en": "attract",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(주의, 흥미 등을) 끌다",
+     "ex": "Male fireflies create patterns of light in order to attract females.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "왜 이름이 그럴까?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "bump",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "튀어나온 부분",
+     "ex": "The bump looks like a piece of the swallowed fruit.",
+     "tip": ""
+    },
+    {
+     "en": "throat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목구멍",
+     "ex": "However, the fruit, which some people claim was an apple, got stuck in Adam’s throat.",
+     "tip": ""
+    },
+    {
+     "en": "elbow",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "팔꿈치",
+     "ex": "You have probably hit your elbow in such a way that you experienced a tingling feeling in your body.",
+     "tip": ""
+    },
+    {
+     "en": "nerve",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "신경",
+     "ex": "In fact, it is not a bone but a nerve.",
+     "tip": ""
+    },
+    {
+     "en": "forbidden",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "금지된",
+     "ex": "One day, Eve ate a forbidden fruit from the Tree of Knowledge of Good and Evil.",
+     "tip": ""
+    },
+    {
+     "en": "weird",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "이상한",
+     "ex": "Many people report a weird feeling when they hit the nerve.",
+     "tip": ""
+    },
+    {
+     "en": "tingling",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "찌릿한, 얼얼한",
+     "ex": "You have probably hit your elbow in such a way that you experienced a tingling feeling in your body.",
+     "tip": ""
+    },
+    {
+     "en": "claim",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "주장하다",
+     "ex": "However, the fruit, which some people claim was an apple, got stuck in Adam’s throat.",
+     "tip": ""
+    },
+    {
+     "en": "get stuck in",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~에 걸리다[갇히다]",
+     "ex": "However, the fruit, which some people claim was an apple, got stuck in Adam’s throat.",
+     "tip": ""
+    },
+    {
+     "en": "be protected by",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 의해 보호받다",
+     "ex": "Unlike other nerves, which are protected by muscles or bones, this nerve is covered only by skin.",
+     "tip": ""
+    },
+    {
+     "en": "mankind",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인류",
+     "ex": "The origin of this name goes back to the beginning of mankind.",
+     "tip": ""
+    },
+    {
+     "en": "pronounce",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발음하다",
+     "ex": "Because “humerus” and “humorous” are pronounced the same, people started calling it the funny bone.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "갈릴레오 갈릴레이",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "numerous",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "수많은",
+     "ex": "He conducted numerous experiments by using the scientific method.",
+     "tip": ""
+    },
+    {
+     "en": "contribution",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공헌",
+     "ex": "However, most people today remember him for his contributions to astronomy.",
+     "tip": ""
+    },
+    {
+     "en": "astronomy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "천문학",
+     "ex": "However, most people today remember him for his contributions to astronomy.",
+     "tip": ""
+    },
+    {
+     "en": "telescope",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "망원경",
+     "ex": "In 1609, Galileo learned about an invention called the telescope.",
+     "tip": ""
+    },
+    {
+     "en": "crater",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "분화구",
+     "ex": "He found the moon had craters all over its surface.",
+     "tip": ""
+    },
+    {
+     "en": "theory",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "이론",
+     "ex": "His beliefs in Copernicus’s theory threatened the Church.",
+     "tip": ""
+    },
+    {
+     "en": "heresy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "이단",
+     "ex": "Eventually, he was accused of heresy by the Church.",
+     "tip": ""
+    },
+    {
+     "en": "house arrest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가택 연금",
+     "ex": "As a result, he was placed under house arrest for the rest of his life.",
+     "tip": ""
+    },
+    {
+     "en": "prove",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "증명하다",
+     "ex": "Thanks to his research, Galileo proved that Copernicus had been right.",
+     "tip": ""
+    },
+    {
+     "en": "be accused of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~로 기소되다",
+     "ex": "Eventually, he was accused of heresy by the Church.",
+     "tip": ""
+    },
+    {
+     "en": "astronomer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "천문학자",
+     "ex": "Galileo Galilei (1564-1642) was an Italian scientist and astronomer.",
+     "tip": ""
+    },
+    {
+     "en": "threaten",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "위협하다",
+     "ex": "His beliefs in Copernicus’s theory threatened the Church.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "안토니 가우디",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "cathedral",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대성당",
+     "ex": "Gaudi designed the cathedral in a unique way.",
+     "tip": ""
+    },
+    {
+     "en": "architect",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "건축가",
+     "ex": "Gaudi was a unique architect.",
+     "tip": ""
+    },
+    {
+     "en": "spire",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(교회의) 첨탑",
+     "ex": "It has numerous spires rising high in the sky, and the interior is filled with colors, symbols, and light.",
+     "tip": ""
+    },
+    {
+     "en": "come to mind",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "생각나다, 떠오르다",
+     "ex": "When people think of Barcelona, the Sagrada Familia often comes to mind.",
+     "tip": ""
+    },
+    {
+     "en": "be attracted to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 매력을 느끼다",
+     "ex": "Later, he was attracted to the idea of creating buildings.",
+     "tip": ""
+    },
+    {
+     "en": "comment",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "논평하다, 언급하다",
+     "ex": "When he graduated, the director of the school commented that he was not sure if Gaudi was a genius or a madman.",
+     "tip": ""
+    },
+    {
+     "en": "be regarded as",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~로 여겨지다[평가되다]",
+     "ex": "He is regarded as a great artist.",
+     "tip": ""
+    },
+    {
+     "en": "influence",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영향을 끼치다",
+     "ex": "His works were also greatly influenced by nature.",
+     "tip": ""
+    },
+    {
+     "en": "take over",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 인계받다[떠맡다]",
+     "ex": "In 1883, he took over the design of the Sagrada Familia, which had started the previous year.",
+     "tip": ""
+    },
+    {
+     "en": "be set to",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~할 예정이다",
+     "ex": "The cathedral is set to be finished in 2026.",
+     "tip": ""
+    },
+    {
+     "en": "genius",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "천재",
+     "ex": "Today, he is widely regarded as a genius.",
+     "tip": ""
+    },
+    {
+     "en": "intend to",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~할 의도이다",
+     "ex": "The columns inside the cathedral are intended to look like trees in a forest.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "그래피티",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "graffiti",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "낙서, 그래피티",
+     "ex": "The first graffiti was made in the late 1960s.",
+     "tip": ""
+    },
+    {
+     "en": "permission",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "허가, 허락",
+     "ex": "When it is done without a property owner’s permission, it is considered vandalism.",
+     "tip": ""
+    },
+    {
+     "en": "vandalism",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공공시설 파손",
+     "ex": "At first, many people considered graffiti to be nothing more than vandalism.",
+     "tip": ""
+    },
+    {
+     "en": "political",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "정치적인",
+     "ex": "Sometimes it is a political message.",
+     "tip": ""
+    },
+    {
+     "en": "billboard",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(옥외의 큰) 광고판",
+     "ex": "Common targets were subways, billboards, and walls.",
+     "tip": ""
+    },
+    {
+     "en": "fame",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "명성",
+     "ex": "Vhils, Roa, and Sabo are three others who have achieved fame for the work they do.",
+     "tip": ""
+    },
+    {
+     "en": "antiwar",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "전쟁 반대의, 반전의",
+     "ex": "They often painted antiwar and other political messages.",
+     "tip": ""
+    },
+    {
+     "en": "deliver",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "전달하다, 배달하다",
+     "ex": "Today, many creative artists use graffiti to deliver their messages and to showcase their works.",
+     "tip": ""
+    },
+    {
+     "en": "showcase",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "전시[진열]하다, 선보이다",
+     "ex": "Today, many creative artists use graffiti to deliver their messages and to showcase their works.",
+     "tip": ""
+    },
+    {
+     "en": "achieve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "성취하다, 달성하다",
+     "ex": "Vhils, Roa, and Sabo are three others who have achieved fame for the work they do.",
+     "tip": ""
+    },
+    {
+     "en": "surface",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "표면",
+     "ex": "Graffiti is writing or drawings made on a surface in a public place.",
+     "tip": ""
+    },
+    {
+     "en": "rude",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무례한",
+     "ex": "Sometimes it is just a person’s name or a rude word.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "인상주의",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "scene",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "장면, 광경, 풍경",
+     "ex": "He also enjoyed painting the same scene during different seasons.",
+     "tip": ""
+    },
+    {
+     "en": "landscape",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "풍경, 풍경화",
+     "ex": "He liked to work outdoors and paint landscapes.",
+     "tip": ""
+    },
+    {
+     "en": "variation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "변화, 차이",
+     "ex": "Instead, they were interested in variations of color and light caused by daily or seasonal changes.",
+     "tip": ""
+    },
+    {
+     "en": "impression",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인상",
+     "ex": "In 1873, Monet painted the picture Impression: Sunrise, which is considered to be the first work of the Impressionists.",
+     "tip": ""
+    },
+    {
+     "en": "Impressionism",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인상주의, 인상파",
+     "ex": "Impressionism began in France.",
+     "tip": ""
+    },
+    {
+     "en": "critic",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "비평가, 평론가",
+     "ex": "Critics used the title to name the group of artists Impressionists.",
+     "tip": ""
+    },
+    {
+     "en": "term",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "용어",
+     "ex": "Actually, the term “impressionism” got its name from the title.",
+     "tip": ""
+    },
+    {
+     "en": "reject",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "거부하다, 거절하다",
+     "ex": "In the late 1860s, a group of painters rejected the traditional approach to landscape painting.",
+     "tip": ""
+    },
+    {
+     "en": "exhibit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "전시하다, 전시회를 열다",
+     "ex": "Monet began to exhibit with the Impressionists after their first show in 1874 and continued into the 1880s.",
+     "tip": ""
+    },
+    {
+     "en": "inspire",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영감을 주다",
+     "ex": "From the iris flowers to his huge water lily pond, his garden inspired some of his most famous paintings.",
+     "tip": ""
+    },
+    {
+     "en": "Impressionist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인상파 화가",
+     "ex": "The museum has many Impressionist paintings.",
+     "tip": ""
+    },
+    {
+     "en": "tend",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "돌보다",
+     "ex": "He designed and tended gardens for his entire life.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "미래 예측",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "palm",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "손바닥",
+     "ex": "Have you ever had your palm read?",
+     "tip": ""
+    },
+    {
+     "en": "fortuneteller",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "점쟁이",
+     "ex": "Or have you ever been to a fortuneteller?",
+     "tip": ""
+    },
+    {
+     "en": "analyst",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "분석가",
+     "ex": "Financial analysts, such as fund managers, study companies to find out which ones will make money.",
+     "tip": ""
+    },
+    {
+     "en": "opinion poll",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "여론 조사",
+     "ex": "Pollsters are people who take opinion polls to predict the outcome of an event, such as an election.",
+     "tip": ""
+    },
+    {
+     "en": "pollster",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "여론 조사원",
+     "ex": "Pollsters do this as well.",
+     "tip": ""
+    },
+    {
+     "en": "election",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "선거",
+     "ex": "Pollsters are people who take opinion polls to predict the outcome of an event, such as an election.",
+     "tip": ""
+    },
+    {
+     "en": "candidate",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "후보자",
+     "ex": "They look at data and attempt to make educated guesses about which candidates will win.",
+     "tip": ""
+    },
+    {
+     "en": "predict",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "예측하다, 예견하다",
+     "ex": "Science-fiction writers also frequently predict the future.",
+     "tip": ""
+    },
+    {
+     "en": "invest",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "투자하다",
+     "ex": "Then, they advise their clients to invest in companies that may do well in the future.",
+     "tip": ""
+    },
+    {
+     "en": "attempt to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~하려고 시도하다",
+     "ex": "They look at data and attempt to make educated guesses about which candidates will win.",
+     "tip": ""
+    },
+    {
+     "en": "advise",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조언하다",
+     "ex": "Then, they advise their clients to invest in companies that may do well in the future.",
+     "tip": ""
+    },
+    {
+     "en": "frequently",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "자주, 빈번히",
+     "ex": "Science-fiction writers also frequently predict the future.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "굿 닥터",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "surgeon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "외과 의사",
+     "ex": "There is a young surgeon with autism, yet he has extraordinary medical gifts.",
+     "tip": ""
+    },
+    {
+     "en": "autism",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자폐증",
+     "ex": "Tony DeBlois was born blind and suffers from autism.",
+     "tip": ""
+    },
+    {
+     "en": "extraordinary",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "비상한, 비범한",
+     "ex": "There is a young surgeon with autism, yet he has extraordinary medical gifts.",
+     "tip": ""
+    },
+    {
+     "en": "skepticism",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "회의(적인 태도)",
+     "ex": "He uses his gifts to save lives and to challenge the skepticism of his colleagues.",
+     "tip": ""
+    },
+    {
+     "en": "colleague",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "동료",
+     "ex": "He uses his gifts to save lives and to challenge the skepticism of his colleagues.",
+     "tip": ""
+    },
+    {
+     "en": "mental",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "정신의, 마음의",
+     "ex": "People with savant syndrome have serious mental disabilities.",
+     "tip": ""
+    },
+    {
+     "en": "specific",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "구체적인, 명확한, 특정한",
+     "ex": "But they are often extremely intelligent even though that intelligence is focused on one or two specific areas.",
+     "tip": ""
+    },
+    {
+     "en": "entitle",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "제목을 붙이다",
+     "ex": "This is the story of a TV series entitled The Good Doctor.",
+     "tip": ""
+    },
+    {
+     "en": "be talented at",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 재능이 있다",
+     "ex": "She is talented at drawing.",
+     "tip": ""
+    },
+    {
+     "en": "reproduce",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "재생하다, 다시 만들어 내다",
+     "ex": "He simply learns music by ear and then reproduces it exactly the same.",
+     "tip": ""
+    },
+    {
+     "en": "syndrome",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "증후군",
+     "ex": "Alonzo Clemons has savant syndrome.",
+     "tip": ""
+    },
+    {
+     "en": "disability",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(신체적, 정신적) 장애",
+     "ex": "People with savant syndrome have serious mental disabilities.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "섭식 문제",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "disorder",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "r; (심신 기능의) 장애",
+     "ex": "A third problem is binge eating disorder.",
+     "tip": ""
+    },
+    {
+     "en": "overweight",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "과체중의, 비만의",
+     "ex": "They typically consider themselves overweight even when they are dangerously underweight.",
+     "tip": ""
+    },
+    {
+     "en": "heart attack",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "심장마비",
+     "ex": "Anorexia can cause brain damage and heart attacks.",
+     "tip": ""
+    },
+    {
+     "en": "unrealistic",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "비현실적인",
+     "ex": "People with anorexia often have unrealistic ideas about body images.",
+     "tip": ""
+    },
+    {
+     "en": "limit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "제한하다",
+     "ex": "As a result, they greatly limit the amount of food they eat.",
+     "tip": ""
+    },
+    {
+     "en": "force",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "강요하다, 억지로 ~하게 하다",
+     "ex": "For instance, they might force themselves to throw up all the food they ate.",
+     "tip": ""
+    },
+    {
+     "en": "gain weight",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "체중이 늘다",
+     "ex": "Anorexia happens when people fear gaining weight.",
+     "tip": ""
+    },
+    {
+     "en": "compensate for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 보상하다",
+     "ex": "Then, they do something to compensate for their behavior.",
+     "tip": ""
+    },
+    {
+     "en": "throw up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "토하다",
+     "ex": "For instance, they might force themselves to throw up all the food they ate.",
+     "tip": ""
+    },
+    {
+     "en": "feel guilty",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "죄책감을 느끼다",
+     "ex": "They also usually feel guilty about not being able to control themselves.",
+     "tip": ""
+    },
+    {
+     "en": "dehydration",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "탈수, 탈수증",
+     "ex": "They can suffer from dehydration, develop heart problems, and have stomach problems.",
+     "tip": ""
+    },
+    {
+     "en": "underweight",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "체중 미달의",
+     "ex": "They typically consider themselves overweight even when they are dangerously underweight.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "도움이 되는 식물",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "medicine",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "약",
+     "ex": "People have been using plants to make powerful medicines since ancient times.",
+     "tip": ""
+    },
+    {
+     "en": "remedy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "치료, 요법",
+     "ex": "Even now, many of us rely on traditional remedies.",
+     "tip": ""
+    },
+    {
+     "en": "drugstore",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "약국",
+     "ex": "Surprisingly, almost 25% of the medicines sold at drugstores are made from plants.",
+     "tip": ""
+    },
+    {
+     "en": "medicinal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "약효가 있는",
+     "ex": "Herbs are also powerful medicinal plants.",
+     "tip": ""
+    },
+    {
+     "en": "healer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "치유자",
+     "ex": "During ancient times, healers discovered that the bark of the willow tree could be used to treat headaches, body pains, and fevers.",
+     "tip": ""
+    },
+    {
+     "en": "bark",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "나무껍질",
+     "ex": "Have you ever chewed on a piece of bark to stop a headache?",
+     "tip": ""
+    },
+    {
+     "en": "wound",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "상처, 부상",
+     "ex": "It also helps cure cuts and wounds.",
+     "tip": ""
+    },
+    {
+     "en": "soothe",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "진정시키다, 완화시키다",
+     "ex": "Juicy green gel from the leaves of aloe plants soothes burns and sunburns.",
+     "tip": ""
+    },
+    {
+     "en": "rely on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 의존하다",
+     "ex": "Even now, many of us rely on traditional remedies.",
+     "tip": ""
+    },
+    {
+     "en": "relieve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(고통 등을) 덜어주다",
+     "ex": "Ginger is able to relieve various pains.",
+     "tip": ""
+    },
+    {
+     "en": "fever",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "열, 발열",
+     "ex": "During ancient times, healers discovered that the bark of the willow tree could be used to treat headaches, body pains, and fevers.",
+     "tip": ""
+    },
+    {
+     "en": "ingredient",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "성분, 요소",
+     "ex": "Interestingly, it is a key ingredient in aspirin today.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "화성",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "canal",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "운하, 수로",
+     "ex": "Some thought these lines were canals that had been built by an advanced Martian civilization.",
+     "tip": ""
+    },
+    {
+     "en": "Martian",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "화성의",
+     "ex": "Some thought these lines were canals that had been built by an advanced Martian civilization.",
+     "tip": ""
+    },
+    {
+     "en": "advanced",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "진보한, 고도로 발달한",
+     "ex": "Some thought these lines were canals that had been built by an advanced Martian civilization.",
+     "tip": ""
+    },
+    {
+     "en": "space probe",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주탐사선",
+     "ex": "When the Space Age began, plans were made to send space probes to Mars.",
+     "tip": ""
+    },
+    {
+     "en": "attempt",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시도",
+     "ex": "Several attempts were made to land on Mars for more than a decade.",
+     "tip": ""
+    },
+    {
+     "en": "evidence",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "증거",
+     "ex": "The main goal of the experiments was to look for evidence of life on the Red Planet.",
+     "tip": ""
+    },
+    {
+     "en": "negative",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "부정적인",
+     "ex": "The results were negative.",
+     "tip": ""
+    },
+    {
+     "en": "unmanned",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무인의",
+     "ex": "Finally, in 1976, an unmanned American spacecraft called Viking 1 landed successfully on the planet.",
+     "tip": ""
+    },
+    {
+     "en": "launch",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발사하다",
+     "ex": "The first ones were launched by the Soviet Union and the United States in the 1960s, but most of them failed.",
+     "tip": ""
+    },
+    {
+     "en": "transmit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "전송하다",
+     "ex": "The probes took photographs and transmitted them back to Earth.",
+     "tip": ""
+    },
+    {
+     "en": "imagination",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "상상력",
+     "ex": "Appearing red in the sky, Mars has captured the imaginations of humans for thousands of years.",
+     "tip": ""
+    },
+    {
+     "en": "life",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "생명체",
+     "ex": "They wondered whether there was life on the planet.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "별똥별",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "meteor",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "유성, 별똥별",
+     "ex": "Meteors happen every night.",
+     "tip": ""
+    },
+    {
+     "en": "particle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "입자",
+     "ex": "Most of the dust particles are as tiny as grains of sand.",
+     "tip": ""
+    },
+    {
+     "en": "streak",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "줄기, 가닥",
+     "ex": "It probably appeared as a tiny streak of light.",
+     "tip": ""
+    },
+    {
+     "en": "a bit of",
+     "ipa": "",
+     "pos": "한정사",
+     "ko": "한 조각의",
+     "ex": "I need a bit of help.",
+     "tip": ""
+    },
+    {
+     "en": "atmosphere",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대기(권)",
+     "ex": "As they enter Earth’s atmosphere, they burn up.",
+     "tip": ""
+    },
+    {
+     "en": "outer space",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주 공간",
+     "ex": "These bits of dust remain in outer space until Earth or another planet passes by.",
+     "tip": ""
+    },
+    {
+     "en": "meteor shower",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "유성우",
+     "ex": "But several times a year, there are meteor showers.",
+     "tip": ""
+    },
+    {
+     "en": "constellation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "별자리",
+     "ex": "Around November 17, the Leonid meteor shower appears in the constellation Leo.",
+     "tip": ""
+    },
+    {
+     "en": "remain",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "남다, 남아 있다",
+     "ex": "These bits of dust remain in outer space until Earth or another planet passes by.",
+     "tip": ""
+    },
+    {
+     "en": "seem to",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~하는 것처럼 보이다",
+     "ex": "They are often named after the constellation in which they seem to originate.",
+     "tip": ""
+    },
+    {
+     "en": "burn up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "다 타버리다, 전소되다",
+     "ex": "As they enter Earth’s atmosphere, they burn up.",
+     "tip": ""
+    },
+    {
+     "en": "light up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "빛나다",
+     "ex": "From the ground, we can see them light up brightly as they travel through the air.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 13",
+   "name": "신비한 삼각형들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "the supernatural",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "초자연적인 현상",
+     "ex": "Do you believe in the supernatural?",
+     "tip": ""
+    },
+    {
+     "en": "region",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지방, 지역",
+     "ex": "This was the region where the Anasazi, an ancient American Indian people, lived and built a civilization for more than 700 years.",
+     "tip": ""
+    },
+    {
+     "en": "trace",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "흔적",
+     "ex": "Then, around the year 1300, the Anasazi suddenly disappeared without a trace.",
+     "tip": ""
+    },
+    {
+     "en": "site",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "위치, 장소",
+     "ex": "If you draw a line between the three sites, it makes a triangle.",
+     "tip": ""
+    },
+    {
+     "en": "force",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "힘",
+     "ex": "Did mysterious forces in these triangles cause ships, planes, and people to disappear?",
+     "tip": ""
+    },
+    {
+     "en": "be related to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~와 관계가 있다",
+     "ex": "Two famous mysteries are related to triangles.",
+     "tip": ""
+    },
+    {
+     "en": "vanish",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "사라지다",
+     "ex": "Numerous ships and airplanes have mysteriously vanished in the Bermuda Triangle.",
+     "tip": ""
+    },
+    {
+     "en": "go missing",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "행방불명이 되다, 실종되다",
+     "ex": "Some say that more than 2,000 ships and 75 airplanes have gone missing there over the last 300 years.",
+     "tip": ""
+    },
+    {
+     "en": "figure out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "알아내다",
+     "ex": "Experts are still trying to figure out why.",
+     "tip": ""
+    },
+    {
+     "en": "puzzle over",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 의아하게 생각하다",
+     "ex": "They puzzle over the strange marks.",
+     "tip": ""
+    },
+    {
+     "en": "draw a line",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "선을 긋다",
+     "ex": "But there is one interesting fact: If one draws a line between the centers of the three sites, it makes a perfect triangle.",
+     "tip": ""
+    },
+    {
+     "en": "magical",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "마법의, 마술적인",
+     "ex": "In ancient times, pyramids were believed to have magical powers.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 14",
+   "name": "스톤헨지",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "prehistoric",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "선사 시대의",
+     "ex": "They form Stonehenge, a prehistoric monument.",
+     "tip": ""
+    },
+    {
+     "en": "monument",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기념물",
+     "ex": "They form Stonehenge, a prehistoric monument.",
+     "tip": ""
+    },
+    {
+     "en": "upright",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "똑바로 세워 둔",
+     "ex": "Around 100 enormous stones are set firmly upright in double circles.",
+     "tip": ""
+    },
+    {
+     "en": "pillar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기둥",
+     "ex": "Some of the stone pillars weigh more than 40 tons and stand around 9 meters high.",
+     "tip": ""
+    },
+    {
+     "en": "worship",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "예배, 숭배",
+     "ex": "Was it a place of worship or burial?",
+     "tip": ""
+    },
+    {
+     "en": "burial",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "매장",
+     "ex": "Was it a place of worship or burial?",
+     "tip": ""
+    },
+    {
+     "en": "memorial",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기념비",
+     "ex": "King Aureoles Ambrosias wanted to build a memorial for some soldiers who had died in battle.",
+     "tip": ""
+    },
+    {
+     "en": "battle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전투",
+     "ex": "King Aureoles Ambrosias wanted to build a memorial for some soldiers who had died in battle.",
+     "tip": ""
+    },
+    {
+     "en": "construct",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "건설하다, 세우다",
+     "ex": "So who really constructed Stonehenge?",
+     "tip": ""
+    },
+    {
+     "en": "consist of",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~으로 이루어지다[구성되다]",
+     "ex": "Stonehenge consists of a ring of standing stones.",
+     "tip": ""
+    },
+    {
+     "en": "enormous",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "거대한",
+     "ex": "Around 100 enormous stones are set firmly upright in double circles.",
+     "tip": ""
+    },
+    {
+     "en": "knight",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(중세의) 기사",
+     "ex": "He sent 15,000 knights to Ireland to bring some stones.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 15",
+   "name": "신화 속의 신들과 여신들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "mythology",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "신화",
+     "ex": "In Roman mythology, Mars was the god of war while Venus, his sister, was the goddess of love and beauty.",
+     "tip": ""
+    },
+    {
+     "en": "goddess",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "여신",
+     "ex": "Why were their gods and goddesses so similar?",
+     "tip": ""
+    },
+    {
+     "en": "immortal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "죽지 않는, 불멸의",
+     "ex": "However, unlike people, they had magical powers and were immortal.",
+     "tip": ""
+    },
+    {
+     "en": "counterpart",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대응 관계에 있는 것[사람]",
+     "ex": "For instance, in Greek myths, the king of the gods was Zeus while his Roman counterpart was Jupiter.",
+     "tip": ""
+    },
+    {
+     "en": "thunderbolt",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "벼락",
+     "ex": "Both were gods of the sky and could throw thunderbolts.",
+     "tip": ""
+    },
+    {
+     "en": "pass down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 전해 주다",
+     "ex": "Every culture has extraordinary stories that have been passed down from the ancient world.",
+     "tip": ""
+    },
+    {
+     "en": "argue",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "언쟁을 하다",
+     "ex": "They argued and fought with one another.",
+     "tip": ""
+    },
+    {
+     "en": "rule over",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~을 지배하다[다스리다]",
+     "ex": "From there, they looked down on Earth and ruled over people.",
+     "tip": ""
+    },
+    {
+     "en": "throw",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "던지다",
+     "ex": "Both were gods of the sky and could throw thunderbolts.",
+     "tip": ""
+    },
+    {
+     "en": "conquer",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "정복하다",
+     "ex": "The Romans conquered the Greeks and adopted many of their ways.",
+     "tip": ""
+    },
+    {
+     "en": "adopt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "채택하다",
+     "ex": "The Romans conquered the Greeks and adopted many of their ways.",
+     "tip": ""
+    },
+    {
+     "en": "worship",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "숭배하다",
+     "ex": "They worshiped the Greek gods and goddesses, too.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 16",
+   "name": "에코와 나르키소스",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "nymph",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "님프, 정령",
+     "ex": "He ignored all the nymphs just like he had ignored Echo.",
+     "tip": ""
+    },
+    {
+     "en": "affection",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "애정",
+     "ex": "One prayed that he would fall in love but not have his affection returned.",
+     "tip": ""
+    },
+    {
+     "en": "reflection",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(거울 등에 비친) 상, 모습",
+     "ex": "Narcissus stared at his reflection until he died.",
+     "tip": ""
+    },
+    {
+     "en": "fountain",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "샘, 분수",
+     "ex": "One day, Narcissus went to drink water from a fountain and saw his own reflection.",
+     "tip": ""
+    },
+    {
+     "en": "be fond of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 좋아하다",
+     "ex": "There was once a beautiful nymph named Echo, who was fond of talking.",
+     "tip": ""
+    },
+    {
+     "en": "seek",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "찾다",
+     "ex": "One day, Hera came seeking her husband Zeus, who was hiding among the nymphs.",
+     "tip": ""
+    },
+    {
+     "en": "delay",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "지체하게 하다",
+     "ex": "Echo delayed Hera by talking and talking so that Zeus could go back to Olympus.",
+     "tip": ""
+    },
+    {
+     "en": "curse",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "저주를 내리다",
+     "ex": "The witch curses the prince.",
+     "tip": ""
+    },
+    {
+     "en": "flee",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "달아나다",
+     "ex": "Echo fled to a cave.",
+     "tip": ""
+    },
+    {
+     "en": "fade away",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "서서히 사라지다, 시름시름 앓다 죽다",
+     "ex": "She faded away with grief, and only her voice was left.",
+     "tip": ""
+    },
+    {
+     "en": "fall in love (with)",
+     "say": "fall in love with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(~와) 사랑에 빠지다, (~에) 반하다",
+     "ex": "He falls in love with the city.",
+     "tip": ""
+    },
+    {
+     "en": "prayer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기도",
+     "ex": "A goddess heard her prayer and answered it.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

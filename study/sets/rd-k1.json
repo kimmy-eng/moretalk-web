@@ -1,0 +1,886 @@
+{
+  "id": "rd-k1",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~16",
+  "title": "리딩 핵심 단어 (Unit 1~16)",
+  "short": "리딩 단어 16",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "코끼리 가족",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "learn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "배우다",
+          "ex": "Babies learn to use their trunk.",
+          "tip": ""
+        },
+        {
+          "en": "carry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "나르다",
+          "ex": "They learn to carry water with their trunks.",
+          "tip": ""
+        },
+        {
+          "en": "caring",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "돌보는",
+          "ex": "They have caring families.",
+          "tip": ""
+        },
+        {
+          "en": "spend",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "시간을 보내다",
+          "ex": "Elephants spend a lot of time with families.",
+          "tip": ""
+        },
+        {
+          "en": "trunk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코끼리 코",
+          "ex": "And they learn to grab leaves with their trunks.",
+          "tip": ""
+        },
+        {
+          "en": "grab",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "움켜쥐다",
+          "ex": "And they learn to grab leaves with their trunks.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "연못 속 작은 세계",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lay",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "낳다",
+          "ex": "Turtles lay eggs on land.",
+          "tip": ""
+        },
+        {
+          "en": "busy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "바쁜",
+          "ex": "Ponds are very small, but there is a busy world inside.",
+          "tip": ""
+        },
+        {
+          "en": "insect",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌레",
+          "ex": "But they eat water plants and insects in the ponds.",
+          "tip": ""
+        },
+        {
+          "en": "hunt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잡다",
+          "ex": "They hunt small fish.",
+          "tip": ""
+        },
+        {
+          "en": "pond",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연못",
+          "ex": "Ponds are very small, but there is a busy world inside.",
+          "tip": ""
+        },
+        {
+          "en": "bottom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바닥",
+          "ex": "Crayfish live at the bottom.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "시골과 도시",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fun",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "즐거움",
+          "ex": "But children in cities and in the country always have fun!",
+          "tip": ""
+        },
+        {
+          "en": "feed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "먹이를 주다",
+          "ex": "They feed sheep and chickens.",
+          "tip": ""
+        },
+        {
+          "en": "a lot of",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "많이",
+          "ex": "In the country, there is a lot of land and animals.",
+          "tip": ""
+        },
+        {
+          "en": "pet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "애완 동물",
+          "ex": "They feed their pets.",
+          "tip": ""
+        },
+        {
+          "en": "city",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도시",
+          "ex": "City life and country life are very different.",
+          "tip": ""
+        },
+        {
+          "en": "country",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시골",
+          "ex": "But children in cities and in the country always have fun!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "심해 잠수함",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "reach",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "닿다",
+          "ex": "It can reach the ocean floor.",
+          "tip": ""
+        },
+        {
+          "en": "study",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "연구하다",
+          "ex": "But scientists know how to study it.",
+          "tip": ""
+        },
+        {
+          "en": "famous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유명한",
+          "ex": "One famous deep-sea submarine is called ALVIN.",
+          "tip": ""
+        },
+        {
+          "en": "dive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잠수하다",
+          "ex": "But it can dive 4,500 meters deep.",
+          "tip": ""
+        },
+        {
+          "en": "submarine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잠수함",
+          "ex": "Scientists use submarines.",
+          "tip": ""
+        },
+        {
+          "en": "ocean floor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대양의 바닥",
+          "ex": "It is not easy to go down to the ocean floor.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "개구리와 두꺼비",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "same",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "같은",
+          "ex": "Frogs and toads are in the same animal family.",
+          "tip": ""
+        },
+        {
+          "en": "leap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "껑충 뛰다",
+          "ex": "They leap and swim.",
+          "tip": ""
+        },
+        {
+          "en": "damp",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "축축한",
+          "ex": "They live in damp places.",
+          "tip": ""
+        },
+        {
+          "en": "different",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "다르게",
+          "ex": "Frogs and toads look different.",
+          "tip": ""
+        },
+        {
+          "en": "smooth",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "부드러운",
+          "ex": "Frog's skin is smooth and wet.",
+          "tip": ""
+        },
+        {
+          "en": "bumpy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "울퉁불퉁한",
+          "ex": "Toad's skin is dry and bumpy.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "아카시아나무의 지혜",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "safe",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "안전한",
+          "ex": "And acacia trees are safe.",
+          "tip": ""
+        },
+        {
+          "en": "bitter",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "쓴",
+          "ex": "They make a bitter sap.",
+          "tip": ""
+        },
+        {
+          "en": "trick",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "속이다",
+          "ex": "Now acacia trees trick the giraffes.",
+          "tip": ""
+        },
+        {
+          "en": "tasty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "맛있는",
+          "ex": "Acacia trees have tasty leaves.",
+          "tip": ""
+        },
+        {
+          "en": "thorn",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가시",
+          "ex": "There are prickly thorns on acacia trees.",
+          "tip": ""
+        },
+        {
+          "en": "sap",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수액",
+          "ex": "Then, the trees start to make some bitter sap.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "올림픽 경기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "do the best",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "최선을 다하다",
+          "ex": "But all the players do their best to win.",
+          "tip": ""
+        },
+        {
+          "en": "event",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경기",
+          "ex": "Some events take place in water.",
+          "tip": ""
+        },
+        {
+          "en": "lose",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지다",
+          "ex": "Some players win, and some players lose.",
+          "tip": ""
+        },
+        {
+          "en": "take place",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "개최하다",
+          "ex": "The summer Olympic Games take place every four years.",
+          "tip": ""
+        },
+        {
+          "en": "pool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수영장",
+          "ex": "Diving, water polo, and swimming races take place in pools.",
+          "tip": ""
+        },
+        {
+          "en": "field",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경기장",
+          "ex": "Many events take place on fields, too.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "깃펜 이야기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "flow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "흐르다",
+          "ex": "Then, the ink flowed down to the tip.",
+          "tip": ""
+        },
+        {
+          "en": "stay",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "머무르다",
+          "ex": "The ink got inside the feather and stayed there.",
+          "tip": ""
+        },
+        {
+          "en": "press",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "누르다",
+          "ex": "People pressed the tip on paper.",
+          "tip": ""
+        },
+        {
+          "en": "empty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비어 있는",
+          "ex": "The inside of the feather was empty.",
+          "tip": ""
+        },
+        {
+          "en": "reed",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "갈대",
+          "ex": "A long time ago, people wrote with brushes or reeds.",
+          "tip": ""
+        },
+        {
+          "en": "quill pen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "깃펜",
+          "ex": "Then people used quill pens.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "타조의 알",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hatch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "깨어나다",
+          "ex": "At last, the eggs hatch.",
+          "tip": ""
+        },
+        {
+          "en": "steal",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "훔치다",
+          "ex": "Some animals try to steal the eggs!",
+          "tip": ""
+        },
+        {
+          "en": "turn",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "차례",
+          "ex": "At night, the father takes turn watching the eggs.",
+          "tip": ""
+        },
+        {
+          "en": "watch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지키다",
+          "ex": "During the day, the mothers watch the eggs.",
+          "tip": ""
+        },
+        {
+          "en": "nest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "둥지",
+          "ex": "First, the mother ostriches make a nest.",
+          "tip": ""
+        },
+        {
+          "en": "adult ostrich",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "어른 타조",
+          "ex": "After one year, they become adult ostriches.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "사막의 선인장",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "root",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뿌리",
+          "ex": "The roots drink water.",
+          "tip": ""
+        },
+        {
+          "en": "store",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "저장하다",
+          "ex": "Then, the cactus stores the water in its stem.",
+          "tip": ""
+        },
+        {
+          "en": "bloom",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "피다",
+          "ex": "Big white flowers bloom.",
+          "tip": ""
+        },
+        {
+          "en": "stem",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "줄기",
+          "ex": "Then, the cactus stores the water in its stem.",
+          "tip": ""
+        },
+        {
+          "en": "desert lily",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사막 백합",
+          "ex": "The desert lily can live in the desert, too.",
+          "tip": ""
+        },
+        {
+          "en": "barrel cactus",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공선인장",
+          "ex": "The barrel cactus lives in the desert.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "바나나 스플릿",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pour",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "붓다",
+          "ex": "Next, pour hot chocolate over the ice cream.",
+          "tip": ""
+        },
+        {
+          "en": "yummy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "맛있는",
+          "ex": "They are yummy.",
+          "tip": ""
+        },
+        {
+          "en": "split",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각",
+          "ex": "After that, put whipped cream on the banana split.",
+          "tip": ""
+        },
+        {
+          "en": "wide",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "크게 열고",
+          "ex": "Open wide and enjoy!",
+          "tip": ""
+        },
+        {
+          "en": "scoop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숟갈",
+          "ex": "Then, put three scoops of ice cream on the top of the banana.",
+          "tip": ""
+        },
+        {
+          "en": "half",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "반",
+          "ex": "First, cut a banana in half the long way.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "화산의 마그마",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "ruin",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "파괴하다",
+          "ex": "It slowly flows and ruins many things.",
+          "tip": ""
+        },
+        {
+          "en": "melt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "녹는다",
+          "ex": "So rocks inside the earth melt.",
+          "tip": ""
+        },
+        {
+          "en": "shoot",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뿜어내다",
+          "ex": "The volcano shoots out hot ash and lava.",
+          "tip": ""
+        },
+        {
+          "en": "ash",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재",
+          "ex": "Ash fills the air dark.",
+          "tip": ""
+        },
+        {
+          "en": "lava",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "용암",
+          "ex": "Lava flows out slowly.",
+          "tip": ""
+        },
+        {
+          "en": "magma",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마그마",
+          "ex": "It is called magma.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "88세 발레리나",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lesson",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수업",
+          "ex": "So, he walked into a ballet school and asked for lessons.",
+          "tip": ""
+        },
+        {
+          "en": "decide",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "결심하다",
+          "ex": "Finally, he decided to learn it.",
+          "tip": ""
+        },
+        {
+          "en": "stage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무대",
+          "ex": "Finally, at the age of 88, John got to dance on stage.",
+          "tip": ""
+        },
+        {
+          "en": "grandchildren",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손자",
+          "ex": "He has eleven grandchildren.",
+          "tip": ""
+        },
+        {
+          "en": "ballet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발레",
+          "ex": "He is a ballet dancer.",
+          "tip": ""
+        },
+        {
+          "en": "dancer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "댄서",
+          "ex": "Yes, John is an 88-year-old ballet dancer.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "레오나르도의 상상",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "build",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만들다",
+          "ex": "People could not build them in the 1500s.",
+          "tip": ""
+        },
+        {
+          "en": "future",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미래",
+          "ex": "Leonardo drew machines of the future.",
+          "tip": ""
+        },
+        {
+          "en": "invention",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발명",
+          "ex": "His inventions are surprising.",
+          "tip": ""
+        },
+        {
+          "en": "surprising",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "놀라운",
+          "ex": "He had many surprising ideas.",
+          "tip": ""
+        },
+        {
+          "en": "sketch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "스케치 하다",
+          "ex": "Leonardo sketched his idea.",
+          "tip": ""
+        },
+        {
+          "en": "helicopter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "헬리콥터",
+          "ex": "Leonardo drew a helicopter.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "물의 여행",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "travel",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "여행을 하다",
+          "ex": "Rain travels a long way.",
+          "tip": ""
+        },
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뜨다",
+          "ex": "So the drops in the cloud cannot float in the air.",
+          "tip": ""
+        },
+        {
+          "en": "vapor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수증기",
+          "ex": "The vapor travels in the sky.",
+          "tip": ""
+        },
+        {
+          "en": "turn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "바뀌다",
+          "ex": "The heat helps the water turn to vapor.",
+          "tip": ""
+        },
+        {
+          "en": "rain",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비",
+          "ex": "Someday the rain will travel again.",
+          "tip": ""
+        },
+        {
+          "en": "tiny drop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "작은 물방울",
+          "ex": "The water is in tiny drops.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "티라노사우루스",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "weak",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "약한",
+          "ex": "The arms were also very weak.",
+          "tip": ""
+        },
+        {
+          "en": "catch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잡다",
+          "ex": "Good hunters must run fast to catch live animals.",
+          "tip": ""
+        },
+        {
+          "en": "live",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "살아있는",
+          "ex": "Good hunters must run fast to catch live animals.",
+          "tip": ""
+        },
+        {
+          "en": "scary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무서운",
+          "ex": "It looked like a scary hunter.",
+          "tip": ""
+        },
+        {
+          "en": "a good sense of smell",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "훌륭한 후각",
+          "ex": "T.rex had a good sense of smell.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1250 @@
+{
+ "id": "lv-08",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "내 가장 친한 친구",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "friend",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "친구",
+     "ex": "Amy and I are best friends.",
+     "tip": ""
+    },
+    {
+     "en": "together",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "함께",
+     "ex": "We jump rope together.",
+     "tip": ""
+    },
+    {
+     "en": "go swimming",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "수영하러 가다",
+     "ex": "We go swimming together.",
+     "tip": ""
+    },
+    {
+     "en": "jump rope",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "줄넘기하다",
+     "ex": "We jump rope together.",
+     "tip": ""
+    },
+    {
+     "en": "draw pictures",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "그림을 그리다",
+     "ex": "We draw pictures together.",
+     "tip": ""
+    },
+    {
+     "en": "miss",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "그리워하다",
+     "ex": "I miss her so much.",
+     "tip": ""
+    },
+    {
+     "en": "play soccer",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "축구를 하다",
+     "ex": "We play soccer on Saturdays.",
+     "tip": ""
+    },
+    {
+     "en": "play the piano",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "피아노를 치다",
+     "ex": "She plays the piano every day.",
+     "tip": ""
+    },
+    {
+     "en": "take a computer class",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "컴퓨터 수업을 듣다",
+     "ex": "I take a computer class on Fridays.",
+     "tip": ""
+    },
+    {
+     "en": "learn Chinese",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "중국어를 배우다",
+     "ex": "My sister learns Chinese at school.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "빌리의 생일 파티",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "birthday",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "생일",
+     "ex": "Today is my birthday.",
+     "tip": ""
+    },
+    {
+     "en": "excited",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "신이 난, 들뜬",
+     "ex": "I am excited about the school trip.",
+     "tip": ""
+    },
+    {
+     "en": "sad",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "슬픈",
+     "ex": "The story made me sad.",
+     "tip": ""
+    },
+    {
+     "en": "surprise party",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "깜짝 파티",
+     "ex": "My friends throw me a surprise party!",
+     "tip": ""
+    },
+    {
+     "en": "blow out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(불 등을 불어서) 끄다",
+     "ex": "I blow out the candles.",
+     "tip": ""
+    },
+    {
+     "en": "candle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "양초",
+     "ex": "I blow out the candles.",
+     "tip": ""
+    },
+    {
+     "en": "lonely",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "외로운",
+     "ex": "The boy feels lonely at the new school.",
+     "tip": ""
+    },
+    {
+     "en": "scared",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "겁먹은, 무서워하는",
+     "ex": "My little sister is scared of dogs.",
+     "tip": ""
+    },
+    {
+     "en": "tired",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "피곤한",
+     "ex": "I am tired after soccer practice.",
+     "tip": ""
+    },
+    {
+     "en": "angry",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "화난",
+     "ex": "My mom was angry because I was late.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "건강에 좋은 수퍼푸드",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "strong",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "튼튼한, 강한",
+     "ex": "They make your eyes strong.",
+     "tip": ""
+    },
+    {
+     "en": "walnut",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "호두",
+     "ex": "Do you like walnuts?",
+     "tip": ""
+    },
+    {
+     "en": "brain",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뇌",
+     "ex": "They make your brain strong.",
+     "tip": ""
+    },
+    {
+     "en": "salmon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연어",
+     "ex": "Do you like salmon?",
+     "tip": ""
+    },
+    {
+     "en": "bone",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뼈",
+     "ex": "It makes your bones strong.",
+     "tip": ""
+    },
+    {
+     "en": "grow up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "자라다, 성장하다",
+     "ex": "You can grow up healthy.",
+     "tip": ""
+    },
+    {
+     "en": "banana",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "바나나",
+     "ex": "I eat a banana every morning.",
+     "tip": ""
+    },
+    {
+     "en": "tomato",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "토마토",
+     "ex": "The tomato is red and round.",
+     "tip": ""
+    },
+    {
+     "en": "blueberry",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "블루베리",
+     "ex": "Do you like blueberries?",
+     "tip": ""
+    },
+    {
+     "en": "carrot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "당근",
+     "ex": "Rabbits love carrots.",
+     "tip": ""
+    },
+    {
+     "en": "broccoli",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "브로콜리",
+     "ex": "My dad cooks broccoli for dinner.",
+     "tip": ""
+    },
+    {
+     "en": "spinach",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시금치",
+     "ex": "Spinach is good for your body.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "닭고기 수프",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "cold",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "감기",
+     "ex": "What is the best food for a cold?",
+     "tip": ""
+    },
+    {
+     "en": "delicious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "맛있는",
+     "ex": "Chicken soup is delicious.",
+     "tip": ""
+    },
+    {
+     "en": "recipe",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조리법",
+     "ex": "Here is the recipe.",
+     "tip": ""
+    },
+    {
+     "en": "pour",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "붓다, 따르다",
+     "ex": "Pour water into the pot.",
+     "tip": ""
+    },
+    {
+     "en": "boil",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "끓이다",
+     "ex": "Boil for 30 minutes.",
+     "tip": ""
+    },
+    {
+     "en": "add",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "첨가하다",
+     "ex": "Add salt and pepper.",
+     "tip": ""
+    },
+    {
+     "en": "put",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "넣다",
+     "ex": "Put the chicken and vegetables in a pot.",
+     "tip": ""
+    },
+    {
+     "en": "cut",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "자르다",
+     "ex": "Cut all the vegetables.",
+     "tip": ""
+    },
+    {
+     "en": "peel",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "껍질을 벗기다",
+     "ex": "Peel the banana before you eat it.",
+     "tip": ""
+    },
+    {
+     "en": "fry",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(기름에) 굽다, 튀기다",
+     "ex": "My mom fries eggs in a pan.",
+     "tip": ""
+    },
+    {
+     "en": "chop",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "썰다, 다지다",
+     "ex": "Please chop the onions.",
+     "tip": ""
+    },
+    {
+     "en": "stir",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "휘젓다",
+     "ex": "Stir the soup slowly.",
+     "tip": ""
+    },
+    {
+     "en": "mix",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "섞다, 혼합하다",
+     "ex": "Mix the eggs and the milk.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "이게 네 책가방이니?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "Lost and Found",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "분실물 취급소",
+     "ex": "Potter works at the Lost and Found.",
+     "tip": ""
+    },
+    {
+     "en": "naughty",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "개구쟁이인",
+     "ex": "One day, naughty Jacob visits him.",
+     "tip": ""
+    },
+    {
+     "en": "visit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "방문하다",
+     "ex": "One day, naughty Jacob visits him.",
+     "tip": ""
+    },
+    {
+     "en": "find",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "찾다",
+     "ex": "Can you find my backpack?",
+     "tip": ""
+    },
+    {
+     "en": "backpack",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "책가방",
+     "ex": "Is this your backpack?",
+     "tip": ""
+    },
+    {
+     "en": "scissors",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가위",
+     "ex": "I don’t have scissors in my backpack.",
+     "tip": ""
+    },
+    {
+     "en": "glue stick",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "딱풀",
+     "ex": "I need a glue stick for art class.",
+     "tip": ""
+    },
+    {
+     "en": "notebook",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공책",
+     "ex": "My notebook is on the desk.",
+     "tip": ""
+    },
+    {
+     "en": "eraser",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지우개",
+     "ex": "Can I use your eraser?",
+     "tip": ""
+    },
+    {
+     "en": "crayon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "크레용",
+     "ex": "I don’t have crayons in my backpack.",
+     "tip": ""
+    },
+    {
+     "en": "ruler",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자",
+     "ex": "Draw a line with your ruler.",
+     "tip": ""
+    },
+    {
+     "en": "pen",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "펜",
+     "ex": "This blue pen is mine.",
+     "tip": ""
+    },
+    {
+     "en": "pencil case",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "필통",
+     "ex": "My pencils are in my pencil case.",
+     "tip": ""
+    },
+    {
+     "en": "pencil",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연필",
+     "ex": "I write with a pencil.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "바쁜 학교생활",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "busy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "바쁜",
+     "ex": "We are busy at school.",
+     "tip": ""
+    },
+    {
+     "en": "classroom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "교실",
+     "ex": "We are in the classroom.",
+     "tip": ""
+    },
+    {
+     "en": "math problem",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수학 문제",
+     "ex": "We solve math problems.",
+     "tip": ""
+    },
+    {
+     "en": "gym",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "체육관",
+     "ex": "We are in the gym.",
+     "tip": ""
+    },
+    {
+     "en": "basketball",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "농구",
+     "ex": "We play basketball after school.",
+     "tip": ""
+    },
+    {
+     "en": "cafeteria",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구내식당",
+     "ex": "We go to the cafeteria.",
+     "tip": ""
+    },
+    {
+     "en": "music room",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "음악실",
+     "ex": "We are in the music room.",
+     "tip": ""
+    },
+    {
+     "en": "computer room",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "컴퓨터실",
+     "ex": "The computer room is on the second floor.",
+     "tip": ""
+    },
+    {
+     "en": "art room",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "미술실",
+     "ex": "We draw pictures in the art room.",
+     "tip": ""
+    },
+    {
+     "en": "science lab",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "과학 실험실",
+     "ex": "We do experiments in the science lab.",
+     "tip": ""
+    },
+    {
+     "en": "restroom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "화장실",
+     "ex": "The restroom is next to the library.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "곤충클럽에 오신 것을 환영합니다",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "favorite",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "마음에 드는, 아주 좋아하는",
+     "ex": "Tell me about your favorite bugs.",
+     "tip": ""
+    },
+    {
+     "en": "wing",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "날개",
+     "ex": "They have big, colorful wings.",
+     "tip": ""
+    },
+    {
+     "en": "ladybug",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "무당벌레",
+     "ex": "A ladybug is red with black spots.",
+     "tip": ""
+    },
+    {
+     "en": "dot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "점",
+     "ex": "They are red with cute black dots.",
+     "tip": ""
+    },
+    {
+     "en": "grasshopper",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "메뚜기",
+     "ex": "The grasshopper jumps very high.",
+     "tip": ""
+    },
+    {
+     "en": "jaw",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "턱",
+     "ex": "They have two strong jaws.",
+     "tip": ""
+    },
+    {
+     "en": "dragonfly",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "잠자리",
+     "ex": "A dragonfly flies near the pond.",
+     "tip": ""
+    },
+    {
+     "en": "spider",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거미",
+     "ex": "A spider makes a web.",
+     "tip": ""
+    },
+    {
+     "en": "bee",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "벌",
+     "ex": "A bee makes honey.",
+     "tip": ""
+    },
+    {
+     "en": "mantis",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사마귀",
+     "ex": "The mantis eats insects.",
+     "tip": ""
+    },
+    {
+     "en": "cricket",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "귀뚜라미",
+     "ex": "A cricket sings at night.",
+     "tip": ""
+    },
+    {
+     "en": "beetle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "딱정벌레",
+     "ex": "The beetle is very small.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "우리 가족의 취미",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "different",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "다른",
+     "ex": "My family has different hobbies.",
+     "tip": ""
+    },
+    {
+     "en": "hobby",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "취미",
+     "ex": "My family has different hobbies.",
+     "tip": ""
+    },
+    {
+     "en": "collect rocks",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "수석을 수집하다",
+     "ex": "My dad likes collecting rocks.",
+     "tip": ""
+    },
+    {
+     "en": "garden",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "정원 가꾸기를 하다",
+     "ex": "My mom likes gardening.",
+     "tip": ""
+    },
+    {
+     "en": "ride a bicycle",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "자전거를 타다",
+     "ex": "I can ride a bicycle now.",
+     "tip": ""
+    },
+    {
+     "en": "take pictures",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "사진을 찍다",
+     "ex": "I take pictures of myself.",
+     "tip": ""
+    },
+    {
+     "en": "collect coins",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "동전을 모으다",
+     "ex": "My dad collects old coins.",
+     "tip": ""
+    },
+    {
+     "en": "read comic books",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "만화책을 읽다",
+     "ex": "I read comic books after school.",
+     "tip": ""
+    },
+    {
+     "en": "watch movies",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영화를 보다",
+     "ex": "We watch movies on Sunday nights.",
+     "tip": ""
+    },
+    {
+     "en": "go camping",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "캠핑을 가다",
+     "ex": "We go camping every summer.",
+     "tip": ""
+    },
+    {
+     "en": "play board games",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보드게임을 하다",
+     "ex": "My family plays board games together.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "나는 아파요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sick",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "아픈",
+     "ex": "I feel sick today.",
+     "tip": ""
+    },
+    {
+     "en": "have a fever",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "열이 있다",
+     "ex": "I have a fever.",
+     "tip": ""
+    },
+    {
+     "en": "have a cough",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기침이 나다",
+     "ex": "I have a cough, too.",
+     "tip": ""
+    },
+    {
+     "en": "see a doctor",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "병원에 가다, 진찰을 받다",
+     "ex": "You should see a doctor today.",
+     "tip": ""
+    },
+    {
+     "en": "rest",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "쉬다, 휴식을 취하다",
+     "ex": "I just want to rest in bed.",
+     "tip": ""
+    },
+    {
+     "en": "shot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주사",
+     "ex": "You may need a shot.",
+     "tip": ""
+    },
+    {
+     "en": "toothache",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "치통",
+     "ex": "I have a toothache.",
+     "tip": ""
+    },
+    {
+     "en": "stomachache",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "복통",
+     "ex": "My stomachache started last night.",
+     "tip": ""
+    },
+    {
+     "en": "headache",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "두통",
+     "ex": "She has a headache.",
+     "tip": ""
+    },
+    {
+     "en": "sore throat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인후염, 부어 오른 목",
+     "ex": "I have a sore throat.",
+     "tip": ""
+    },
+    {
+     "en": "runny nose",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "콧물",
+     "ex": "My little brother has a runny nose.",
+     "tip": ""
+    },
+    {
+     "en": "rash",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "발진",
+     "ex": "The baby has a rash on his arm.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "옷을 따뜻하게 입어요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "catch a cold",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "감기에 걸리다",
+     "ex": "But I don’t catch a cold.",
+     "tip": ""
+    },
+    {
+     "en": "leggings",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "레깅스",
+     "ex": "I wear my leggings under my pants.",
+     "tip": ""
+    },
+    {
+     "en": "hood",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(외투 등에 달린) 모자",
+     "ex": "Then, I wear my coat with a hood.",
+     "tip": ""
+    },
+    {
+     "en": "fur boots",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "털 부츠",
+     "ex": "Look at my socks and fur boots.",
+     "tip": ""
+    },
+    {
+     "en": "mittens",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "벙어리 장갑",
+     "ex": "Look at my scarf and mittens, too.",
+     "tip": ""
+    },
+    {
+     "en": "warm",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "따뜻한",
+     "ex": "Dress warm like me.",
+     "tip": ""
+    },
+    {
+     "en": "sweater",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "스웨터",
+     "ex": "I wear my T-shirt under my sweater.",
+     "tip": ""
+    },
+    {
+     "en": "T-shirt",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "티셔츠",
+     "ex": "I wear my T-shirt under my sweater.",
+     "tip": ""
+    },
+    {
+     "en": "jeans",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "청바지",
+     "ex": "I wear jeans on weekends.",
+     "tip": ""
+    },
+    {
+     "en": "jacket",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재킷, 외투",
+     "ex": "Take your jacket. It is cold.",
+     "tip": ""
+    },
+    {
+     "en": "skirt",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "치마",
+     "ex": "Her skirt is pink.",
+     "tip": ""
+    },
+    {
+     "en": "shirt",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "셔츠",
+     "ex": "I wear my T-shirt under my sweater.",
+     "tip": ""
+    },
+    {
+     "en": "socks",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "양말",
+     "ex": "Look at my socks and fur boots.",
+     "tip": ""
+    },
+    {
+     "en": "sneakers",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "운동화",
+     "ex": "My sneakers are white.",
+     "tip": ""
+    },
+    {
+     "en": "hat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "모자",
+     "ex": "He wears a hat in summer.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "제이니의 레모네이드 가판대",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "news",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뉴스, 소식",
+     "ex": "Janie watches the news about Africa.",
+     "tip": ""
+    },
+    {
+     "en": "poor",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가난한",
+     "ex": "I can help the poor children.",
+     "tip": ""
+    },
+    {
+     "en": "lemonade stand",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "레몬에이드 가판대",
+     "ex": "Janie opens a lemonade stand.",
+     "tip": ""
+    },
+    {
+     "en": "sell",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "팔다",
+     "ex": "Janie sells all the food.",
+     "tip": ""
+    },
+    {
+     "en": "cupcake",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "컵케이크",
+     "ex": "Do you want some cupcakes?",
+     "tip": ""
+    },
+    {
+     "en": "send",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보내다, 발송하다",
+     "ex": "I send a card to my grandma.",
+     "tip": ""
+    },
+    {
+     "en": "cookie",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "쿠키",
+     "ex": "Do you want some cookies?",
+     "tip": ""
+    },
+    {
+     "en": "doughnut",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "도넛",
+     "ex": "The doughnut is very sweet.",
+     "tip": ""
+    },
+    {
+     "en": "milk",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우유",
+     "ex": "I drink milk every morning.",
+     "tip": ""
+    },
+    {
+     "en": "ice cream",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "아이스크림",
+     "ex": "We eat ice cream in summer.",
+     "tip": ""
+    },
+    {
+     "en": "lemonade",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "레몬에이드",
+     "ex": "Do you want some lemonade?",
+     "tip": ""
+    },
+    {
+     "en": "chocolate",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "초콜릿",
+     "ex": "This chocolate is delicious.",
+     "tip": ""
+    },
+    {
+     "en": "waffle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "와플",
+     "ex": "My sister likes waffles with honey.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "남을 도와요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "parents",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "부모님",
+     "ex": "You make your parents happy.",
+     "tip": ""
+    },
+    {
+     "en": "pick up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 줍다",
+     "ex": "You can pick up trash.",
+     "tip": ""
+    },
+    {
+     "en": "trash",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "쓰레기",
+     "ex": "You can pick up trash.",
+     "tip": ""
+    },
+    {
+     "en": "neighbor",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "이웃",
+     "ex": "You make your neighbors happy.",
+     "tip": ""
+    },
+    {
+     "en": "donate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기부하다",
+     "ex": "You can donate your old clothes and books.",
+     "tip": ""
+    },
+    {
+     "en": "clothes",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "옷, 의복",
+     "ex": "You can donate your old clothes and books.",
+     "tip": ""
+    },
+    {
+     "en": "plant trees",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "나무를 심다",
+     "ex": "We plant trees in the park.",
+     "tip": ""
+    },
+    {
+     "en": "pick up trash",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "쓰레기를 줍다",
+     "ex": "You can pick up trash.",
+     "tip": ""
+    },
+    {
+     "en": "clean your room",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "방 청소를 하다",
+     "ex": "You can clean your room.",
+     "tip": ""
+    },
+    {
+     "en": "do the dishes",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "설거지를 하다",
+     "ex": "My brother and I do the dishes.",
+     "tip": ""
+    },
+    {
+     "en": "take care of your sister",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "여동생을 돌보다",
+     "ex": "Please take care of your sister.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

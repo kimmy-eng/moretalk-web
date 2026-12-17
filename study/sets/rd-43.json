@@ -1,0 +1,230 @@
+{
+  "id": "rd-43",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "생물과 무생물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "nonliving", "ipa": "", "pos": "형용사", "ko": "무생물의, 살아 있지 않은", "ex": "A rock is nonliving.", "tip": "" },
+        { "en": "alive", "ipa": "", "pos": "형용사", "ko": "살아 있는", "ex": "Plants and animals are alive.", "tip": "반대말: dead" },
+        { "en": "rock", "ipa": "", "pos": "명사", "ko": "암석, 바위", "ex": "The rock does not grow.", "tip": "" },
+        { "en": "survive", "ipa": "", "pos": "동사", "ko": "살아남다, 생존하다", "ex": "Living things need food to survive.", "tip": "" },
+        { "en": "depend on", "say": "depend on sunlight", "ipa": "", "pos": "표현", "ko": "~에 의존하다", "ex": "Plants depend on sunlight.", "tip": "" },
+        { "en": "be made up of", "say": "be made up of cells", "ipa": "", "pos": "표현", "ko": "~으로 구성되다, 이루어지다", "ex": "Living things are made up of cells.", "tip": "" },
+        { "en": "change", "ipa": "", "pos": "동사", "ko": "변화하다", "ex": "Living things change as they grow.", "tip": "" },
+        { "en": "themselves", "ipa": "", "pos": "대명사", "ko": "그들 자신", "ex": "Nonliving things cannot move by themselves.", "tip": "by themselves: 스스로" },
+        { "en": "either", "ipa": "", "pos": "부사", "ko": "(부정문) ~도 역시 아니다", "ex": "A rock cannot grow, either.", "tip": "부정문에서 '또한'" },
+        { "en": "soil", "ipa": "", "pos": "명사", "ko": "흙, 토양", "ex": "Plants grow in the soil.", "tip": "" },
+        { "en": "without", "say": "without water", "ipa": "", "pos": "전치사", "ko": "~ 없이", "ex": "Living things cannot live without water.", "tip": "반대말: with" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "동물의 몸의 부분",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "hump", "ipa": "", "pos": "명사", "ko": "(낙타의) 혹", "ex": "A camel has a hump.", "tip": "" },
+        { "en": "tissue", "ipa": "", "pos": "명사", "ko": "세포 조직", "ex": "The hump is made of fat tissue.", "tip": "" },
+        { "en": "shelter", "ipa": "", "pos": "명사", "ko": "은신처", "ex": "Camels need shelter from the sun.", "tip": "" },
+        { "en": "store", "ipa": "", "pos": "동사", "ko": "저장하다", "ex": "The hump stores fat.", "tip": "" },
+        { "en": "save", "ipa": "", "pos": "동사", "ko": "저축하다", "ex": "I save some money every week.", "tip": "" },
+        { "en": "meet", "say": "meet the camel's needs", "ipa": "", "pos": "동사", "ko": "(요구를) 충족시키다", "ex": "The hump meets the camel's needs.", "tip": "" },
+        { "en": "need", "ipa": "", "pos": "명사", "ko": "필요, 요구", "ex": "Food and water are basic needs.", "tip": "" },
+        { "en": "woodpecker", "ipa": "", "pos": "명사", "ko": "딱따구리", "ex": "A woodpecker makes a hole in the tree.", "tip": "" },
+        { "en": "wooly", "ipa": "", "pos": "형용사", "ko": "털로 뒤덮인", "ex": "The wooly sheep is white.", "tip": "" },
+        { "en": "camel", "ipa": "", "pos": "명사", "ko": "낙타", "ex": "A camel lives in the desert.", "tip": "" },
+        { "en": "fat", "ipa": "", "pos": "명사", "ko": "지방", "ex": "The hump is made of fat.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "날씨 측정",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "rainfall", "ipa": "", "pos": "명사", "ko": "강우(량)", "ex": "The rainfall is heavy in summer.", "tip": "" },
+        { "en": "measure", "ipa": "", "pos": "동사", "ko": "측정하다", "ex": "We measure the rain.", "tip": "" },
+        { "en": "affect", "ipa": "", "pos": "동사", "ko": "영향을 미치다", "ex": "Weather can affect our plans.", "tip": "" },
+        { "en": "predict", "ipa": "", "pos": "동사", "ko": "예측하다", "ex": "We can predict the weather.", "tip": "" },
+        { "en": "prepare", "ipa": "", "pos": "동사", "ko": "준비하다, 대비하다", "ex": "We prepare for bad weather.", "tip": "" },
+        { "en": "weather", "ipa": "", "pos": "명사", "ko": "날씨, 기상", "ex": "The weather is sunny today.", "tip": "" },
+        { "en": "tool", "ipa": "", "pos": "명사", "ko": "도구, 연장", "ex": "A thermometer is a weather tool.", "tip": "" },
+        { "en": "thermometer", "ipa": "", "pos": "명사", "ko": "온도계", "ex": "I read the thermometer.", "tip": "" },
+        { "en": "rain gauge", "ipa": "", "pos": "명사", "ko": "우량계", "ex": "The rain gauge collects rain.", "tip": "" },
+        { "en": "wind vane", "ipa": "", "pos": "명사", "ko": "풍향계", "ex": "The wind vane shows the wind.", "tip": "" },
+        { "en": "direction", "ipa": "", "pos": "명사", "ko": "방향", "ex": "The wind vane shows the wind direction.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "홍수와 가뭄",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "drought", "ipa": "", "pos": "명사", "ko": "가뭄", "ex": "A drought means no rain for a long time.", "tip": "" },
+        { "en": "dangerous", "ipa": "", "pos": "형용사", "ko": "위험한", "ex": "Floods are dangerous.", "tip": "" },
+        { "en": "harm", "ipa": "", "pos": "동사", "ko": "해를 끼치다", "ex": "A drought can harm plants.", "tip": "" },
+        { "en": "overflow", "ipa": "", "pos": "동사", "ko": "넘치다, 범람하다", "ex": "The river can overflow.", "tip": "" },
+        { "en": "be covered with", "say": "be covered with water", "ipa": "", "pos": "표현", "ko": "~으로 뒤덮이다", "ex": "The road is covered with water.", "tip": "" },
+        { "en": "cause", "ipa": "", "pos": "동사", "ko": "야기하다, 초래하다", "ex": "Heavy rain can cause a flood.", "tip": "" },
+        { "en": "kill", "ipa": "", "pos": "동사", "ko": "죽이다", "ex": "A long drought can kill plants.", "tip": "" },
+        { "en": "during", "say": "during the storm", "ipa": "", "pos": "전치사", "ko": "~하는 동안", "ex": "We stay inside during the storm.", "tip": "" },
+        { "en": "stream", "ipa": "", "pos": "명사", "ko": "개울, 시내", "ex": "The stream is dry.", "tip": "" },
+        { "en": "dry up", "say": "dry up", "ipa": "", "pos": "표현", "ko": "바싹 마르다", "ex": "The small stream dries up.", "tip": "" },
+        { "en": "may", "ipa": "", "pos": "조동사", "ko": "~할 수도 있다", "ex": "It may rain tomorrow.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "세계의 나라들",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "government", "ipa": "", "pos": "명사", "ko": "정부", "ex": "The government makes the rules.", "tip": "" },
+        { "en": "national anthem", "ipa": "", "pos": "명사", "ko": "국가", "ex": "We sing the national anthem.", "tip": "" },
+        { "en": "population", "ipa": "", "pos": "명사", "ko": "인구, 주민", "ex": "The population of the city is large.", "tip": "" },
+        { "en": "recognize", "ipa": "", "pos": "동사", "ko": "공인하다, 인정하다", "ex": "Many countries recognize it.", "tip": "" },
+        { "en": "separate", "ipa": "", "pos": "동사", "ko": "나누다, 분리하다", "ex": "A river separates the two countries.", "tip": "" },
+        { "en": "neighbor", "ipa": "", "pos": "명사", "ko": "이웃", "ex": "Korea has a neighbor across the sea.", "tip": "" },
+        { "en": "city", "ipa": "", "pos": "명사", "ko": "도시", "ex": "Seoul is a big city.", "tip": "" },
+        { "en": "block", "ipa": "", "pos": "명사", "ko": "(도로의) 구역, 블록", "ex": "I walk two blocks to school.", "tip": "" },
+        { "en": "share", "ipa": "", "pos": "동사", "ko": "공유하다", "ex": "The two countries share the river.", "tip": "" },
+        { "en": "cover", "ipa": "", "pos": "동사", "ko": "걸쳐 있다", "ex": "The forest covers a large area.", "tip": "" },
+        { "en": "square kilometer", "ipa": "", "pos": "명사", "ko": "제곱 킬로미터", "ex": "The island is 100 square kilometers.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "에베레스트산",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "peak", "ipa": "", "pos": "명사", "ko": "봉우리, 정상", "ex": "The peak is covered with snow.", "tip": "" },
+        { "en": "consider", "ipa": "", "pos": "동사", "ko": "~으로 여기다, 생각하다", "ex": "People consider it the tallest mountain.", "tip": "" },
+        { "en": "exact", "ipa": "", "pos": "형용사", "ko": "정확한", "ex": "What is the exact height?", "tip": "" },
+        { "en": "surveyor", "ipa": "", "pos": "명사", "ko": "측량사", "ex": "A surveyor measures the mountain.", "tip": "" },
+        { "en": "geographer", "ipa": "", "pos": "명사", "ko": "지리학자", "ex": "A geographer studies the land.", "tip": "" },
+        { "en": "point", "ipa": "", "pos": "명사", "ko": "(특정한) 지점, 장소", "ex": "This is the highest point.", "tip": "" },
+        { "en": "be named after", "say": "be named after a person", "ipa": "", "pos": "표현", "ko": "~을 따서 명명되다", "ex": "The mountain is named after a person.", "tip": "" },
+        { "en": "try", "ipa": "", "pos": "동사", "ko": "시도하다, 노력하다", "ex": "People try to climb it.", "tip": "" },
+        { "en": "height", "ipa": "", "pos": "명사", "ko": "높이", "ex": "The height of the mountain is 8,849 meters.", "tip": "" },
+        { "en": "in honor of", "say": "in honor of him", "ipa": "", "pos": "표현", "ko": "~에게 경의를 표하여, ~을 기념하여", "ex": "They named it in honor of him.", "tip": "" },
+        { "en": "officially", "ipa": "", "pos": "부사", "ko": "공식적으로", "ex": "It is officially the highest mountain.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "토마토 축제 라 토마티나",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "take place", "say": "take place", "ipa": "", "pos": "표현", "ko": "개최되다, 열리다", "ex": "The festival takes place in August.", "tip": "" },
+        { "en": "gather", "ipa": "", "pos": "동사", "ko": "모이다", "ex": "Many people gather in the town.", "tip": "" },
+        { "en": "squash", "ipa": "", "pos": "동사", "ko": "으깨다", "ex": "They squash the tomatoes.", "tip": "" },
+        { "en": "throw", "ipa": "", "pos": "동사", "ko": "던지다", "ex": "People throw tomatoes.", "tip": "" },
+        { "en": "hurt", "ipa": "", "pos": "동사", "ko": "다치게 하다", "ex": "Be careful not to hurt anyone.", "tip": "" },
+        { "en": "pool", "ipa": "", "pos": "명사", "ko": "수영장", "ex": "There is a pool in the park.", "tip": "" },
+        { "en": "fight", "ipa": "", "pos": "명사", "ko": "싸움", "ex": "It is a fun tomato fight.", "tip": "" },
+        { "en": "happen", "ipa": "", "pos": "동사", "ko": "일어나다, 발생하다, 열리다", "ex": "The festival happens every year.", "tip": "" },
+        { "en": "big day", "ipa": "", "pos": "명사", "ko": "행사가 있는 날, 중요한 날, 성대한 날", "ex": "It is a big day for the town.", "tip": "" },
+        { "en": "last", "ipa": "", "pos": "동사", "ko": "계속하다, 지속하다", "ex": "The festival lasts for one week.", "tip": "" },
+        { "en": "rule", "ipa": "", "pos": "명사", "ko": "규칙", "ex": "There is one simple rule.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "신나는 춤",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "costume", "ipa": "", "pos": "명사", "ko": "의상", "ex": "She wears a beautiful costume.", "tip": "" },
+        { "en": "traditional", "ipa": "", "pos": "형용사", "ko": "전통적인", "ex": "It is a traditional dance.", "tip": "" },
+        { "en": "unique", "ipa": "", "pos": "형용사", "ko": "독특한, 고유의", "ex": "This dance is unique.", "tip": "" },
+        { "en": "metal plate", "ipa": "", "pos": "명사", "ko": "철판", "ex": "The dancers wear metal plates.", "tip": "" },
+        { "en": "perform", "ipa": "", "pos": "동사", "ko": "공연하다", "ex": "They perform on the street.", "tip": "" },
+        { "en": "usually", "ipa": "", "pos": "부사", "ko": "보통, 대개", "ex": "We usually dance at the festival.", "tip": "" },
+        { "en": "bottom", "ipa": "", "pos": "명사", "ko": "맨 아래, 바닥", "ex": "The plate is at the bottom.", "tip": "반대말: top" },
+        { "en": "toe", "ipa": "", "pos": "명사", "ko": "발가락", "ex": "She dances on her toes.", "tip": "" },
+        { "en": "heel", "ipa": "", "pos": "명사", "ko": "(발) 뒤꿈치", "ex": "He dances on his heels.", "tip": "" },
+        { "en": "hit", "ipa": "", "pos": "동사", "ko": "부딪치다", "ex": "The shoes hit the ground.", "tip": "" },
+        { "en": "sound", "ipa": "", "pos": "명사", "ko": "소리", "ex": "The plates make a loud sound.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "덧셈과 뺄셈",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "subtract", "ipa": "", "pos": "동사", "ko": "빼다", "ex": "Subtract 3 from 5.", "tip": "" },
+        { "en": "equal", "ipa": "", "pos": "동사", "ko": "(수나 양이) 같다, ~이다", "ex": "Two plus two equals four.", "tip": "" },
+        { "en": "sum", "ipa": "", "pos": "명사", "ko": "합계", "ex": "The sum is ten.", "tip": "" },
+        { "en": "difference", "ipa": "", "pos": "명사", "ko": "차이", "ex": "What is the difference?", "tip": "" },
+        { "en": "solve", "ipa": "", "pos": "동사", "ko": "풀다", "ex": "I can solve the problem.", "tip": "" },
+        { "en": "seagull", "ipa": "", "pos": "명사", "ko": "갈매기", "ex": "A seagull sits on the sand.", "tip": "" },
+        { "en": "addition", "ipa": "", "pos": "명사", "ko": "덧셈", "ex": "Addition is fun.", "tip": "" },
+        { "en": "mean", "ipa": "", "pos": "동사", "ko": "의미하다", "ex": "What does this word mean?", "tip": "" },
+        { "en": "wave", "ipa": "", "pos": "명사", "ko": "파도", "ex": "The big wave hits the sand.", "tip": "" },
+        { "en": "wash away", "say": "wash away the numbers", "ipa": "", "pos": "표현", "ko": "쓸어 가다", "ex": "The waves wash away my numbers.", "tip": "" },
+        { "en": "leave", "ipa": "", "pos": "동사", "ko": "남기다 (leave – left – left)", "ex": "The wave leaves shells on the sand.", "tip": "leave – left – left" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "시계 보기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "minute hand", "ipa": "", "pos": "명사", "ko": "분침", "ex": "The minute hand moves fast.", "tip": "" },
+        { "en": "move around", "say": "move around the clock", "ipa": "", "pos": "표현", "ko": "돌아다니다, 돌다", "ex": "The hands move around the clock.", "tip": "" },
+        { "en": "quarter", "ipa": "", "pos": "명사", "ko": "15분", "ex": "It is a quarter past three.", "tip": "a quarter past ~: ~시 15분" },
+        { "en": "half", "ipa": "", "pos": "명사", "ko": "반, 절반", "ex": "It is half past six.", "tip": "half past ~: ~시 30분" },
+        { "en": "o'clock", "ipa": "", "pos": "명사", "ko": "~시", "ex": "It is seven o'clock.", "tip": "" },
+        { "en": "usually", "ipa": "", "pos": "부사", "ko": "보통, 대개", "ex": "I usually get up at seven.", "tip": "" },
+        { "en": "once", "ipa": "", "pos": "부사", "ko": "한 번", "ex": "I go to the library once a week.", "tip": "" },
+        { "en": "way", "ipa": "", "pos": "명사", "ko": "방법, 방식", "ex": "This is an easy way to tell time.", "tip": "" },
+        { "en": "then", "ipa": "", "pos": "부사", "ko": "그 다음에", "ex": "Then, look at the minute hand.", "tip": "" },
+        { "en": "use", "ipa": "", "pos": "동사", "ko": "사용하다", "ex": "We use a clock.", "tip": "" },
+        { "en": "past", "say": "ten past nine", "ipa": "", "pos": "전치사", "ko": "(시간이) 지난", "ex": "It is ten past nine.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "과학자가 하는 일",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "observe", "ipa": "", "pos": "동사", "ko": "관찰하다", "ex": "Scientists observe the stars.", "tip": "" },
+        { "en": "compare", "ipa": "", "pos": "동사", "ko": "비교하다", "ex": "They compare the two plants.", "tip": "" },
+        { "en": "find out", "say": "find out", "ipa": "", "pos": "표현", "ko": "발견하다, 찾아내다", "ex": "We find out why it rains.", "tip": "" },
+        { "en": "meteorologist", "ipa": "", "pos": "명사", "ko": "기상학자", "ex": "A meteorologist studies the weather.", "tip": "" },
+        { "en": "astronomer", "ipa": "", "pos": "명사", "ko": "천문학자", "ex": "An astronomer studies the stars.", "tip": "" },
+        { "en": "conduct", "ipa": "", "pos": "동사", "ko": "(특정 행동을) 수행하다", "ex": "They conduct an experiment.", "tip": "" },
+        { "en": "experiment", "ipa": "", "pos": "명사", "ko": "실험", "ex": "We do a science experiment.", "tip": "" },
+        { "en": "botanist", "ipa": "", "pos": "명사", "ko": "식물학자", "ex": "A botanist studies plants.", "tip": "" },
+        { "en": "zoologist", "ipa": "", "pos": "명사", "ko": "동물학자", "ex": "A zoologist studies animals.", "tip": "" },
+        { "en": "discovery", "ipa": "", "pos": "명사", "ko": "발견", "ex": "It is a big discovery.", "tip": "" },
+        { "en": "make a discovery", "say": "make a discovery", "ipa": "", "pos": "표현", "ko": "발견하다", "ex": "Scientists make a new discovery.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "세상을 바꾼 발명품",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "invention", "ipa": "", "pos": "명사", "ko": "발명품", "ex": "The light bulb is a great invention.", "tip": "" },
+        { "en": "light bulb", "ipa": "", "pos": "명사", "ko": "(백열) 전구", "ex": "The light bulb gives us light.", "tip": "" },
+        { "en": "oil lamp", "ipa": "", "pos": "명사", "ko": "석유 램프", "ex": "People used oil lamps before.", "tip": "" },
+        { "en": "safe", "ipa": "", "pos": "형용사", "ko": "안전한", "ex": "The new lamp is safe.", "tip": "반대말: dangerous" },
+        { "en": "deaf", "ipa": "", "pos": "형용사", "ko": "청각 장애가 있는", "ex": "She helped deaf people.", "tip": "" },
+        { "en": "candle", "ipa": "", "pos": "명사", "ko": "양초", "ex": "A candle gives light.", "tip": "" },
+        { "en": "light", "ipa": "", "pos": "명사", "ko": "전깃불, 등", "ex": "Turn on the light.", "tip": "" },
+        { "en": "be interested in", "say": "be interested in science", "ipa": "", "pos": "표현", "ko": "~에 관심이 있다", "ex": "He is interested in science.", "tip": "" },
+        { "en": "thanks to", "say": "thanks to the light bulb", "ipa": "", "pos": "표현", "ko": "~ 덕분에", "ex": "Thanks to the light bulb, we can read at night.", "tip": "" },
+        { "en": "make a call", "say": "make a call", "ipa": "", "pos": "표현", "ko": "전화를 걸다", "ex": "You can make a call anywhere.", "tip": "" },
+        { "en": "anywhere", "ipa": "", "pos": "부사", "ko": "어디든, 어디에서나", "ex": "People can call from anywhere.", "tip": "" }
+      ]
+    }
+  ]
+}

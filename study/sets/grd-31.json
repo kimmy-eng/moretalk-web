@@ -1,0 +1,1442 @@
+{
+  "id": "grd-31",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "페루로의 여행",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "monument",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(건물·동상 등의) 기념물, 기념비",
+          "ex": "We’ll also see the monument honoring José de San Martín, a national hero of Peru.",
+          "tip": ""
+        },
+        {
+          "en": "honor",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "존경하다, 예우하다",
+          "ex": "We’ll also see the monument honoring José de San Martín, a national hero of Peru.",
+          "tip": ""
+        },
+        {
+          "en": "continent",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대륙",
+          "ex": "Sunday, July 12 Today, we’re going to Cusco, the oldest city on the continent.",
+          "tip": ""
+        },
+        {
+          "en": "ruin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유적, 폐허",
+          "ex": "This is a city of Incan ruins, found high in the Andes Mountains.",
+          "tip": ""
+        },
+        {
+          "en": "destination",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목적지, 도착지",
+          "ex": "Sunday, July 19 Unfortunately, our next destination is Lima’s airport.",
+          "tip": ""
+        },
+        {
+          "en": "historic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "역사적인",
+          "ex": "This historic fort is made from huge 50-ton stones.",
+          "tip": ""
+        },
+        {
+          "en": "fort",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요새",
+          "ex": "This historic fort is made from huge 50-ton stones.",
+          "tip": ""
+        },
+        {
+          "en": "fascinating",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대단히 흥미로운, 매력적인",
+          "ex": "What’s fascinating is that the blocks came from an area over 5 km away.",
+          "tip": ""
+        },
+        {
+          "en": "border",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "국경",
+          "ex": "Friday, July 17 Today, we’re in Puno, a small town near the Bolivian border.",
+          "tip": ""
+        },
+        {
+          "en": "modern",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "현대의, 근대의",
+          "ex": "Some of the straw houses are simple, but others are quite modern: they even have satellite TV and Wi-Fi!",
+          "tip": ""
+        },
+        {
+          "en": "stop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "머무르기, 정거장",
+          "ex": "Our first stop is the capital, Lima.",
+          "tip": ""
+        },
+        {
+          "en": "capital",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수도",
+          "ex": "Our first stop is the capital, Lima.",
+          "tip": ""
+        },
+        {
+          "en": "dish",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요리",
+          "ex": "We’re also eating some Peruvian dishes, including ceviche, which is raw fish in lime juice.",
+          "tip": ""
+        },
+        {
+          "en": "straw",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "짚, 밀짚",
+          "ex": "People live in straw houses on these floating islands.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "그랜드 캐니언",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "massive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "A massive rock fell onto the road.",
+          "tip": ""
+        },
+        {
+          "en": "gorge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "협곡",
+          "ex": "Scientists think the Colorado River, which still runs through the canyon, has created the gorge slowly over the past six million years.",
+          "tip": ""
+        },
+        {
+          "en": "suggest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "시사하다, 암시하다",
+          "ex": "However, new research suggests that this started happening as far back as 70 million years ago.",
+          "tip": ""
+        },
+        {
+          "en": "point",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지점, 장소",
+          "ex": "Today, the canyon is 446 km long, up to 29 km wide, and nearly 1.6 km deep at certain points.",
+          "tip": ""
+        },
+        {
+          "en": "mule",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "당나귀",
+          "ex": "No roads go in or out of the village, so people travel mainly by mule.",
+          "tip": ""
+        },
+        {
+          "en": "rocky",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "바위가 많은",
+          "ex": "The paths can be rocky, steep, and narrow.",
+          "tip": ""
+        },
+        {
+          "en": "steep",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가파른, 비탈진",
+          "ex": "The paths can be rocky, steep, and narrow.",
+          "tip": ""
+        },
+        {
+          "en": "rafting",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "래프팅",
+          "ex": "Lots of visitors go rafting on the Colorado River.",
+          "tip": ""
+        },
+        {
+          "en": "shade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그늘",
+          "ex": "It can get as hot as 47°C in the summer, and there’s little shade.",
+          "tip": ""
+        },
+        {
+          "en": "prepared",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "준비가 된",
+          "ex": "It’s easier to stay safe if you’re prepared.",
+          "tip": ""
+        },
+        {
+          "en": "locate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 위치하다",
+          "ex": "The hotel is located near the beach.",
+          "tip": ""
+        },
+        {
+          "en": "wonder",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경이로운 것, 불가사의",
+          "ex": "People have always wondered if life exists beyond Earth.",
+          "tip": ""
+        },
+        {
+          "en": "tourist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관광객",
+          "ex": "In fact, the Grand Canyon received over six million tourists in 2016, the most it’s ever seen.",
+          "tip": ""
+        },
+        {
+          "en": "prefer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 더 좋아하다, 선호하다",
+          "ex": "Some visitors love to hike through it, while others prefer to explore the canyon on a mule.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "아름답지만 거의 알려지지 않은",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "railway",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "철로, 철도",
+          "ex": "There’s a special train which uses a railway called the “Toy Train” because it’s so small.",
+          "tip": ""
+        },
+        {
+          "en": "journey",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여행, 여정",
+          "ex": "The 88 km journey can take up to 10 hours, but the views are really impressive!",
+          "tip": ""
+        },
+        {
+          "en": "route",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "길, 경로",
+          "ex": "The journey to the town of Darjeeling is very slow because the route through the mountains is steep and narrow.",
+          "tip": ""
+        },
+        {
+          "en": "view",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경관, 전망",
+          "ex": "The 88 km journey can take up to 10 hours, but the views are really impressive!",
+          "tip": ""
+        },
+        {
+          "en": "impressive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "인상적인, 장엄한",
+          "ex": "The 88 km journey can take up to 10 hours, but the views are really impressive!",
+          "tip": ""
+        },
+        {
+          "en": "expect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "예상하다, 기대하다",
+          "ex": "Tina, 16, New Zealand Norway is the place where you expect to find fjords, but we have our own “Fiordland” in New Zealand!",
+          "tip": ""
+        },
+        {
+          "en": "trilogy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(책·영화 등의) 3부작",
+          "ex": "Parts of the Lord of the Rings film trilogy were filmed in Fiordland, so now it’s popular with tourists who love these films.",
+          "tip": ""
+        },
+        {
+          "en": "film",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "촬영하다, 찍다",
+          "ex": "Parts of the Lord of the Rings film trilogy were filmed in Fiordland, so now it’s popular with tourists who love these films.",
+          "tip": ""
+        },
+        {
+          "en": "ancient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "고대의, 아주 오래된",
+          "ex": "Petros, 13, Greece is famous for its ancient monuments and sandy beaches, but did you know about its mountains, gorges, and rivers?",
+          "tip": ""
+        },
+        {
+          "en": "sandy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "모래로 뒤덮인",
+          "ex": "Petros, 13, Greece is famous for its ancient monuments and sandy beaches, but did you know about its mountains, gorges, and rivers?",
+          "tip": ""
+        },
+        {
+          "en": "narrow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "좁은",
+          "ex": "Some of the fjords, which are narrow, deep lakes between high mountains, are over 200 m deep!",
+          "tip": ""
+        },
+        {
+          "en": "popular",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "인기 있는",
+          "ex": "Parts of the Lord of the Rings film trilogy were filmed in Fiordland, so now it’s popular with tourists who love these films.",
+          "tip": ""
+        },
+        {
+          "en": "area",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지역",
+          "ex": "Zagori, in Epirus, is a fantastic mountain area in the north of Greece.",
+          "tip": ""
+        },
+        {
+          "en": "top",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정상, 꼭대기",
+          "ex": "There are other paths which you can take to walk to the tops of the mountains.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "도로 안의 에너지",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "create",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만들어내다, 창조하다",
+          "ex": "They then use that light to create electricity.",
+          "tip": ""
+        },
+        {
+          "en": "absorb",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "흡수하다",
+          "ex": "These panels absorb light from the sun’s rays.",
+          "tip": ""
+        },
+        {
+          "en": "ray",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "광선",
+          "ex": "These panels absorb light from the sun’s rays.",
+          "tip": ""
+        },
+        {
+          "en": "electricity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전기, 전력",
+          "ex": "They then use that light to create electricity.",
+          "tip": ""
+        },
+        {
+          "en": "power",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "동력을 공급하다",
+          "ex": "In its first year, this short path was creating enough energy to power one house for a whole year!",
+          "tip": ""
+        },
+        {
+          "en": "smooth",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매끈한, 매끄러운",
+          "ex": "They must also make sure the path isn’t too smooth because that could get slippery.",
+          "tip": ""
+        },
+        {
+          "en": "slippery",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "미끄러운",
+          "ex": "They must also make sure the path isn’t too smooth because that could get slippery.",
+          "tip": ""
+        },
+        {
+          "en": "cyclist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자전거 타는 사람, 사이클리스트",
+          "ex": "It could cause cyclists to fall.",
+          "tip": ""
+        },
+        {
+          "en": "combine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "결합하다",
+          "ex": "From above, these lights combine to look like the famous painting The Starry Night by Dutch artist Vincent van Gogh.",
+          "tip": ""
+        },
+        {
+          "en": "attract",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끌어들이다, 끌어 모으다",
+          "ex": "It’s a beautiful and creative way of using the power of the sun, and the path now attracts many visitors.",
+          "tip": ""
+        },
+        {
+          "en": "decide",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "결정하다, 결심하다",
+          "ex": "In fact, in the Netherlands, one company decided to build a bike path that can create energy using the sun.",
+          "tip": ""
+        },
+        {
+          "en": "solar",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "태양의, 태양열을 이용한",
+          "ex": "In the town of Krommenie, there’s a 70 m bike path with solar panels built into it.",
+          "tip": ""
+        },
+        {
+          "en": "tiny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아주 작은",
+          "ex": "The path, which opened in 2014, is made up of thousands of tiny lights.",
+          "tip": ""
+        },
+        {
+          "en": "glow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "빛나다, 빛을 내다",
+          "ex": "The lights absorb the sun during the day and glow at night.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "밖에는 무엇이 있을까요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "exist",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "존재하다",
+          "ex": "People have always wondered if life exists beyond Earth.",
+          "tip": ""
+        },
+        {
+          "en": "discover",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발견하다",
+          "ex": "Today, scientists are hoping to discover some life forms in outer space.",
+          "tip": ""
+        },
+        {
+          "en": "outer space",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주 공간",
+          "ex": "Today, scientists are hoping to discover some life forms in outer space.",
+          "tip": ""
+        },
+        {
+          "en": "microscopic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "미세한, 극미의",
+          "ex": "They are looking for microscopic life forms that might be found in water, not creatures from science fiction films.",
+          "tip": ""
+        },
+        {
+          "en": "surface",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "표면, 지면",
+          "ex": "Both moons have icy surfaces with water underneath.",
+          "tip": ""
+        },
+        {
+          "en": "billion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "10억",
+          "ex": "Europa is billions of years older than Enceladus.",
+          "tip": ""
+        },
+        {
+          "en": "investigate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "조사하다, 연구하다",
+          "ex": "Today, researchers continue to investigate whether the planet has ever been able to support life.",
+          "tip": ""
+        },
+        {
+          "en": "support",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(필요한 것을 제공하여) 존재하게 하다",
+          "ex": "Today, researchers continue to investigate whether the planet has ever been able to support life.",
+          "tip": ""
+        },
+        {
+          "en": "possible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가능한, 있을 수 있는",
+          "ex": "Two moons are also showing signs that life in space could be possible.",
+          "tip": ""
+        },
+        {
+          "en": "orbit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "궤도를 돌다",
+          "ex": "There’s a planet orbiting Proxima Centauri, the next closest star to Earth after the Sun.",
+          "tip": ""
+        },
+        {
+          "en": "creature",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생물",
+          "ex": "They are looking for microscopic life forms that might be found in water, not creatures from science fiction films.",
+          "tip": ""
+        },
+        {
+          "en": "underneath",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~의 밑에, 아래에",
+          "ex": "Both moons have icy surfaces with water underneath.",
+          "tip": ""
+        },
+        {
+          "en": "possibility",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가능성",
+          "ex": "Scientists have also started studying the possibility of life on a planet outside our solar system.",
+          "tip": ""
+        },
+        {
+          "en": "universe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "은하계, 우주",
+          "ex": "Scientists want to know if we are alone in the universe.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "시간이 흐르는 동안의 기술",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "gadget",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도구, 장치",
+          "ex": "These gadgets have since changed how we do almost everything! *BCE: Before the Common Era.",
+          "tip": ""
+        },
+        {
+          "en": "define",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "정의하다",
+          "ex": "Technology is defined as the use of science to make new things and solve problems.",
+          "tip": ""
+        },
+        {
+          "en": "ancestor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조상, 선조",
+          "ex": "Around 2.6 million years ago Our ancestors began using simple stone tools as hammers and knives.",
+          "tip": ""
+        },
+        {
+          "en": "needle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바늘",
+          "ex": "Around 25,000 years ago The sewing needle was invented.",
+          "tip": ""
+        },
+        {
+          "en": "potter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도예가, 도공",
+          "ex": "This technology was originally developed for potters.",
+          "tip": ""
+        },
+        {
+          "en": "transport",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이동 방법, 운송 수단",
+          "ex": "It took 300 years for the wheel to be used for transport.",
+          "tip": ""
+        },
+        {
+          "en": "printing press",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인쇄기",
+          "ex": "Around 600 years ago In 1439, Johannes Gutenberg demonstrated the printing press.",
+          "tip": ""
+        },
+        {
+          "en": "automobile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자동차",
+          "ex": "Karl Friedrich Benz created the first automobile powered by gasoline.",
+          "tip": ""
+        },
+        {
+          "en": "televise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방송하다, 방영하다",
+          "ex": "Around 100 years ago On March 25, 1925, John Logie Baird showed the first televised images in motion at a London department store.",
+          "tip": ""
+        },
+        {
+          "en": "common",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "흔한, 흔히 있는",
+          "ex": "These gadgets have since changed how we do almost everything! *BCE: Before the Common Era.",
+          "tip": ""
+        },
+        {
+          "en": "tool",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도구",
+          "ex": "Around 2.6 million years ago Our ancestors began using simple stone tools as hammers and knives.",
+          "tip": ""
+        },
+        {
+          "en": "wheel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바퀴",
+          "ex": "It took 300 years for the wheel to be used for transport.",
+          "tip": ""
+        },
+        {
+          "en": "demonstrate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보여주다",
+          "ex": "Around 600 years ago In 1439, Johannes Gutenberg demonstrated the printing press.",
+          "tip": ""
+        },
+        {
+          "en": "take place",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발생하다, 일어나다",
+          "ex": "Since the 1970s The first mobile telephone call took place in 1973, and mobile phones became more common by the mid-1980s.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "산불들에 대해 해야 할 것",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "burn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "불에 타다",
+          "ex": "More and more wildfires have been burning recently.",
+          "tip": ""
+        },
+        {
+          "en": "occur",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발생하다, 일어나다",
+          "ex": "Wildfires occur most often in the western US, but they can happen anywhere.",
+          "tip": ""
+        },
+        {
+          "en": "cause",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "원인",
+          "ex": "Wildfires are dangerous and can cause a lot of damage.",
+          "tip": ""
+        },
+        {
+          "en": "prevent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방지하다, 예방하다",
+          "ex": "So, what should you do to prevent a wildfire?",
+          "tip": ""
+        },
+        {
+          "en": "public",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "공공의",
+          "ex": "Follow fire safety rules in parks and public areas, especially when camping.",
+          "tip": ""
+        },
+        {
+          "en": "put out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(불을) 끄다",
+          "ex": "Firefighters put out the fire in ten minutes.",
+          "tip": ""
+        },
+        {
+          "en": "alert",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경계경보",
+          "ex": "If one starts in your area, check TV, radio, and smartphone emergency alerts to learn what to do.",
+          "tip": ""
+        },
+        {
+          "en": "harmful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "해로운, 유해한",
+          "ex": "Fire kills sick plants and harmful insects that have been living in the forest’s ecosystem.",
+          "tip": ""
+        },
+        {
+          "en": "habitat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "서식지",
+          "ex": "Certain animals do better in the burned-out habitat that fires create.",
+          "tip": ""
+        },
+        {
+          "en": "destruction",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파괴",
+          "ex": "So, we can’t simply view them as destruction: we can also think of them as nature making room for new beginnings.",
+          "tip": ""
+        },
+        {
+          "en": "wildfire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "들불, 산불",
+          "ex": "Take wildfires, for example.",
+          "tip": ""
+        },
+        {
+          "en": "lightning",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "번개",
+          "ex": "Natural causes like lightning and hot sunlight have caused wildfires, but four out of five wildfires are started by humans.",
+          "tip": ""
+        },
+        {
+          "en": "instruction",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지시, 설명",
+          "ex": "Always follow their instructions.",
+          "tip": ""
+        },
+        {
+          "en": "seedling",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "묘목",
+          "ex": "Light can reach seedlings.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "자연의 창조적인 생물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "unusual",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "특이한, 흔치 않은",
+          "ex": "Here are three unusual creatures found in nature.",
+          "tip": ""
+        },
+        {
+          "en": "nurse",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "젖을 먹이다, 돌보다",
+          "ex": "The platypus is a mammal—mothers nurse their babies for about four months.",
+          "tip": ""
+        },
+        {
+          "en": "scale",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비늘",
+          "ex": "It has horns on its head and back, and a body covered in scales.",
+          "tip": ""
+        },
+        {
+          "en": "reptile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파충류",
+          "ex": "What makes the short-horned lizard different from other reptiles is how it defends itself.",
+          "tip": ""
+        },
+        {
+          "en": "defend",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방어하다",
+          "ex": "What makes the short-horned lizard different from other reptiles is how it defends itself.",
+          "tip": ""
+        },
+        {
+          "en": "predator",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포식자",
+          "ex": "If that doesn’t work, it shoots blood from its eyes to trick predators.",
+          "tip": ""
+        },
+        {
+          "en": "appearance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "겉모습, 외모",
+          "ex": "King Vulture Don’t judge this bird by its colorful appearance.",
+          "tip": ""
+        },
+        {
+          "en": "disgusting",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "혐오스러운",
+          "ex": "Although it looks bright and cheerful, the king vulture has a pretty disgusting job: it eats dead animals.",
+          "tip": ""
+        },
+        {
+          "en": "disease",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "질병, 병",
+          "ex": "This helps prevent the spread of disease.",
+          "tip": ""
+        },
+        {
+          "en": "lack",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부족, 결여",
+          "ex": "The vulture’s brightly colored head is bald, and this lack of feathers helps it stay clean while it eats.",
+          "tip": ""
+        },
+        {
+          "en": "species",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "종",
+          "ex": "This island is home to many rare species.",
+          "tip": ""
+        },
+        {
+          "en": "webbed",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "물갈퀴가 달린",
+          "ex": "Its webbed feet change when it’s on land to help it run.",
+          "tip": ""
+        },
+        {
+          "en": "mammal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포유동물",
+          "ex": "What’s unusual about this mammal is that it lays eggs!",
+          "tip": ""
+        },
+        {
+          "en": "beak",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(새의) 부리",
+          "ex": "Plus, it has a very strong beak and claws, which are also useful at mealtimes.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "아멜리의 놀라운 주말",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "coast",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해안",
+          "ex": "This morning, we got on a bus to the southern coast to see some of Iceland’s natural beauty.",
+          "tip": ""
+        },
+        {
+          "en": "clear",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "투명한, 맑은",
+          "ex": "They call it the “Crystal Cave” because the ice is as clear as crystal.",
+          "tip": ""
+        },
+        {
+          "en": "comfortable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "편한, 편안한",
+          "ex": "We had to wear special boots—the least comfortable boots I’ve ever worn—but it was worth it.",
+          "tip": ""
+        },
+        {
+          "en": "worth",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~의 가치가 있는",
+          "ex": "We had to wear special boots—the least comfortable boots I’ve ever worn—but it was worth it.",
+          "tip": ""
+        },
+        {
+          "en": "lagoon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "석호",
+          "ex": "January 3 Today we explored the Jökulsárlón Glacier Lagoon.",
+          "tip": ""
+        },
+        {
+          "en": "melt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "녹다, 녹이다",
+          "ex": "It’s a large lake made from melted glaciers, and the coldest lake I’ve ever visited!",
+          "tip": ""
+        },
+        {
+          "en": "glacier",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빙하",
+          "ex": "January 3 Today we explored the Jökulsárlón Glacier Lagoon.",
+          "tip": ""
+        },
+        {
+          "en": "atmosphere",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대기",
+          "ex": "They occur when the Sun meets certain gases in Earth’s atmosphere.",
+          "tip": ""
+        },
+        {
+          "en": "appear",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "나타나다, 발생하다",
+          "ex": "It’s hard to know when they’ll appear.",
+          "tip": ""
+        },
+        {
+          "en": "incredible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "굉장한, 놀라운",
+          "ex": "It was incredible—a light show put on by nature.",
+          "tip": ""
+        },
+        {
+          "en": "sight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "명소, 관광지",
+          "ex": "Even if we don’t see them, we’ve already seen some of the most amazing sights on the journey.",
+          "tip": ""
+        },
+        {
+          "en": "guide",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안내인, 가이드",
+          "ex": "Exploring ice caves can be dangerous, so we went with a guide.",
+          "tip": ""
+        },
+        {
+          "en": "waterfall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폭포",
+          "ex": "We also saw waterfalls and a black sand beach.",
+          "tip": ""
+        },
+        {
+          "en": "shine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "빛나다, 반짝이다",
+          "ex": "The guide said it was called “Diamond Beach” because the black sand shines like diamonds.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "버뮤다 삼각지대",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "disappear",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "실종되다, 사라지다",
+          "ex": "They thought planes and boats passing through here were likely to disappear.",
+          "tip": ""
+        },
+        {
+          "en": "mystery",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수수께끼, 미스터리",
+          "ex": "The name stuck, and so did the mystery.",
+          "tip": ""
+        },
+        {
+          "en": "theory",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이론, 추측",
+          "ex": "After they disappeared into the Bermuda Triangle, theories had begun to spread that the area was a danger zone.",
+          "tip": ""
+        },
+        {
+          "en": "zone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지역, 구역",
+          "ex": "After they disappeared into the Bermuda Triangle, theories had begun to spread that the area was a danger zone.",
+          "tip": ""
+        },
+        {
+          "en": "responsible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~의 원인이 되는",
+          "ex": "Some people even believed that a giant octopus was responsible!",
+          "tip": ""
+        },
+        {
+          "en": "shipwreck",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "난파, 조난 사고",
+          "ex": "Divers explored the shipwreck in deep water.",
+          "tip": ""
+        },
+        {
+          "en": "crash",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(자동차 충돌·항공기 추락) 사고",
+          "ex": "Some think Fred and Amelia got lost, ran out of fuel, and crashed into the sea.",
+          "tip": ""
+        },
+        {
+          "en": "traffic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교통량",
+          "ex": "It just seems to happen more in the Bermuda Triangle because there’s more traffic.",
+          "tip": ""
+        },
+        {
+          "en": "remains",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잔여물, 잔해",
+          "ex": "So, remains are hard to find, which makes the disappearances seem even more mysterious.",
+          "tip": ""
+        },
+        {
+          "en": "evidence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "증거",
+          "ex": "There is no evidence that the old house is dangerous.",
+          "tip": ""
+        },
+        {
+          "en": "navy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해군",
+          "ex": "In 1945, five US Navy planes, called “Flight 19,” took off from Florida and never came back.",
+          "tip": ""
+        },
+        {
+          "en": "take off",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이륙하다",
+          "ex": "In 1945, five US Navy planes, called “Flight 19,” took off from Florida and never came back.",
+          "tip": ""
+        },
+        {
+          "en": "octopus",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문어",
+          "ex": "Some people even believed that a giant octopus was responsible!",
+          "tip": ""
+        },
+        {
+          "en": "tsunami",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰나미, 해일",
+          "ex": "A huge tsunami hit the coast after the earthquake.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "아멜리아 에어하트",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "land",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "착륙하다",
+          "ex": "Others think they landed on another island and got stuck there.",
+          "tip": ""
+        },
+        {
+          "en": "rusty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "녹슨, 녹투성이의",
+          "ex": "She said, It was a thing of rusty wire and wood and looked not at all interesting.",
+          "tip": ""
+        },
+        {
+          "en": "passenger",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "승객",
+          "ex": "About 10 years later, however, she took her first plane ride as a passenger, flying over Los Angeles for 10 minutes.",
+          "tip": ""
+        },
+        {
+          "en": "record",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기록",
+          "ex": "In 2014, another pilot named Amelia Earhart (no relation) made a record-breaking flight.",
+          "tip": ""
+        },
+        {
+          "en": "navigator",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조종사, 항해사",
+          "ex": "In June 1937, she began her flight from Miami, Florida, with her navigator, Fred Noonan.",
+          "tip": ""
+        },
+        {
+          "en": "continue",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "계속하다",
+          "ex": "They continued their journey across Africa, Asia, and Australia.",
+          "tip": ""
+        },
+        {
+          "en": "head for",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~으로 향하다",
+          "ex": "On July 2, they took off from New Guinea and headed for Howland Island, but the plane never arrived.",
+          "tip": ""
+        },
+        {
+          "en": "search",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찾아보다, 수색하다",
+          "ex": "People searched for Earhart and Noonan for weeks but didn’t find them.",
+          "tip": ""
+        },
+        {
+          "en": "fuel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연료",
+          "ex": "Some think Fred and Amelia got lost, ran out of fuel, and crashed into the sea.",
+          "tip": ""
+        },
+        {
+          "en": "legend",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전설, 전설적인 인물",
+          "ex": "One thing is certain: Amelia Earhart will always be a legend.",
+          "tip": ""
+        },
+        {
+          "en": "due",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~하기로 되어 있는, 예정된",
+          "ex": "On the morning of July 2, 1937, Amelia Earhart was due to land her plane on the tiny island of Howland in the Pacific Ocean.",
+          "tip": ""
+        },
+        {
+          "en": "wire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "철사",
+          "ex": "She said, It was a thing of rusty wire and wood and looked not at all interesting.",
+          "tip": ""
+        },
+        {
+          "en": "stuck",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~에 갇힌",
+          "ex": "Others think they landed on another island and got stuck there.",
+          "tip": ""
+        },
+        {
+          "en": "spy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스파이, 첩자",
+          "ex": "Some people even think that Amelia had been working as a spy and was captured.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "거미 아난시",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "wisdom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지혜, 슬기",
+          "ex": "Take back your wisdom! he said.",
+          "tip": ""
+        },
+        {
+          "en": "laugh at",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 비웃다",
+          "ex": "The people laughed at Anansi because they knew that of all the creatures, he needed wisdom the most.",
+          "tip": ""
+        },
+        {
+          "en": "luck",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "행운, 운",
+          "ex": "So, each person put a bit in his basket and wished him good luck with his search.",
+          "tip": ""
+        },
+        {
+          "en": "jealous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "질투하는, 시기하는",
+          "ex": "Soon his basket was full, but Anansi was worried that someone might be jealous of his wisdom and take it from him.",
+          "tip": ""
+        },
+        {
+          "en": "hide",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨기다",
+          "ex": "He decided to hide it at the top of a tall tree.",
+          "tip": ""
+        },
+        {
+          "en": "tie",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "묶다",
+          "ex": "Once he had tied the basket to the front part of his body, he tried to climb the tree, but it was too difficult.",
+          "tip": ""
+        },
+        {
+          "en": "success",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성공",
+          "ex": "He tried again and again without success.",
+          "tip": ""
+        },
+        {
+          "en": "back",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "등",
+          "ex": "Take back your wisdom! he said.",
+          "tip": ""
+        },
+        {
+          "en": "easily",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "쉽게, 수월하게",
+          "ex": "Anansi put the basket on his back and climbed the tree easily.",
+          "tip": ""
+        },
+        {
+          "en": "collect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "모으다",
+          "ex": "I walked all over the village and collected so much wisdom that I am the wisest creature ever, but my baby son is still wiser than me.",
+          "tip": ""
+        },
+        {
+          "en": "clever",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "영리한",
+          "ex": "Anansi the spider knew that he was very clever, but he also knew he wasn’t wise.",
+          "tip": ""
+        },
+        {
+          "en": "basket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바구니",
+          "ex": "He threw the basket into the air and went home.",
+          "tip": ""
+        },
+        {
+          "en": "without",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~없이",
+          "ex": "He tried again and again without success.",
+          "tip": ""
+        },
+        {
+          "en": "carry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "나르다, 옮기다",
+          "ex": "“Why don’t you carry the basket on your back instead?” his son said.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

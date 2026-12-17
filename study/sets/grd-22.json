@@ -1,0 +1,866 @@
+{
+  "id": "grd-22",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "홀리 축제",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "celebration",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기념 행사",
+          "ex": "The celebration is at the end of winter.",
+          "tip": ""
+        },
+        {
+          "en": "stall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가판대",
+          "ex": "Before the festival, people go to market stalls.",
+          "tip": ""
+        },
+        {
+          "en": "powder",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가루",
+          "ex": "They buy colorful powder and paint.",
+          "tip": ""
+        },
+        {
+          "en": "bonfire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모닥불",
+          "ex": "On the first evening, there are bonfires to start the celebration.",
+          "tip": ""
+        },
+        {
+          "en": "throw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "던지다",
+          "ex": "They throw them into the air.",
+          "tip": ""
+        },
+        {
+          "en": "cover",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "덮다",
+          "ex": "People are covered in pink, yellow, red, orange, and other bright colors!",
+          "tip": ""
+        },
+        {
+          "en": "bright",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "밝은",
+          "ex": "People are covered in pink, yellow, red, orange, and other bright colors!",
+          "tip": ""
+        },
+        {
+          "en": "share",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "나누다",
+          "ex": "They share food and drinks.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "눈 속의 축제",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "carnival",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "축제",
+          "ex": "People sing a special carnival song.",
+          "tip": ""
+        },
+        {
+          "en": "parade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "퍼레이드",
+          "ex": "The Bonhomme leads the parades.",
+          "tip": ""
+        },
+        {
+          "en": "costume",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의상",
+          "ex": "People wear costumes, dance, and play music in the streets.",
+          "tip": ""
+        },
+        {
+          "en": "fireworks",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불꽃놀이",
+          "ex": "There are fireworks, too.",
+          "tip": ""
+        },
+        {
+          "en": "preparation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "준비",
+          "ex": "Preparations for the carnival take a whole year.",
+          "tip": ""
+        },
+        {
+          "en": "sculpture",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조각품",
+          "ex": "There is a competition for beautiful sculptures made of snow and ice.",
+          "tip": ""
+        },
+        {
+          "en": "mascot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마스코트",
+          "ex": "The carnival mascot is the Bonhomme, a large snowman.",
+          "tip": ""
+        },
+        {
+          "en": "lucky",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "운이 좋은",
+          "ex": "If you are lucky, you will meet the Bonhomme! [Guess What!] The ice palace in Quebec is built in a different design every year.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "새해 전 날의 전통들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tradition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전통",
+          "ex": "It is a family tradition to eat together on New Year's Day.",
+          "tip": ""
+        },
+        {
+          "en": "midnight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자정",
+          "ex": "The fireworks started at midnight.",
+          "tip": ""
+        },
+        {
+          "en": "wish",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소망",
+          "ex": "These balloons have people’s wishes for the new year.",
+          "tip": ""
+        },
+        {
+          "en": "block",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(도시의) 블록",
+          "ex": "People walk around the block with an empty suitcase.",
+          "tip": ""
+        },
+        {
+          "en": "empty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비어 있는",
+          "ex": "People walk around the block with an empty suitcase.",
+          "tip": ""
+        },
+        {
+          "en": "suitcase",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여행 가방",
+          "ex": "People walk around the block with an empty suitcase.",
+          "tip": ""
+        },
+        {
+          "en": "drop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떨어뜨리다",
+          "ex": "People drop a scoop of ice cream on the floor.",
+          "tip": ""
+        },
+        {
+          "en": "scoop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "한 숟갈",
+          "ex": "People drop a scoop of ice cream on the floor.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "하늘에서의 저녁 식사",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "serve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "제공하다",
+          "ex": "They serve food at 50 meters above the ground.",
+          "tip": ""
+        },
+        {
+          "en": "order",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "주문하다",
+          "ex": "Do you order from a menu?",
+          "tip": ""
+        },
+        {
+          "en": "menu",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "메뉴",
+          "ex": "Do you order from a menu?",
+          "tip": ""
+        },
+        {
+          "en": "waiter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "종업원",
+          "ex": "Then, a waiter or waitress brings food to each person.",
+          "tip": ""
+        },
+        {
+          "en": "check",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "계산서",
+          "ex": "Your mom was probably happy to get the check and go home!",
+          "tip": ""
+        },
+        {
+          "en": "plate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "접시",
+          "ex": "She was happy because no glasses or plates fell off the table.",
+          "tip": ""
+        },
+        {
+          "en": "favorite",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가장 좋아하는",
+          "ex": "No, I like being on the ground with a burger in my hand at my favorite fast-food restaurant.",
+          "tip": ""
+        },
+        {
+          "en": "fast food",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "패스트푸드",
+          "ex": "No, I like being on the ground with a burger in my hand at my favorite fast-food restaurant.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "사람들이 음식을 먹는 방법",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "knife",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "칼",
+          "ex": "Long ago, people ate with only a knife.",
+          "tip": ""
+        },
+        {
+          "en": "chopsticks",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "젓가락",
+          "ex": "Many people use chopsticks to eat.",
+          "tip": ""
+        },
+        {
+          "en": "shell",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "껍데기",
+          "ex": "Early humans used shells or animal horns to make spoons thousands of years ago.",
+          "tip": ""
+        },
+        {
+          "en": "horn",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뿔",
+          "ex": "Early humans used shells or animal horns to make spoons thousands of years ago.",
+          "tip": ""
+        },
+        {
+          "en": "pick up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "들어올리다",
+          "ex": "Chopsticks are good for picking up rice and noodles from a bowl.",
+          "tip": ""
+        },
+        {
+          "en": "noodle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "면",
+          "ex": "Chopsticks are good for picking up rice and noodles from a bowl.",
+          "tip": ""
+        },
+        {
+          "en": "bowl",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(우묵한) 그릇",
+          "ex": "Chopsticks are good for picking up rice and noodles from a bowl.",
+          "tip": ""
+        },
+        {
+          "en": "skill",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기술",
+          "ex": "Eating foods with your hand is a skill.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "다양한 음식",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "national",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "국가의; 전 국민의",
+          "ex": "Pierogi has been a national dish of Poland since the 1200s.",
+          "tip": ""
+        },
+        {
+          "en": "dish",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요리",
+          "ex": "Ceviche is a famous dish in Peru.",
+          "tip": ""
+        },
+        {
+          "en": "dumpling",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "만두",
+          "ex": "They’re dumplings filled with many different things, such as cheese and potatoes or meat.",
+          "tip": ""
+        },
+        {
+          "en": "filling",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(요리의) 소",
+          "ex": "Pierogi can even have sweet fillings, like blueberries.",
+          "tip": ""
+        },
+        {
+          "en": "stick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "막대기",
+          "ex": "Satay is meat, such as chicken or rabbit, on a stick.",
+          "tip": ""
+        },
+        {
+          "en": "spicy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매운",
+          "ex": "People like to eat satay with sweet or spicy sauces.",
+          "tip": ""
+        },
+        {
+          "en": "tasty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "맛있는",
+          "ex": "It’s very tasty.",
+          "tip": ""
+        },
+        {
+          "en": "fresh",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "신선한",
+          "ex": "It’s a very fresh and healthy food.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "우리 마을의 자전거 경주",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "during",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~동안",
+          "ex": "That's during our summer vacation.",
+          "tip": ""
+        },
+        {
+          "en": "enter",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "참가하다",
+          "ex": "Let’s enter the race together.",
+          "tip": ""
+        },
+        {
+          "en": "mass",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대규모의",
+          "ex": "It's a mass start event.",
+          "tip": ""
+        },
+        {
+          "en": "racer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경주 참가자",
+          "ex": "A lot of the racers are very fast.",
+          "tip": ""
+        },
+        {
+          "en": "simultaneously",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "동시에",
+          "ex": "All the racers start simultaneously and race to the finish point.",
+          "tip": ""
+        },
+        {
+          "en": "impossible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불가능한",
+          "ex": "Practice makes the impossible possible.",
+          "tip": ""
+        },
+        {
+          "en": "cross",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "건너다",
+          "ex": "Maybe I’ll be the first person to cross the finish line!",
+          "tip": ""
+        },
+        {
+          "en": "finish line",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "결승선",
+          "ex": "Maybe I’ll be the first person to cross the finish line!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "태권도",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "mind",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정신",
+          "ex": "They learn to use the mind for each movement.",
+          "tip": ""
+        },
+        {
+          "en": "movement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "움직임",
+          "ex": "They learn to use the mind for each movement.",
+          "tip": ""
+        },
+        {
+          "en": "fight",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "겨루다",
+          "ex": "Taekwondo is a sport because two people fight and there’s a winner of the match.",
+          "tip": ""
+        },
+        {
+          "en": "train",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "훈련하다",
+          "ex": "People train for years to get ready for big championships, including the Olympics.",
+          "tip": ""
+        },
+        {
+          "en": "get ready",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "준비를 하다",
+          "ex": "People train for years to get ready for big championships, including the Olympics.",
+          "tip": ""
+        },
+        {
+          "en": "champion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "챔피언",
+          "ex": "To become an Olympic champion, you must work very hard and never give up.",
+          "tip": ""
+        },
+        {
+          "en": "give up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "포기하다",
+          "ex": "To become an Olympic champion, you must work very hard and never give up.",
+          "tip": ""
+        },
+        {
+          "en": "confident",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "자신감 있는",
+          "ex": "I am stronger and more confident than before.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "아이스 댄서들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "junior",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "주니어의",
+          "ex": "Paulo and Laura are Portugal’s junior ice dancing champions.",
+          "tip": ""
+        },
+        {
+          "en": "moment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지금",
+          "ex": "Are you training at the moment?",
+          "tip": ""
+        },
+        {
+          "en": "practice",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "연습하다",
+          "ex": "Then, after school we practice again for two hours!",
+          "tip": ""
+        },
+        {
+          "en": "competition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대회",
+          "ex": "Are you excited about the competition?",
+          "tip": ""
+        },
+        {
+          "en": "coach",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코치",
+          "ex": "Our coach is teaching us new things for the competition.",
+          "tip": ""
+        },
+        {
+          "en": "difficult",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "어려운",
+          "ex": "They’re very difficult.",
+          "tip": ""
+        },
+        {
+          "en": "skate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "스케이트를 타다",
+          "ex": "What music are you skating to?",
+          "tip": ""
+        },
+        {
+          "en": "good luck",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "행운을 빌다",
+          "ex": "Well, good luck!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "축구공 모양의 집",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cottage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "작은 집",
+          "ex": "In a house or a cottage?",
+          "tip": ""
+        },
+        {
+          "en": "earthquake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지진",
+          "ex": "They keep people safe in an earthquake or a flood.",
+          "tip": ""
+        },
+        {
+          "en": "flood",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "홍수",
+          "ex": "They keep people safe in an earthquake or a flood.",
+          "tip": ""
+        },
+        {
+          "en": "floor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "층",
+          "ex": "There are also bigger houses with three floors.",
+          "tip": ""
+        },
+        {
+          "en": "ladder",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사다리",
+          "ex": "You climb a ladder to get into bed.",
+          "tip": ""
+        },
+        {
+          "en": "basement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지하층",
+          "ex": "The soccer ball houses don't have basements or balconies.",
+          "tip": ""
+        },
+        {
+          "en": "balcony",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발코니",
+          "ex": "The soccer ball houses don't have basements or balconies.",
+          "tip": ""
+        },
+        {
+          "en": "lie",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "눕다",
+          "ex": "The dog likes to lie in the sun.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "국제 우주 정거장(ISS)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "routine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일과",
+          "ex": "What's your routine?",
+          "tip": ""
+        },
+        {
+          "en": "relax",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휴식을 취하다",
+          "ex": "You probably get up, go to school, relax, and then go to bed.",
+          "tip": ""
+        },
+        {
+          "en": "take a bath",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "목욕하다",
+          "ex": "I take a bath before bed.",
+          "tip": ""
+        },
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠다니다",
+          "ex": "In space, everything floats.",
+          "tip": ""
+        },
+        {
+          "en": "package",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(포장용) 상자",
+          "ex": "Scientists eat food from packages because food doesn't stay on plates.",
+          "tip": ""
+        },
+        {
+          "en": "space shuttle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주 왕복선",
+          "ex": "Sometimes, space shuttles bring fruit and vegetables from Earth.",
+          "tip": ""
+        },
+        {
+          "en": "machine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기계",
+          "ex": "They use special machines to exercise.",
+          "tip": ""
+        },
+        {
+          "en": "fasten",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "고정시키다",
+          "ex": "They must fasten themselves to the floor or the wall so they stay in one place.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "바르셀로나로 오세요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lively",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "활기 넘치는",
+          "ex": "It's a lively city with lots to see and do.",
+          "tip": ""
+        },
+        {
+          "en": "fantastic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "환상적인",
+          "ex": "Here are some fantastic places you must see!",
+          "tip": ""
+        },
+        {
+          "en": "downtown",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시내",
+          "ex": "It's just ten minutes from downtown.",
+          "tip": ""
+        },
+        {
+          "en": "church",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교회",
+          "ex": "The Sagrada Familia is the largest church in Barcelona.",
+          "tip": ""
+        },
+        {
+          "en": "finished",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "완성된",
+          "ex": "Workers started building it 130 years ago, and it's still not finished!",
+          "tip": ""
+        },
+        {
+          "en": "attraction",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "명소",
+          "ex": "It's the most popular tourist attraction in Spain.",
+          "tip": ""
+        },
+        {
+          "en": "ride",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여정",
+          "ex": "You can take a boat ride on the lake.",
+          "tip": ""
+        },
+        {
+          "en": "indoor",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "실내의",
+          "ex": "There are several museums, a zoo, a large indoor garden, and even a castle in the park!",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

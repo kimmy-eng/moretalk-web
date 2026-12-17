@@ -1,0 +1,1406 @@
+{
+ "id": "lv-16",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~16",
+ "title": "리딩 핵심 단어 (Unit 1~16)",
+ "short": "리딩 단어 16",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "가장 달콤한 직업",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sweet tooth",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "단것을 좋아함",
+     "ex": "Do you have a sweet tooth?",
+     "tip": ""
+    },
+    {
+     "en": "perfect",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "완벽한, 꼭 알맞은",
+     "ex": "Then there is a perfect job for you: chocolate taster!",
+     "tip": ""
+    },
+    {
+     "en": "professional",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "전문적인",
+     "ex": "What do professional chocolate tasters do?",
+     "tip": ""
+    },
+    {
+     "en": "crisp",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "바삭바삭한",
+     "ex": "If a chocolate bar does not sound crisp, it may not be fresh.",
+     "tip": ""
+    },
+    {
+     "en": "appeal",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "관심을 끌다, 매력적이다",
+     "ex": "Do normal jobs not appeal to you?",
+     "tip": ""
+    },
+    {
+     "en": "hire",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "고용하다",
+     "ex": "The shop hires two new workers.",
+     "tip": ""
+    },
+    {
+     "en": "melt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "녹다",
+     "ex": "First, they look at the color of the chocolate, smell it, and feel how it melts in the mouth.",
+     "tip": ""
+    },
+    {
+     "en": "spit out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "내뱉다",
+     "ex": "The baby spits out the food.",
+     "tip": ""
+    },
+    {
+     "en": "quality",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "질, 품질",
+     "ex": "Their most important job is to find low-quality chocolate.",
+     "tip": ""
+    },
+    {
+     "en": "fresh",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "신선한",
+     "ex": "If a chocolate bar does not sound crisp, it may not be fresh.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "나의 꿈의 직업",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "veterinarian",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수의사",
+     "ex": "Many veterinarians care for pets.",
+     "tip": ""
+    },
+    {
+     "en": "zookeeper",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "동물원 사육사",
+     "ex": "Some zookeepers train animals, too.",
+     "tip": ""
+    },
+    {
+     "en": "career",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "직업, 경력",
+     "ex": "Being a zookeeper is another possible career.",
+     "tip": ""
+    },
+    {
+     "en": "wild",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "야생의",
+     "ex": "Some of them specialize in farm animals or wild animals.",
+     "tip": ""
+    },
+    {
+     "en": "be paid",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보수를 받다",
+     "ex": "Dog walkers are paid by owners to walk their dogs.",
+     "tip": ""
+    },
+    {
+     "en": "take care of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 돌보다",
+     "ex": "She takes care of her garden.",
+     "tip": ""
+    },
+    {
+     "en": "specialize in",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 전문으로 하다",
+     "ex": "Some of them specialize in farm animals or wild animals.",
+     "tip": ""
+    },
+    {
+     "en": "be responsible for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 책임이 있다",
+     "ex": "Zookeepers are responsible for the feeding and daily care of zoo animals.",
+     "tip": ""
+    },
+    {
+     "en": "goal",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목표",
+     "ex": "We wrote about our future dreams and goals.",
+     "tip": ""
+    },
+    {
+     "en": "feeding",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "먹이 주기",
+     "ex": "Zookeepers are responsible for the feeding and daily care of zoo animals.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "피자의 역사",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "flat",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "납작한, 평평한",
+     "ex": "She saw people eating flat bread on the streets.",
+     "tip": ""
+    },
+    {
+     "en": "flag",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기, 깃발, 국기",
+     "ex": "He used toppings that had the three colors of the Italian flag: tomatoes, mozzarella cheese, and basil.",
+     "tip": ""
+    },
+    {
+     "en": "meal",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "식사, 음식",
+     "ex": "This cheap meal was popular in Rome and Egypt, too.",
+     "tip": ""
+    },
+    {
+     "en": "modern",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "현대의",
+     "ex": "It was the first modern pizza.",
+     "tip": ""
+    },
+    {
+     "en": "originally",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "원래",
+     "ex": "Most people think pizza is originally from Italy.",
+     "tip": ""
+    },
+    {
+     "en": "bake",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(음식을) 굽다",
+     "ex": "Then, they baked it.",
+     "tip": ""
+    },
+    {
+     "en": "sell",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "팔다",
+     "ex": "It was sold on the streets to the poor.",
+     "tip": ""
+    },
+    {
+     "en": "be honored",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영광스럽다",
+     "ex": "The baker was honored, so he made a special pizza.",
+     "tip": ""
+    },
+    {
+     "en": "herb",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "허브",
+     "ex": "They put herbs, spices, and oil on top of flat bread.",
+     "tip": ""
+    },
+    {
+     "en": "spice",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "양념, 향신료",
+     "ex": "They put herbs, spices, and oil on top of flat bread.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "샴페인 샤워",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "bubbly",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "거품이 많은",
+     "ex": "People often celebrate special occasions with this bubbly wine.",
+     "tip": ""
+    },
+    {
+     "en": "athlete",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "운동 선수",
+     "ex": "You have probably seen many athletes spray champagne everywhere after winning a game.",
+     "tip": ""
+    },
+    {
+     "en": "race car driver",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자동차 경주 선수",
+     "ex": "Race car drivers often spray champagne on crowds to celebrate their victories.",
+     "tip": ""
+    },
+    {
+     "en": "celebrate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "축하하다, 기념하다",
+     "ex": "People often celebrate special occasions with this bubbly wine.",
+     "tip": ""
+    },
+    {
+     "en": "crowd",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "군중, 관중",
+     "ex": "Race car drivers often spray champagne on crowds to celebrate their victories.",
+     "tip": ""
+    },
+    {
+     "en": "tradition",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전통",
+     "ex": "Like all great traditions, it started by accident.",
+     "tip": ""
+    },
+    {
+     "en": "by accident",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "우연히",
+     "ex": "Like all great traditions, it started by accident.",
+     "tip": ""
+    },
+    {
+     "en": "award ceremony",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시상식",
+     "ex": "During the award ceremony, he was so thrilled that he accidently shook the bottle of champagne.",
+     "tip": ""
+    },
+    {
+     "en": "victory",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "승리",
+     "ex": "Race car drivers often spray champagne on crowds to celebrate their victories.",
+     "tip": ""
+    },
+    {
+     "en": "various",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "다양한",
+     "ex": "Since then, champagne showers have become a tradition for champions in various sports.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "에펠탑",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "landmark",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "랜드마크, 주요 지형지물",
+     "ex": "The tower is one of the most famous landmarks in the world.",
+     "tip": ""
+    },
+    {
+     "en": "story",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(건물의) 층",
+     "ex": "It is about the height of an 80-story building.",
+     "tip": ""
+    },
+    {
+     "en": "structure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구조물",
+     "ex": "For many years, it was the world’s tallest structure.",
+     "tip": ""
+    },
+    {
+     "en": "communications",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "통신 (수단)",
+     "ex": "But the tower was used for communications then.",
+     "tip": ""
+    },
+    {
+     "en": "broadcast",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "방송하다",
+     "ex": "The antenna at the top is still used to broadcast French television and radio.",
+     "tip": ""
+    },
+    {
+     "en": "select",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "선택하다",
+     "ex": "Out of 107 proposals, the design of Gustave Eiffel was selected.",
+     "tip": ""
+    },
+    {
+     "en": "be proud of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 자랑스러워하다",
+     "ex": "The people of Paris are proud of it.",
+     "tip": ""
+    },
+    {
+     "en": "tear down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(건물 등을) 허물다",
+     "ex": "They tear down the old building.",
+     "tip": ""
+    },
+    {
+     "en": "proposal",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "제안",
+     "ex": "Out of 107 proposals, the design of Gustave Eiffel was selected.",
+     "tip": ""
+    },
+    {
+     "en": "useful",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "유용한",
+     "ex": "It was useful for the telegraph and telephone.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "태평양 횡단 여행",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "adventure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "모험",
+     "ex": "He is a businessman and great adventurer.",
+     "tip": ""
+    },
+    {
+     "en": "destination",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목적지",
+     "ex": "Their destination was Los Angeles.",
+     "tip": ""
+    },
+    {
+     "en": "fuel",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연료",
+     "ex": "They lost two-thirds of their fuel.",
+     "tip": ""
+    },
+    {
+     "en": "miss",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "놓치다, (목표에) 도달하지 못하 다",
+     "ex": "They missed their goal but still became the first people to cross the Pacific Ocean in a hot-air balloon.",
+     "tip": ""
+    },
+    {
+     "en": "work",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "작동하다",
+     "ex": "How do hot-air balloons work?",
+     "tip": ""
+    },
+    {
+     "en": "rise",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "올라가다",
+     "ex": "So pilots turn up the burners to heat the air inside the balloon to rise.",
+     "tip": ""
+    },
+    {
+     "en": "drop",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "떨어지다, 낙하하다",
+     "ex": "To drop, pilots turn down the heat.",
+     "tip": ""
+    },
+    {
+     "en": "go wrong",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잘못되다",
+     "ex": "At first, everything went wrong.",
+     "tip": ""
+    },
+    {
+     "en": "lose",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잃다",
+     "ex": "They lost two-thirds of their fuel.",
+     "tip": ""
+    },
+    {
+     "en": "cross",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "건너다, 횡단하다",
+     "ex": "They missed their goal but still became the first people to cross the Pacific Ocean in a hot-air balloon.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "러시모어 산",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "president",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대통령",
+     "ex": "The president gave a short speech.",
+     "tip": ""
+    },
+    {
+     "en": "monument",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기념물",
+     "ex": "People wanted a monument for the country.",
+     "tip": ""
+    },
+    {
+     "en": "sculpture",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조각품",
+     "ex": "Each sculpture is 18 meters high.",
+     "tip": ""
+    },
+    {
+     "en": "sculptor",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조각가",
+     "ex": "He was a sculptor.",
+     "tip": ""
+    },
+    {
+     "en": "impressive",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "인상적인",
+     "ex": "It is one of the most impressive monuments in the world.",
+     "tip": ""
+    },
+    {
+     "en": "feature",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~이 특징이다",
+     "ex": "The hotel features a big pool.",
+     "tip": ""
+    },
+    {
+     "en": "carve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조각하다, 새기다",
+     "ex": "More than 400 workers helped carve the sculptures.",
+     "tip": ""
+    },
+    {
+     "en": "remove",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "제거하다",
+     "ex": "During that time, 450,000 tons of stone were removed from the mountain.",
+     "tip": ""
+    },
+    {
+     "en": "pick",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "고르다, 선택하다",
+     "ex": "Mount Rushmore was picked because the rock could be easily carved.",
+     "tip": ""
+    },
+    {
+     "en": "giant",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "거대한",
+     "ex": "They decided to make a giant sculpture in a mountain.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "아시아에 온 걸 환영합니다!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "continent",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대륙",
+     "ex": "What are the seven continents?",
+     "tip": ""
+    },
+    {
+     "en": "Antarctica",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "남극 대륙",
+     "ex": "They are Asia, Africa, Europe, North America, South America, Australia, and Antarctica.",
+     "tip": ""
+    },
+    {
+     "en": "population",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인구",
+     "ex": "It has the second largest population.",
+     "tip": ""
+    },
+    {
+     "en": "border",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "국경",
+     "ex": "It is in the Himalayas on the border of Tibet and Nepal.",
+     "tip": ""
+    },
+    {
+     "en": "stretch",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "뻗어있다",
+     "ex": "The Great Wall of China stretches more than 8,000 kilometers.",
+     "tip": ""
+    },
+    {
+     "en": "billion",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "10억",
+     "ex": "More than four billion people live in Asia.",
+     "tip": ""
+    },
+    {
+     "en": "one-third",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "3분의 1",
+     "ex": "It covers one-third of the total land on Earth.",
+     "tip": ""
+    },
+    {
+     "en": "railroad",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "철도",
+     "ex": "You can find the world’s longest wall and railroad in Asia, too.",
+     "tip": ""
+    },
+    {
+     "en": "cover",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(어떤 지역에) 걸쳐 있다",
+     "ex": "It covers one-third of the total land on Earth.",
+     "tip": ""
+    },
+    {
+     "en": "mean",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "의미하다",
+     "ex": "This means that three out of every five of the world’s population live in Asia.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "미래의 교통수단",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "transportation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "교통 수단",
+     "ex": "Future transportation will rely on technology.",
+     "tip": ""
+    },
+    {
+     "en": "self-driving car",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자율주행 차",
+     "ex": "Self-driving cars will be a big part of the future.",
+     "tip": ""
+    },
+    {
+     "en": "passenger",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "승객",
+     "ex": "So passengers can read, sleep, or do anything else.",
+     "tip": ""
+    },
+    {
+     "en": "decade",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "10년",
+     "ex": "People have dreamed about them for decades.",
+     "tip": ""
+    },
+    {
+     "en": "transport",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "수송하다",
+     "ex": "Hyperloops will transport people, too.",
+     "tip": ""
+    },
+    {
+     "en": "program",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "프로그램을 짜다[설정하다]",
+     "ex": "He gets into his car and programs the built-in computer.",
+     "tip": ""
+    },
+    {
+     "en": "built-in",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "내장된",
+     "ex": "He gets into his car and programs the built-in computer.",
+     "tip": ""
+    },
+    {
+     "en": "rely on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 의존하다",
+     "ex": "Future transportation will rely on technology.",
+     "tip": ""
+    },
+    {
+     "en": "technology",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(과학)기술",
+     "ex": "Future transportation will rely on technology.",
+     "tip": ""
+    },
+    {
+     "en": "imagine",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "상상하다",
+     "ex": "Imagine traveling from Los Angeles to San Francisco in only half an hour.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "도움 손",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "artificial",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "인공의",
+     "ex": "The i-LIMB is an artificial hand.",
+     "tip": ""
+    },
+    {
+     "en": "lifelike",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "실물과 똑같은",
+     "ex": "It has five lifelike fingers that are controlled by a person’s mind and muscles.",
+     "tip": ""
+    },
+    {
+     "en": "mind",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "마음, 정신, 생각",
+     "ex": "It has five lifelike fingers that are controlled by a person’s mind and muscles.",
+     "tip": ""
+    },
+    {
+     "en": "muscle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "근육",
+     "ex": "Then, the i-LIMB follows electrical signals sent by his brain to the muscles in his arm.",
+     "tip": ""
+    },
+    {
+     "en": "be disappointed",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "실망하다, 낙담하다",
+     "ex": "I was disappointed with the result.",
+     "tip": ""
+    },
+    {
+     "en": "contact",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "연락하다",
+     "ex": "Then, he contacted the maker, Touch Bionics.",
+     "tip": ""
+    },
+    {
+     "en": "function",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기능하다",
+     "ex": "It functions like a human hand.",
+     "tip": ""
+    },
+    {
+     "en": "crush",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "찌그러뜨리다",
+     "ex": "He can pick up a paper cup without crushing it.",
+     "tip": ""
+    },
+    {
+     "en": "be controlled by",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 의해 조절되다",
+     "ex": "It has five lifelike fingers that are controlled by a person’s mind and muscles.",
+     "tip": ""
+    },
+    {
+     "en": "follow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "따르다, 따라 하다",
+     "ex": "Then, the i-LIMB follows electrical signals sent by his brain to the muscles in his arm.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "엄청난 회오리바람이다!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "tornado",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "토네이도, 회오리바람",
+     "ex": "A tornado is coming!",
+     "tip": ""
+    },
+    {
+     "en": "odd",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "이상한",
+     "ex": "Dark clouds are turning an odd greenish color.",
+     "tip": ""
+    },
+    {
+     "en": "shelter",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "피난처, 대피소",
+     "ex": "People rush for shelter.",
+     "tip": ""
+    },
+    {
+     "en": "funnel",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "깔때기",
+     "ex": "It looks like a giant funnel.",
+     "tip": ""
+    },
+    {
+     "en": "vacuum cleaner",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "진공청소기",
+     "ex": "Twisters act like giant vacuum cleaners as they move.",
+     "tip": ""
+    },
+    {
+     "en": "spin",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(빙빙) 돌다, 회전하다",
+     "ex": "The clouds begin to spin like a top.",
+     "tip": ""
+    },
+    {
+     "en": "swirl",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(빠르게) 빙빙 돌다, 소용돌이 치다",
+     "ex": "Winds swirl very fast in a tornado.",
+     "tip": ""
+    },
+    {
+     "en": "suck up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "빨아올리다",
+     "ex": "They can suck up everything in their paths.",
+     "tip": ""
+    },
+    {
+     "en": "rush",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "급히 움직이다",
+     "ex": "People rush for shelter.",
+     "tip": ""
+    },
+    {
+     "en": "include",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "포함하다",
+     "ex": "It includes the states of Texas, Oklahoma, Kansas, and Nebraska.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "식물과 동물",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "cotton",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목화, 솜, 면",
+     "ex": "Do you have clothes made from cotton?",
+     "tip": ""
+    },
+    {
+     "en": "wooden",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "나무로 된, 목재의",
+     "ex": "Are you sitting in a wooden chair or holding a wooden pencil?",
+     "tip": ""
+    },
+    {
+     "en": "stem",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "줄기",
+     "ex": "In fact, we eat all parts of plants: fruits, leaves, stems, roots, and even seeds.",
+     "tip": ""
+    },
+    {
+     "en": "fleece",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "양털",
+     "ex": "Wool is made from a sheep’s fleece.",
+     "tip": ""
+    },
+    {
+     "en": "leather",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가죽",
+     "ex": "Shoes and gloves are often made of leather, which is made from animal skins.",
+     "tip": ""
+    },
+    {
+     "en": "hold",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잡고[들고, 쥐고] 있다",
+     "ex": "Are you sitting in a wooden chair or holding a wooden pencil?",
+     "tip": ""
+    },
+    {
+     "en": "depend on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 의존하다",
+     "ex": "We depend on plants and animals in many ways.",
+     "tip": ""
+    },
+    {
+     "en": "breathe in",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "숨을 들이쉬다",
+     "ex": "Every time we breathe in, we take in a gas called oxygen that comes from plants.",
+     "tip": ""
+    },
+    {
+     "en": "furniture",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가구",
+     "ex": "We use wood to build houses and to make furniture, too.",
+     "tip": ""
+    },
+    {
+     "en": "oxygen",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "산소",
+     "ex": "Every time we breathe in, we take in a gas called oxygen that comes from plants.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 13",
+   "name": "우리 태양계",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "planet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "행성",
+     "ex": "Jupiter is the largest planet.",
+     "tip": ""
+    },
+    {
+     "en": "solar system",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "태양계",
+     "ex": "There are eight planets in our solar system.",
+     "tip": ""
+    },
+    {
+     "en": "dust",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "먼지",
+     "ex": "The rings are mostly made of dust and ice.",
+     "tip": ""
+    },
+    {
+     "en": "orbit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(다른 천체의) 궤도를 돌다",
+     "ex": "They all orbit the sun.",
+     "tip": ""
+    },
+    {
+     "en": "last",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "계속되다",
+     "ex": "It has huge dust storms that can last for months.",
+     "tip": ""
+    },
+    {
+     "en": "have in common",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "공통적으로 가지고 있다",
+     "ex": "The sisters have a lot in common.",
+     "tip": ""
+    },
+    {
+     "en": "be known for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~으로 유명하다",
+     "ex": "Saturn is known for its thousands of beautiful rings.",
+     "tip": ""
+    },
+    {
+     "en": "be divided into",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~로 나누어지다",
+     "ex": "The planets can be divided into the inner planets and the outer planets.",
+     "tip": ""
+    },
+    {
+     "en": "farthest",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "가장 먼",
+     "ex": "They are the farthest from the sun.",
+     "tip": ""
+    },
+    {
+     "en": "surface",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "표면",
+     "ex": "They are small and all have rocky surfaces.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 14",
+   "name": "우주에서의 생활",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "astronaut",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주 비행사",
+     "ex": "Astronauts sleep in special sleeping bags.",
+     "tip": ""
+    },
+    {
+     "en": "spacesuit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주복",
+     "ex": "Astronauts wear spacesuits that have various functions.",
+     "tip": ""
+    },
+    {
+     "en": "spacecraft",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주선",
+     "ex": "A spacesuit is like a personal mini-spacecraft.",
+     "tip": ""
+    },
+    {
+     "en": "gravity",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "중력",
+     "ex": "There is no gravity in space, so everything floats.",
+     "tip": ""
+    },
+    {
+     "en": "lift off",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이륙하다; (우주선의) 발사",
+     "ex": "The rocket lifts off at noon.",
+     "tip": ""
+    },
+    {
+     "en": "float",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(물 위나 공중에서) 떠다니다",
+     "ex": "The straws keep the drinks from floating out.",
+     "tip": ""
+    },
+    {
+     "en": "attach",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "붙이다, 부착하다",
+     "ex": "They attach the bags to a floor or wall with straps.",
+     "tip": ""
+    },
+    {
+     "en": "strap down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "줄로 묶다",
+     "ex": "They strap down the boxes in the truck.",
+     "tip": ""
+    },
+    {
+     "en": "personal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "개인의, 개인적인",
+     "ex": "A spacesuit is like a personal mini-spacecraft.",
+     "tip": ""
+    },
+    {
+     "en": "available",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "이용[사용]할 수 있는",
+     "ex": "Drinks are also available with special straws.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 15",
+   "name": "이상한 목격",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "human",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인간",
+     "ex": "It looks like a large human.",
+     "tip": ""
+    },
+    {
+     "en": "creature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "생물, 동물",
+     "ex": "The giant creature was almost three meters high.",
+     "tip": ""
+    },
+    {
+     "en": "legendary",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "전설적인",
+     "ex": "Bigfoot is a legendary creature that lives in the forests of North America.",
+     "tip": ""
+    },
+    {
+     "en": "footprint",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "발자국",
+     "ex": "Years ago, a few people found huge footprints in the snow.",
+     "tip": ""
+    },
+    {
+     "en": "hairy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "털이 많은",
+     "ex": "But it has a hairy body.",
+     "tip": ""
+    },
+    {
+     "en": "mysterious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "신비한, 불가사의한",
+     "ex": "There are other mysterious creatures around the world.",
+     "tip": ""
+    },
+    {
+     "en": "dinosaur-like",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "공룡 같은",
+     "ex": "Some people believe Nessie, a dinosaur-like monster, lives there.",
+     "tip": ""
+    },
+    {
+     "en": "exist",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "존재하다",
+     "ex": "Some people believe Bigfoot exists.",
+     "tip": ""
+    },
+    {
+     "en": "cross",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "건너다",
+     "ex": "Suddenly, he saw something crossing the road.",
+     "tip": ""
+    },
+    {
+     "en": "clear",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "분명한, 또렷한",
+     "ex": "But none of the pictures is very clear.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 16",
+   "name": "페루의 나스카 라인",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "straight",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "똑바른, 곧은",
+     "ex": "In total, there are over 800 straight lines, 300 geometric figures, and 70 drawings of animals and plants.",
+     "tip": ""
+    },
+    {
+     "en": "geometric figure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기하학적 도형",
+     "ex": "In total, there are over 800 straight lines, 300 geometric figures, and 70 drawings of animals and plants.",
+     "tip": ""
+    },
+    {
+     "en": "desert",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사막",
+     "ex": "In 1930, some people were flying over the Nazca Desert in Peru.",
+     "tip": ""
+    },
+    {
+     "en": "figure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "모양, 모습, 도형",
+     "ex": "There is also a human figure that looks like an astronaut!",
+     "tip": ""
+    },
+    {
+     "en": "calendar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "달력",
+     "ex": "Some people think that the Nazca Lines are a giant calendar.",
+     "tip": ""
+    },
+    {
+     "en": "alien",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "외계인",
+     "ex": "Some people claim that aliens made them.",
+     "tip": ""
+    },
+    {
+     "en": "religious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "종교적인",
+     "ex": "Others believe that they had a religious purpose.",
+     "tip": ""
+    },
+    {
+     "en": "survive",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "살아남다, 존속하다",
+     "ex": "They have survived until today because the desert almost never gets rain.",
+     "tip": ""
+    },
+    {
+     "en": "stony",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "돌이 많은, 돌투성이의",
+     "ex": "There were huge lines, shapes, and drawings on the stony desert floor.",
+     "tip": ""
+    },
+    {
+     "en": "claim",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(~이 사실이라고) 주장하다",
+     "ex": "Some people claim that aliens made them.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

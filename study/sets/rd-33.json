@@ -1,0 +1,219 @@
+{
+  "id": "rd-33",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "예술가, 발명가, 과학자",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "artist", "ipa": "", "pos": "명사", "ko": "예술가", "ex": "The artist paints a big picture.", "tip": "" },
+        { "en": "inventor", "ipa": "", "pos": "명사", "ko": "발명가", "ex": "The inventor made a new robot.", "tip": "비슷한 말: maker" },
+        { "en": "scientist", "ipa": "", "pos": "명사", "ko": "과학자", "ex": "A scientist studies plants and animals.", "tip": "" },
+        { "en": "life", "ipa": "", "pos": "명사", "ko": "삶, 생활", "ex": "My life is happy and busy.", "tip": "" },
+        { "en": "make art", "say": "make art", "ipa": "", "pos": "표현", "ko": "예술품을 만들다", "ex": "We make art in class on Fridays.", "tip": "" },
+        { "en": "invent", "ipa": "", "pos": "동사", "ko": "발명하다", "ex": "They invent new games every year.", "tip": "명사형: invention" },
+        { "en": "discover", "ipa": "", "pos": "동사", "ko": "발견하다", "ex": "I want to discover a new star.", "tip": "비슷한 말: find out" },
+        { "en": "people", "ipa": "", "pos": "명사", "ko": "사람들", "ex": "Many people visit the museum.", "tip": "" },
+        { "en": "beautiful", "ipa": "", "pos": "형용사", "ko": "아름다운", "ex": "The garden is beautiful in spring.", "tip": "비슷한 말: pretty" },
+        { "en": "understand", "ipa": "", "pos": "동사", "ko": "이해하다", "ex": "Now I understand the question.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "하늘 높이 나는 비행기와 드론",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "pilot", "ipa": "", "pos": "명사", "ko": "조종사", "ex": "The pilot waves to us from the plane.", "tip": "" },
+        { "en": "cockpit", "ipa": "", "pos": "명사", "ko": "조종석", "ex": "The pilot sits in the cockpit.", "tip": "" },
+        { "en": "cabin", "ipa": "", "pos": "명사", "ko": "객실", "ex": "The cabin is clean and quiet.", "tip": "" },
+        { "en": "remote-controlled", "ipa": "", "pos": "형용사", "ko": "원격 조종의", "ex": "My brother has a remote-controlled car.", "tip": "" },
+        { "en": "sit", "ipa": "", "pos": "동사", "ko": "앉아 있다", "ex": "Please sit next to me.", "tip": "" },
+        { "en": "become fast", "say": "become fast", "ipa": "", "pos": "표현", "ko": "빨라지다", "ex": "This drone can become fast in the sky.", "tip": "become + 형용사 = ~하게 되다" },
+        { "en": "airplane", "ipa": "", "pos": "명사", "ko": "비행기", "ex": "The airplane flies over the clouds.", "tip": "비슷한 말: plane" },
+        { "en": "each", "ipa": "", "pos": "형용사", "ko": "각각의, 각자의", "ex": "Each student has a book.", "tip": "each + 단수 명사" },
+        { "en": "without", "say": "without water", "ipa": "", "pos": "전치사", "ko": "~ 없이", "ex": "I can't live without water.", "tip": "반대말: with" },
+        { "en": "drone", "ipa": "", "pos": "명사", "ko": "드론, 무인 비행 물체", "ex": "A drone flies high in the sky.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "수족관 현장 학습",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "aquarium", "ipa": "", "pos": "명사", "ko": "수족관", "ex": "We saw sharks at the aquarium.", "tip": "" },
+        { "en": "excited", "ipa": "", "pos": "형용사", "ko": "들뜬, 신이 난", "ex": "I am excited about the trip.", "tip": "be excited about ~" },
+        { "en": "huge", "ipa": "", "pos": "형용사", "ko": "거대한", "ex": "A huge whale swims in the sea.", "tip": "비슷한 말: very big · giant" },
+        { "en": "scary", "ipa": "", "pos": "형용사", "ko": "무서운", "ex": "The dark room is scary.", "tip": "" },
+        { "en": "field trip", "ipa": "", "pos": "명사", "ko": "현장 학습", "ex": "We have a field trip every spring.", "tip": "" },
+        { "en": "watch", "ipa": "", "pos": "동사", "ko": "관람하다", "ex": "Let's watch the dolphins jump.", "tip": "비슷한 말: look at" },
+        { "en": "look like", "say": "look like a fish", "ipa": "", "pos": "표현", "ko": "~처럼 보이다", "ex": "This cloud looks like a rabbit.", "tip": "look like + 명사" },
+        { "en": "go on a field trip", "say": "go on a field trip", "ipa": "", "pos": "표현", "ko": "현장 학습을 가다", "ex": "We will go on a field trip next week.", "tip": "" },
+        { "en": "colorful", "ipa": "", "pos": "형용사", "ko": "알록달록한, 화려한", "ex": "The fish are very colorful.", "tip": "" },
+        { "en": "dolphin", "ipa": "", "pos": "명사", "ko": "돌고래", "ex": "The dolphin jumps out of the water.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "우리 학교 규칙",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "hallway", "ipa": "", "pos": "명사", "ko": "복도", "ex": "Don't run in the hallway.", "tip": "" },
+        { "en": "cafeteria", "ipa": "", "pos": "명사", "ko": "구내식당", "ex": "We eat lunch in the cafeteria.", "tip": "" },
+        { "en": "rule", "ipa": "", "pos": "명사", "ko": "규칙", "ex": "Every school has rules.", "tip": "" },
+        { "en": "quietly", "ipa": "", "pos": "부사", "ko": "조용히", "ex": "Please walk quietly in the hall.", "tip": "반대말: loudly" },
+        { "en": "keep quiet", "say": "keep quiet", "ipa": "", "pos": "표현", "ko": "조용히 하다", "ex": "Please keep quiet in the library.", "tip": "비슷한 말: be quiet" },
+        { "en": "raise", "say": "raise your hand", "ipa": "", "pos": "동사", "ko": "~을 (들어) 올리다", "ex": "Raise your hand to ask a question.", "tip": "" },
+        { "en": "fight", "ipa": "", "pos": "동사", "ko": "싸우다", "ex": "Friends should not fight.", "tip": "" },
+        { "en": "wait in line", "say": "wait in line", "ipa": "", "pos": "표현", "ko": "줄을 서서 기다리다", "ex": "We wait in line for lunch.", "tip": "" },
+        { "en": "shout", "ipa": "", "pos": "동사", "ko": "큰 소리로 말하다, 외치다", "ex": "Don't shout in the classroom.", "tip": "비슷한 말: yell" },
+        { "en": "follow", "say": "follow the rules", "ipa": "", "pos": "동사", "ko": "(규칙, 지시를) 따르다", "ex": "Follow the rules at school.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "이와 치아 관리",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "baby teeth", "ipa": "", "pos": "명사", "ko": "유치", "ex": "Baby teeth fall out one by one.", "tip": "" },
+        { "en": "adult teeth", "ipa": "", "pos": "명사", "ko": "영구치", "ex": "Adult teeth stay for a long time.", "tip": "" },
+        { "en": "strong", "ipa": "", "pos": "형용사", "ko": "강한, 튼튼한", "ex": "My teeth are strong and white.", "tip": "반대말: weak" },
+        { "en": "worry", "ipa": "", "pos": "동사", "ko": "걱정하다", "ex": "Don't worry about your loose tooth.", "tip": "worry about ~" },
+        { "en": "miss", "ipa": "", "pos": "동사", "ko": "없다, 부족하다", "ex": "I miss one front tooth now.", "tip": "비슷한 말: not have" },
+        { "en": "fall out", "say": "fall out", "ipa": "", "pos": "표현", "ko": "빠지다", "ex": "My baby tooth will fall out soon.", "tip": "비슷한 말: come out" },
+        { "en": "chew", "ipa": "", "pos": "동사", "ko": "씹다", "ex": "Chew your food slowly.", "tip": "" },
+        { "en": "take care of", "say": "take care of your teeth", "ipa": "", "pos": "표현", "ko": "신경 쓰다, 돌보다", "ex": "Take care of your teeth every day.", "tip": "비슷한 말: look after" },
+        { "en": "about", "say": "about twenty", "ipa": "", "pos": "부사", "ko": "약, 대략", "ex": "I have about twenty teeth.", "tip": "숫자 앞에서 '약'의 뜻" },
+        { "en": "brush", "ipa": "", "pos": "동사", "ko": "칫솔질을 하다", "ex": "I brush my teeth after lunch.", "tip": "brush your teeth" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "쿠키 나누기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "favorite", "ipa": "", "pos": "명사", "ko": "좋아하는 것", "ex": "Chocolate is my favorite.", "tip": "" },
+        { "en": "rack", "ipa": "", "pos": "명사", "ko": "선반", "ex": "The cookies are on the rack.", "tip": "" },
+        { "en": "pile", "ipa": "", "pos": "명사", "ko": "더미", "ex": "There is a pile of cookies here.", "tip": "a pile of ~" },
+        { "en": "twelve", "ipa": "", "pos": "수사", "ko": "12의; 12", "ex": "We have twelve cookies.", "tip": "" },
+        { "en": "take", "ipa": "", "pos": "동사", "ko": "가져가다", "ex": "Take one cookie, please.", "tip": "" },
+        { "en": "divide", "ipa": "", "pos": "동사", "ko": "나누다", "ex": "Let's divide the cookies in two.", "tip": "비슷한 말: split" },
+        { "en": "share", "ipa": "", "pos": "동사", "ko": "나눠 먹다", "ex": "I share my snack with my friend.", "tip": "share A with B" },
+        { "en": "smell", "ipa": "", "pos": "동사", "ko": "냄새를 맡다", "ex": "I can smell the sweet cookies.", "tip": "" },
+        { "en": "sweet", "ipa": "", "pos": "형용사", "ko": "달콤한", "ex": "This cookie is very sweet.", "tip": "" },
+        { "en": "chocolate", "ipa": "", "pos": "명사", "ko": "초콜릿", "ex": "I like chocolate cookies.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "공룡 이야기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "dinosaur", "ipa": "", "pos": "명사", "ko": "공룡", "ex": "The dinosaur was very big.", "tip": "" },
+        { "en": "bone", "ipa": "", "pos": "명사", "ko": "뼈", "ex": "We found a dinosaur bone.", "tip": "" },
+        { "en": "plant-eater", "ipa": "", "pos": "명사", "ko": "초식 동물", "ex": "A plant-eater eats leaves and grass.", "tip": "" },
+        { "en": "meat-eater", "ipa": "", "pos": "명사", "ko": "육식 동물", "ex": "A meat-eater eats other animals.", "tip": "" },
+        { "en": "ago", "say": "long ago", "ipa": "", "pos": "부사", "ko": "~ 전에", "ex": "Long ago, dinosaurs lived on Earth.", "tip": "기간 + ago: two years ago" },
+        { "en": "neck", "ipa": "", "pos": "명사", "ko": "목", "ex": "This dinosaur has a long neck.", "tip": "" },
+        { "en": "tail", "ipa": "", "pos": "명사", "ko": "꼬리", "ex": "Its tail is long and strong.", "tip": "" },
+        { "en": "hold", "ipa": "", "pos": "동사", "ko": "(손으로) 잡고 있다", "ex": "The boy holds a toy dinosaur.", "tip": "비슷한 말: have in your hand" },
+        { "en": "plant", "ipa": "", "pos": "명사", "ko": "식물", "ex": "This plant has big green leaves.", "tip": "" },
+        { "en": "meat", "ipa": "", "pos": "명사", "ko": "고기, 육류", "ex": "The tiger eats meat.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "동물에게서 얻는 것",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "egg", "ipa": "", "pos": "명사", "ko": "달걀", "ex": "A hen gives us eggs.", "tip": "" },
+        { "en": "wool", "ipa": "", "pos": "명사", "ko": "양모", "ex": "We get wool from sheep.", "tip": "" },
+        { "en": "leather", "ipa": "", "pos": "명사", "ko": "가죽", "ex": "This bag is made of leather.", "tip": "" },
+        { "en": "skin", "ipa": "", "pos": "명사", "ko": "(동물의) 가죽, 피부", "ex": "A snake has dry skin.", "tip": "" },
+        { "en": "give", "ipa": "", "pos": "동사", "ko": "주다", "ex": "Cows give us milk.", "tip": "give A B = give B to A" },
+        { "en": "hatch into", "say": "hatch into a chick", "ipa": "", "pos": "표현", "ko": "~로 부화하다", "ex": "The egg will hatch into a chick.", "tip": "" },
+        { "en": "come from", "say": "come from a sheep", "ipa": "", "pos": "표현", "ko": "~에서 오다", "ex": "Wool comes from sheep.", "tip": "비슷한 말: be from" },
+        { "en": "hen", "ipa": "", "pos": "명사", "ko": "암탉", "ex": "The hen sits on her eggs.", "tip": "" },
+        { "en": "glass", "ipa": "", "pos": "명사", "ko": "(유리로 된) 잔, 컵", "ex": "I drink milk from a glass.", "tip": "" },
+        { "en": "sheep", "ipa": "", "pos": "명사", "ko": "양, 양들", "ex": "The sheep has soft wool.", "tip": "단수·복수 모양이 같음" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "지도와 방향",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "symbol", "ipa": "", "pos": "명사", "ko": "기호, 상징", "ex": "A star is a symbol on this map.", "tip": "" },
+        { "en": "map key", "ipa": "", "pos": "명사", "ko": "범례 (지도의 기호와 뜻을 나타내는 것)", "ex": "The map key shows what the symbols mean.", "tip": "" },
+        { "en": "direction", "ipa": "", "pos": "명사", "ko": "방향", "ex": "North is one direction.", "tip": "" },
+        { "en": "compass rose", "ipa": "", "pos": "명사", "ko": "방위표 (동서남북을 나타내 주는 표)", "ex": "The compass rose shows north, south, east, and west.", "tip": "" },
+        { "en": "show", "ipa": "", "pos": "동사", "ko": "보여 주다", "ex": "The map shows a big lake.", "tip": "" },
+        { "en": "find", "ipa": "", "pos": "동사", "ko": "찾다", "ex": "I can find the park on the map.", "tip": "" },
+        { "en": "stand for", "say": "stand for a school", "ipa": "", "pos": "표현", "ko": "~을 나타내다, 상징하다", "ex": "The blue star stands for our school.", "tip": "비슷한 말: mean" },
+        { "en": "north", "ipa": "", "pos": "명사", "ko": "북쪽", "ex": "The mountains are in the north.", "tip": "" },
+        { "en": "south", "ipa": "", "pos": "명사", "ko": "남쪽", "ex": "Birds fly to the south in winter.", "tip": "" },
+        { "en": "east", "ipa": "", "pos": "명사", "ko": "동쪽", "ex": "The sun comes up in the east.", "tip": "" },
+        { "en": "west", "ipa": "", "pos": "명사", "ko": "서쪽", "ex": "The sun goes down in the west.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "대륙과 대양",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "continent", "ipa": "", "pos": "명사", "ko": "대륙", "ex": "Asia is the largest continent.", "tip": "" },
+        { "en": "ocean", "ipa": "", "pos": "명사", "ko": "대양, 바다", "ex": "Many fish live in the ocean.", "tip": "" },
+        { "en": "large", "ipa": "", "pos": "형용사", "ko": "큰, 넓은", "ex": "Earth is large and round.", "tip": "비슷한 말: big" },
+        { "en": "second", "ipa": "", "pos": "형용사", "ko": "두 번째로; 두 번째의", "ex": "Africa is the second largest continent.", "tip": "the second + 최상급" },
+        { "en": "make up", "say": "make up the land", "ipa": "", "pos": "표현", "ko": "구성하다", "ex": "Seven continents make up the land on Earth.", "tip": "비슷한 말: form" },
+        { "en": "connect", "ipa": "", "pos": "동사", "ko": "연결하다", "ex": "This bridge connects two cities.", "tip": "비슷한 말: join" },
+        { "en": "locate", "ipa": "", "pos": "동사", "ko": "위치하다", "ex": "We locate the ocean on the map.", "tip": "be located in ~" },
+        { "en": "Earth", "ipa": "", "pos": "명사", "ko": "지구", "ex": "Earth is our home.", "tip": "" },
+        { "en": "land", "ipa": "", "pos": "명사", "ko": "육지, 땅", "ex": "Dogs and cats live on land.", "tip": "반대말: water" },
+        { "en": "near", "say": "near my house", "ipa": "", "pos": "형용사", "ko": "(거리상으로) 가까운", "ex": "The beach is near my house.", "tip": "반대말: far" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "소리와 안전",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "danger", "ipa": "", "pos": "명사", "ko": "위험", "ex": "Fire is a danger in the forest.", "tip": "in danger" },
+        { "en": "emergency", "ipa": "", "pos": "명사", "ko": "응급 상황", "ex": "Call 119 in an emergency.", "tip": "" },
+        { "en": "fire alarm", "ipa": "", "pos": "명사", "ko": "화재경보", "ex": "The fire alarm is very loud.", "tip": "" },
+        { "en": "siren", "ipa": "", "pos": "명사", "ko": "사이렌", "ex": "We hear the siren from the street.", "tip": "" },
+        { "en": "ring", "ipa": "", "pos": "동사", "ko": "울리다", "ex": "The bell rings at nine.", "tip": "비슷한 말: sound" },
+        { "en": "warn", "ipa": "", "pos": "동사", "ko": "경고하다", "ex": "The sign warns us about the ice.", "tip": "warn A about B" },
+        { "en": "flash", "ipa": "", "pos": "동사", "ko": "(불빛으로) 신호를 보내다", "ex": "The light flashes at night.", "tip": "비슷한 말: blink" },
+        { "en": "stay safe", "say": "stay safe", "ipa": "", "pos": "표현", "ko": "안전하게 지내다", "ex": "Please stay safe in the rain.", "tip": "" },
+        { "en": "loud", "ipa": "", "pos": "형용사", "ko": "(소리가) 큰, 시끄러운", "ex": "The music is too loud.", "tip": "반대말: quiet" },
+        { "en": "smoke", "ipa": "", "pos": "명사", "ko": "연기", "ex": "Smoke goes up from the fire.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "화재 대피 훈련",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "fire", "ipa": "", "pos": "명사", "ko": "불, 화재", "ex": "Never play with fire.", "tip": "" },
+        { "en": "fire drill", "ipa": "", "pos": "명사", "ko": "화재 대피 훈련, 소방 훈련", "ex": "We have a fire drill today.", "tip": "" },
+        { "en": "stairs", "ipa": "", "pos": "명사", "ko": "계단", "ex": "Walk down the stairs slowly.", "tip": "항상 복수형 stairs" },
+        { "en": "elevator", "ipa": "", "pos": "명사", "ko": "엘리베이터", "ex": "Don't use the elevator in a fire.", "tip": "" },
+        { "en": "line up", "say": "line up", "ipa": "", "pos": "표현", "ko": "줄을 서다", "ex": "Line up by the door, please.", "tip": "" },
+        { "en": "stop", "ipa": "", "pos": "동사", "ko": "멈추다", "ex": "Stop when you hear the alarm.", "tip": "반대말: go" },
+        { "en": "drop", "ipa": "", "pos": "동사", "ko": "떨어지다", "ex": "Leaves drop from the trees in fall.", "tip": "비슷한 말: fall" },
+        { "en": "roll", "ipa": "", "pos": "동사", "ko": "구르다", "ex": "The ball rolls down the hill.", "tip": "" },
+        { "en": "safety", "ipa": "", "pos": "명사", "ko": "안전", "ex": "Safety comes first at school.", "tip": "Safety first!" },
+        { "en": "over and over", "say": "over and over", "ipa": "", "pos": "표현", "ko": "반복해서", "ex": "We practice the drill over and over.", "tip": "비슷한 말: again and again" }
+      ]
+    }
+  ]
+}

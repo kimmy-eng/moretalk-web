@@ -1,0 +1,1442 @@
+{
+  "id": "grd-35",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "색다른 유람선 여행",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "port",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "항구",
+          "ex": "Yes, I’m so excited because this time next week I’ll be taking the train to the port of Bremerhaven in Germany to board a very large ship.",
+          "tip": ""
+        },
+        {
+          "en": "board",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "탑승하다, 승선하다",
+          "ex": "Will you be the only passenger on board?",
+          "tip": ""
+        },
+        {
+          "en": "cruise",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유람선 여행",
+          "ex": "Ricardo So, it sounds like you’re going on a cruise?",
+          "tip": ""
+        },
+        {
+          "en": "cargo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(선박·비행기의) 화물",
+          "ex": "Ricardo Will this be your first cargo ship voyage?",
+          "tip": ""
+        },
+        {
+          "en": "container",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(화물 수송용) 컨테이너",
+          "ex": "The ship carries 4,000 containers.",
+          "tip": ""
+        },
+        {
+          "en": "en route",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도중에",
+          "ex": "While the ship is en route, it will visit Colombia, Peru, Ecuador, and Chile.",
+          "tip": ""
+        },
+        {
+          "en": "round trip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "왕복 여행",
+          "ex": "It’s a round trip, so on the way home we’ll visit Rotterdam and Antwerp in Belgium for a short time, and end back at Bremerhaven in Germany.",
+          "tip": ""
+        },
+        {
+          "en": "cabin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "객실, 선실",
+          "ex": "There aren’t many cabins on cargo ships since most of the space is needed for the cargo.",
+          "tip": ""
+        },
+        {
+          "en": "fortunate",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "운 좋은, 다행한",
+          "ex": "We’re very fortunate to have this unique experience.",
+          "tip": ""
+        },
+        {
+          "en": "last",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "계속하다, 지속되다",
+          "ex": "I wrote a whole book, which was published last year.",
+          "tip": ""
+        },
+        {
+          "en": "imagine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "생각하다, 상상하다",
+          "ex": "Can you imagine life without phones?",
+          "tip": ""
+        },
+        {
+          "en": "space",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공간",
+          "ex": "Will there be space for you with all of that cargo?",
+          "tip": ""
+        },
+        {
+          "en": "on board",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "승선한, 탑승한",
+          "ex": "Will you be the only passenger on board?",
+          "tip": ""
+        },
+        {
+          "en": "via",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "경유하여",
+          "ex": "Lily From Bremerhaven, we’ll travel to Chile via the Panama Canal.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "당신의 한계들을 탐험하기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "exploit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "위엄, 공적",
+          "ex": "Both are very experienced and have broken several records in past exploits in extreme locations and conditions.",
+          "tip": ""
+        },
+        {
+          "en": "drift",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "표류하다, 떠가다",
+          "ex": "The explorers’ 85-day odyssey involved 1,400 km of skiing, kayaking, and kiting across snow-capped lands and seas of drifting ice.",
+          "tip": ""
+        },
+        {
+          "en": "assistance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도움, 원조",
+          "ex": "Ulrich had the assistance of communication.",
+          "tip": ""
+        },
+        {
+          "en": "occasion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "때, 경우",
+          "ex": "In this respect, Ousland and Ulrich have shown on many occasions that they are truly exceptional.",
+          "tip": ""
+        },
+        {
+          "en": "prompt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "자극하다, 부추기다",
+          "ex": "This prompted them into action, and they swore not to stop until they reached land.",
+          "tip": ""
+        },
+        {
+          "en": "against all odds",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모든 어려움에 불구하고",
+          "ex": "It takes a special kind of person to battle on against all odds.",
+          "tip": ""
+        },
+        {
+          "en": "endure",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "견디다, 참다",
+          "ex": "They will have had to endure sub-zero temperatures and long periods of darkness.",
+          "tip": ""
+        },
+        {
+          "en": "exceptional",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "특출한, 비범한",
+          "ex": "In this respect, Ousland and Ulrich have shown on many occasions that they are truly exceptional.",
+          "tip": ""
+        },
+        {
+          "en": "document",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기록하다",
+          "ex": "Their goal is to document the changes to the thickness of the ice over recent years.",
+          "tip": ""
+        },
+        {
+          "en": "sedentary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "주로 앉아서 지내는",
+          "ex": "For those of us who lead sedentary lives, it can be hard to relate to people like Ousland and Ulrich.",
+          "tip": ""
+        },
+        {
+          "en": "odyssey",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경험이 가득한 긴 여정, 장기간의 모험",
+          "ex": "The explorers’ 85-day odyssey involved 1,400 km of skiing, kayaking, and kiting across snow-capped lands and seas of drifting ice.",
+          "tip": ""
+        },
+        {
+          "en": "snow-capped",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "꼭대기가 눈에 덮인",
+          "ex": "The explorers’ 85-day odyssey involved 1,400 km of skiing, kayaking, and kiting across snow-capped lands and seas of drifting ice.",
+          "tip": ""
+        },
+        {
+          "en": "ice floe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부빙, 얼음 덩어리",
+          "ex": "On one occasion, while they were sleeping on an ice floe, their GPS warned them that they were moving in the wrong direction.",
+          "tip": ""
+        },
+        {
+          "en": "will",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의지",
+          "ex": "They will have had to endure sub-zero temperatures and long periods of darkness.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "우리의 휴가에 함께 가자!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "flight",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비행, 여행",
+          "ex": "The flight takes about 12 hours, so we’ll be tired when we arrive.",
+          "tip": ""
+        },
+        {
+          "en": "recover",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "회복되다",
+          "ex": "We’ll definitely need some time to recover from traveling.",
+          "tip": ""
+        },
+        {
+          "en": "facility",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시설, 기관",
+          "ex": "Spend all our time using the hotel’s facilities.",
+          "tip": ""
+        },
+        {
+          "en": "excursion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여행",
+          "ex": "We can go on an excursion on a special boat to try to spot them.",
+          "tip": ""
+        },
+        {
+          "en": "spot",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발견하다, 찾다",
+          "ex": "We can go on an excursion on a special boat to try to spot them.",
+          "tip": ""
+        },
+        {
+          "en": "sightseeing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관광",
+          "ex": "We’re also planning to go sightseeing.",
+          "tip": ""
+        },
+        {
+          "en": "hot spring",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "온천",
+          "ex": "We’ll visit hot springs and waterfalls, and swim in the geothermal pools.",
+          "tip": ""
+        },
+        {
+          "en": "book",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "예약하다",
+          "ex": "Speak to them about it, and let me know soon if you’ll be coming so that we can book tickets as soon as possible.",
+          "tip": ""
+        },
+        {
+          "en": "expense",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비용",
+          "ex": "Maybe you can tell your parents that you’ll pay for half of your trip expenses.",
+          "tip": ""
+        },
+        {
+          "en": "opposite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "반대, 정반대의 것",
+          "ex": "Make sure to tell your parents the hotel in Reykjavik is the complete opposite of the ugly one we stayed in last year.",
+          "tip": ""
+        },
+        {
+          "en": "only child",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "외동",
+          "ex": "Since I’m an only child and you’ve traveled with my family before, my parents have invited you to come along.",
+          "tip": ""
+        },
+        {
+          "en": "whale watching",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고래 관광",
+          "ex": "Plus, we’re planning to go whale watching while we’re in Iceland.",
+          "tip": ""
+        },
+        {
+          "en": "geothermal",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지열의",
+          "ex": "We’ll visit hot springs and waterfalls, and swim in the geothermal pools.",
+          "tip": ""
+        },
+        {
+          "en": "come up with",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(해답·돈 등을) 찾아내다",
+          "ex": "The accommodation is already paid for, but you’ll need to come up with around 800 euros for the flight and your spending money.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "당신은 얼마나 건강한가요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "couch potato",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오랫동안 가만히 앉아 텔레비전만 보는 사람",
+          "ex": "Are you an athlete or a couch potato?",
+          "tip": ""
+        },
+        {
+          "en": "out of breath",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "숨이 가쁜",
+          "ex": "Are you super fit, or do you get out of breath easily?",
+          "tip": ""
+        },
+        {
+          "en": "fitness",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건강, 신체 단련",
+          "ex": "Do the quiz and check your fitness level!",
+          "tip": ""
+        },
+        {
+          "en": "aerobic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유산소의",
+          "ex": "Aerobic activities include basketball, soccer, playground games, swimming.",
+          "tip": ""
+        },
+        {
+          "en": "strengthen",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "강화하다, 더 튼튼하게 하다",
+          "ex": "They help strengthen your muscles and help you become more flexible.",
+          "tip": ""
+        },
+        {
+          "en": "flexible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유연한",
+          "ex": "They help strengthen your muscles and help you become more flexible.",
+          "tip": ""
+        },
+        {
+          "en": "include",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 포함시키다",
+          "ex": "In order to stay in shape, you must try to include these activities regularly. 3.",
+          "tip": ""
+        },
+        {
+          "en": "regularly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "규칙적으로, 정기적으로",
+          "ex": "In order to stay in shape, you must try to include these activities regularly. 3.",
+          "tip": ""
+        },
+        {
+          "en": "make sure",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "확실하게 하다",
+          "ex": "Make sure to tell your parents the hotel in Reykjavik is the complete opposite of the ugly one we stayed in last year.",
+          "tip": ""
+        },
+        {
+          "en": "average",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보통, 평균",
+          "ex": "The average score on the test was 80.",
+          "tip": ""
+        },
+        {
+          "en": "housework",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가사, 집안일",
+          "ex": "Everyday activities include housework, walking up stairs, gardening, or playing outside.",
+          "tip": ""
+        },
+        {
+          "en": "pump",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "상하로 움직이다",
+          "ex": "These enjoyable activities get your blood pumping and exercise the heart and muscles. 2.",
+          "tip": ""
+        },
+        {
+          "en": "weight training",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "근력 훈련, 웨이트 트레이닝",
+          "ex": "He does weight training every morning.",
+          "tip": ""
+        },
+        {
+          "en": "peak",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "절정, 최고조",
+          "ex": "She was at the peak of her career.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "당신의 것을 재배하세요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "nutrition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영양",
+          "ex": "Experts in nutrition recommend that we should eat at least five portions of vegetables and fruit a day.",
+          "tip": ""
+        },
+        {
+          "en": "portion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "1인분",
+          "ex": "Experts in nutrition recommend that we should eat at least five portions of vegetables and fruit a day.",
+          "tip": ""
+        },
+        {
+          "en": "essential",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "필수적인",
+          "ex": "They are an essential part of a healthy, balanced diet, containing the vitamins and minerals that help our bodies work well.",
+          "tip": ""
+        },
+        {
+          "en": "guarantee",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보장하다",
+          "ex": "Food that you grow yourself is guaranteed to be fresh.",
+          "tip": ""
+        },
+        {
+          "en": "harvest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수확하다",
+          "ex": "You can harvest and eat it immediately.",
+          "tip": ""
+        },
+        {
+          "en": "fertilizer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비료",
+          "ex": "Food producers often use fertilizers and pesticides which can end up in your food.",
+          "tip": ""
+        },
+        {
+          "en": "pesticide",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "살충제, 농약",
+          "ex": "Food producers often use fertilizers and pesticides which can end up in your food.",
+          "tip": ""
+        },
+        {
+          "en": "windowsill",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "창틀, 창턱",
+          "ex": "Even if you only have a windowsill, ask your parents if you may use it to grow lettuce and herbs.",
+          "tip": ""
+        },
+        {
+          "en": "drainage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배수",
+          "ex": "All of these work well as growing containers—just make sure there are holes for drainage and a small plate underneath to catch the drips.",
+          "tip": ""
+        },
+        {
+          "en": "drip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(작은 액체)방울",
+          "ex": "All of these work well as growing containers—just make sure there are holes for drainage and a small plate underneath to catch the drips.",
+          "tip": ""
+        },
+        {
+          "en": "balanced",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "균형 잡힌, 안정된",
+          "ex": "They are an essential part of a healthy, balanced diet, containing the vitamins and minerals that help our bodies work well.",
+          "tip": ""
+        },
+        {
+          "en": "contain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~이 들어있다, ~이 함유되어 있다",
+          "ex": "These often contain more of the vitamins, minerals, and protein that keep you healthy.",
+          "tip": ""
+        },
+        {
+          "en": "herb",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "허브, 약초",
+          "ex": "Crops that are easy to grow include lettuce, tomatoes, zucchini, and herbs.",
+          "tip": ""
+        },
+        {
+          "en": "product",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생산물, 상품",
+          "ex": "You may want to cut down on your “food miles”—the distance that a product has traveled before it reaches your kitchen.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "위안을 위한 식사",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "properly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "제대로, 적절히",
+          "ex": "It is not something we can avoid, so we must find a way to eat properly, even if we’re having a hard time.",
+          "tip": ""
+        },
+        {
+          "en": "unhealthy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "건강하지 못한",
+          "ex": "Although we all know that we need to eat properly and cut out unhealthy foods, we often turn to these kinds of foods during stressful times.",
+          "tip": ""
+        },
+        {
+          "en": "rich",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "풍부한",
+          "ex": "Bad Eating Habits Everyone knows that a healthy diet of fresh food which is rich in vitamins and minerals and low in sugar is good for us.",
+          "tip": ""
+        },
+        {
+          "en": "pressure",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "압박(감), 스트레스",
+          "ex": "However, pressures like exams and arguments with friends or family can lead young people to have problems with their diet.",
+          "tip": ""
+        },
+        {
+          "en": "argument",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "언쟁, 말다툼",
+          "ex": "However, pressures like exams and arguments with friends or family can lead young people to have problems with their diet.",
+          "tip": ""
+        },
+        {
+          "en": "occasional",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가끔의",
+          "ex": "The occasional chocolate bar doesn’t do too much harm, but don’t let this become a part of your routine.",
+          "tip": ""
+        },
+        {
+          "en": "term",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기간",
+          "ex": "It’s No Solution Emotional eating may make people feel better in the short term, but it doesn’t provide a solution to life’s problems.",
+          "tip": ""
+        },
+        {
+          "en": "deal with",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(문제·과제 등을) 처리하다",
+          "ex": "There are lots of different ways to deal with difficult emotions.",
+          "tip": ""
+        },
+        {
+          "en": "resist",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "참다, 견디다",
+          "ex": "We all need to develop a healthy relationship with food and resist the temptation to eat for comfort.",
+          "tip": ""
+        },
+        {
+          "en": "temptation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유혹",
+          "ex": "We all need to develop a healthy relationship with food and resist the temptation to eat for comfort.",
+          "tip": ""
+        },
+        {
+          "en": "sugary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "설탕이 든, 설탕 맛이 나는",
+          "ex": "Have you ever felt anxious or depressed and tried to make yourself feel better by consuming a sugary or fatty snack?",
+          "tip": ""
+        },
+        {
+          "en": "turn to",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 의지하다",
+          "ex": "Although we all know that we need to eat properly and cut out unhealthy foods, we often turn to these kinds of foods during stressful times.",
+          "tip": ""
+        },
+        {
+          "en": "habit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "습관, 버릇",
+          "ex": "Once something becomes a habit, we may do it without realizing.",
+          "tip": ""
+        },
+        {
+          "en": "journal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일기",
+          "ex": "You could try writing in a journal, breathing deeply, reading a book, or taking a walk.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "페기 윗슨을 만나다",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "prediction",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "예측, 예견",
+          "ex": "When she was born, in 1960, no woman had ever been into space, so her prediction seemed unlikely, but Peggy was no ordinary girl.",
+          "tip": ""
+        },
+        {
+          "en": "unlikely",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~할 것 같지 않은, 있음직하지 않은",
+          "ex": "When she was born, in 1960, no woman had ever been into space, so her prediction seemed unlikely, but Peggy was no ordinary girl.",
+          "tip": ""
+        },
+        {
+          "en": "obtain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "얻다, 획득하다",
+          "ex": "When she was 10, Peggy’s father obtained his private pilot’s license and gave his daughter her first ride in an airplane.",
+          "tip": ""
+        },
+        {
+          "en": "license",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "면허증, 자격증",
+          "ex": "When she was 10, Peggy’s father obtained his private pilot’s license and gave his daughter her first ride in an airplane.",
+          "tip": ""
+        },
+        {
+          "en": "reject",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "거부하다, 불합격시키다",
+          "ex": "For 10 years, she applied for astronaut training and was rejected many times, but this just increased her determination.",
+          "tip": ""
+        },
+        {
+          "en": "perseverance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인내(심)",
+          "ex": "In 1996, Peggy’s perseverance paid off.",
+          "tip": ""
+        },
+        {
+          "en": "anticipation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기대, 고대",
+          "ex": "The fans waited in anticipation for the concert.",
+          "tip": ""
+        },
+        {
+          "en": "launch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(우주선 등을) 발사하다",
+          "ex": "They will launch a new rocket next month.",
+          "tip": ""
+        },
+        {
+          "en": "commander",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지휘관, 사령관",
+          "ex": "Records to her name, including: . ten spacewalks, the most by a female astronaut . first woman to be commander of the ISS.",
+          "tip": ""
+        },
+        {
+          "en": "force",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 강요하다, ~하게 만들다",
+          "ex": "She says that unless people force themselves to live outside their comfort zone, they will not achieve their goals.",
+          "tip": ""
+        },
+        {
+          "en": "captivated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매료된, 마음을 사로잡힌",
+          "ex": "The children were captivated by the story.",
+          "tip": ""
+        },
+        {
+          "en": "texture",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감촉, 질감",
+          "ex": "This cloth has a soft texture.",
+          "tip": ""
+        },
+        {
+          "en": "spacewalk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주 유영",
+          "ex": "Records to her name, including: . ten spacewalks, the most by a female astronaut . first woman to be commander of the ISS.",
+          "tip": ""
+        },
+        {
+          "en": "comfort zone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안락한 곳, 편안한 곳",
+          "ex": "She says that unless people force themselves to live outside their comfort zone, they will not achieve their goals.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "미래에 대한 희망",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "decade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "10년",
+          "ex": "Burning coal, gas, and oil for decades now has been catastrophic for our environment.",
+          "tip": ""
+        },
+        {
+          "en": "catastrophic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "파국의, 파멸의",
+          "ex": "Burning coal, gas, and oil for decades now has been catastrophic for our environment.",
+          "tip": ""
+        },
+        {
+          "en": "extract",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "추출하다",
+          "ex": "Also, fossil fuels are now increasingly difficult and damaging to extract, meaning that we must look for alternative energy sources.",
+          "tip": ""
+        },
+        {
+          "en": "alternative",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대안이 되는, 대체의",
+          "ex": "Also, fossil fuels are now increasingly difficult and damaging to extract, meaning that we must look for alternative energy sources.",
+          "tip": ""
+        },
+        {
+          "en": "renewable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "재생 가능한",
+          "ex": "Developing countries, too, are turning to renewables.",
+          "tip": ""
+        },
+        {
+          "en": "tidal",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "조수의",
+          "ex": "The use of renewable energy sources, such as solar, wind, tidal, and geothermal power, is increasing worldwide.",
+          "tip": ""
+        },
+        {
+          "en": "sufficient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "충분한",
+          "ex": "Some people claim that renewable energy will never be sufficient on its own.",
+          "tip": ""
+        },
+        {
+          "en": "intermittent",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "간헐적인",
+          "ex": "It is intermittent—it only works when the sun is shining or the wind is blowing, for example.",
+          "tip": ""
+        },
+        {
+          "en": "transform",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "바꾸다, 전환하다",
+          "ex": "New developments in the storage of energy could transform the situation.",
+          "tip": ""
+        },
+        {
+          "en": "generate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발생시키다, 만들어 내다",
+          "ex": "For example, batteries are now used by some homeowners to store electricity generated by rooftop solar panels.",
+          "tip": ""
+        },
+        {
+          "en": "coal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "석탄",
+          "ex": "Burning coal, gas, and oil for decades now has been catastrophic for our environment.",
+          "tip": ""
+        },
+        {
+          "en": "fossil fuel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화석 연료",
+          "ex": "Also, fossil fuels are now increasingly difficult and damaging to extract, meaning that we must look for alternative energy sources.",
+          "tip": ""
+        },
+        {
+          "en": "off-grid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "에너지 독립형의",
+          "ex": "A big change has been brought about by the development of off-grid renewable energy sources.",
+          "tip": ""
+        },
+        {
+          "en": "roll out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "출시하다",
+          "ex": "The company will roll out the new app this spring.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "클린업 네이처",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "notable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "주목할 만한",
+          "ex": "Achievements So Far One of the group’s most notable achievements is the recycling scheme we created.",
+          "tip": ""
+        },
+        {
+          "en": "scheme",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "계획",
+          "ex": "The group also collected information to check if the scheme was working.",
+          "tip": ""
+        },
+        {
+          "en": "survey",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(설문) 조사하다",
+          "ex": "We surveyed the school janitors and concluded that the amount of trash thrown away by students has decreased significantly.",
+          "tip": ""
+        },
+        {
+          "en": "janitor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관리인, 수위",
+          "ex": "We surveyed the school janitors and concluded that the amount of trash thrown away by students has decreased significantly.",
+          "tip": ""
+        },
+        {
+          "en": "conclude",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "판단을 내리다, 결론을 내리다",
+          "ex": "We surveyed the school janitors and concluded that the amount of trash thrown away by students has decreased significantly.",
+          "tip": ""
+        },
+        {
+          "en": "decrease",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "감소하다, 줄다",
+          "ex": "We surveyed the school janitors and concluded that the amount of trash thrown away by students has decreased significantly.",
+          "tip": ""
+        },
+        {
+          "en": "recruit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "모집하다, 뽑다",
+          "ex": "Before beginning the project, we could recruit student volunteers to join us for the cleanup.",
+          "tip": ""
+        },
+        {
+          "en": "debris",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잔해, 쓰레기",
+          "ex": "Students could help pick up the trash and debris on the forest floor.",
+          "tip": ""
+        },
+        {
+          "en": "dispose of",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 처리하다, ~을 없애다",
+          "ex": "Then, we could either recycle or dispose of it.",
+          "tip": ""
+        },
+        {
+          "en": "awareness",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의식, 관심",
+          "ex": "Another task we could take on is the creation of materials like posters to increase students’ awareness of environmental issues.",
+          "tip": ""
+        },
+        {
+          "en": "review",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "검토하다",
+          "ex": "Introduction The aim of this report is to review the activities of our school’s environmental group, Cleanup Nature.",
+          "tip": ""
+        },
+        {
+          "en": "place",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "놓다, 설치하다",
+          "ex": "It would be best if we could place posters on each floor of the school.",
+          "tip": ""
+        },
+        {
+          "en": "hallway",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "복도",
+          "ex": "For example, recycling bins have been placed in the schoolyard and hallways throughout the school.",
+          "tip": ""
+        },
+        {
+          "en": "inform",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알리다, 통지하다",
+          "ex": "We held a schoolwide meeting to inform students about which objects can be recycled as well as which materials should go into specific bins.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "전자 폐기물: 세계적인 문제",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "examine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "조사하다",
+          "ex": "This report will examine the problem and provide some possible solutions.",
+          "tip": ""
+        },
+        {
+          "en": "society",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사회, 집단",
+          "ex": "The Source of E-Waste We live in a society that constantly produces and consumes electronic products.",
+          "tip": ""
+        },
+        {
+          "en": "persuade",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "설득하다, 납득시키다",
+          "ex": "Clever advertising persuades consumers to swap their old TVs, mobile phones, and computers for the latest models.",
+          "tip": ""
+        },
+        {
+          "en": "swap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "바꾸다",
+          "ex": "Clever advertising persuades consumers to swap their old TVs, mobile phones, and computers for the latest models.",
+          "tip": ""
+        },
+        {
+          "en": "out-of-date",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "시대에 뒤떨어진, 구식의",
+          "ex": "In addition, some companies design products in such a way that they quickly become out-of-date or useless.",
+          "tip": ""
+        },
+        {
+          "en": "useless",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "쓸모 없는",
+          "ex": "In addition, some companies design products in such a way that they quickly become out-of-date or useless.",
+          "tip": ""
+        },
+        {
+          "en": "obsolescence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노후화, 구식화",
+          "ex": "This is known as planned obsolescence.",
+          "tip": ""
+        },
+        {
+          "en": "contaminate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "오염시키다",
+          "ex": "These substances contaminate land, water, and air.",
+          "tip": ""
+        },
+        {
+          "en": "prolong",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "연장하다",
+          "ex": "This is a great way to prolong the life of your products and save money at the same time.",
+          "tip": ""
+        },
+        {
+          "en": "manufacturer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "제조사, 생산 회사",
+          "ex": "Take-Back Policy Another solution is to hold manufacturers responsible for their used products.",
+          "tip": ""
+        },
+        {
+          "en": "global",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "세계적인",
+          "ex": "E-waste is becoming a serious global problem.",
+          "tip": ""
+        },
+        {
+          "en": "laptop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "휴대용 컴퓨터, 노트북",
+          "ex": "That’s like throwing away 1,000 laptops each second.",
+          "tip": ""
+        },
+        {
+          "en": "illness",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "질병, 병",
+          "ex": "Illness in those people handling them.",
+          "tip": ""
+        },
+        {
+          "en": "minimum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "최소한도, 최저",
+          "ex": "Both manufacturers and consumers must accept their responsibilities and make an effort to keep it to a minimum.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "생체모방기술",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "draw",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뽑아내다, 퍼올리다",
+          "ex": "Technology that is as clever as nature Imagine a device that overcomes drought by allowing people to draw water from desert sand.",
+          "tip": ""
+        },
+        {
+          "en": "condense",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "응결되다, 응축시키다",
+          "ex": "It collects water from fog by condensing drops of water in the bumps on its shell, which direct the water to its head so it can drink.",
+          "tip": ""
+        },
+        {
+          "en": "mimic",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "흉내를 내다",
+          "ex": "A swimsuit that mimics sharks’ skin has been developed in order to allow top athletes to swim faster.",
+          "tip": ""
+        },
+        {
+          "en": "shortage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부족, 결핍",
+          "ex": "Scientists would like to mimic these creatures’ abilities in order to create devices to solve water shortages in areas of drought.",
+          "tip": ""
+        },
+        {
+          "en": "disturb",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "방해하다, 불안하게 하다",
+          "ex": "Please do not disturb the sleeping baby.",
+          "tip": ""
+        },
+        {
+          "en": "fasten",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "매다, 고정시키다",
+          "ex": "Even a toddler can use it, yet it fastens very securely.",
+          "tip": ""
+        },
+        {
+          "en": "prickly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가시로 뒤덮인",
+          "ex": "Its hook and loop design was invented in the 1940s by Georges de Mestral, who noticed how firmly prickly seeds stuck to his dog’s coat.",
+          "tip": ""
+        },
+        {
+          "en": "element",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요소, 성분",
+          "ex": "He imitated these two elements of nature in order to make Velcro, which soon became popular worldwide.",
+          "tip": ""
+        },
+        {
+          "en": "intriguing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아주 흥미로운",
+          "ex": "Scientists are using biomimetics to answer intriguing questions about nature.",
+          "tip": ""
+        },
+        {
+          "en": "ventilate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "환기하다",
+          "ex": "How is a termite mound ventilated?",
+          "tip": ""
+        },
+        {
+          "en": "direct",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "향하게 하다, 유도하다",
+          "ex": "It collects water from fog by condensing drops of water in the bumps on its shell, which direct the water to its head so it can drink.",
+          "tip": ""
+        },
+        {
+          "en": "efficient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "효율적인, 능률적인",
+          "ex": "Japanese bullet trains are incredibly fast and efficient.",
+          "tip": ""
+        },
+        {
+          "en": "sonic boom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "음속 폭음",
+          "ex": "The jet made a loud sonic boom.",
+          "tip": ""
+        },
+        {
+          "en": "termite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흰개미",
+          "ex": "How is a termite mound ventilated?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "몹시 기분이 나쁜 고객",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "purchase",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구매하다",
+          "ex": "Dear Sir/Madam, I am writing to complain about a video camera I purchased from your website.",
+          "tip": ""
+        },
+        {
+          "en": "loyal",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "충실한, 충성스러운",
+          "ex": "I have been a loyal customer of your company for many years, often recommending your products to my friends.",
+          "tip": ""
+        },
+        {
+          "en": "advertisement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "광고",
+          "ex": "First of all, your advertisement for the video camera claims it can record for up to 60 hours.",
+          "tip": ""
+        },
+        {
+          "en": "inconvenient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불편한",
+          "ex": "I’m sure you can imagine how inconvenient and upsetting this is.",
+          "tip": ""
+        },
+        {
+          "en": "feature",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "특징",
+          "ex": "Moreover, I chose this model because of its intelligent scene selector feature.",
+          "tip": ""
+        },
+        {
+          "en": "defect",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "결함",
+          "ex": "I had it checked by a professional photographer, and she confirmed that the camera has a defect.",
+          "tip": ""
+        },
+        {
+          "en": "charge",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "청구하다",
+          "ex": "I was charged the full price of the product instead of the discount price quoted in the advertisement.",
+          "tip": ""
+        },
+        {
+          "en": "discount",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "할인의",
+          "ex": "I was charged the full price of the product instead of the discount price quoted in the advertisement.",
+          "tip": ""
+        },
+        {
+          "en": "refund",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "환불(금)",
+          "ex": "To conclude, I expect a new video camera and a $50 refund.",
+          "tip": ""
+        },
+        {
+          "en": "refuse",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "거절하다, 거부하다",
+          "ex": "The man who delivered my new video camera refused to take the old one.",
+          "tip": ""
+        },
+        {
+          "en": "customer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고객",
+          "ex": "Consequently, I called the customer service helpline to explain the situation and ask for a refund.",
+          "tip": ""
+        },
+        {
+          "en": "dissatisfied",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불만스러워 하는",
+          "ex": "However, my most recent experience with your company has left me dissatisfied.",
+          "tip": ""
+        },
+        {
+          "en": "record",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "녹화하다, 녹음하다",
+          "ex": "First of all, your advertisement for the video camera claims it can record for up to 60 hours.",
+          "tip": ""
+        },
+        {
+          "en": "recharge",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "충전하다",
+          "ex": "However, the product I received must be recharged every hour.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

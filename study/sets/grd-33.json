@@ -1,0 +1,1442 @@
+{
+  "id": "grd-33",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "땅에서 벗어나기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "participate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "참여하다, 참가하다",
+          "ex": "SM Maxim, what extreme sports do you participate in?",
+          "tip": ""
+        },
+        {
+          "en": "rappel",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "라펠하다",
+          "ex": "MA I began climbing and rappelling at the age of eight.",
+          "tip": ""
+        },
+        {
+          "en": "instructor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "강사",
+          "ex": "MA You should always work with an instructor.",
+          "tip": ""
+        },
+        {
+          "en": "get the hang of",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 터득하다",
+          "ex": "I quickly got the hang of moving up, so I decided to go even higher and began skydiving.",
+          "tip": ""
+        },
+        {
+          "en": "equipment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장비, 용품",
+          "ex": "MA Well, safety starts with the equipment.",
+          "tip": ""
+        },
+        {
+          "en": "harness",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안전벨트",
+          "ex": "For climbing, you need a harness, gloves, a good rope, climbing shoes, and a helmet.",
+          "tip": ""
+        },
+        {
+          "en": "oxygen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "산소",
+          "ex": "Of course, you can’t go diving unless you have oxygen for breathing.",
+          "tip": ""
+        },
+        {
+          "en": "risk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "위험",
+          "ex": "People think extreme sports athletes simply take risks without thinking, but that’s not true at all.",
+          "tip": ""
+        },
+        {
+          "en": "lean",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(몸을) 숙이다, 굽히다",
+          "ex": "If I lean too far or slip on something, I can really get hurt.",
+          "tip": ""
+        },
+        {
+          "en": "slip",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "미끄러지다",
+          "ex": "If I lean too far or slip on something, I can really get hurt.",
+          "tip": ""
+        },
+        {
+          "en": "extreme",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "극한의, 극도의",
+          "ex": "So, when did you start doing extreme sports?",
+          "tip": ""
+        },
+        {
+          "en": "life jacket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구명조끼",
+          "ex": "For kayaking, you need a helmet and a good life jacket.",
+          "tip": ""
+        },
+        {
+          "en": "wet suit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잠수복",
+          "ex": "For scuba diving, you need a high-quality wet suit, flippers, and goggles.",
+          "tip": ""
+        },
+        {
+          "en": "flipper",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오리발, 물갈퀴",
+          "ex": "For scuba diving, you need a high-quality wet suit, flippers, and goggles.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "가장자리에서 살기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cliff",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "절벽",
+          "ex": "They don’t just dive off the cliff: timing must be right.",
+          "tip": ""
+        },
+        {
+          "en": "edge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가장자리, 모서리",
+          "ex": "Every day, these professional divers go down the side of a steep cliff until they get to the edge.",
+          "tip": ""
+        },
+        {
+          "en": "torch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "횃불",
+          "ex": "There are four or five dives each day—even in the dark, when divers hold torches of fire.",
+          "tip": ""
+        },
+        {
+          "en": "local",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주민, 현지인",
+          "ex": "For years, the locals had been diving from these cliffs for fun.",
+          "tip": ""
+        },
+        {
+          "en": "blast",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "폭발시키다, 폭파하다",
+          "ex": "In 1934, a hotel owner blasted some of the rocks to create a bigger space for the divers.",
+          "tip": ""
+        },
+        {
+          "en": "official",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "공인된, 공식적인",
+          "ex": "By 1949, they formed the official organization of the La Quebrada Cliff Divers.",
+          "tip": ""
+        },
+        {
+          "en": "tide",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조수, 조류",
+          "ex": "Depending on the tide, the water can be 2–5 m deep.",
+          "tip": ""
+        },
+        {
+          "en": "fear",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "두려움",
+          "ex": "Not only must divers be well trained, they must also be able to deal with fear.",
+          "tip": ""
+        },
+        {
+          "en": "errand",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "심부름",
+          "ex": "They start by diving from the lower cliffs or even just by doing errands for the team members.",
+          "tip": ""
+        },
+        {
+          "en": "tradition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전통",
+          "ex": "They know that if they were to be on the team, they could have fun and carry on an important tradition of Acapulco at the same time.",
+          "tip": ""
+        },
+        {
+          "en": "pause",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잠시 멈추다",
+          "ex": "There, they pause before diving into the waves below.",
+          "tip": ""
+        },
+        {
+          "en": "wave",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파도, 물결",
+          "ex": "There, they pause before diving into the waves below.",
+          "tip": ""
+        },
+        {
+          "en": "allow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가능하게 하다",
+          "ex": "This allowed tourists to watch them from the hotel.",
+          "tip": ""
+        },
+        {
+          "en": "timing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시기, 타이밍",
+          "ex": "They don’t just dive off the cliff: timing must be right.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "이상하지만 실재하는 스포츠들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "competitor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(시합) 참가자",
+          "ex": "In 2017, 29-year-old competitor Chris Anderson matched the record for the most cheeses won.",
+          "tip": ""
+        },
+        {
+          "en": "chase",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뒤쫓다",
+          "ex": "Someone pushes a large, round piece of cheese down a very steep hill, and the competitors chase after it, trying to catch it.",
+          "tip": ""
+        },
+        {
+          "en": "reach",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 이르다, 도달하다",
+          "ex": "If nobody catches it, the person who reaches the bottom of the hill first gets the wheel of cheese!",
+          "tip": ""
+        },
+        {
+          "en": "bottom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "맨 아래 (부분)",
+          "ex": "If nobody catches it, the person who reaches the bottom of the hill first gets the wheel of cheese!",
+          "tip": ""
+        },
+        {
+          "en": "ironing",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "다림질",
+          "ex": "His first extreme event was ironing on a cliff!",
+          "tip": ""
+        },
+        {
+          "en": "pile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포개 놓은 것, 더미",
+          "ex": "Extreme Ironing Phil Shaw first did extreme ironing after coming home to find a pile of clothes that needed ironing.",
+          "tip": ""
+        },
+        {
+          "en": "participant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "참가자",
+          "ex": "As if extreme ironing weren’t unusual enough, participants are required to have nicknames!",
+          "tip": ""
+        },
+        {
+          "en": "reason",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이유",
+          "ex": "No matter how “extreme” the sport gets, participants must remember the reason they’re there: to get the wrinkles out of their clothes.",
+          "tip": ""
+        },
+        {
+          "en": "wrinkle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주름",
+          "ex": "No matter how “extreme” the sport gets, participants must remember the reason they’re there: to get the wrinkles out of their clothes.",
+          "tip": ""
+        },
+        {
+          "en": "require",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "필요하다, 요구하다",
+          "ex": "As if extreme ironing weren’t unusual enough, participants are required to have nicknames!",
+          "tip": ""
+        },
+        {
+          "en": "boring",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지루한",
+          "ex": "Then, he decided that ironing wasn’t so boring if done in the right place.",
+          "tip": ""
+        },
+        {
+          "en": "kayak",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "카약",
+          "ex": "He has also done extreme ironing in a kayak, at the top of a tree, and even skiing down the Alps.",
+          "tip": ""
+        },
+        {
+          "en": "nickname",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "별명",
+          "ex": "As if extreme ironing weren’t unusual enough, participants are required to have nicknames!",
+          "tip": ""
+        },
+        {
+          "en": "starch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(세탁용) 풀",
+          "ex": "Phil goes by the name of “Steam” when he irons, and his wife, who is also an extreme ironer, is known as “Starch.”",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "해양 생물학자의 일",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "marine",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "바다의, 해양의",
+          "ex": "Janine LeBlanc, a marine biologist.",
+          "tip": ""
+        },
+        {
+          "en": "entire",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "전체의, 온",
+          "ex": "I wish I had spent the entire afternoon talking to her.",
+          "tip": ""
+        },
+        {
+          "en": "specialize",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 전문적으로 다루다, ~을 전공하다",
+          "ex": "She studied science, and then went on to specialize in marine biology.",
+          "tip": ""
+        },
+        {
+          "en": "endangered",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멸종 위기에 처한",
+          "ex": "She’s working to protect the endangered hawksbill turtle, which has lost a lot of its population in recent years.",
+          "tip": ""
+        },
+        {
+          "en": "population",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개체수, 인구",
+          "ex": "She’s working to protect the endangered hawksbill turtle, which has lost a lot of its population in recent years.",
+          "tip": ""
+        },
+        {
+          "en": "ecosystem",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생태계",
+          "ex": "They’re really important for the ocean’s ecosystem.",
+          "tip": ""
+        },
+        {
+          "en": "maintain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "유지하다, 지키다",
+          "ex": "LeBlanc wishes people understood how important these animals are in maintaining a healthy ocean.",
+          "tip": ""
+        },
+        {
+          "en": "device",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장치, 기구",
+          "ex": "She told me that she puts special devices on the turtles to keep track of their activity.",
+          "tip": ""
+        },
+        {
+          "en": "keep track of",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 기록하다",
+          "ex": "She told me that she puts special devices on the turtles to keep track of their activity.",
+          "tip": ""
+        },
+        {
+          "en": "analyze",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "분석하다, 검토하다",
+          "ex": "Then, she watches their behavior on her computer and analyzes the impact that human activity has on them.",
+          "tip": ""
+        },
+        {
+          "en": "biologist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생물학자",
+          "ex": "Janine LeBlanc, a marine biologist.",
+          "tip": ""
+        },
+        {
+          "en": "coral reef",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "산호초",
+          "ex": "Many colorful fish live in the coral reef.",
+          "tip": ""
+        },
+        {
+          "en": "shell",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "등딱지, 껍데기",
+          "ex": "People are hunting them for their eggs, their meat, and their shells.",
+          "tip": ""
+        },
+        {
+          "en": "impact",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영향, 충격",
+          "ex": "Then, she watches their behavior on her computer and analyzes the impact that human activity has on them.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "포트 로열의 침몰한 도시",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "benefit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에게 도움이 되다, 이롭다",
+          "ex": "When the British arrived in Jamaica in 1654, they quickly realized how the island could benefit their empire.",
+          "tip": ""
+        },
+        {
+          "en": "harbor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "항구, 항만",
+          "ex": "Large ships easily entered and left the harbor, bringing in and taking out many different goods.",
+          "tip": ""
+        },
+        {
+          "en": "goods",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상품, 제품",
+          "ex": "At that time, England permitted pirates to attack Spanish and Dutch ships to steal goods.",
+          "tip": ""
+        },
+        {
+          "en": "permit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "허용하다, 허락하다",
+          "ex": "At that time, England permitted pirates to attack Spanish and Dutch ships to steal goods.",
+          "tip": ""
+        },
+        {
+          "en": "pirate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해적",
+          "ex": "Port Royal was home to these pirates.",
+          "tip": ""
+        },
+        {
+          "en": "steal",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "훔치다, 도둑질하다",
+          "ex": "At that time, England permitted pirates to attack Spanish and Dutch ships to steal goods.",
+          "tip": ""
+        },
+        {
+          "en": "sink",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가라앉다",
+          "ex": "The old boat sank in the storm.",
+          "tip": ""
+        },
+        {
+          "en": "punishment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌, 처벌",
+          "ex": "The disaster was so horrible that some people wondered if it were the punishment for their crime and wrongdoing.",
+          "tip": ""
+        },
+        {
+          "en": "crime",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "범죄",
+          "ex": "The disaster was so horrible that some people wondered if it were the punishment for their crime and wrongdoing.",
+          "tip": ""
+        },
+        {
+          "en": "artifact",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인공 유물",
+          "ex": "However, anyone can see the city’s artifacts in museums around Jamaica, including one in Port Royal.",
+          "tip": ""
+        },
+        {
+          "en": "protect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보호하다",
+          "ex": "Now that the town was protected, it grew quickly.",
+          "tip": ""
+        },
+        {
+          "en": "trade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교역, 무역",
+          "ex": "These coins allowed international trade to take place across the Mediterranean. 600–900 *CE The Chinese first used paper money.",
+          "tip": ""
+        },
+        {
+          "en": "identify",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알아보다, 찾다",
+          "ex": "They could identify streets, forts, and remains of homes and public buildings.",
+          "tip": ""
+        },
+        {
+          "en": "approximate",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대략의, 거의 정확한",
+          "ex": "They also found many artifacts, including a watch stopped at 11:43, the approximate time of the earthquake.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "심해에서 온 기이한 생물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bizarre",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "기이한, 특이한",
+          "ex": "Let’s find out three of the most bizarre creatures you can find on the ocean floor.",
+          "tip": ""
+        },
+        {
+          "en": "complete",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "완전한",
+          "ex": "These crabs live in complete darkness at around 2,600 m below the surface.",
+          "tip": ""
+        },
+        {
+          "en": "blind",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "앞을 못 보는",
+          "ex": "Lack of light is not a problem for yeti crabs—they’re blind!",
+          "tip": ""
+        },
+        {
+          "en": "female",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "암컷",
+          "ex": "Though yeti crabs live near warm water sources, females go into the colder waters to lay eggs.",
+          "tip": ""
+        },
+        {
+          "en": "lay",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(알을) 낳다",
+          "ex": "Though yeti crabs live near warm water sources, females go into the colder waters to lay eggs.",
+          "tip": ""
+        },
+        {
+          "en": "similar",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비슷한, 닮은",
+          "ex": "Similar to the character, it has fluffy, white fur covering its claws and legs.",
+          "tip": ""
+        },
+        {
+          "en": "fluffy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "솜털 같은, 솜같이 가벼운",
+          "ex": "Similar to the character, it has fluffy, white fur covering its claws and legs.",
+          "tip": ""
+        },
+        {
+          "en": "claw",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "집게발, 발톱",
+          "ex": "These furry claws attract bacteria that the crab then collects and eats.",
+          "tip": ""
+        },
+        {
+          "en": "farm",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사육하다, 기르다",
+          "ex": "In other words, it farms its own food right on its body.",
+          "tip": ""
+        },
+        {
+          "en": "prey",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "먹이, 사냥감",
+          "ex": "The batfish also has an unusual horn on its head that it uses to attract prey to its mouth, like a built-in fishing rod!",
+          "tip": ""
+        },
+        {
+          "en": "Antarctica",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "남극 대륙",
+          "ex": "Yeti Crab The yeti crab lives in the deepest parts of the southern Pacific Ocean and in the area near Antarctica.",
+          "tip": ""
+        },
+        {
+          "en": "darkness",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "암흑, 어둠",
+          "ex": "These crabs live in complete darkness at around 2,600 m below the surface.",
+          "tip": ""
+        },
+        {
+          "en": "abominable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불쾌한, 혐오스러운",
+          "ex": "The yeti crab is named after the Yeti, or the Abominable Snowman.",
+          "tip": ""
+        },
+        {
+          "en": "fin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지느러미",
+          "ex": "In fact, it uses its fins as feet and walks on them across the ocean floor.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "이모티콘에서 이모지까지",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "communicate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "의사소통을 하다",
+          "ex": "When you send a text message, do you use emojis to communicate?",
+          "tip": ""
+        },
+        {
+          "en": "type",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "입력하다, 타자 치다",
+          "ex": "Emoticons, images made from symbols that you type, came first.",
+          "tip": ""
+        },
+        {
+          "en": "emotion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감정",
+          "ex": "An emoji—from Japanese, e = picture, moji = character—is a picture that shows emotion.",
+          "tip": ""
+        },
+        {
+          "en": "rise",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "증가, 상승",
+          "ex": "If you think that emoticons started with the rise of the Internet and email, think again!",
+          "tip": ""
+        },
+        {
+          "en": "poem",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시",
+          "ex": "We can’t be sure, but some believe that the first emoticon was used in a line from this poem, written in 1648.",
+          "tip": ""
+        },
+        {
+          "en": "agree",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "동의하다",
+          "ex": "Maybe, though not everyone agrees.",
+          "tip": ""
+        },
+        {
+          "en": "punctuation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구두점, 구두법",
+          "ex": "Some English professors have said that people didn’t always focus on correct punctuation long ago.",
+          "tip": ""
+        },
+        {
+          "en": "publish",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "게재하다, 싣다",
+          "ex": "More than 200 years later, in 1881, a popular magazine published the faces below using punctuation marks.",
+          "tip": ""
+        },
+        {
+          "en": "joke",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "농담하다",
+          "ex": "He said that people needed to show they were joking when typing messages.",
+          "tip": ""
+        },
+        {
+          "en": "fake",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가짜의, 거짓의",
+          "ex": "This was because many people had believed a message posted about a fake emergency.",
+          "tip": ""
+        },
+        {
+          "en": "text message",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문자 메시지",
+          "ex": "When you send a text message, do you use emojis to communicate?",
+          "tip": ""
+        },
+        {
+          "en": "parenthesis",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "괄호",
+          "ex": "Tumble me down, and I will sit Upon my ruins, (smiling yet:) Can you see the colon before the closing parenthesis?",
+          "tip": ""
+        },
+        {
+          "en": "poet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시인",
+          "ex": "Did the poet use a smiling face when he talked about smiling yet?",
+          "tip": ""
+        },
+        {
+          "en": "professor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교수",
+          "ex": "In 1982, a computer science professor, Scott Fahlman, suggested that people use :-).",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "돌고래가 말하다",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "intelligent",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지능이 높은, 똑똑한",
+          "ex": "Dolphins are intelligent animals.",
+          "tip": ""
+        },
+        {
+          "en": "consider",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(~을 ~로) 여기다, 생각하다",
+          "ex": "If you consider “language” as simply a communication system, then yes, they do.",
+          "tip": ""
+        },
+        {
+          "en": "express",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "표현하다, 나타내다",
+          "ex": "Like humans, dolphins use senses to express themselves.",
+          "tip": ""
+        },
+        {
+          "en": "imitate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "흉내내다, 모방하다",
+          "ex": "They also imitate the body language of other dolphins, which shows a close relationship.",
+          "tip": ""
+        },
+        {
+          "en": "indicate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보여 주다, 나타내다",
+          "ex": "A little bite on the fin of another dolphin indicates playfulness.",
+          "tip": ""
+        },
+        {
+          "en": "affection",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "애착, 호의",
+          "ex": "A dolphin might swim up against another dolphin just to show affection.",
+          "tip": ""
+        },
+        {
+          "en": "whistle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "휙 하는 소리, 날카롭게 우는 소리",
+          "ex": "They might also whistle when they’re worried or lost.",
+          "tip": ""
+        },
+        {
+          "en": "aggressive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "공격적인",
+          "ex": "Dolphins also communicate with fast clicks, saying they feel aggressive or excited.",
+          "tip": ""
+        },
+        {
+          "en": "command",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지시, 명령",
+          "ex": "They not only respond to commands, but they can also tell humans what they want.",
+          "tip": ""
+        },
+        {
+          "en": "current",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "현재의, 지금의",
+          "ex": "There is still a lot to learn, but current research suggests that dolphins don’t exactly have a language.",
+          "tip": ""
+        },
+        {
+          "en": "relationship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관계",
+          "ex": "They also imitate the body language of other dolphins, which shows a close relationship.",
+          "tip": ""
+        },
+        {
+          "en": "playfulness",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장난기",
+          "ex": "A little bite on the fin of another dolphin indicates playfulness.",
+          "tip": ""
+        },
+        {
+          "en": "vocal",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "발성의, 음성의",
+          "ex": "Vocal communication is what interests most people, though.",
+          "tip": ""
+        },
+        {
+          "en": "respond",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "반응하다, 대답하다",
+          "ex": "They showed a symbol and trained the dolphins to respond to it.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "대화하기 또는 문자 보내기?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "in person",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "직접",
+          "ex": "Max When I’m in trouble, it’s horrible to be there in person.",
+          "tip": ""
+        },
+        {
+          "en": "text",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "문자를 보내다",
+          "ex": "I can text them whenever I want.",
+          "tip": ""
+        },
+        {
+          "en": "share",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "공유하다, (남에게) 말하다",
+          "ex": "If I’m feeling happy, excited, or whatever, then I can share that emotion right away.",
+          "tip": ""
+        },
+        {
+          "en": "convenient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "편리한",
+          "ex": "Sophie It’s so convenient to text or send instant messages and photos on my smartphone.",
+          "tip": ""
+        },
+        {
+          "en": "instant",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "즉각의, 인스턴트의",
+          "ex": "Sophie It’s so convenient to text or send instant messages and photos on my smartphone.",
+          "tip": ""
+        },
+        {
+          "en": "variety",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여러 가지, 종류",
+          "ex": "I took a picture to show her all the different varieties, and she just picked the one she wanted.",
+          "tip": ""
+        },
+        {
+          "en": "explain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "설명하다",
+          "ex": "It takes too long to explain myself, and my friends often don’t respond right away.",
+          "tip": ""
+        },
+        {
+          "en": "frustrating",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불만스러운, 좌절감을 주는",
+          "ex": "That’s frustrating!",
+          "tip": ""
+        },
+        {
+          "en": "meaningful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "의미 있는, 중요한",
+          "ex": "It’s so much more meaningful than just texting.",
+          "tip": ""
+        },
+        {
+          "en": "handle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "처리하다, 다루다",
+          "ex": "My mom’s anger is much easier to handle when I’m reading it in a text message!",
+          "tip": ""
+        },
+        {
+          "en": "awesome",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "엄청난, 굉장한",
+          "ex": "On a Smartphone Pros Claude Communicating with my friends on my smartphone is awesome.",
+          "tip": ""
+        },
+        {
+          "en": "fee",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요금, 수수료",
+          "ex": "So, last month, I sent too many texts and used too much data, and now I have to pay my parents for the extra fees.",
+          "tip": ""
+        },
+        {
+          "en": "truth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사실, 진실",
+          "ex": "Cons Jillian I really do prefer communicating in person, but the truth is that everyone is busy.",
+          "tip": ""
+        },
+        {
+          "en": "horrible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무시무시한, 끔찍한",
+          "ex": "Max When I’m in trouble, it’s horrible to be there in person.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "당신은 허드렛일을 하는 것으로 돈을 받아야 하나요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "chore",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "집안일, 허드렛일",
+          "ex": "Who does the chores in your house?",
+          "tip": ""
+        },
+        {
+          "en": "deserve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 받을 만하다",
+          "ex": "But, does that mean you deserve to be paid?",
+          "tip": ""
+        },
+        {
+          "en": "allowance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "용돈",
+          "ex": "Receiving an allowance helps children understand the value of money. .",
+          "tip": ""
+        },
+        {
+          "en": "value",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가치",
+          "ex": "Receiving an allowance helps children understand the value of money. .",
+          "tip": ""
+        },
+        {
+          "en": "expert",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전문가",
+          "ex": "As one expert says, “Children will never spend their own money the way they spend their parents’ money!” .",
+          "tip": ""
+        },
+        {
+          "en": "recognize",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "인식하다, 인정하다",
+          "ex": "Receiving an allowance for doing chores helps children recognize the importance of hard work.",
+          "tip": ""
+        },
+        {
+          "en": "appreciate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "감사하다, 고맙게 여기다",
+          "ex": "They’ll appreciate money more if they’ve worked for it than if it’s simply handed to them.",
+          "tip": ""
+        },
+        {
+          "en": "hand",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "건네주다",
+          "ex": "They’ll appreciate money more if they’ve worked for it than if it’s simply handed to them.",
+          "tip": ""
+        },
+        {
+          "en": "bargain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "협상하다, 흥정하다",
+          "ex": "If they do extra housework, they might try to bargain for more. .",
+          "tip": ""
+        },
+        {
+          "en": "earn",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(일하여) 벌다",
+          "ex": "Children who receive an allowance for chores may not be encouraged to try something new to earn money.",
+          "tip": ""
+        },
+        {
+          "en": "deliver",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "배달하다",
+          "ex": "They deliver the boxes to your door.",
+          "tip": ""
+        },
+        {
+          "en": "plenty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "충분한 양의",
+          "ex": "We have plenty of time before the train leaves.",
+          "tip": ""
+        },
+        {
+          "en": "debate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토론, 논쟁",
+          "ex": "That’s up for debate.",
+          "tip": ""
+        },
+        {
+          "en": "decision",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "결정",
+          "ex": "With their own money, children can make careful decisions about what to spend it on.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "돈의 역사",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "barter",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "물물교환하다",
+          "ex": "Let’s look at the history of money so that we can understand it better. 9000–6000 *BCE Before money existed, bartering took place.",
+          "tip": ""
+        },
+        {
+          "en": "cattle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소",
+          "ex": "The farmer keeps cattle and sheep.",
+          "tip": ""
+        },
+        {
+          "en": "wheat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밀",
+          "ex": "Wheat were often exchanged under the barter system. 1200 BCE Cowrie shells were first used as money in China.",
+          "tip": ""
+        },
+        {
+          "en": "exchange",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "교환하다",
+          "ex": "Wheat were often exchanged under the barter system. 1200 BCE Cowrie shells were first used as money in China.",
+          "tip": ""
+        },
+        {
+          "en": "currency",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "통화, 화폐",
+          "ex": "The euro is the currency of many European countries.",
+          "tip": ""
+        },
+        {
+          "en": "weapon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무기",
+          "ex": "The museum shows old weapons like spears and swords.",
+          "tip": ""
+        },
+        {
+          "en": "standard",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "일반적인, 표준의",
+          "ex": "This is the standard size for a school desk.",
+          "tip": ""
+        },
+        {
+          "en": "international",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "국제적인",
+          "ex": "These coins allowed international trade to take place across the Mediterranean. 600–900 *CE The Chinese first used paper money.",
+          "tip": ""
+        },
+        {
+          "en": "voyage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여행, 항해",
+          "ex": "Marco Polo wrote about his voyage to China.",
+          "tip": ""
+        },
+        {
+          "en": "access",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이용하다",
+          "ex": "Students can access the library until nine.",
+          "tip": ""
+        },
+        {
+          "en": "metal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "금속",
+          "ex": "It’s just paper or metal, isn’t it?",
+          "tip": ""
+        },
+        {
+          "en": "cowrie",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개오지 조개껍질",
+          "ex": "Wheat were often exchanged under the barter system. 1200 BCE Cowrie shells were first used as money in China.",
+          "tip": ""
+        },
+        {
+          "en": "spear",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "창",
+          "ex": "The early coins were shaped like a spear.",
+          "tip": ""
+        },
+        {
+          "en": "ATM",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현금 자동 입출금기",
+          "ex": "I took some money out of the ATM.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "돈이 없나요? 문제없어요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "come by",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 얻다",
+          "ex": "Money isn’t always easy to come by, especially when you don’t have a job, and your parents don’t give you an allowance.",
+          "tip": ""
+        },
+        {
+          "en": "assume",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가정하다",
+          "ex": "I assume you have enough money for the bus.",
+          "tip": ""
+        },
+        {
+          "en": "arrangement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "예정, 계획",
+          "ex": "Make arrangements to meet them at a local soccer field, and start playing.",
+          "tip": ""
+        },
+        {
+          "en": "tournament",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토너먼트, 시합",
+          "ex": "Design a tournament, and make your own prizes for the winner.",
+          "tip": ""
+        },
+        {
+          "en": "script",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대본",
+          "ex": "The actors read the script.",
+          "tip": ""
+        },
+        {
+          "en": "prop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소품",
+          "ex": "Find old clothes and household items to use as costumes and props.",
+          "tip": ""
+        },
+        {
+          "en": "tablet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "태블릿",
+          "ex": "Practice, and then film it with a smartphone or tablet.",
+          "tip": ""
+        },
+        {
+          "en": "volunteer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "자원 봉사로 하다",
+          "ex": "Volunteer Get a group of friends together and volunteer.",
+          "tip": ""
+        },
+        {
+          "en": "litter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기",
+          "ex": "Pick up litter, help clean at an animal shelter, or visit a home for the elderly.",
+          "tip": ""
+        },
+        {
+          "en": "the elderly",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노인들",
+          "ex": "Pick up litter, help clean at an animal shelter, or visit a home for the elderly.",
+          "tip": ""
+        },
+        {
+          "en": "shop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사다, 쇼핑하다",
+          "ex": "On the weekends, you might want to shop, eat at a restaurant, or see a movie.",
+          "tip": ""
+        },
+        {
+          "en": "bulletin board",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "게시판",
+          "ex": "Look for free community events Go out to libraries and cafés, and look at the bulletin boards there.",
+          "tip": ""
+        },
+        {
+          "en": "household",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가정의",
+          "ex": "Find old clothes and household items to use as costumes and props.",
+          "tip": ""
+        },
+        {
+          "en": "animal shelter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동물 보호소",
+          "ex": "Pick up litter, help clean at an animal shelter, or visit a home for the elderly.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

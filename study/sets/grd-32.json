@@ -1,0 +1,1442 @@
+{
+  "id": "grd-32",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "당신에게 최고의 직업은 무엇인가?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "career",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직업",
+          "ex": "If you got mostly b’s, you will have a career doing something creative.",
+          "tip": ""
+        },
+        {
+          "en": "goal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목표",
+          "ex": "Each spring, school career counselors meet with students to talk about their goals for the future.",
+          "tip": ""
+        },
+        {
+          "en": "interest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관심사",
+          "ex": "It depends on my interest If you got mostly a’s, you are ambitious and want to make money.",
+          "tip": ""
+        },
+        {
+          "en": "qualification",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자격, 자질",
+          "ex": "They talk about students’ interests, qualifications, and what the students will do after finishing school.",
+          "tip": ""
+        },
+        {
+          "en": "preference",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선호, 기호",
+          "ex": "Next, the career counselor gives students a quiz to learn more about them and their preferences.",
+          "tip": ""
+        },
+        {
+          "en": "experienced",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "숙련된, 경력이 있는",
+          "ex": "Not very experienced, but willing to learn c.",
+          "tip": ""
+        },
+        {
+          "en": "leader",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지도자",
+          "ex": "I don’t like working with technology 4 Are you a leader? a.",
+          "tip": ""
+        },
+        {
+          "en": "creative",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "창의적인",
+          "ex": "No 5 How creative are you? a.",
+          "tip": ""
+        },
+        {
+          "en": "ambitious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "야심 있는",
+          "ex": "It depends on my interest If you got mostly a’s, you are ambitious and want to make money.",
+          "tip": ""
+        },
+        {
+          "en": "mechanic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기계공, 정비사",
+          "ex": "For example, think about becoming a mechanic or a gardener.",
+          "tip": ""
+        },
+        {
+          "en": "well paid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "보수를 많이 받는",
+          "ex": "No, I like working alone 2 How important is it to be well paid? a.",
+          "tip": ""
+        },
+        {
+          "en": "somewhat",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "약간, 다소",
+          "ex": "The test was somewhat difficult.",
+          "tip": ""
+        },
+        {
+          "en": "willing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "기꺼이 하는, 자발적인",
+          "ex": "Not very experienced, but willing to learn c.",
+          "tip": ""
+        },
+        {
+          "en": "gardener",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정원사, 원예사",
+          "ex": "For example, think about becoming a mechanic or a gardener.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "한 학생의 합리적인 해결책",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "drought",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가뭄",
+          "ex": "In 2016, South Africa had a terrible drought.",
+          "tip": ""
+        },
+        {
+          "en": "crop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "작물",
+          "ex": "As a result, crops were destroyed and farm animals died.",
+          "tip": ""
+        },
+        {
+          "en": "destroy",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "파괴하다",
+          "ex": "As a result, crops were destroyed and farm animals died.",
+          "tip": ""
+        },
+        {
+          "en": "substance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물질",
+          "ex": "There’s a solution: a special substance for the soil called a superabsorbent polymer, or SAP.",
+          "tip": ""
+        },
+        {
+          "en": "purpose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목적",
+          "ex": "The purpose of an SAP is to help soil absorb water and keep it in the ground.",
+          "tip": ""
+        },
+        {
+          "en": "tough",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "힘든, 어려운",
+          "ex": "Also, they’re very expensive at $2,000–$3,000 per *metric ton, which makes it tough for many farmers to buy and use them.",
+          "tip": ""
+        },
+        {
+          "en": "sensible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "합리적인, 현명한",
+          "ex": "South African student Kiara Nirghin understands these problems and has found a sensible solution.",
+          "tip": ""
+        },
+        {
+          "en": "effective",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "효과적인",
+          "ex": "It isn’t just cheaper—it’s more effective!",
+          "tip": ""
+        },
+        {
+          "en": "improve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "개선하다",
+          "ex": "She will also be testing her orange peel SAP for other uses, including improving water quality.",
+          "tip": ""
+        },
+        {
+          "en": "determined",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "굳게 결심한",
+          "ex": "Kiara is determined to use science to make a difference.",
+          "tip": ""
+        },
+        {
+          "en": "loss",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손실, 상실",
+          "ex": "It’s difficult to prevent these losses during a drought.",
+          "tip": ""
+        },
+        {
+          "en": "solution",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해결책",
+          "ex": "Kiara’s solution can sell for $30-$60 per metric ton.",
+          "tip": ""
+        },
+        {
+          "en": "peel",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "껍질",
+          "ex": "She discovered that orange and avocado peels work well as a natural SAP.",
+          "tip": ""
+        },
+        {
+          "en": "agriculture",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "농업, 농사",
+          "ex": "In the future, Kiara will probably be working in agriculture sciences, doing work to help farmers.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "당신의 미래는 어떤 모습인가요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "apply",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지원하다",
+          "ex": "Laura, 15 I’m about to apply to university for courses in computer science.",
+          "tip": ""
+        },
+        {
+          "en": "succeed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "성공하다",
+          "ex": "I think anyone with an original idea can succeed.",
+          "tip": ""
+        },
+        {
+          "en": "millionaire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "백만장자, 부호",
+          "ex": "By the age of 25, I probably won’t have become a millionaire, but maybe I’ll have enough money to buy my own home.",
+          "tip": ""
+        },
+        {
+          "en": "local",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지역의, 현지의",
+          "ex": "We’ve played a few times at local music festivals, and people say we’ve got talent.",
+          "tip": ""
+        },
+        {
+          "en": "talent",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재능, 재주",
+          "ex": "We’ve played a few times at local music festivals, and people say we’ve got talent.",
+          "tip": ""
+        },
+        {
+          "en": "waste",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "낭비하다",
+          "ex": "My parents are worried that I’m wasting my time, and they complain about the noise I make when I’m practicing.",
+          "tip": ""
+        },
+        {
+          "en": "complain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "불평하다, 투덜거리다",
+          "ex": "My parents are worried that I’m wasting my time, and they complain about the noise I make when I’m practicing.",
+          "tip": ""
+        },
+        {
+          "en": "give up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "포기하다",
+          "ex": "They hope that I’ll give up music and try to get some qualifications for a career in business or medicine.",
+          "tip": ""
+        },
+        {
+          "en": "medicine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의학",
+          "ex": "They hope that I’ll give up music and try to get some qualifications for a career in business or medicine.",
+          "tip": ""
+        },
+        {
+          "en": "degree",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "학위",
+          "ex": "First, I want to study for a degree in languages.",
+          "tip": ""
+        },
+        {
+          "en": "run",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "운영하다",
+          "ex": "There are so many young people running online companies.",
+          "tip": ""
+        },
+        {
+          "en": "original",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "독창적인",
+          "ex": "I think anyone with an original idea can succeed.",
+          "tip": ""
+        },
+        {
+          "en": "noise",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소음",
+          "ex": "My parents are worried that I’m wasting my time, and they complain about the noise I make when I’m practicing.",
+          "tip": ""
+        },
+        {
+          "en": "photography",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사진 찍기, 사진술",
+          "ex": "Chiyo, 16 I’m not interested in being rich or famous, but I really love traveling and photography!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "찰스 다윈",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "biology",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생물학",
+          "ex": "He is known as the father of modern biology.",
+          "tip": ""
+        },
+        {
+          "en": "observe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "관찰하다",
+          "ex": "Darwin spent all his life observing nature and writing about the species he found.",
+          "tip": ""
+        },
+        {
+          "en": "ordinary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "평범한",
+          "ex": "He was an ordinary student at school and did not always get the best grades.",
+          "tip": ""
+        },
+        {
+          "en": "athlete",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "운동을 잘 하는 사람, 운동선수",
+          "ex": "He was a good athlete, though, and loved exploring nature.",
+          "tip": ""
+        },
+        {
+          "en": "experiment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "실험",
+          "ex": "The two of them would spend lots of time together doing chemistry experiments.",
+          "tip": ""
+        },
+        {
+          "en": "religion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "종교",
+          "ex": "There, he focused more on insects than on religion.",
+          "tip": ""
+        },
+        {
+          "en": "expedition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탐험, 원정",
+          "ex": "In 1831, at the age of 22, Darwin went on a five-year expedition to South America, Australia, and South Africa by ship.",
+          "tip": ""
+        },
+        {
+          "en": "object to",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 반대하다",
+          "ex": "Many people objected to the ideas in this book at the time.",
+          "tip": ""
+        },
+        {
+          "en": "specimen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "표본, 견본",
+          "ex": "He collected many fossils as well as animal and plant specimens.",
+          "tip": ""
+        },
+        {
+          "en": "adapt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "적응하다, 순응하다",
+          "ex": "Darwin is best known for his theory of natural selection, which says that animals adapt over time in order for their species to survive.",
+          "tip": ""
+        },
+        {
+          "en": "chemistry",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화학",
+          "ex": "The two of them would spend lots of time together doing chemistry experiments.",
+          "tip": ""
+        },
+        {
+          "en": "beetle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "딱정벌레",
+          "ex": "He became extremely interested in collecting beetles, and his interest in biology grew.",
+          "tip": ""
+        },
+        {
+          "en": "fossil",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화석",
+          "ex": "He collected many fossils as well as animal and plant specimens.",
+          "tip": ""
+        },
+        {
+          "en": "survive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "살아남다, 생존하다",
+          "ex": "Darwin is best known for his theory of natural selection, which says that animals adapt over time in order for their species to survive.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "시몬 바일스",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "admire",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "존경하다, 칭찬하다",
+          "ex": "I admire her courage and hard work.",
+          "tip": ""
+        },
+        {
+          "en": "extraordinary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비범한, 대단한",
+          "ex": "He knows that music lets the children experience something extraordinary.",
+          "tip": ""
+        },
+        {
+          "en": "gymnast",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "체조 선수",
+          "ex": "Today, Simone is more than a gymnast.",
+          "tip": ""
+        },
+        {
+          "en": "manage",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "간신히 해내다",
+          "ex": "They managed to take the girls to Texas and later adopted them.",
+          "tip": ""
+        },
+        {
+          "en": "adopt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "입양하다",
+          "ex": "They managed to take the girls to Texas and later adopted them.",
+          "tip": ""
+        },
+        {
+          "en": "by accident",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "우연히",
+          "ex": "Simone discovered gymnastics by accident when an outdoor school trip was changed because of the weather.",
+          "tip": ""
+        },
+        {
+          "en": "sign up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 등록하다, ~에 신청하다",
+          "ex": "After seeing Simone practice, the center’s trainers suggested that she sign up for gymnastics lessons.",
+          "tip": ""
+        },
+        {
+          "en": "competition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시합, 대회",
+          "ex": "Aimee worked with Simone during some difficult competitions.",
+          "tip": ""
+        },
+        {
+          "en": "pay off",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "성공하다, 성과를 올리다",
+          "ex": "By 2013, their hard work had paid off.",
+          "tip": ""
+        },
+        {
+          "en": "achievement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "성취, 업적",
+          "ex": "She’s even written a book about her achievements.",
+          "tip": ""
+        },
+        {
+          "en": "practice",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "연습하다",
+          "ex": "After seeing Simone practice, the center’s trainers suggested that she sign up for gymnastics lessons.",
+          "tip": ""
+        },
+        {
+          "en": "title",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "타이틀, 선수권",
+          "ex": "She won the title three years in a row.",
+          "tip": ""
+        },
+        {
+          "en": "supplies",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물품",
+          "ex": "Simone has also collected clothes, school supplies.",
+          "tip": ""
+        },
+        {
+          "en": "matter",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "중요하다, 문제되다",
+          "ex": "It matters where you’re going.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "어메이징 키즈 대회",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "treat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "대하다",
+          "ex": "You can be amazing through your skills or simply by the way you treat other people.",
+          "tip": ""
+        },
+        {
+          "en": "nominate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "추천하다, 지명하다",
+          "ex": "We’re looking for people to nominate their friends or family.",
+          "tip": ""
+        },
+        {
+          "en": "upload",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "업로드하다",
+          "ex": "Just upload a photo of this person doing something amazing, describe this person, and add the hashtag #amazingkidscompetition.",
+          "tip": ""
+        },
+        {
+          "en": "describe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "묘사하다",
+          "ex": "Just upload a photo of this person doing something amazing, describe this person, and add the hashtag #amazingkidscompetition.",
+          "tip": ""
+        },
+        {
+          "en": "hashtag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해시태그",
+          "ex": "Just upload a photo of this person doing something amazing, describe this person, and add the hashtag #amazingkidscompetition.",
+          "tip": ""
+        },
+        {
+          "en": "take part",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 참가하다",
+          "ex": "Kids must be between the ages of 8 and 18 to take part.",
+          "tip": ""
+        },
+        {
+          "en": "recipe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조리법, 요리법",
+          "ex": "Now, Gina is writing her own recipe book for kids.",
+          "tip": ""
+        },
+        {
+          "en": "encourage",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "권장하다, 격려하다",
+          "ex": "She wants to encourage other children to cook because, as she says, Everyone needs to eat, so it’s a skill that will always be useful!",
+          "tip": ""
+        },
+        {
+          "en": "complete",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끝마치다, 완료하다",
+          "ex": "Now, at only 17 years old, he’s an athlete who has recently completed a half-marathon.",
+          "tip": ""
+        },
+        {
+          "en": "attitude",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "태도, 사고방식",
+          "ex": "His attitude and strength make him an amazing kid! #amazingkidscompetition View 9 comments.",
+          "tip": ""
+        },
+        {
+          "en": "organization",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "단체, 기구",
+          "ex": "He works for an organization that helps animals.",
+          "tip": ""
+        },
+        {
+          "en": "talented",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "(타고난) 재능이 있는",
+          "ex": "Word spread about these talented musicians.",
+          "tip": ""
+        },
+        {
+          "en": "involved",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "관련된, 연루된",
+          "ex": "Three years ago, he was involved in a serious car accident.",
+          "tip": ""
+        },
+        {
+          "en": "alive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "살아 있는",
+          "ex": "He says, I’m happy to be alive and able to continue running.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "스트레스를 조절하는 방법",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "physical",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "신체의",
+          "ex": "Stress can cause us physical and emotional harm.",
+          "tip": ""
+        },
+        {
+          "en": "emotional",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "정서의, 감정의",
+          "ex": "Stress can cause us physical and emotional harm.",
+          "tip": ""
+        },
+        {
+          "en": "tense",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "긴장한",
+          "ex": "Physically, stress can make our bodies tense, possibly causing stomachaches, headaches, and sore muscles.",
+          "tip": ""
+        },
+        {
+          "en": "sore",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아픈",
+          "ex": "Physically, stress can make our bodies tense, possibly causing stomachaches, headaches, and sore muscles.",
+          "tip": ""
+        },
+        {
+          "en": "muscle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "근육",
+          "ex": "Physically, stress can make our bodies tense, possibly causing stomachaches, headaches, and sore muscles.",
+          "tip": ""
+        },
+        {
+          "en": "energetic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "활동적인",
+          "ex": "Emotionally, stress can cause anger or sadness and can make us feel less energetic.",
+          "tip": ""
+        },
+        {
+          "en": "method",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "방법",
+          "ex": "One method to do so is by using our five senses.",
+          "tip": ""
+        },
+        {
+          "en": "suggestion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "제안",
+          "ex": "If you follow the following suggestions, you could be feeling better in no time.",
+          "tip": ""
+        },
+        {
+          "en": "de-stress",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "스트레스를 풀다",
+          "ex": "Touch You can put on soft, comfortable clothes or take a warm bath to de-stress.",
+          "tip": ""
+        },
+        {
+          "en": "scented",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "향기로운",
+          "ex": "Light a scented candle, or visit a nearby garden and smell the flowers.",
+          "tip": ""
+        },
+        {
+          "en": "sense",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감각",
+          "ex": "One method to do so is by using our five senses.",
+          "tip": ""
+        },
+        {
+          "en": "pet",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쓰다듬다",
+          "ex": "Pet a dog, cat, or any other furry animal.",
+          "tip": ""
+        },
+        {
+          "en": "hum",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "흥얼거리다, 콧노래를 부르다",
+          "ex": "Hum or sing along with your favorite songs.",
+          "tip": ""
+        },
+        {
+          "en": "stream",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개울, 시내",
+          "ex": "Sit near a stream or a fountain and listen to the sound of the water moving.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "당신의 몸과 마음을 위한 운동",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "routine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일과, 일상",
+          "ex": "How about changing your daily routine so that you get more?",
+          "tip": ""
+        },
+        {
+          "en": "benefit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "혜택, 이득",
+          "ex": "There are also many emotional benefits to exercising.",
+          "tip": ""
+        },
+        {
+          "en": "self-confident",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "자신감 있는",
+          "ex": "This makes you happier and more self-confident.",
+          "tip": ""
+        },
+        {
+          "en": "depressed",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "우울한, 암울한",
+          "ex": "Exercise helps stop you from feeling depressed or anxious.",
+          "tip": ""
+        },
+        {
+          "en": "anxious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불안해하는, 염려하는",
+          "ex": "Exercise helps stop you from feeling depressed or anxious.",
+          "tip": ""
+        },
+        {
+          "en": "suffer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(고통·슬픔 등을) 겪다",
+          "ex": "Research shows that people who are less active are 75 percent more likely to suffer depression.",
+          "tip": ""
+        },
+        {
+          "en": "affect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "영향을 미치다",
+          "ex": "Exercise affects your mind.",
+          "tip": ""
+        },
+        {
+          "en": "produce",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만들어내다, 생산하다",
+          "ex": "It also produces chemicals that improve your ability to learn and your memory.",
+          "tip": ""
+        },
+        {
+          "en": "ability",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "능력",
+          "ex": "It also produces chemicals that improve your ability to learn and your memory.",
+          "tip": ""
+        },
+        {
+          "en": "satisfied",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "만족하는",
+          "ex": "Being part of a group makes you feel more satisfied.",
+          "tip": ""
+        },
+        {
+          "en": "confidence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자신감",
+          "ex": "Exercise improves confidence.",
+          "tip": ""
+        },
+        {
+          "en": "mood",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기분",
+          "ex": "Doing some exercise immediately improves your mood.",
+          "tip": ""
+        },
+        {
+          "en": "active",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "활동적인",
+          "ex": "Research shows that people who are less active are 75 percent more likely to suffer depression.",
+          "tip": ""
+        },
+        {
+          "en": "belong",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소속감을 느끼다",
+          "ex": "You feel like you belong when you’re on a team.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "아이샤에게 물어보세요",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "advice",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조언, 충고",
+          "ex": "Dear Aisha, I need your advice.",
+          "tip": ""
+        },
+        {
+          "en": "recently",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "최근에",
+          "ex": "My best friend recently told me that I should buy new clothes for the gym.",
+          "tip": ""
+        },
+        {
+          "en": "helpful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "도움이 되는",
+          "ex": "I think she thought that she was being helpful, but I felt bad when she said that.",
+          "tip": ""
+        },
+        {
+          "en": "hurt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "감정을 상하게 하다",
+          "ex": "Should I let it go or tell my friend that she hurt my feelings? – Claire in L.A.",
+          "tip": ""
+        },
+        {
+          "en": "positive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "긍정적인",
+          "ex": "The most important thing about going to the gym is that you’re doing something positive for your body and mind.",
+          "tip": ""
+        },
+        {
+          "en": "exhausted",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "지친, 기진맥진한",
+          "ex": "I’m always exhausted.",
+          "tip": ""
+        },
+        {
+          "en": "relax",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휴식을 취하다",
+          "ex": "Try to relax at bedtime by having a warm bath before bed.",
+          "tip": ""
+        },
+        {
+          "en": "diet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "식사",
+          "ex": "Think about your diet, too.",
+          "tip": ""
+        },
+        {
+          "en": "healthy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "건강한",
+          "ex": "The problem is, I don’t really like sports. – Timothy in NYC Timothy, It’s not healthy to spend so many hours online.",
+          "tip": ""
+        },
+        {
+          "en": "effort",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노력, 수고",
+          "ex": "This way your parents will see that you’re making an effort to exercise more. – Aisha.",
+          "tip": ""
+        },
+        {
+          "en": "gym",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "체육관",
+          "ex": "I don’t want to spend money on gym clothes.",
+          "tip": ""
+        },
+        {
+          "en": "vitamin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비타민",
+          "ex": "Are you getting enough vitamins?",
+          "tip": ""
+        },
+        {
+          "en": "online",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "온라인의",
+          "ex": "The problem is, I don’t really like sports. – Timothy in NYC Timothy, It’s not healthy to spend so many hours online.",
+          "tip": ""
+        },
+        {
+          "en": "extra",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "추가의",
+          "ex": "Why don’t you take a walk so that you get some extra exercise?",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "다채로운 거리 예술",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "limit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "한정하다, 제한하다",
+          "ex": "For centuries, most art was limited to museums and galleries.",
+          "tip": ""
+        },
+        {
+          "en": "community",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주민, 지역 사회",
+          "ex": "As a result, some people in the community get angry.",
+          "tip": ""
+        },
+        {
+          "en": "individual",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개인",
+          "ex": "Rather, individuals and community groups willingly bring their own ideas into public spaces.",
+          "tip": ""
+        },
+        {
+          "en": "dull",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "따분한, 칙칙한",
+          "ex": "Then they put the cloths on dull objects, such as pipes and park benches.",
+          "tip": ""
+        },
+        {
+          "en": "beautify",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "아름답게 꾸미다",
+          "ex": "Guerrilla Gardening People also beautify urban areas by making gardens in abandoned areas.",
+          "tip": ""
+        },
+        {
+          "en": "abandoned",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "버려진",
+          "ex": "Guerrilla Gardening People also beautify urban areas by making gardens in abandoned areas.",
+          "tip": ""
+        },
+        {
+          "en": "permission",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "허락, 허가",
+          "ex": "Graffiti Yarn bombers and guerrilla gardeners don’t always ask permission to create their art.",
+          "tip": ""
+        },
+        {
+          "en": "sophisticated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "정교한, 복잡한",
+          "ex": "As graffiti has become more sophisticated over the years, more and more people have begun to see it as art, not just as damage.",
+          "tip": ""
+        },
+        {
+          "en": "inspire",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "영감을 주다",
+          "ex": "Some building owners have been inspired to invite artists to create colorful murals on and around their buildings.",
+          "tip": ""
+        },
+        {
+          "en": "mural",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벽화",
+          "ex": "Some building owners have been inspired to invite artists to create colorful murals on and around their buildings.",
+          "tip": ""
+        },
+        {
+          "en": "century",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세기, 100년",
+          "ex": "For centuries, most art was limited to museums and galleries.",
+          "tip": ""
+        },
+        {
+          "en": "transportation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수송 수단, 교통 기관",
+          "ex": "Yarn Bombing In some cities, monuments, bridges, and even forms of transportation have been yarn bombed.",
+          "tip": ""
+        },
+        {
+          "en": "cloth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "옷감, 천",
+          "ex": "In this art form, people create colorful wool cloths.",
+          "tip": ""
+        },
+        {
+          "en": "own",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소유하다",
+          "ex": "Rather, individuals and community groups willingly bring their own ideas into public spaces.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "재활용된 리듬들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "landfill",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기 매립지",
+          "ex": "Everything came from the landfill.",
+          "tip": ""
+        },
+        {
+          "en": "offer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "제공하다, 내놓다",
+          "ex": "Cateura doesn’t have much to offer its residents, and there’s very little opportunity for the children who live here.",
+          "tip": ""
+        },
+        {
+          "en": "resident",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거주자, 주민",
+          "ex": "Cateura doesn’t have much to offer its residents, and there’s very little opportunity for the children who live here.",
+          "tip": ""
+        },
+        {
+          "en": "opportunity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기회",
+          "ex": "Cateura doesn’t have much to offer its residents, and there’s very little opportunity for the children who live here.",
+          "tip": ""
+        },
+        {
+          "en": "donate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기증하다, 기부하다",
+          "ex": "He began giving lessons with donated instruments.",
+          "tip": ""
+        },
+        {
+          "en": "run out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "다 떨어지다",
+          "ex": "So many children were interested that he quickly ran out.",
+          "tip": ""
+        },
+        {
+          "en": "resource",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재료, 자원",
+          "ex": "So, he decided to create new ones using the neighborhood’s only resource: trash.",
+          "tip": ""
+        },
+        {
+          "en": "face",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "직면하다",
+          "ex": "Chávez doesn’t think that music is the answer to all the problems facing Cateura’s young people.",
+          "tip": ""
+        },
+        {
+          "en": "motivate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "동기를 부여하다",
+          "ex": "It’s motivating them to imagine life beyond Cateura.",
+          "tip": ""
+        },
+        {
+          "en": "prove",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "증명하다",
+          "ex": "There’s a saying that “one person’s trash is another’s treasure,” and the Recycled Orchestra proves that it’s true.",
+          "tip": ""
+        },
+        {
+          "en": "instrument",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "악기",
+          "ex": "He began giving lessons with donated instruments.",
+          "tip": ""
+        },
+        {
+          "en": "professional",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "전문의, 전문적인",
+          "ex": "Rios now teaches other children how to play, and she hopes to be a professional violin teacher when she’s an adult.",
+          "tip": ""
+        },
+        {
+          "en": "responsibility",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책임, 의무",
+          "ex": "It’s also teaching them life skills to achieve their goals: responsibility, hard work, and creativity.",
+          "tip": ""
+        },
+        {
+          "en": "treasure",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보물, 보물 같은 것",
+          "ex": "There’s a saying that “one person’s trash is another’s treasure,” and the Recycled Orchestra proves that it’s true.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "사람들을 디자인하기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "costume",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의상",
+          "ex": "Normally, I create the costumes, though.",
+          "tip": ""
+        },
+        {
+          "en": "several",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "몇몇의",
+          "ex": "AM You’ve done some great films, including several historical films.",
+          "tip": ""
+        },
+        {
+          "en": "period",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시대, 시기",
+          "ex": "Every detail matters when you want to represent a certain period.",
+          "tip": ""
+        },
+        {
+          "en": "detail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세부 사항",
+          "ex": "Every detail matters when you want to represent a certain period.",
+          "tip": ""
+        },
+        {
+          "en": "represent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 표현하다, ~을 나타내다",
+          "ex": "Every detail matters when you want to represent a certain period.",
+          "tip": ""
+        },
+        {
+          "en": "repair",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수선하다",
+          "ex": "Kiki When we can, we use the clothing people wore at that time, after we repair it, of course.",
+          "tip": ""
+        },
+        {
+          "en": "process",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과정",
+          "ex": "AM What is involved in that process?",
+          "tip": ""
+        },
+        {
+          "en": "requirement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요구, 필요한 것",
+          "ex": "I then have to meet with the film’s director and the actors to talk about their requirements.",
+          "tip": ""
+        },
+        {
+          "en": "material",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "직물, 천; 재료",
+          "ex": "Then, I work on finding the materials to make them.",
+          "tip": ""
+        },
+        {
+          "en": "call for",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 요구하다, ~을 필요로 하다",
+          "ex": "There are so many pieces, and when the director calls for something, it must be there right away.",
+          "tip": ""
+        },
+        {
+          "en": "historical",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "역사의, 역사상의",
+          "ex": "AM You’ve done some great films, including several historical films.",
+          "tip": ""
+        },
+        {
+          "en": "article",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "글, 기사",
+          "ex": "Kiki Well, I do lots of research, using old photographs from the period, as well as old articles from newspapers.",
+          "tip": ""
+        },
+        {
+          "en": "thorough",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "철저한, 철두철미한",
+          "ex": "Kiki After thorough research, I draw and plan each costume.",
+          "tip": ""
+        },
+        {
+          "en": "director",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감독",
+          "ex": "I then have to meet with the film’s director and the actors to talk about their requirements.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

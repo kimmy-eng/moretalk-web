@@ -1,0 +1,766 @@
+{
+  "id": "rd-k4",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~16",
+  "title": "리딩 핵심 단어 (Unit 1~16)",
+  "short": "리딩 단어 16",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "맛과 기적",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "taste",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "맛이 나다",
+          "ex": "My soup tastes too salty.",
+          "tip": ""
+        },
+        {
+          "en": "miracle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기적",
+          "ex": "It is a miracle that the blind girl can see again.",
+          "tip": ""
+        },
+        {
+          "en": "stick",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "붙이다",
+          "ex": "You can stick the poster on the wall.",
+          "tip": ""
+        },
+        {
+          "en": "last",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "계속하다",
+          "ex": "The concert lasts for two hours.",
+          "tip": ""
+        },
+        {
+          "en": "proud",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "자랑으로 여기는",
+          "ex": "I am very proud of my test results.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "우연한 발견",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "accident",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우연",
+          "ex": "My computer got a virus by accident.",
+          "tip": ""
+        },
+        {
+          "en": "beat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이기다",
+          "ex": "I can beat you in basketball.",
+          "tip": ""
+        },
+        {
+          "en": "run out of",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "다 떨어지다",
+          "ex": "We have run out of milk.",
+          "tip": ""
+        },
+        {
+          "en": "instead",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "대신에",
+          "ex": "We went hiking instead of swimming.",
+          "tip": ""
+        },
+        {
+          "en": "attract",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끌어당기다",
+          "ex": "A magnet can attract things made of iron and steel.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "소화와 몸속 이야기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tummy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배",
+          "ex": "My tummy gets huge when I eat a lot.",
+          "tip": ""
+        },
+        {
+          "en": "beat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "두드리다",
+          "ex": "I like to beat the drum.",
+          "tip": ""
+        },
+        {
+          "en": "digest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소화하다",
+          "ex": "The stomach digests the food we eat.",
+          "tip": ""
+        },
+        {
+          "en": "unborn",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아직 태어나지 않은",
+          "ex": "An unborn baby is in a mommy's tummy.",
+          "tip": ""
+        },
+        {
+          "en": "spicy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매운",
+          "ex": "Hot peppers taste very spicy.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "우주와 현실",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠있다",
+          "ex": "Clouds float in the air.",
+          "tip": ""
+        },
+        {
+          "en": "astronaut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주 비행사",
+          "ex": "Astronauts travel in space.",
+          "tip": ""
+        },
+        {
+          "en": "add",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "더하다",
+          "ex": "I add salt and pepper to my soup.",
+          "tip": ""
+        },
+        {
+          "en": "patient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "인내심 있는",
+          "ex": "Be patient and wait for the bus.",
+          "tip": ""
+        },
+        {
+          "en": "reality",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현실",
+          "ex": "My dream became a reality.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "측정과 비교",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "measure",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재다",
+          "ex": "Let's measure our height and see who is taller.",
+          "tip": ""
+        },
+        {
+          "en": "compare",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "비교하다",
+          "ex": "I will compare the two books before I buy one.",
+          "tip": ""
+        },
+        {
+          "en": "result",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "결과",
+          "ex": "I got a good result on my test.",
+          "tip": ""
+        },
+        {
+          "en": "control",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "통제",
+          "ex": "The teacher keeps the class under control.",
+          "tip": ""
+        },
+        {
+          "en": "knee-deep",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무릎깊이의",
+          "ex": "The streets are knee-deep in snow.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "동물의 행동",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "still",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "그대로",
+          "ex": "Stand still, so I can take your photo.",
+          "tip": ""
+        },
+        {
+          "en": "attack",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "공격하다",
+          "ex": "Angry dogs may attack people.",
+          "tip": ""
+        },
+        {
+          "en": "tuck",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "밀어넣다",
+          "ex": "I tuck my shirt into my pants.",
+          "tip": ""
+        },
+        {
+          "en": "pat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쓰다듬다",
+          "ex": "I pat my cat with my hand.",
+          "tip": ""
+        },
+        {
+          "en": "stare",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "응시하다",
+          "ex": "She stared at me for a long time.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "수집과 저장",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "collect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "모으다",
+          "ex": "I collect four-leaf clovers.",
+          "tip": ""
+        },
+        {
+          "en": "store",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "저장하다",
+          "ex": "Squirrels store nuts for the winter.",
+          "tip": ""
+        },
+        {
+          "en": "successfully",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "성공적으로",
+          "ex": "The team successfully ended the game.",
+          "tip": ""
+        },
+        {
+          "en": "perfect",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "완벽한",
+          "ex": "That red dress looks perfect on you.",
+          "tip": ""
+        },
+        {
+          "en": "combination",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조합",
+          "ex": "Milk and cookies make a good combination.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "병과 아주 작은 생물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fever",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "열",
+          "ex": "My dog was sick with a high fever.",
+          "tip": ""
+        },
+        {
+          "en": "poisonous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "독성이 있는",
+          "ex": "A poisonous plant can kill people.",
+          "tip": ""
+        },
+        {
+          "en": "carry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지니다",
+          "ex": "Insects can carry dangerous viruses.",
+          "tip": ""
+        },
+        {
+          "en": "disease",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "질병",
+          "ex": "A disease can make people, plants, and animals sick.",
+          "tip": ""
+        },
+        {
+          "en": "tiny",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "작은",
+          "ex": "Babies have tiny fingers.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "보호와 환경",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "huge",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "The giant is huge.",
+          "tip": ""
+        },
+        {
+          "en": "shelter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "은신처",
+          "ex": "A shelter is a safe place like a house.",
+          "tip": ""
+        },
+        {
+          "en": "protect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보호하다",
+          "ex": "Let's protect the Earth to keep it clean.",
+          "tip": ""
+        },
+        {
+          "en": "hurt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "다치다",
+          "ex": "I fell down and hurt myself.",
+          "tip": ""
+        },
+        {
+          "en": "pollutes",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "오염시키다",
+          "ex": "The gas from cars pollutes the air.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "사라지는 것들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "disappear",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "없어지다",
+          "ex": "The clouds disappeared and the sun came out.",
+          "tip": ""
+        },
+        {
+          "en": "locate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찾다",
+          "ex": "It is easy to locate places on a map.",
+          "tip": ""
+        },
+        {
+          "en": "destroy",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "파괴하다",
+          "ex": "The big storm destroyed the village.",
+          "tip": ""
+        },
+        {
+          "en": "sink",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가라앉다",
+          "ex": "The boat sank to the bottom of the lake.",
+          "tip": ""
+        },
+        {
+          "en": "popular",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "인기있는",
+          "ex": "Everybody knows the popular singer.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "생존의 지혜",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "creature",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생명체",
+          "ex": "Any living animals or human is a creature.",
+          "tip": ""
+        },
+        {
+          "en": "seal",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "봉하다",
+          "ex": "I need to seal the letter in an envelope.",
+          "tip": ""
+        },
+        {
+          "en": "survive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "살아남다",
+          "ex": "Only one man survived the plane crash.",
+          "tip": ""
+        },
+        {
+          "en": "extremely",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "매우",
+          "ex": "She is an extremely talented piano player.",
+          "tip": ""
+        },
+        {
+          "en": "spring",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "샘",
+          "ex": "Japan is famous for its hot springs.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "법과 용기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "treat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "대우하다",
+          "ex": "You treat your best friend like family.",
+          "tip": ""
+        },
+        {
+          "en": "arrest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "체포하다",
+          "ex": "The policeman arrested the thief.",
+          "tip": ""
+        },
+        {
+          "en": "jail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감옥",
+          "ex": "The thief went to jail.",
+          "tip": ""
+        },
+        {
+          "en": "law",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "법",
+          "ex": "Everybody has to do what the law says.",
+          "tip": ""
+        },
+        {
+          "en": "brave",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "용감한",
+          "ex": "The brave firefighter saved many people.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "예의와 위험",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "rude",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무례한",
+          "ex": "It is rude to speak loud in the library.",
+          "tip": ""
+        },
+        {
+          "en": "hold",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "개최하다",
+          "ex": "The World Cup is held every four years.",
+          "tip": ""
+        },
+        {
+          "en": "chase",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "추격하다",
+          "ex": "The police chased the thief.",
+          "tip": ""
+        },
+        {
+          "en": "worth",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "~할 가치가 있는",
+          "ex": "This book is worth reading.",
+          "tip": ""
+        },
+        {
+          "en": "risk",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "각오하고 하다",
+          "ex": "Firefighters risk their lives for others.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "빛나는 자연",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "native",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "원주민의",
+          "ex": "Native Australians are born and brought up in Australia.",
+          "tip": ""
+        },
+        {
+          "en": "pebble",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조약돌",
+          "ex": "Someone threw a small pebble and broke my window.",
+          "tip": ""
+        },
+        {
+          "en": "throughout",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "하루종일",
+          "ex": "The rain is likely to continue throughout the day.",
+          "tip": ""
+        },
+        {
+          "en": "glow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "빛을 내다",
+          "ex": "The candles glow in the dark.",
+          "tip": ""
+        },
+        {
+          "en": "amazing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "굉장한",
+          "ex": "The view from the top of the mountain is amazing.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "발명과 특허",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "wrap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "포장하다",
+          "ex": "I wrapped the gift with a ribbon.",
+          "tip": ""
+        },
+        {
+          "en": "hoop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "굴렁쇠",
+          "ex": "I like to play with the hula hoop.",
+          "tip": ""
+        },
+        {
+          "en": "patent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "특허를 얻다",
+          "ex": "Inventors patent their inventions.",
+          "tip": ""
+        },
+        {
+          "en": "sell",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "팔다",
+          "ex": "The store sells everything for one dollar.",
+          "tip": ""
+        },
+        {
+          "en": "honor",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기념하다",
+          "ex": "Children honor their mother on Mother' day.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "거대한 폭풍",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pick up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "들어 올리다",
+          "ex": "Mom told me to pick up the clothes on the floor.",
+          "tip": ""
+        },
+        {
+          "en": "spinning",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "돌리다",
+          "ex": "The fan is spinning fast and loud.",
+          "tip": ""
+        },
+        {
+          "en": "giant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거인",
+          "ex": "A giant is a very large and tall creature.",
+          "tip": ""
+        },
+        {
+          "en": "thunderstorm",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뇌우",
+          "ex": "I woke up from the sound of the thunderstorm.",
+          "tip": ""
+        },
+        {
+          "en": "scratch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "긁음",
+          "ex": "Someone left a scratch on the new car.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "rd-12",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "강아지 쇼",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "catch", "ipa": "", "pos": "동사", "ko": "잡다", "ex": "Catch the ball!", "tip": "" },
+        { "en": "sit", "ipa": "", "pos": "동사", "ko": "앉다", "ex": "Sit on the mat.", "tip": "" },
+        { "en": "stand up", "say": "stand up", "ipa": "", "pos": "표현", "ko": "일어서다", "ex": "Please stand up.", "tip": "반대말: sit down" },
+        { "en": "roll", "ipa": "", "pos": "동사", "ko": "구르다", "ex": "The dog can roll over.", "tip": "" },
+        { "en": "shake", "say": "shake hands", "ipa": "", "pos": "동사", "ko": "흔들다", "ex": "Shake hands with the dog.", "tip": "" },
+        { "en": "hug", "ipa": "", "pos": "동사", "ko": "껴안다", "ex": "I hug my dog.", "tip": "" },
+        { "en": "jump", "ipa": "", "pos": "동사", "ko": "뛰어오르다", "ex": "The dog can jump high.", "tip": "" },
+        { "en": "good job", "ipa": "", "pos": "표현", "ko": "잘했어", "ex": "Good job, Max!", "tip": "칭찬할 때 쓰는 말" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "어디에 있을까?",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "in", "say": "in the box", "ipa": "", "pos": "전치사", "ko": "~ 안에", "ex": "The cat is in the box.", "tip": "반대말: out" },
+        { "en": "on", "say": "on the desk", "ipa": "", "pos": "전치사", "ko": "~ 위에", "ex": "The book is on the desk.", "tip": "" },
+        { "en": "mat", "ipa": "", "pos": "명사", "ko": "매트", "ex": "The dog sits on the mat.", "tip": "" },
+        { "en": "bad", "ipa": "", "pos": "형용사", "ko": "나쁜", "ex": "The bad dog chewed my shoe.", "tip": "반대말: good" },
+        { "en": "good", "ipa": "", "pos": "형용사", "ko": "착한, 좋은", "ex": "Jack is a good dog.", "tip": "반대말: bad" },
+        { "en": "backpack", "ipa": "", "pos": "명사", "ko": "배낭", "ex": "I put my book in my backpack.", "tip": "비슷한 말: bag" },
+        { "en": "where", "ipa": "", "pos": "부사", "ko": "어디에", "ex": "Where is my hat?", "tip": "" },
+        { "en": "hat", "ipa": "", "pos": "명사", "ko": "모자", "ex": "I see a red hat.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "내 방",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "this", "ipa": "", "pos": "대명사", "ko": "이것", "ex": "This is my room.", "tip": "" },
+        { "en": "that", "ipa": "", "pos": "대명사", "ko": "저것", "ex": "That is a big bed.", "tip": "" },
+        { "en": "room", "ipa": "", "pos": "명사", "ko": "방", "ex": "My room is small and clean.", "tip": "" },
+        { "en": "bed", "ipa": "", "pos": "명사", "ko": "침대", "ex": "The teddy bear is on the bed.", "tip": "" },
+        { "en": "teddy bear", "ipa": "", "pos": "명사", "ko": "곰 인형, 테디베어", "ex": "I sleep with my teddy bear.", "tip": "" },
+        { "en": "speaker", "ipa": "", "pos": "명사", "ko": "스피커", "ex": "Music comes from the speaker.", "tip": "" },
+        { "en": "come in", "say": "come in", "ipa": "", "pos": "표현", "ko": "들어오다", "ex": "Please come in.", "tip": "" },
+        { "en": "desk", "ipa": "", "pos": "명사", "ko": "책상", "ex": "My books are on the desk.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "양치질",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "eat", "ipa": "", "pos": "동사", "ko": "먹다", "ex": "I eat a cookie.", "tip": "" },
+        { "en": "brush", "say": "brush your teeth", "ipa": "", "pos": "동사", "ko": "닦다", "ex": "I brush my teeth every day.", "tip": "brush your teeth" },
+        { "en": "teeth", "ipa": "", "pos": "명사", "ko": "이, 치아", "ex": "My teeth are white and clean.", "tip": "tooth의 복수형" },
+        { "en": "cookie", "ipa": "", "pos": "명사", "ko": "쿠키", "ex": "This cookie is sweet.", "tip": "" },
+        { "en": "ice cream", "ipa": "", "pos": "명사", "ko": "아이스크림", "ex": "I eat ice cream in summer.", "tip": "" },
+        { "en": "clean", "ipa": "", "pos": "형용사", "ko": "깨끗한", "ex": "My hands are clean.", "tip": "반대말: dirty" },
+        { "en": "my", "ipa": "", "pos": "대명사", "ko": "나의", "ex": "This is my toothbrush.", "tip": "" },
+        { "en": "white", "ipa": "", "pos": "형용사", "ko": "흰색의", "ex": "My teeth are white.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "우리 교실",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "board", "ipa": "", "pos": "명사", "ko": "칠판", "ex": "The teacher writes on the board.", "tip": "" },
+        { "en": "clock", "ipa": "", "pos": "명사", "ko": "시계", "ex": "The clock is on the wall.", "tip": "" },
+        { "en": "map", "ipa": "", "pos": "명사", "ko": "지도", "ex": "There is a map on the wall.", "tip": "" },
+        { "en": "classroom", "ipa": "", "pos": "명사", "ko": "교실", "ex": "My classroom is big.", "tip": "" },
+        { "en": "chair", "ipa": "", "pos": "명사", "ko": "의자", "ex": "I sit on my chair.", "tip": "" },
+        { "en": "book", "ipa": "", "pos": "명사", "ko": "책", "ex": "I read a book in class.", "tip": "" },
+        { "en": "welcome", "ipa": "", "pos": "동사", "ko": "환영하다", "ex": "Welcome to our classroom!", "tip": "" },
+        { "en": "friend", "ipa": "", "pos": "명사", "ko": "친구", "ex": "My friend sits next to me.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "좋아하는 과목",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "music", "ipa": "", "pos": "명사", "ko": "음악", "ex": "We listen to music in class.", "tip": "" },
+        { "en": "art", "ipa": "", "pos": "명사", "ko": "미술", "ex": "Art is my favorite class.", "tip": "" },
+        { "en": "P.E.", "say": "P.E. class", "ipa": "", "pos": "명사", "ko": "체육", "ex": "We run in P.E. class.", "tip": "Physical Education의 줄임말" },
+        { "en": "English", "ipa": "", "pos": "명사", "ko": "영어", "ex": "I speak English with my friend.", "tip": "" },
+        { "en": "paint", "ipa": "", "pos": "동사", "ko": "(그림물감으로) 그리다", "ex": "We paint a big picture.", "tip": "" },
+        { "en": "speak", "ipa": "", "pos": "동사", "ko": "말하다", "ex": "Please speak slowly.", "tip": "비슷한 말: talk" },
+        { "en": "like", "ipa": "", "pos": "동사", "ko": "좋아하다", "ex": "I like school.", "tip": "" },
+        { "en": "school", "ipa": "", "pos": "명사", "ko": "학교", "ex": "I go to school every day.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "탈것 타기",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "ride", "ipa": "", "pos": "동사", "ko": "타다", "ex": "I can ride a bike.", "tip": "" },
+        { "en": "bike", "ipa": "", "pos": "명사", "ko": "자전거", "ex": "My bike is red.", "tip": "비슷한 말: bicycle" },
+        { "en": "horse", "ipa": "", "pos": "명사", "ko": "말", "ex": "She can ride a horse.", "tip": "" },
+        { "en": "kickboard", "ipa": "", "pos": "명사", "ko": "킥보드", "ex": "I ride a kickboard at the park.", "tip": "" },
+        { "en": "skateboard", "ipa": "", "pos": "명사", "ko": "스케이트보드", "ex": "He rides a skateboard.", "tip": "" },
+        { "en": "watch out", "say": "watch out", "ipa": "", "pos": "표현", "ko": "조심하다", "ex": "Watch out for cars!", "tip": "비슷한 말: be careful" },
+        { "en": "look at", "say": "look at me", "ipa": "", "pos": "표현", "ko": "~을 보다", "ex": "Look at the big horse.", "tip": "" },
+        { "en": "me", "ipa": "", "pos": "대명사", "ko": "나를", "ex": "Look at me!", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "도와주는 직업",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "doctor", "ipa": "", "pos": "명사", "ko": "의사", "ex": "The doctor helps sick people.", "tip": "" },
+        { "en": "teacher", "ipa": "", "pos": "명사", "ko": "선생님", "ex": "My teacher helps me.", "tip": "" },
+        { "en": "zookeeper", "ipa": "", "pos": "명사", "ko": "동물원 사육사", "ex": "The zookeeper feeds the tiger.", "tip": "" },
+        { "en": "hospital", "ipa": "", "pos": "명사", "ko": "병원", "ex": "My mom works at a hospital.", "tip": "" },
+        { "en": "home", "ipa": "", "pos": "명사", "ko": "집", "ex": "I help at home.", "tip": "" },
+        { "en": "help", "ipa": "", "pos": "동사", "ko": "돕다", "ex": "I help my mom.", "tip": "" },
+        { "en": "at", "say": "at school", "ipa": "", "pos": "전치사", "ko": "~에서", "ex": "I study at school.", "tip": "" },
+        { "en": "zoo", "ipa": "", "pos": "명사", "ko": "동물원", "ex": "We see lions at the zoo.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "봄 정원",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "bird", "ipa": "", "pos": "명사", "ko": "새", "ex": "A bird is in the tree.", "tip": "" },
+        { "en": "flower", "ipa": "", "pos": "명사", "ko": "꽃", "ex": "The flower is pink.", "tip": "" },
+        { "en": "butterfly", "ipa": "", "pos": "명사", "ko": "나비", "ex": "A butterfly sits on the flower.", "tip": "" },
+        { "en": "grass", "ipa": "", "pos": "명사", "ko": "잔디", "ex": "The grass is green.", "tip": "" },
+        { "en": "garden", "ipa": "", "pos": "명사", "ko": "정원", "ex": "We play in the garden.", "tip": "" },
+        { "en": "spring", "ipa": "", "pos": "명사", "ko": "봄", "ex": "Spring is warm and green.", "tip": "" },
+        { "en": "green", "ipa": "", "pos": "형용사", "ko": "초록색의", "ex": "The garden is green in spring.", "tip": "" },
+        { "en": "here", "ipa": "", "pos": "부사", "ko": "여기에", "ex": "The flowers are here.", "tip": "반대말: there" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "동물의 집",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "hive", "ipa": "", "pos": "명사", "ko": "벌집", "ex": "Bees live in a hive.", "tip": "" },
+        { "en": "cave", "ipa": "", "pos": "명사", "ko": "동굴", "ex": "Bears live in a cave.", "tip": "" },
+        { "en": "house", "ipa": "", "pos": "명사", "ko": "집", "ex": "People live in a house.", "tip": "" },
+        { "en": "bee", "ipa": "", "pos": "명사", "ko": "벌", "ex": "A bee flies to the flower.", "tip": "" },
+        { "en": "bear", "ipa": "", "pos": "명사", "ko": "곰", "ex": "The bear sleeps in the cave.", "tip": "" },
+        { "en": "people", "ipa": "", "pos": "명사", "ko": "사람들", "ex": "Many people live here.", "tip": "" },
+        { "en": "who", "ipa": "", "pos": "대명사", "ko": "누구", "ex": "Who lives in this house?", "tip": "" },
+        { "en": "live", "ipa": "", "pos": "동사", "ko": "살다", "ex": "Fish live in water.", "tip": "live in + 장소" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "음식을 나누어요",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "share", "ipa": "", "pos": "동사", "ko": "나누다", "ex": "We share our snacks.", "tip": "" },
+        { "en": "sweets", "ipa": "", "pos": "명사", "ko": "단것", "ex": "Don't eat too many sweets.", "tip": "" },
+        { "en": "fruit", "ipa": "", "pos": "명사", "ko": "과일", "ex": "Let's share the fruit.", "tip": "" },
+        { "en": "sandwich", "ipa": "", "pos": "명사", "ko": "샌드위치", "ex": "I have a sandwich for lunch.", "tip": "" },
+        { "en": "salad", "ipa": "", "pos": "명사", "ko": "샐러드", "ex": "This salad has fruit in it.", "tip": "" },
+        { "en": "lunch", "ipa": "", "pos": "명사", "ko": "점심", "ex": "We eat lunch together.", "tip": "" },
+        { "en": "candy", "ipa": "", "pos": "명사", "ko": "사탕", "ex": "I share my candy with Amy.", "tip": "" },
+        { "en": "orange", "ipa": "", "pos": "명사", "ko": "오렌지", "ex": "I cut the orange in half.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "바닷가에서",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "three", "ipa": "", "pos": "수사", "ko": "3, 셋", "ex": "I see three crabs.", "tip": "" },
+        { "en": "four", "ipa": "", "pos": "수사", "ko": "4, 넷", "ex": "There are four kites.", "tip": "" },
+        { "en": "five", "ipa": "", "pos": "수사", "ko": "5, 다섯", "ex": "Five birds sit on the sand.", "tip": "" },
+        { "en": "six", "ipa": "", "pos": "수사", "ko": "6, 여섯", "ex": "I can count to six.", "tip": "" },
+        { "en": "kite", "ipa": "", "pos": "명사", "ko": "연", "ex": "The kite flies high.", "tip": "" },
+        { "en": "crab", "ipa": "", "pos": "명사", "ko": "게", "ex": "A crab walks on the sand.", "tip": "" },
+        { "en": "count", "ipa": "", "pos": "동사", "ko": "세다", "ex": "Let's count the crabs.", "tip": "" },
+        { "en": "lots of", "say": "lots of crabs", "ipa": "", "pos": "표현", "ko": "수많은", "ex": "We see lots of crabs.", "tip": "비슷한 말: many" }
+      ]
+    }
+  ]
+}

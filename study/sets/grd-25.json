@@ -1,0 +1,866 @@
+{
+  "id": "grd-25",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "도와줘요 할",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "ring",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "울리다",
+          "ex": "First, don't talk to friends after the bell rings.",
+          "tip": ""
+        },
+        {
+          "en": "sweatshirt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "맨투맨 티셔츠",
+          "ex": "She told me that I can't wear a sweatshirt over my uniform.",
+          "tip": ""
+        },
+        {
+          "en": "uniform",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교복, 유니폼",
+          "ex": "She told me that I can't wear a sweatshirt over my uniform.",
+          "tip": ""
+        },
+        {
+          "en": "lonely",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "외로운",
+          "ex": "Lonely Lea Dear Lonely Lea, Congratulations!",
+          "tip": ""
+        },
+        {
+          "en": "magazine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잡지",
+          "ex": "Writing a letter to the school magazine is a great thing to do.",
+          "tip": ""
+        },
+        {
+          "en": "cafeteria",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구내식당",
+          "ex": "Instead, ask to sit with classmates in the cafeteria at lunch.",
+          "tip": ""
+        },
+        {
+          "en": "chat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수다를 떨다",
+          "ex": "You'll have more time to chat.",
+          "tip": ""
+        },
+        {
+          "en": "recess",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "휴식 시간",
+          "ex": "Go out to the playground during recess.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "야생에서의 학습",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "field trip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현장 학습",
+          "ex": "Have you ever taken a field trip to a nature reserve?",
+          "tip": ""
+        },
+        {
+          "en": "nature reserve",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자연 보호구역",
+          "ex": "Have you ever taken a field trip to a nature reserve?",
+          "tip": ""
+        },
+        {
+          "en": "protected",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "보호되는",
+          "ex": "A nature reserve is a protected area for plants, animals, or other geological features in nature.",
+          "tip": ""
+        },
+        {
+          "en": "wildlife",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "야생 동물",
+          "ex": "The school is surrounded with many different types of wildlife, including wild boars.",
+          "tip": ""
+        },
+        {
+          "en": "wild boar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "멧돼지",
+          "ex": "The school is surrounded with many different types of wildlife, including wild boars.",
+          "tip": ""
+        },
+        {
+          "en": "path",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "길",
+          "ex": "To get to school, Southern Cross students must walk on a path that is also used by animals.",
+          "tip": ""
+        },
+        {
+          "en": "wildebeest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "누(영양의 일종)",
+          "ex": "Imagine saying \"Good morning!\" to a passing wildebeest on the way to your morning class!",
+          "tip": ""
+        },
+        {
+          "en": "discuss",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "논의하다",
+          "ex": "In language classes, students discuss problems the plants and animals face on the reserve.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "누가 새로 왔나요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "interview",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "인터뷰를 하다",
+          "ex": "This interview will be published in our next school newspaper issue.",
+          "tip": ""
+        },
+        {
+          "en": "French",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "프랑스어",
+          "ex": "Romero, the new French teacher.",
+          "tip": ""
+        },
+        {
+          "en": "apply for",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 지원하다",
+          "ex": "I applied for the position and here I am!",
+          "tip": ""
+        },
+        {
+          "en": "position",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일자리",
+          "ex": "I applied for the position and here I am!",
+          "tip": ""
+        },
+        {
+          "en": "neighbor",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이웃",
+          "ex": "I have known my neighbors for a long time.",
+          "tip": ""
+        },
+        {
+          "en": "publish",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "게재하다",
+          "ex": "This interview will be published in our next school newspaper issue.",
+          "tip": ""
+        },
+        {
+          "en": "issue",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(출판물의)호",
+          "ex": "This interview will be published in our next school newspaper issue.",
+          "tip": ""
+        },
+        {
+          "en": "assignment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과제",
+          "ex": "I hope you don’t give us too many assignments!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "나에게 무슨 문제가 있나요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sneeze",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "재채기하다",
+          "ex": "You’re sneezing.",
+          "tip": ""
+        },
+        {
+          "en": "symptom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "증상",
+          "ex": "Common symptoms of colds are a cough, a runny nose, a sore throat, and a mild headache.",
+          "tip": ""
+        },
+        {
+          "en": "sore throat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인후염",
+          "ex": "Common symptoms of colds are a cough, a runny nose, a sore throat, and a mild headache.",
+          "tip": ""
+        },
+        {
+          "en": "mild",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가벼운",
+          "ex": "Common symptoms of colds are a cough, a runny nose, a sore throat, and a mild headache.",
+          "tip": ""
+        },
+        {
+          "en": "rest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휴식을 취하다",
+          "ex": "Rest during this time, and drink lots of water.",
+          "tip": ""
+        },
+        {
+          "en": "cinnamon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "계피",
+          "ex": "In some countries, like France, people drink wine with cinnamon and orange as medicine.",
+          "tip": ""
+        },
+        {
+          "en": "medicine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "약",
+          "ex": "In some countries, like France, people drink wine with cinnamon and orange as medicine.",
+          "tip": ""
+        },
+        {
+          "en": "thermometer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "체온계",
+          "ex": "If you have aches all over your body, get a thermometer and check your temperature.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "외치 미스터리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "discovery",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발견",
+          "ex": "In 1991, two hikers made an amazing discovery.",
+          "tip": ""
+        },
+        {
+          "en": "mummy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미라",
+          "ex": "It was a 5,300-year-old mummy.",
+          "tip": ""
+        },
+        {
+          "en": "preserve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보존하다",
+          "ex": "It was preserved well in ice.",
+          "tip": ""
+        },
+        {
+          "en": "ancient",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "오래된",
+          "ex": "That is why scientists have been able to learn a lot from Ötzi’s ancient body.",
+          "tip": ""
+        },
+        {
+          "en": "lung",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폐",
+          "ex": "His lungs were black, and he had worm eggs inside his stomach, which probably made him ill.",
+          "tip": ""
+        },
+        {
+          "en": "arrowhead",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화살촉",
+          "ex": "They found an arrowhead in his left shoulder that caused bleeding.",
+          "tip": ""
+        },
+        {
+          "en": "bleeding",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "출혈",
+          "ex": "They found an arrowhead in his left shoulder that caused bleeding.",
+          "tip": ""
+        },
+        {
+          "en": "injury",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부상",
+          "ex": "He also had a head injury.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "건강하게 사세요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "stretch",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "스트레칭을 하다",
+          "ex": "Before you exercise, make sure you stretch.",
+          "tip": ""
+        },
+        {
+          "en": "wrist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손목",
+          "ex": "If your ankles, knees, or wrists are weak, you can injure them easily.",
+          "tip": ""
+        },
+        {
+          "en": "strengthen",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "강화하다",
+          "ex": "Healthy sleep strengthens your immune system.",
+          "tip": ""
+        },
+        {
+          "en": "immune system",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "면역 체계",
+          "ex": "Healthy sleep strengthens your immune system.",
+          "tip": ""
+        },
+        {
+          "en": "infection",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전염병",
+          "ex": "It helps you fight off infections and keeps you healthy.",
+          "tip": ""
+        },
+        {
+          "en": "hydrated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "수분이 있는",
+          "ex": "Drink lots of water to keep your body hydrated, especially when you’re exercising or outside in the sun!",
+          "tip": ""
+        },
+        {
+          "en": "backache",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요통, 등 통증",
+          "ex": "Too many books can give you a backache.",
+          "tip": ""
+        },
+        {
+          "en": "checkup",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "건강 진단",
+          "ex": "Make sure you get a medical checkup every year.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "코스타리카 탐험하기!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "thrilled",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아주 흥분한",
+          "ex": "Bruno, I’m so thrilled!",
+          "tip": ""
+        },
+        {
+          "en": "jungle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밀림, 정글",
+          "ex": "I’ve always wanted to go to a jungle.",
+          "tip": ""
+        },
+        {
+          "en": "jealous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "질투하는, 부러워하는",
+          "ex": "I’m jealous!",
+          "tip": ""
+        },
+        {
+          "en": "iguana",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이구아나",
+          "ex": "There’s amazing wildlife there, like the red-eyed tree frog and the green iguana.",
+          "tip": ""
+        },
+        {
+          "en": "crocodile",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "악어",
+          "ex": "I’m sure we’ll see monkeys and crocodiles.",
+          "tip": ""
+        },
+        {
+          "en": "active volcano",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "활화산",
+          "ex": "It’s one of the most active volcanoes on Earth!",
+          "tip": ""
+        },
+        {
+          "en": "erupt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "분출하다",
+          "ex": "They’re not going to take us if it’s erupting.",
+          "tip": ""
+        },
+        {
+          "en": "lay",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "낳다",
+          "ex": "We’re going to visit the beach to see where the turtles lay their eggs.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "식충 식물",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "nutrient",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영양분",
+          "ex": "This soil can’t give them enough nutrients, so they’ve found another way to get it: eating insects and other small creatures.",
+          "tip": ""
+        },
+        {
+          "en": "humid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "습한",
+          "ex": "It grows in very humid climates with lots of insects.",
+          "tip": ""
+        },
+        {
+          "en": "climate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기후",
+          "ex": "It grows in very humid climates with lots of insects.",
+          "tip": ""
+        },
+        {
+          "en": "trap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가두다, 잡다",
+          "ex": "When the insect lands, the leaves close together and trap it inside.",
+          "tip": ""
+        },
+        {
+          "en": "respond",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "반응하다",
+          "ex": "They respond to the insects’ movement.",
+          "tip": ""
+        },
+        {
+          "en": "stem",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "줄기",
+          "ex": "Some of them can become very big with stems that grow up to 6 meters long.",
+          "tip": ""
+        },
+        {
+          "en": "sticky",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "끈적끈적한",
+          "ex": "They can hold up to two liters of sweet, sticky liquid.",
+          "tip": ""
+        },
+        {
+          "en": "liquid",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "액체",
+          "ex": "They can hold up to two liters of sweet, sticky liquid.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "거북이를 도와주세요!",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "species",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "종",
+          "ex": "Now, nearly 70 percent of turtle species are endangered.",
+          "tip": ""
+        },
+        {
+          "en": "endangered",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "멸종 위기에 처한",
+          "ex": "Some of the reasons that turtles are endangered include: .",
+          "tip": ""
+        },
+        {
+          "en": "decrease",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감소",
+          "ex": "This causes a decrease in population. .",
+          "tip": ""
+        },
+        {
+          "en": "population",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개체 수",
+          "ex": "This causes a decrease in population. .",
+          "tip": ""
+        },
+        {
+          "en": "ocean",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바다, 대양",
+          "ex": "Hungry turtles are eating plastic in the ocean.",
+          "tip": ""
+        },
+        {
+          "en": "sanctuary",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보호구역",
+          "ex": "The sanctuary is a success, and it’s growing.",
+          "tip": ""
+        },
+        {
+          "en": "wounded",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "부상을 입은",
+          "ex": "In 2000, a tourist at the hotel Le Méridien brought a wounded turtle to the hotel.",
+          "tip": ""
+        },
+        {
+          "en": "treat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "치료하다",
+          "ex": "It works to help turtles protect their babies, treat injured turtles, and teach hotel visitors about the danger turtles are in.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "쓰레기 매립지에서 공원으로",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "recreation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오락",
+          "ex": "The Sai Tso Wan Recreation Ground was once a landfill.",
+          "tip": ""
+        },
+        {
+          "en": "landfill",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쓰레기 매립지",
+          "ex": "This land was the Sai Tso Wan Landfill. .",
+          "tip": ""
+        },
+        {
+          "en": "dump",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "버리다",
+          "ex": "Hong Kong dumped 1.6 million tons of trash here. .",
+          "tip": ""
+        },
+        {
+          "en": "field",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "경기장",
+          "ex": "It was twice as big as a football field. .",
+          "tip": ""
+        },
+        {
+          "en": "area",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구역, 지역",
+          "ex": "This area used to smell really bad!",
+          "tip": ""
+        },
+        {
+          "en": "rubber",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고무",
+          "ex": "There is a huge playground with a rubber floor. .",
+          "tip": ""
+        },
+        {
+          "en": "official",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "공식적인",
+          "ex": "In fact, the park is the official training site for the Hong Kong national baseball team. .",
+          "tip": ""
+        },
+        {
+          "en": "handle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "처리하다",
+          "ex": "There is an environmental center to teach visitors about how Hong Kong handles trash.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "수돗물을 마시자",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tap water",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수돗물",
+          "ex": "Some think it’s cleaner than tap water.",
+          "tip": ""
+        },
+        {
+          "en": "carry",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휴대하다",
+          "ex": "Others think it’s easier to carry.",
+          "tip": ""
+        },
+        {
+          "en": "fill",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "채우다",
+          "ex": "In fact, the oil we use for a year’s worth of water bottles could fill the tanks of 1 million cars. .",
+          "tip": ""
+        },
+        {
+          "en": "tank",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탱크",
+          "ex": "In fact, the oil we use for a year’s worth of water bottles could fill the tanks of 1 million cars. .",
+          "tip": ""
+        },
+        {
+          "en": "pollute",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "오염시키다",
+          "ex": "Second, plastic bottles pollute the environment.",
+          "tip": ""
+        },
+        {
+          "en": "ecosystem",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "생태계",
+          "ex": "Plastic is destroying the ocean’s ecosystem by making seabirds and animals sick.",
+          "tip": ""
+        },
+        {
+          "en": "seabird",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바닷새",
+          "ex": "Seabirds often eat plastic from the ocean by mistake.",
+          "tip": ""
+        },
+        {
+          "en": "cost",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(값·비용이) 들다",
+          "ex": "Third, let’s think about cost.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "어떻게 환경 보호를 할 수 있나요?",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "recycling bin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재활용품 통",
+          "ex": "Always use a recycling bin or a trash can.",
+          "tip": ""
+        },
+        {
+          "en": "exotic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "진귀한, 이국적인",
+          "ex": "There are so many exotic creatures living on our island!",
+          "tip": ""
+        },
+        {
+          "en": "shade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그늘",
+          "ex": "Sofia, 12, Lisbon If you plant a tree near your house, the shade will keep your home cool in the summer.",
+          "tip": ""
+        },
+        {
+          "en": "beneficial",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유익한",
+          "ex": "Trees are also beneficial because they make oxygen.",
+          "tip": ""
+        },
+        {
+          "en": "oxygen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "산소",
+          "ex": "We breathe in oxygen, so we can’t live without it!",
+          "tip": ""
+        },
+        {
+          "en": "breathe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨을 쉬다",
+          "ex": "We breathe in oxygen, so we can’t live without it!",
+          "tip": ""
+        },
+        {
+          "en": "drip",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뚝뚝 떨어지다",
+          "ex": "If a tap drips, you will waste a lot of water.",
+          "tip": ""
+        },
+        {
+          "en": "drop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "방울",
+          "ex": "One drop of water each second is over 10,000 liters of water a year!",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

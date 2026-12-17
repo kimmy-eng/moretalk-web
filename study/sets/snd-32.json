@@ -1,0 +1,756 @@
+{
+  "id": "snd-32",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "🔤",
+  "soft": "var(--mint-soft)",
+  "tag": "Phonics Unit 1~10",
+  "title": "파닉스 핵심 단어 (Unit 1~10)",
+  "short": "파닉스 단어 10",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "단모음 a (-ad, -ag, -am)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "dad",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아빠",
+          "ex": "My dad cooks dinner.",
+          "tip": ""
+        },
+        {
+          "en": "pad",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보호대",
+          "ex": "Write on the pad.",
+          "tip": ""
+        },
+        {
+          "en": "sad",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "슬픈",
+          "ex": "The boy looks sad.",
+          "tip": ""
+        },
+        {
+          "en": "bag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가방",
+          "ex": "My bag is red.",
+          "tip": ""
+        },
+        {
+          "en": "tag",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이름표",
+          "ex": "The tag is on my bag.",
+          "tip": ""
+        },
+        {
+          "en": "wag",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "(꼬리를) 흔들다",
+          "ex": "The dog wags its tail.",
+          "tip": ""
+        },
+        {
+          "en": "ham",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "햄",
+          "ex": "I want ham on my bread.",
+          "tip": ""
+        },
+        {
+          "en": "jam",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잼",
+          "ex": "I put jam on my bread.",
+          "tip": ""
+        },
+        {
+          "en": "ram",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "숫양",
+          "ex": "The ram has big horns.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "단모음 a (-an, -ap, -at)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "can",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "깡통, 캔",
+          "ex": "The soda is in a can.",
+          "tip": ""
+        },
+        {
+          "en": "fan",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선풍기",
+          "ex": "The fan makes me cool.",
+          "tip": ""
+        },
+        {
+          "en": "man",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "남자",
+          "ex": "The man has a hat.",
+          "tip": ""
+        },
+        {
+          "en": "cap",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모자",
+          "ex": "He wears a red cap.",
+          "tip": ""
+        },
+        {
+          "en": "lap",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무릎",
+          "ex": "The cat sits on my lap.",
+          "tip": ""
+        },
+        {
+          "en": "tap",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(수도 등의) 꼭지",
+          "ex": "Turn off the tap.",
+          "tip": ""
+        },
+        {
+          "en": "fat",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "뚱뚱한",
+          "ex": "The cat is fat.",
+          "tip": ""
+        },
+        {
+          "en": "mat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "매트",
+          "ex": "The mat is by the door.",
+          "tip": ""
+        },
+        {
+          "en": "rat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쥐",
+          "ex": "A rat is on the road.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "단모음 e (-ed, -eg)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bed",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "침대",
+          "ex": "My bed is soft.",
+          "tip": ""
+        },
+        {
+          "en": "fed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "밥을 먹이다",
+          "ex": "I fed the cat this morning.",
+          "tip": "feed의 과거형"
+        },
+        {
+          "en": "red",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "빨간색의",
+          "ex": "My apple is red.",
+          "tip": ""
+        },
+        {
+          "en": "wed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "결혼하다",
+          "ex": "They wed in June.",
+          "tip": ""
+        },
+        {
+          "en": "beg",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구걸하다",
+          "ex": "The dog begs for food.",
+          "tip": ""
+        },
+        {
+          "en": "keg",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(맥주 저장용) 작은 통",
+          "ex": "The keg is in the room.",
+          "tip": ""
+        },
+        {
+          "en": "leg",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "다리",
+          "ex": "My leg is long.",
+          "tip": ""
+        },
+        {
+          "en": "peg",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "빨래집게",
+          "ex": "My coat is on a peg.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "단모음 e (-en, -et)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "den",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(동물이 사는) 굴",
+          "ex": "The fox lives in a den.",
+          "tip": ""
+        },
+        {
+          "en": "hen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "암탉",
+          "ex": "The hen has three eggs.",
+          "tip": ""
+        },
+        {
+          "en": "pen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "펜",
+          "ex": "This pen is blue.",
+          "tip": ""
+        },
+        {
+          "en": "ten",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "열, 10",
+          "ex": "I have ten fingers.",
+          "tip": ""
+        },
+        {
+          "en": "jet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "제트기",
+          "ex": "The jet flies very fast.",
+          "tip": ""
+        },
+        {
+          "en": "pet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "애완동물",
+          "ex": "My pet is a small dog.",
+          "tip": ""
+        },
+        {
+          "en": "vet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수의사",
+          "ex": "The vet helps my dog.",
+          "tip": ""
+        },
+        {
+          "en": "wet",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "젖은",
+          "ex": "My shoes are wet.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "단모음 i (-ib, -id, -ig, -in)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bib",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(아기의) 턱받이",
+          "ex": "The baby wears a bib.",
+          "tip": ""
+        },
+        {
+          "en": "rib",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "갈비",
+          "ex": "My rib is on this side.",
+          "tip": ""
+        },
+        {
+          "en": "kid",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아이",
+          "ex": "The kid plays with a ball.",
+          "tip": ""
+        },
+        {
+          "en": "lid",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뚜껑",
+          "ex": "Put the lid on the pot.",
+          "tip": ""
+        },
+        {
+          "en": "big",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "큰",
+          "ex": "That dog is big.",
+          "tip": ""
+        },
+        {
+          "en": "wig",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가발",
+          "ex": "The clown wears a wig.",
+          "tip": ""
+        },
+        {
+          "en": "fin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지느러미",
+          "ex": "The fish has a small fin.",
+          "tip": ""
+        },
+        {
+          "en": "pin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "핀",
+          "ex": "The pin is small.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "단모음 i (-ip, -it, -ix)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "dip",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "살짝 담그다",
+          "ex": "Dip the bread in the soup.",
+          "tip": ""
+        },
+        {
+          "en": "lip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "입술",
+          "ex": "My lip is dry.",
+          "tip": ""
+        },
+        {
+          "en": "ship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "배",
+          "ex": "The ship is very big.",
+          "tip": ""
+        },
+        {
+          "en": "hit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "때리다, 치다",
+          "ex": "Hit the ball with the bat.",
+          "tip": ""
+        },
+        {
+          "en": "knit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뜨개질을 하다",
+          "ex": "My mom can knit a hat.",
+          "tip": ""
+        },
+        {
+          "en": "sit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "앉다",
+          "ex": "Sit down, please.",
+          "tip": ""
+        },
+        {
+          "en": "fix",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "고치다",
+          "ex": "Dad can fix my bike.",
+          "tip": ""
+        },
+        {
+          "en": "mix",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "섞다",
+          "ex": "Mix the eggs and the milk.",
+          "tip": ""
+        },
+        {
+          "en": "six",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "여섯, 6",
+          "ex": "I have six pencils.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "단모음 o (-og, -op)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "fog",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안개",
+          "ex": "The fog is thick today.",
+          "tip": ""
+        },
+        {
+          "en": "frog",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개구리",
+          "ex": "A frog jumps into the pond.",
+          "tip": ""
+        },
+        {
+          "en": "jog",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "조깅하다",
+          "ex": "I jog every morning.",
+          "tip": ""
+        },
+        {
+          "en": "log",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "통나무",
+          "ex": "He sits on a log.",
+          "tip": ""
+        },
+        {
+          "en": "pop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뻥하고 소리가 나다",
+          "ex": "The balloon pops with a bang.",
+          "tip": ""
+        },
+        {
+          "en": "mop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "대걸레",
+          "ex": "I clean the floor with a mop.",
+          "tip": ""
+        },
+        {
+          "en": "hop",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "한 발로 깡충깡충 뛰다",
+          "ex": "The rabbit can hop.",
+          "tip": ""
+        },
+        {
+          "en": "top",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "팽이",
+          "ex": "The top spins very fast.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "단모음 o (-ot, -ox)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아기 침대",
+          "ex": "The baby sleeps in a cot.",
+          "tip": ""
+        },
+        {
+          "en": "dot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "점",
+          "ex": "Draw a dot here.",
+          "tip": ""
+        },
+        {
+          "en": "hot",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "더운, 뜨거운",
+          "ex": "The soup is hot.",
+          "tip": ""
+        },
+        {
+          "en": "pot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "냄비",
+          "ex": "The soup is in the pot.",
+          "tip": ""
+        },
+        {
+          "en": "box",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상자",
+          "ex": "The toy is in the box.",
+          "tip": ""
+        },
+        {
+          "en": "ox",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "황소",
+          "ex": "The ox pulls the cart.",
+          "tip": ""
+        },
+        {
+          "en": "cox",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(보트의) 키잡이",
+          "ex": "The cox sits in the boat.",
+          "tip": ""
+        },
+        {
+          "en": "fox",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여우",
+          "ex": "The fox runs into the woods.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "단모음 u (-ub, -ud, -ug, -um)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cub",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(사자 등의) 새끼",
+          "ex": "The cub stays with its mom.",
+          "tip": ""
+        },
+        {
+          "en": "tub",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "욕조",
+          "ex": "The baby is in the tub.",
+          "tip": ""
+        },
+        {
+          "en": "bud",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "싹, 꽃봉오리",
+          "ex": "A bud is on the tree.",
+          "tip": ""
+        },
+        {
+          "en": "mud",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "진흙",
+          "ex": "My shoe is full of mud.",
+          "tip": ""
+        },
+        {
+          "en": "bug",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌레",
+          "ex": "A bug is on my hand.",
+          "tip": ""
+        },
+        {
+          "en": "mug",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "머그잔",
+          "ex": "I have a red mug.",
+          "tip": ""
+        },
+        {
+          "en": "gum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잼",
+          "ex": "I have gum in my mouth.",
+          "tip": ""
+        },
+        {
+          "en": "drum",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "드럼",
+          "ex": "He plays the drum.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "단모음 u (-un, -up, -ut)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bun",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(작고 동그란) 빵",
+          "ex": "I eat a bun for lunch.",
+          "tip": ""
+        },
+        {
+          "en": "run",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "달리다",
+          "ex": "I can run fast.",
+          "tip": ""
+        },
+        {
+          "en": "sun",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해, 태양",
+          "ex": "The sun is hot today.",
+          "tip": ""
+        },
+        {
+          "en": "pup",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "(물개 등의) 새끼",
+          "ex": "The pup is very small.",
+          "tip": ""
+        },
+        {
+          "en": "cup",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "컵",
+          "ex": "I drink milk from a cup.",
+          "tip": ""
+        },
+        {
+          "en": "up",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "위쪽, 위로",
+          "ex": "Look up at the sky.",
+          "tip": ""
+        },
+        {
+          "en": "cut",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "고양이",
+          "ex": "Cut the paper with a knife.",
+          "tip": ""
+        },
+        {
+          "en": "hut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "오두막",
+          "ex": "The old hut is by the sea.",
+          "tip": ""
+        },
+        {
+          "en": "nut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "견과",
+          "ex": "A squirrel eats a nut.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

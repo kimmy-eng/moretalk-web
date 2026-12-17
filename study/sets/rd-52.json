@@ -1,0 +1,254 @@
+{
+  "id": "rd-52",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "신비한 열대우림",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "rainforest", "ipa": "", "pos": "명사", "ko": "열대우림", "ex": "The rainforest is warm and wet.", "tip": "" },
+        { "en": "wet", "ipa": "", "pos": "형용사", "ko": "비가 많이 오는, 젖은", "ex": "The rainforest is very wet.", "tip": "반대말: dry" },
+        { "en": "environment", "ipa": "", "pos": "명사", "ko": "환경", "ex": "The rainforest is a special environment.", "tip": "" },
+        { "en": "species", "ipa": "", "pos": "명사", "ko": "(동식물의) 종", "ex": "Many species live there.", "tip": "단수·복수 모양이 같음" },
+        { "en": "shade plant", "ipa": "", "pos": "명사", "ko": "음지 식물", "ex": "A shade plant does not need much sun.", "tip": "" },
+        { "en": "reach", "ipa": "", "pos": "동사", "ko": "닿다, 도달하다", "ex": "Tall trees reach the sunlight.", "tip": "" },
+        { "en": "as A as B", "say": "as tall as buildings", "ipa": "", "pos": "표현", "ko": "B만큼 A한", "ex": "The trees are as tall as buildings.", "tip": "A와 B 자리에 형용사와 비교 대상" },
+        { "en": "habitat", "ipa": "", "pos": "명사", "ko": "서식지", "ex": "The rainforest is a habitat for many animals.", "tip": "" },
+        { "en": "fern", "ipa": "", "pos": "명사", "ko": "양치식물", "ex": "A fern grows on the forest floor.", "tip": "" },
+        { "en": "moist", "ipa": "", "pos": "형용사", "ko": "습한, 축축한", "ex": "The air is moist and warm.", "tip": "비슷한 말: wet" },
+        { "en": "reptile", "ipa": "", "pos": "명사", "ko": "파충류", "ex": "A snake is a reptile.", "tip": "" },
+        { "en": "amphibian", "ipa": "", "pos": "명사", "ko": "양서류", "ex": "A frog is an amphibian.", "tip": "" },
+        { "en": "continent", "ipa": "", "pos": "명사", "ko": "대륙", "ex": "The rainforest is on many continents.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "유리로 만든 꽃",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "botanist", "ipa": "", "pos": "명사", "ko": "식물학자", "ex": "The botanist studies plants.", "tip": "" },
+        { "en": "director", "ipa": "", "pos": "명사", "ko": "관장, 책임자", "ex": "The director runs the museum.", "tip": "" },
+        { "en": "glassmaker", "ipa": "", "pos": "명사", "ko": "유리 공예인", "ex": "The glassmaker makes glass flowers.", "tip": "" },
+        { "en": "ordinary", "ipa": "", "pos": "형용사", "ko": "흔한, 평범한", "ex": "It looks like an ordinary flower.", "tip": "비슷한 말: common" },
+        { "en": "realistic", "ipa": "", "pos": "형용사", "ko": "진짜 같은, 사실적인", "ex": "The glass flower is very realistic.", "tip": "" },
+        { "en": "fool", "ipa": "", "pos": "동사", "ko": "속이다", "ex": "The glass flowers fool many people.", "tip": "" },
+        { "en": "museum", "ipa": "", "pos": "명사", "ko": "박물관", "ex": "The flowers are in a museum.", "tip": "" },
+        { "en": "go on a trip", "say": "go on a trip", "ipa": "", "pos": "표현", "ko": "여행을 가다", "ex": "We go on a trip to the museum.", "tip": "" },
+        { "en": "orchid", "ipa": "", "pos": "명사", "ko": "난초", "ex": "The glass orchid is beautiful.", "tip": "" },
+        { "en": "closely", "ipa": "", "pos": "부사", "ko": "자세히", "ex": "Look closely at the flower.", "tip": "" },
+        { "en": "model", "ipa": "", "pos": "명사", "ko": "모형", "ex": "The glassmaker made a model first.", "tip": "" },
+        { "en": "on display", "say": "on display", "ipa": "", "pos": "표현", "ko": "전시된, 진열된", "ex": "The flowers are on display.", "tip": "" },
+        { "en": "nearly", "ipa": "", "pos": "부사", "ko": "거의", "ex": "There are nearly 4,000 glass flowers.", "tip": "비슷한 말: almost" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "오염 문제",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "pollution", "ipa": "", "pos": "명사", "ko": "오염, 오염 물질", "ex": "Pollution is a big problem.", "tip": "" },
+        { "en": "factory", "ipa": "", "pos": "명사", "ko": "공장", "ex": "The factory makes a lot of smoke.", "tip": "" },
+        { "en": "waste", "ipa": "", "pos": "명사", "ko": "쓰레기, 폐기물", "ex": "The waste goes into the river.", "tip": "" },
+        { "en": "harm", "ipa": "", "pos": "동사", "ko": "해를 끼치다", "ex": "Pollution can harm animals.", "tip": "" },
+        { "en": "pollute", "ipa": "", "pos": "동사", "ko": "오염시키다", "ex": "Factories pollute the air.", "tip": "" },
+        { "en": "natural resource", "ipa": "", "pos": "명사", "ko": "천연 자원", "ex": "Water is a natural resource.", "tip": "" },
+        { "en": "harmful", "ipa": "", "pos": "형용사", "ko": "해로운", "ex": "The smoke is harmful.", "tip": "" },
+        { "en": "land", "ipa": "", "pos": "명사", "ko": "땅, 대지", "ex": "The trash covers the land.", "tip": "" },
+        { "en": "trash", "ipa": "", "pos": "명사", "ko": "쓰레기", "ex": "There is trash on the beach.", "tip": "비슷한 말: garbage" },
+        { "en": "get sick", "say": "get sick", "ipa": "", "pos": "표현", "ko": "병에 걸리다, 병들다", "ex": "People can get sick.", "tip": "" },
+        { "en": "soil", "ipa": "", "pos": "명사", "ko": "흙, 토양", "ex": "The soil is dirty.", "tip": "" },
+        { "en": "crop", "ipa": "", "pos": "명사", "ko": "(농)작물", "ex": "The crop does not grow well.", "tip": "" },
+        { "en": "reduce", "ipa": "", "pos": "동사", "ko": "줄이다", "ex": "We must reduce trash.", "tip": "반대말: increase" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "지구의 시간",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "landmark", "ipa": "", "pos": "명사", "ko": "랜드마크, 주요 건물", "ex": "The famous landmark goes dark.", "tip": "" },
+        { "en": "movement", "ipa": "", "pos": "명사", "ko": "운동", "ex": "Earth Hour is a global movement.", "tip": "" },
+        { "en": "climate change", "ipa": "", "pos": "명사", "ko": "기후 변화", "ex": "Earth Hour is about climate change.", "tip": "" },
+        { "en": "turn off", "say": "turn off the lights", "ipa": "", "pos": "표현", "ko": "(전기 등을) 끄다", "ex": "We turn off the lights.", "tip": "반대말: turn on" },
+        { "en": "encourage", "ipa": "", "pos": "동사", "ko": "장려하다, 권장하다", "ex": "The event encourages people to save power.", "tip": "" },
+        { "en": "participate", "ipa": "", "pos": "동사", "ko": "참여하다", "ex": "Many people participate.", "tip": "participate in ~" },
+        { "en": "go dark", "say": "go dark", "ipa": "", "pos": "표현", "ko": "깜깜해지다", "ex": "The city goes dark for one hour.", "tip": "" },
+        { "en": "switch off", "say": "switch off the lights", "ipa": "", "pos": "표현", "ko": "스위치를 끄다", "ex": "Switch off the lights.", "tip": "비슷한 말: turn off" },
+        { "en": "lighting", "ipa": "", "pos": "명사", "ko": "조명", "ex": "The building lighting is off.", "tip": "" },
+        { "en": "environment", "ipa": "", "pos": "명사", "ko": "환경", "ex": "Earth Hour helps the environment.", "tip": "" },
+        { "en": "global", "ipa": "", "pos": "형용사", "ko": "세계적인, 지구의", "ex": "It is a global event.", "tip": "" },
+        { "en": "care about", "say": "care about our planet", "ipa": "", "pos": "표현", "ko": "~에 관심을 가지다", "ex": "We should care about our planet.", "tip": "" },
+        { "en": "planet", "ipa": "", "pos": "명사", "ko": "행성", "ex": "Earth is our planet.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "여러 가지 생활 공간",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "community", "ipa": "", "pos": "명사", "ko": "지역 사회, 공동체", "ex": "I live in a small community.", "tip": "" },
+        { "en": "skyscraper", "ipa": "", "pos": "명사", "ko": "초고층 건물", "ex": "The city has many skyscrapers.", "tip": "" },
+        { "en": "crowded", "ipa": "", "pos": "형용사", "ko": "붐비는, 복잡한", "ex": "The city is crowded.", "tip": "반대말: quiet" },
+        { "en": "suburb", "ipa": "", "pos": "명사", "ko": "교외", "ex": "My family lives in a suburb.", "tip": "" },
+        { "en": "country", "ipa": "", "pos": "명사", "ko": "전원, 시골", "ex": "We go to the country on weekends.", "tip": "" },
+        { "en": "rural", "ipa": "", "pos": "형용사", "ko": "시골의, 지방의", "ex": "The rural area is quiet.", "tip": "반대말: urban" },
+        { "en": "have fun", "say": "have fun", "ipa": "", "pos": "표현", "ko": "즐거운 시간을 보내다", "ex": "People have fun in the city.", "tip": "" },
+        { "en": "downtown", "ipa": "", "pos": "명사", "ko": "도심, 시내", "ex": "We go downtown to shop.", "tip": "" },
+        { "en": "company", "ipa": "", "pos": "명사", "ko": "회사", "ex": "My father works at a company.", "tip": "" },
+        { "en": "near", "ipa": "", "pos": "부사", "ko": "가까이에, 근처에", "ex": "There is a park near.", "tip": "" },
+        { "en": "not as A as B", "say": "not as busy as the city", "ipa": "", "pos": "표현", "ko": "B만큼 A하지 않은", "ex": "The country is not as busy as the city.", "tip": "" },
+        { "en": "either", "ipa": "", "pos": "한정사", "ko": "[부정] ~도 (또한/역시)", "ex": "It is not crowded, either.", "tip": "부정문에서 '또한'" },
+        { "en": "far from", "say": "far from the city", "ipa": "", "pos": "표현", "ko": "~에서 멀리", "ex": "The country is far from the city.", "tip": "반대말: near" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "지역 사회에서 일하는 사람들",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "volunteer", "ipa": "", "pos": "명사", "ko": "자원봉사자", "ex": "She is a volunteer at the library.", "tip": "" },
+        { "en": "janitor", "ipa": "", "pos": "명사", "ko": "잡역부, 청소부", "ex": "The janitor cleans the school.", "tip": "" },
+        { "en": "mail carrier", "ipa": "", "pos": "명사", "ko": "우편배달부", "ex": "The mail carrier brings letters.", "tip": "" },
+        { "en": "earn", "ipa": "", "pos": "동사", "ko": "(돈을) 벌다", "ex": "They earn money from their jobs.", "tip": "" },
+        { "en": "serve", "ipa": "", "pos": "동사", "ko": "(음식을) 나르다", "ex": "She serves food at the restaurant.", "tip": "" },
+        { "en": "pay", "ipa": "", "pos": "동사", "ko": "지급하다, 지불하다", "ex": "We pay for the food.", "tip": "" },
+        { "en": "community worker", "ipa": "", "pos": "명사", "ko": "지역 사회 근로자", "ex": "A community worker helps people.", "tip": "" },
+        { "en": "share", "ipa": "", "pos": "동사", "ko": "분담하다, 나누다", "ex": "We share the work.", "tip": "" },
+        { "en": "tax", "ipa": "", "pos": "명사", "ko": "세금", "ex": "People pay tax.", "tip": "" },
+        { "en": "collect", "ipa": "", "pos": "동사", "ko": "걷다, 모으다", "ex": "The city collects tax.", "tip": "" },
+        { "en": "for free", "say": "for free", "ipa": "", "pos": "표현", "ko": "무료로", "ex": "Volunteers work for free.", "tip": "" },
+        { "en": "nursing home", "ipa": "", "pos": "명사", "ko": "양로원, 요양원", "ex": "She visits a nursing home.", "tip": "" },
+        { "en": "need", "ipa": "", "pos": "동사", "ko": "필요하다", "ex": "We need helpers in our community.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "색의 세계",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "primary", "ipa": "", "pos": "형용사", "ko": "주된, 원래의, 1차의", "ex": "Red, yellow, and blue are primary colors.", "tip": "" },
+        { "en": "secondary", "ipa": "", "pos": "형용사", "ko": "2차의", "ex": "Green is a secondary color.", "tip": "" },
+        { "en": "tertiary", "ipa": "", "pos": "형용사", "ko": "3차의", "ex": "A tertiary color is made from two mixed colors.", "tip": "" },
+        { "en": "combine", "ipa": "", "pos": "동사", "ko": "결합하다, 배합하다", "ex": "Combine red and yellow to make orange.", "tip": "비슷한 말: mix" },
+        { "en": "divide", "ipa": "", "pos": "동사", "ko": "나누다", "ex": "We divide colors into three groups.", "tip": "" },
+        { "en": "affect", "ipa": "", "pos": "동사", "ko": "영향을 미치다", "ex": "Colors affect our feelings.", "tip": "" },
+        { "en": "everywhere", "ipa": "", "pos": "부사", "ko": "어디에서나", "ex": "Colors are everywhere.", "tip": "" },
+        { "en": "mix", "ipa": "", "pos": "동사", "ko": "섞다", "ex": "Mix the two colors.", "tip": "" },
+        { "en": "color wheel", "ipa": "", "pos": "명사", "ko": "색상환", "ex": "The color wheel shows many colors.", "tip": "" },
+        { "en": "basic", "ipa": "", "pos": "형용사", "ko": "기본적인", "ex": "These are the basic colors.", "tip": "" },
+        { "en": "vivid", "ipa": "", "pos": "형용사", "ko": "선명한, 생생한", "ex": "The red is very vivid.", "tip": "" },
+        { "en": "energetic", "ipa": "", "pos": "형용사", "ko": "활기 있는, 활동적인", "ex": "Red is an energetic color.", "tip": "" },
+        { "en": "relaxed", "ipa": "", "pos": "형용사", "ko": "편안한, 느긋한", "ex": "Blue makes me feel relaxed.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "그림의 종류",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "portrait", "ipa": "", "pos": "명사", "ko": "초상화", "ex": "This is a portrait of a woman.", "tip": "" },
+        { "en": "self-portrait", "ipa": "", "pos": "명사", "ko": "자화상", "ex": "The painter drew a self-portrait.", "tip": "" },
+        { "en": "photograph", "ipa": "", "pos": "명사", "ko": "사진", "ex": "This photograph shows a city.", "tip": "" },
+        { "en": "still life", "ipa": "", "pos": "명사", "ko": "정물화", "ex": "The still life shows fruit on a table.", "tip": "" },
+        { "en": "landscape", "ipa": "", "pos": "명사", "ko": "풍경화", "ex": "The landscape shows mountains and a river.", "tip": "" },
+        { "en": "scenery", "ipa": "", "pos": "명사", "ko": "경치, 풍경", "ex": "The scenery is beautiful.", "tip": "" },
+        { "en": "famous", "ipa": "", "pos": "형용사", "ko": "유명한", "ex": "This is a famous painting.", "tip": "" },
+        { "en": "artist", "ipa": "", "pos": "명사", "ko": "화가", "ex": "The artist painted the sea.", "tip": "" },
+        { "en": "drawing", "ipa": "", "pos": "명사", "ko": "드로잉, 소묘", "ex": "The drawing is in black and white.", "tip": "" },
+        { "en": "look like", "say": "look like a real horse", "ipa": "", "pos": "표현", "ko": "~인 것처럼 보이다", "ex": "The drawing looks like a real horse.", "tip": "" },
+        { "en": "object", "ipa": "", "pos": "명사", "ko": "물건, 사물", "ex": "The still life has many objects.", "tip": "" },
+        { "en": "furniture", "ipa": "", "pos": "명사", "ko": "가구", "ex": "There is furniture in the picture.", "tip": "" },
+        { "en": "outdoor", "ipa": "", "pos": "형용사", "ko": "야외의", "ex": "The landscape is an outdoor scene.", "tip": "반대말: indoor" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "소리와 음악",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "vibrate", "ipa": "", "pos": "동사", "ko": "진동하다", "ex": "The string vibrates.", "tip": "" },
+        { "en": "vibration", "ipa": "", "pos": "명사", "ko": "진동", "ex": "The vibration makes a sound.", "tip": "" },
+        { "en": "sound wave", "ipa": "", "pos": "명사", "ko": "음파", "ex": "A sound wave moves through the air.", "tip": "" },
+        { "en": "loudness", "ipa": "", "pos": "명사", "ko": "(소리의) 세기", "ex": "Loudness is one part of sound.", "tip": "" },
+        { "en": "pitch", "ipa": "", "pos": "명사", "ko": "(소리의) 높낮이", "ex": "Pitch is how high a sound is.", "tip": "" },
+        { "en": "pluck", "ipa": "", "pos": "동사", "ko": "튕기다, 뜯다", "ex": "Pluck the guitar string.", "tip": "" },
+        { "en": "come from", "say": "come from vibration", "ipa": "", "pos": "표현", "ko": "~에서 나오다", "ex": "Sound comes from vibration.", "tip": "" },
+        { "en": "enter", "ipa": "", "pos": "동사", "ko": "~로 들어가다", "ex": "The sound waves enter your ears.", "tip": "" },
+        { "en": "whistle", "ipa": "", "pos": "명사", "ko": "호루라기", "ex": "The whistle makes a high sound.", "tip": "" },
+        { "en": "motorcycle", "ipa": "", "pos": "명사", "ko": "오토바이", "ex": "A motorcycle is very loud.", "tip": "" },
+        { "en": "musical instrument", "ipa": "", "pos": "명사", "ko": "악기", "ex": "A guitar is a musical instrument.", "tip": "" },
+        { "en": "string", "ipa": "", "pos": "명사", "ko": "(악기의) 현, 줄", "ex": "The guitar has six strings.", "tip": "" },
+        { "en": "tube", "ipa": "", "pos": "명사", "ko": "관", "ex": "A long tube makes a low sound.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "휴대폰의 원리",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "cell phone", "ipa": "", "pos": "명사", "ko": "휴대폰", "ex": "I call my mom with my cell phone.", "tip": "" },
+        { "en": "wire", "ipa": "", "pos": "명사", "ko": "선", "ex": "Old phones had a wire.", "tip": "" },
+        { "en": "radio wave", "ipa": "", "pos": "명사", "ko": "(라디오의) 전파", "ex": "Cell phones use radio waves.", "tip": "" },
+        { "en": "transmitter", "ipa": "", "pos": "명사", "ko": "송신기", "ex": "The transmitter sends the waves.", "tip": "" },
+        { "en": "receiver", "ipa": "", "pos": "명사", "ko": "수신기", "ex": "The receiver gets the waves.", "tip": "" },
+        { "en": "pick up", "say": "pick up the signal", "ipa": "", "pos": "동사", "ko": "포착하다", "ex": "The phone picks up the signal.", "tip": "" },
+        { "en": "anybody", "ipa": "", "pos": "대명사", "ko": "누구든지, 아무라도", "ex": "You can call anybody.", "tip": "" },
+        { "en": "unlike", "ipa": "", "pos": "전치사", "ko": "~와는 달리", "ex": "Unlike old phones, it has no wire.", "tip": "" },
+        { "en": "regular", "ipa": "", "pos": "형용사", "ko": "일반적인, 보통의", "ex": "A regular phone uses a wire.", "tip": "" },
+        { "en": "two-way", "ipa": "", "pos": "형용사", "ko": "쌍방향의", "ex": "A cell phone is two-way.", "tip": "" },
+        { "en": "turn A into B", "say": "turn your voice into radio waves", "ipa": "", "pos": "표현", "ko": "A를 B로 바꾸다", "ex": "It turns your voice into radio waves.", "tip": "" },
+        { "en": "antenna", "ipa": "", "pos": "명사", "ko": "안테나", "ex": "The phone has an antenna.", "tip": "" },
+        { "en": "cell phone tower", "ipa": "", "pos": "명사", "ko": "(휴대폰) 기지국", "ex": "The cell phone tower sends the signal.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "구름과 날씨",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "water vapor", "ipa": "", "pos": "명사", "ko": "수증기", "ex": "Water vapor goes up into the sky.", "tip": "" },
+        { "en": "feathery", "ipa": "", "pos": "형용사", "ko": "깃털 같은", "ex": "A cirrus cloud looks feathery.", "tip": "" },
+        { "en": "fluffy", "ipa": "", "pos": "형용사", "ko": "솜털 같은", "ex": "The cumulus cloud looks fluffy.", "tip": "" },
+        { "en": "droplet", "ipa": "", "pos": "명사", "ko": "물방울", "ex": "A cloud is made of tiny water droplets.", "tip": "" },
+        { "en": "cause", "ipa": "", "pos": "동사", "ko": "일으키다, 야기하다", "ex": "Clouds cause rain.", "tip": "" },
+        { "en": "bring", "ipa": "", "pos": "동사", "ko": "가져오다", "ex": "Dark clouds bring rain.", "tip": "" },
+        { "en": "form", "ipa": "", "pos": "동사", "ko": "형성하다", "ex": "Clouds form high in the sky.", "tip": "" },
+        { "en": "create", "ipa": "", "pos": "동사", "ko": "생성하다", "ex": "Cool air creates clouds.", "tip": "" },
+        { "en": "turn into", "say": "turn into vapor", "ipa": "", "pos": "표현", "ko": "~으로 변하다", "ex": "Water turns into vapor.", "tip": "" },
+        { "en": "cumulus", "ipa": "", "pos": "명사", "ko": "뭉게구름 (적운)", "ex": "A cumulus cloud is puffy and white.", "tip": "" },
+        { "en": "cirrus", "ipa": "", "pos": "명사", "ko": "솜털구름 (권운)", "ex": "A cirrus cloud is thin and high.", "tip": "" },
+        { "en": "stratus", "ipa": "", "pos": "명사", "ko": "안개구름 (층운)", "ex": "A stratus cloud is low and flat.", "tip": "" },
+        { "en": "cumulonimbus", "ipa": "", "pos": "명사", "ko": "소나기구름 (적란운)", "ex": "A cumulonimbus cloud brings thunder.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "천둥과 번개",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "lightning", "ipa": "", "pos": "명사", "ko": "번개", "ex": "Lightning is very bright.", "tip": "" },
+        { "en": "thunder", "ipa": "", "pos": "명사", "ko": "천둥", "ex": "Thunder is very loud.", "tip": "" },
+        { "en": "electricity", "ipa": "", "pos": "명사", "ko": "전기", "ex": "Lightning is electricity in the sky.", "tip": "" },
+        { "en": "flash", "ipa": "", "pos": "명사", "ko": "번쩍임, 섬광", "ex": "I see a flash of light.", "tip": "" },
+        { "en": "strike", "say": "strike a tree", "ipa": "", "pos": "동사", "ko": "내리치다, 때리다", "ex": "Lightning can strike a tree.", "tip": "" },
+        { "en": "watch out", "say": "watch out for lightning", "ipa": "", "pos": "표현", "ko": "조심하다", "ex": "Watch out for lightning.", "tip": "비슷한 말: be careful" },
+        { "en": "thunderstorm", "ipa": "", "pos": "명사", "ko": "뇌우", "ex": "A thunderstorm is coming.", "tip": "" },
+        { "en": "at the same time", "say": "at the same time", "ipa": "", "pos": "표현", "ko": "동시에", "ex": "Thunder and lightning happen at the same time.", "tip": "" },
+        { "en": "be caused by", "say": "be caused by lightning", "ipa": "", "pos": "표현", "ko": "~ 때문에 일어나다", "ex": "Thunder is caused by lightning.", "tip": "" },
+        { "en": "heat", "say": "heat the air", "ipa": "", "pos": "동사", "ko": "뜨겁게 만들다", "ex": "Lightning heats the air.", "tip": "" },
+        { "en": "indoors", "ipa": "", "pos": "부사", "ko": "실내로", "ex": "Go indoors during a storm.", "tip": "반대말: outdoors" },
+        { "en": "spark", "ipa": "", "pos": "명사", "ko": "불꽃", "ex": "A spark jumps inside the cloud.", "tip": "" },
+        { "en": "be killed by", "say": "be killed by lightning", "ipa": "", "pos": "표현", "ko": "~으로 죽다, 사망하다", "ex": "People can be killed by lightning.", "tip": "" }
+      ]
+    }
+  ]
+}

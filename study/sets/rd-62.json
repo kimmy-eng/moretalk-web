@@ -1,0 +1,251 @@
+{
+  "id": "rd-62",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "우주로 간 첫 생명체",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "launch", "ipa": "", "pos": "동사", "ko": "발사하다", "ex": "They launch the rocket.", "tip": "" },
+        { "en": "voyage", "ipa": "", "pos": "명사", "ko": "항해, 우주여행", "ex": "The voyage into space was dangerous.", "tip": "" },
+        { "en": "clueless", "ipa": "", "pos": "형용사", "ko": "무지한, 오리무중의", "ex": "At first, scientists were clueless about space.", "tip": "" },
+        { "en": "affect", "ipa": "", "pos": "동사", "ko": "영향을 미치다", "ex": "Space travel can affect the body.", "tip": "" },
+        { "en": "operate", "ipa": "", "pos": "동사", "ko": "(기계를) 조작하다", "ex": "He operates the spacecraft.", "tip": "" },
+        { "en": "avoid", "ipa": "", "pos": "동사", "ko": "피하다, 막다", "ex": "They try to avoid danger.", "tip": "" },
+        { "en": "space flight", "ipa": "", "pos": "명사", "ko": "우주 비행", "ex": "Space flight is not easy.", "tip": "" },
+        { "en": "pave the way", "say": "pave the way for more trips", "ipa": "", "pos": "표현", "ko": "(…을 위한) 길을 닦다", "ex": "The first flight paved the way for more trips.", "tip": "pave the way for ~" },
+        { "en": "imagine", "ipa": "", "pos": "동사", "ko": "생각하다, 짐작하다", "ex": "Can you imagine life in space?", "tip": "" },
+        { "en": "spacecraft", "ipa": "", "pos": "명사", "ko": "우주선", "ex": "The spacecraft is small.", "tip": "" },
+        { "en": "capsule", "ipa": "", "pos": "명사", "ko": "(우주선의) 캡슐", "ex": "The capsule holds one animal.", "tip": "" },
+        { "en": "safely", "ipa": "", "pos": "부사", "ko": "무사히", "ex": "The dog comes back safely.", "tip": "" },
+        { "en": "lever", "ipa": "", "pos": "명사", "ko": "레버", "ex": "He pulls the lever.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "평범하지 않은 애완동물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "companion", "ipa": "", "pos": "명사", "ko": "동반자, 친구", "ex": "A dog is a good companion.", "tip": "" },
+        { "en": "loyal", "ipa": "", "pos": "형용사", "ko": "충실한, 충성스러운", "ex": "Dogs are loyal friends.", "tip": "" },
+        { "en": "creepy", "ipa": "", "pos": "형용사", "ko": "소름이 끼치는, 오싹한", "ex": "Some people think snakes are creepy.", "tip": "" },
+        { "en": "curious", "ipa": "", "pos": "형용사", "ko": "호기심이 많은", "ex": "Cats are curious animals.", "tip": "" },
+        { "en": "look after", "say": "look after my pet", "ipa": "", "pos": "표현", "ko": "…을 돌보다[맡다]", "ex": "I look after my pet.", "tip": "비슷한 말: take care of" },
+        { "en": "remove", "ipa": "", "pos": "동사", "ko": "제거하다, 없애다", "ex": "We remove the dirty water.", "tip": "" },
+        { "en": "unusual", "ipa": "", "pos": "형용사", "ko": "특이한, 흔치 않은", "ex": "A potbellied pig is an unusual pet.", "tip": "반대말: usual" },
+        { "en": "potbellied", "ipa": "", "pos": "형용사", "ko": "배가 불룩한", "ex": "The potbellied pig has a round belly.", "tip": "" },
+        { "en": "good fortune", "ipa": "", "pos": "표현", "ko": "행운", "ex": "Some people believe it brings good fortune.", "tip": "비슷한 말: good luck" },
+        { "en": "claim", "ipa": "", "pos": "동사", "ko": "주장하다", "ex": "Some people claim it is lucky.", "tip": "" },
+        { "en": "prefer", "ipa": "", "pos": "동사", "ko": "오히려 …을 좋아하다, 선호하다", "ex": "I prefer a dog to a cat.", "tip": "prefer A to B" },
+        { "en": "owner", "ipa": "", "pos": "명사", "ko": "주인", "ex": "The owner feeds the pig.", "tip": "" },
+        { "en": "train", "ipa": "", "pos": "동사", "ko": "훈련하다, 교육하다", "ex": "We train the dog.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "먹이 사슬과 먹이 그물",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "producer", "ipa": "", "pos": "명사", "ko": "생산자(유기물을 만드는 녹색 식물)", "ex": "A plant is a producer.", "tip": "" },
+        { "en": "consumer", "ipa": "", "pos": "명사", "ko": "소비자(다른 생물을 먹는 생물체)", "ex": "A rabbit is a consumer.", "tip": "" },
+        { "en": "decomposer", "ipa": "", "pos": "명사", "ko": "분해자(먹이 연쇄에서의 미생물)", "ex": "A mushroom is a decomposer.", "tip": "" },
+        { "en": "organism", "ipa": "", "pos": "명사", "ko": "유기체, 생물", "ex": "A worm is a small organism.", "tip": "" },
+        { "en": "food web", "ipa": "", "pos": "명사", "ko": "먹이 그물", "ex": "The animals make a food web.", "tip": "" },
+        { "en": "connect", "ipa": "", "pos": "동사", "ko": "연결되다, 이어지다", "ex": "Food chains connect in a web.", "tip": "" },
+        { "en": "decompose", "ipa": "", "pos": "동사", "ko": "분해하다", "ex": "Bacteria decompose dead leaves.", "tip": "" },
+        { "en": "herbivore", "ipa": "", "pos": "명사", "ko": "초식 동물", "ex": "A cow is a herbivore.", "tip": "" },
+        { "en": "link", "ipa": "", "pos": "동사", "ko": "관련되다, 연결하다", "ex": "This chain links plants and animals.", "tip": "" },
+        { "en": "carnivore", "ipa": "", "pos": "명사", "ko": "육식 동물", "ex": "A lion is a carnivore.", "tip": "" },
+        { "en": "omnivore", "ipa": "", "pos": "명사", "ko": "잡식 동물", "ex": "A bear is an omnivore.", "tip": "" },
+        { "en": "nutrient", "ipa": "", "pos": "명사", "ko": "영양소, 영양분", "ex": "The soil gets nutrients.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "신기한 적응",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "adaptation", "ipa": "", "pos": "명사", "ko": "적응, 적응 형태", "ex": "Camouflage is an adaptation.", "tip": "" },
+        { "en": "environment", "ipa": "", "pos": "명사", "ko": "(자연) 환경", "ex": "Animals change with their environment.", "tip": "" },
+        { "en": "surroundings", "ipa": "", "pos": "명사", "ko": "주변, 주위, 환경", "ex": "The bug matches its surroundings.", "tip": "" },
+        { "en": "disguise", "ipa": "", "pos": "동사", "ko": "변장하다, 위장하다", "ex": "Some animals disguise themselves as leaves.", "tip": "" },
+        { "en": "camouflage", "ipa": "", "pos": "명사", "ko": "위장", "ex": "Camouflage helps animals hide.", "tip": "" },
+        { "en": "predator", "ipa": "", "pos": "명사", "ko": "포식자, 포식 동물", "ex": "The cat is a predator.", "tip": "" },
+        { "en": "adapt", "ipa": "", "pos": "동사", "ko": "적응하다", "ex": "Animals adapt to new places.", "tip": "" },
+        { "en": "attract", "ipa": "", "pos": "동사", "ko": "끌어들이다, 유인하다", "ex": "Bright colors attract a mate.", "tip": "" },
+        { "en": "blend into", "say": "blend into the tree", "ipa": "", "pos": "표현", "ko": "…에 섞이다", "ex": "Stick bugs blend into the tree.", "tip": "" },
+        { "en": "hide from", "say": "hide from enemies", "ipa": "", "pos": "표현", "ko": "…에게서 몸을 숨기다", "ex": "They hide from enemies.", "tip": "" },
+        { "en": "reproduce", "ipa": "", "pos": "동사", "ko": "번식하다", "ex": "Most animals reproduce in spring.", "tip": "" },
+        { "en": "enemy", "ipa": "", "pos": "명사", "ko": "적", "ex": "The small fish hides from enemies.", "tip": "반대말: friend" },
+        { "en": "twig", "ipa": "", "pos": "명사", "ko": "잔가지, 작은 가지", "ex": "The insect looks like a twig.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "세균과 백신",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "germ", "ipa": "", "pos": "명사", "ko": "세균", "ex": "Germs make us sick.", "tip": "" },
+        { "en": "disease", "ipa": "", "pos": "명사", "ko": "병, 질병", "ex": "This disease is dangerous.", "tip": "" },
+        { "en": "infected", "ipa": "", "pos": "형용사", "ko": "(세균에) 감염된", "ex": "The cut is infected.", "tip": "" },
+        { "en": "spread", "ipa": "", "pos": "동사", "ko": "퍼지다, 확산되다", "ex": "Germs spread through the air.", "tip": "" },
+        { "en": "vaccine", "ipa": "", "pos": "명사", "ko": "백신", "ex": "A vaccine is a shot to prevent disease.", "tip": "" },
+        { "en": "immune system", "ipa": "", "pos": "명사", "ko": "면역 체계", "ex": "The immune system fights germs.", "tip": "" },
+        { "en": "get a vaccine", "say": "get a vaccine", "ipa": "", "pos": "표현", "ko": "백신을 맞다", "ex": "I get a vaccine every year.", "tip": "" },
+        { "en": "defeat", "ipa": "", "pos": "동사", "ko": "물리치다, 이기다", "ex": "The immune system defeats the germs.", "tip": "비슷한 말: beat" },
+        { "en": "indirect", "ipa": "", "pos": "형용사", "ko": "간접적인", "ex": "Indirect contact can spread germs.", "tip": "반대말: direct" },
+        { "en": "harmless", "ipa": "", "pos": "형용사", "ko": "해롭지 않은, 무해한", "ex": "A vaccine is harmless.", "tip": "반대말: harmful" },
+        { "en": "rapidly", "ipa": "", "pos": "부사", "ko": "급속히, 빠르게", "ex": "The disease spreads rapidly.", "tip": "" },
+        { "en": "succeed", "ipa": "", "pos": "동사", "ko": "성공하다", "ex": "The vaccine succeeded.", "tip": "반대말: fail" },
+        { "en": "flu", "ipa": "", "pos": "명사", "ko": "독감, 유행성 감기", "ex": "I had the flu last winter.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "모두 꿈을 꾼다",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "nightmare", "ipa": "", "pos": "명사", "ko": "악몽", "ex": "I had a scary nightmare.", "tip": "" },
+        { "en": "lucid dream", "ipa": "", "pos": "명사", "ko": "자각몽", "ex": "In a lucid dream, you know you are dreaming.", "tip": "" },
+        { "en": "aware", "ipa": "", "pos": "형용사", "ko": "알고 있는, 자각하고 있는", "ex": "She is aware of the dream.", "tip": "be aware of ~" },
+        { "en": "control", "ipa": "", "pos": "동사", "ko": "통제하다, 제어하다", "ex": "Some people can control their dreams.", "tip": "" },
+        { "en": "suffer", "ipa": "", "pos": "동사", "ko": "고통받다, 시달리다", "ex": "He suffers from bad dreams.", "tip": "suffer from ~" },
+        { "en": "remember", "ipa": "", "pos": "동사", "ko": "기억하다, 생각해내다", "ex": "I remember my dream.", "tip": "반대말: forget" },
+        { "en": "REM sleep", "ipa": "", "pos": "명사", "ko": "렘수면", "ex": "Dreams happen during REM sleep.", "tip": "" },
+        { "en": "be aware", "say": "be aware of dreaming", "ipa": "", "pos": "표현", "ko": "감지하다, 인지하다", "ex": "You can be aware that you are dreaming.", "tip": "" },
+        { "en": "rapid", "ipa": "", "pos": "형용사", "ko": "빠른", "ex": "Rapid eye movement happens in REM sleep.", "tip": "반대말: slow" },
+        { "en": "increase", "ipa": "", "pos": "동사", "ko": "증가하다, 늘다", "ex": "Heart rate can increase.", "tip": "반대말: decrease" },
+        { "en": "non-REM sleep", "ipa": "", "pos": "명사", "ko": "비렘수면", "ex": "In non-REM sleep, there is little dreaming.", "tip": "" },
+        { "en": "cycle", "ipa": "", "pos": "동사", "ko": "순환하다, 주기를 이루다", "ex": "Sleep cycles during the night.", "tip": "" },
+        { "en": "active", "ipa": "", "pos": "형용사", "ko": "활동적인, 활발한", "ex": "The brain is active during dreams.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "미신을 믿는 운동선수",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "field", "ipa": "", "pos": "명사", "ko": "경기장, 필드", "ex": "The players run on the field.", "tip": "" },
+        { "en": "superstitious", "ipa": "", "pos": "형용사", "ko": "미신을 믿는", "ex": "Some athletes are superstitious.", "tip": "" },
+        { "en": "ritual", "ipa": "", "pos": "명사", "ko": "의식, 식", "ex": "He has a ritual before every game.", "tip": "" },
+        { "en": "routine", "ipa": "", "pos": "명사", "ko": "루틴(규칙적으로 하는 일의 순서)", "ex": "My morning routine is simple.", "tip": "" },
+        { "en": "step on", "say": "step on the white line", "ipa": "", "pos": "표현", "ko": "…을 밟다", "ex": "Don't step on the white line.", "tip": "" },
+        { "en": "refuse", "ipa": "", "pos": "동사", "ko": "거부하다, 거절하다", "ex": "He refuses to change his socks.", "tip": "" },
+        { "en": "fielder", "ipa": "", "pos": "명사", "ko": "야수, 외야수", "ex": "The fielder catches the ball.", "tip": "" },
+        { "en": "pitcher", "ipa": "", "pos": "명사", "ko": "투수", "ex": "The pitcher throws the ball.", "tip": "" },
+        { "en": "base", "ipa": "", "pos": "명사", "ko": "(1, 2, 3)루, 베이스", "ex": "The runner runs to first base.", "tip": "" },
+        { "en": "foul line", "ipa": "", "pos": "명사", "ko": "파울 라인", "ex": "The ball hits the foul line.", "tip": "" },
+        { "en": "batter", "ipa": "", "pos": "명사", "ko": "타자", "ex": "The batter hits the ball.", "tip": "" },
+        { "en": "catcher", "ipa": "", "pos": "명사", "ko": "포수", "ex": "The catcher sits behind the batter.", "tip": "" },
+        { "en": "weird", "ipa": "", "pos": "형용사", "ko": "기이한, 이상한", "ex": "Athletes have weird habits.", "tip": "비슷한 말: strange" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "발 위의 예술, 운동화",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "celebrity", "ipa": "", "pos": "명사", "ko": "유명 인사", "ex": "The celebrity wears special sneakers.", "tip": "" },
+        { "en": "decade", "ipa": "", "pos": "명사", "ko": "10년, 10년간", "ex": "The shoes are popular for a decade.", "tip": "" },
+        { "en": "flashy", "ipa": "", "pos": "형용사", "ko": "현란한", "ex": "He likes flashy shoes.", "tip": "" },
+        { "en": "action figure", "ipa": "", "pos": "명사", "ko": "영웅이나 캐릭터 인형, 액션 피규어", "ex": "The shoes are named after an action figure.", "tip": "" },
+        { "en": "release", "ipa": "", "pos": "동사", "ko": "공개하다, 발표하다", "ex": "The company releases new shoes.", "tip": "" },
+        { "en": "imitate", "ipa": "", "pos": "동사", "ko": "따라 하다, 모방하다", "ex": "Children imitate the rapper.", "tip": "" },
+        { "en": "rapper", "ipa": "", "pos": "명사", "ko": "래퍼, 랩 가수", "ex": "The rapper has his own shoes.", "tip": "" },
+        { "en": "trendy", "ipa": "", "pos": "형용사", "ko": "최신 유행의", "ex": "The sneakers are very trendy.", "tip": "" },
+        { "en": "sneakers", "ipa": "", "pos": "명사", "ko": "운동화", "ex": "I wear sneakers every day.", "tip": "" },
+        { "en": "odd", "ipa": "", "pos": "형용사", "ko": "이상한, 특이한", "ex": "Some shoes are odd.", "tip": "비슷한 말: strange" },
+        { "en": "give rise to", "say": "give rise to a new trend", "ipa": "", "pos": "표현", "ko": "…이 생기게 하다, 낳다", "ex": "His shoes gave rise to a new trend.", "tip": "비슷한 말: cause" },
+        { "en": "practical", "ipa": "", "pos": "형용사", "ko": "실용적인", "ex": "The shoes are not practical.", "tip": "" },
+        { "en": "team up", "say": "team up with a shoe company", "ipa": "", "pos": "표현", "ko": "(…와) 한 팀이 되다[협력하다]", "ex": "A singer and a shoe company teamed up.", "tip": "team up with ~" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "그리스 신화: 신과 영웅",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "worship", "ipa": "", "pos": "동사", "ko": "숭배하다", "ex": "The Greeks worshiped many gods.", "tip": "" },
+        { "en": "complete", "ipa": "", "pos": "동사", "ko": "완료하다, 완성하다", "ex": "He completes twelve labors.", "tip": "" },
+        { "en": "appear", "ipa": "", "pos": "동사", "ko": "나타나다", "ex": "The gods appear on Mount Olympus.", "tip": "" },
+        { "en": "punish", "ipa": "", "pos": "동사", "ko": "벌주다, 처벌하다", "ex": "Zeus punishes bad people.", "tip": "" },
+        { "en": "hold up", "say": "hold up the sky", "ipa": "", "pos": "표현", "ko": "…을 떠받치다", "ex": "Atlas holds up the sky.", "tip": "" },
+        { "en": "bring up", "say": "bring up a storm", "ipa": "", "pos": "표현", "ko": "가져오다, 띄우다", "ex": "The gods bring up a storm.", "tip": "" },
+        { "en": "thunderbolt", "ipa": "", "pos": "명사", "ko": "벼락", "ex": "Zeus throws thunderbolts.", "tip": "" },
+        { "en": "immortal", "ipa": "", "pos": "형용사", "ko": "불사의, 불멸의", "ex": "The gods are immortal.", "tip": "" },
+        { "en": "titan", "ipa": "", "pos": "명사", "ko": "타이탄, 거인 신족의 일원", "ex": "The Titans were giant gods.", "tip": "" },
+        { "en": "mythical creature", "ipa": "", "pos": "명사", "ko": "신화 속 생명체, 신화의 존재", "ex": "The Hydra is a mythical creature.", "tip": "" },
+        { "en": "impossible", "ipa": "", "pos": "형용사", "ko": "불가능한, 하기 어려운", "ex": "Some tasks are impossible.", "tip": "반대말: possible" },
+        { "en": "lord", "ipa": "", "pos": "명사", "ko": "지배자, 주인", "ex": "Zeus is the lord of the sky.", "tip": "" },
+        { "en": "mythology", "ipa": "", "pos": "명사", "ko": "(집합적) 신화", "ex": "Greek mythology is full of heroes.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "피그말리온과 갈라테이아",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "fascinated", "ipa": "", "pos": "형용사", "ko": "매료된, 마음을 빼앗긴", "ex": "He is fascinated by the statue.", "tip": "" },
+        { "en": "ignore", "ipa": "", "pos": "동사", "ko": "무시하다, 모른 체하다", "ex": "He ignores other people.", "tip": "" },
+        { "en": "stare at", "say": "stare at the statue", "ipa": "", "pos": "표현", "ko": "…을 응시하다, 빤히 쳐다보다", "ex": "He stares at the statue.", "tip": "" },
+        { "en": "pray for", "say": "pray for a wife", "ipa": "", "pos": "표현", "ko": "(…을) 기원하다, 간절히 바라다", "ex": "He prays for a wife.", "tip": "" },
+        { "en": "prayer", "ipa": "", "pos": "명사", "ko": "기도", "ex": "The goddess hears his prayer.", "tip": "" },
+        { "en": "forgiveness", "ipa": "", "pos": "명사", "ko": "용서", "ex": "He asks for forgiveness.", "tip": "" },
+        { "en": "fall in love", "say": "fall in love with the statue", "ipa": "", "pos": "표현", "ko": "사랑에 빠지다, 반하다", "ex": "He falls in love with the statue.", "tip": "fall in love with ~" },
+        { "en": "be married", "say": "be married", "ipa": "", "pos": "표현", "ko": "결혼하다, 부부가 되다", "ex": "They are married.", "tip": "" },
+        { "en": "grant one's wish", "say": "grant his wish", "ipa": "", "pos": "표현", "ko": "소원을 들어주다", "ex": "The goddess grants his wish.", "tip": "" },
+        { "en": "ivory", "ipa": "", "pos": "명사", "ko": "상아", "ex": "The statue is made of ivory.", "tip": "" },
+        { "en": "alive", "ipa": "", "pos": "형용사", "ko": "살아 있는", "ex": "The statue becomes alive.", "tip": "반대말: dead" },
+        { "en": "festival", "ipa": "", "pos": "명사", "ko": "축제, 잔치", "ex": "They hold a festival.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "어디에나 있는 중력",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "gravity", "ipa": "", "pos": "명사", "ko": "중력", "ex": "Gravity pulls things to the ground.", "tip": "" },
+        { "en": "force", "ipa": "", "pos": "명사", "ko": "힘", "ex": "Gravity is a force.", "tip": "" },
+        { "en": "universe", "ipa": "", "pos": "명사", "ko": "우주, 만물", "ex": "Gravity works everywhere in the universe.", "tip": "" },
+        { "en": "figure out", "say": "figure out how gravity works", "ipa": "", "pos": "표현", "ko": "알아내다", "ex": "We figure out how gravity works.", "tip": "" },
+        { "en": "mass", "ipa": "", "pos": "명사", "ko": "질량", "ex": "The mass of a thing does not change.", "tip": "" },
+        { "en": "massive", "ipa": "", "pos": "형용사", "ko": "크고 무거운, 육중한", "ex": "The sun is massive.", "tip": "" },
+        { "en": "fall down", "say": "fall down", "ipa": "", "pos": "표현", "ko": "떨어지다, 낙하하다", "ex": "The apple falls down.", "tip": "" },
+        { "en": "wonder", "ipa": "", "pos": "동사", "ko": "궁금해하다, 알고 싶어하다", "ex": "We wonder why things fall.", "tip": "" },
+        { "en": "object", "ipa": "", "pos": "명사", "ko": "물건, 물체, 사물", "ex": "Every object has mass.", "tip": "" },
+        { "en": "otherwise", "ipa": "", "pos": "부사", "ko": "그렇지 않으면[않다면]", "ex": "Gravity holds us; otherwise we would float.", "tip": "" },
+        { "en": "pull", "ipa": "", "pos": "동사", "ko": "끌어당기다", "ex": "The Earth pulls us down.", "tip": "반대말: push" },
+        { "en": "center", "ipa": "", "pos": "명사", "ko": "중심, 중앙부", "ex": "Gravity pulls things toward the center.", "tip": "" },
+        { "en": "discovery", "ipa": "", "pos": "명사", "ko": "발견", "ex": "The discovery changed science.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "중력과 무게",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "weight", "ipa": "", "pos": "명사", "ko": "무게, 중량", "ex": "What is your weight?", "tip": "" },
+        { "en": "weightless", "ipa": "", "pos": "형용사", "ko": "무게가 없는, 중량이 없는", "ex": "In space, you are weightless.", "tip": "" },
+        { "en": "float around", "say": "float around", "ipa": "", "pos": "표현", "ko": "떠다니다", "ex": "Astronauts float around in the station.", "tip": "" },
+        { "en": "weigh", "ipa": "", "pos": "동사", "ko": "무게가 …이다[나가다]", "ex": "I weigh 40 kilograms.", "tip": "" },
+        { "en": "planet", "ipa": "", "pos": "명사", "ko": "행성", "ex": "On another planet, you weigh less.", "tip": "" },
+        { "en": "based on", "say": "based on gravity", "ipa": "", "pos": "표현", "ko": "…에 기반을 둔", "ex": "The idea is based on gravity.", "tip": "" },
+        { "en": "astronaut", "ipa": "", "pos": "명사", "ko": "우주 비행사", "ex": "The astronaut floats in space.", "tip": "" },
+        { "en": "weigh less", "say": "weigh less on the moon", "ipa": "", "pos": "표현", "ko": "체중이 덜 나가다", "ex": "You weigh less on the moon.", "tip": "" },
+        { "en": "weigh more", "say": "weigh more on Jupiter", "ipa": "", "pos": "표현", "ko": "체중이 더 나가다", "ex": "You weigh more on Jupiter.", "tip": "" },
+        { "en": "1/6 (one-sixth) of", "say": "one-sixth of your weight", "ipa": "", "pos": "표현", "ko": "6분의 1의", "ex": "Your weight on the moon is 1/6 of your weight on Earth.", "tip": "" },
+        { "en": "zero", "ipa": "", "pos": "명사", "ko": "0, 영, 영점", "ex": "In space, your weight is close to zero.", "tip": "" },
+        { "en": "depending on", "say": "depending on gravity", "ipa": "", "pos": "표현", "ko": "…에 따라", "ex": "Weight changes depending on gravity.", "tip": "" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4022 @@
+{
+  "id": "rd-p4",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~20 · Review 1~4",
+  "title": "리딩 핵심 단어 (Unit 1~20 + Review)",
+  "short": "리딩 단어 24",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "얼음 음악",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "howl",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "울부짖다",
+          "ex": "Many people say that his music sounds like wolves howling.",
+          "tip": ""
+        },
+        {
+          "en": "astonishing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "정말 놀라운",
+          "ex": "Julie makes an astonishing sound at the piano.",
+          "tip": ""
+        },
+        {
+          "en": "melt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "녹다",
+          "ex": "The butter melted in the frying pan.",
+          "tip": ""
+        },
+        {
+          "en": "frigid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "몹시 추운",
+          "ex": "Russia is currently experiencing a frigid winter.",
+          "tip": ""
+        },
+        {
+          "en": "traditional",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "전통의",
+          "ex": "The musicians use traditional instruments.",
+          "tip": ""
+        },
+        {
+          "en": "challenge",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "도전하다",
+          "ex": "Since the early days of my childhood, I have always challenged the old ideas.",
+          "tip": ""
+        },
+        {
+          "en": "exploration",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "탐험",
+          "ex": "The program shaped my dreams of space exploration.",
+          "tip": ""
+        },
+        {
+          "en": "controversy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "논란",
+          "ex": "There was a major controversy about cutting down old trees to make the road wider.",
+          "tip": ""
+        },
+        {
+          "en": "limitless",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "제한이 없는",
+          "ex": "The possibilities were almost limitless.",
+          "tip": ""
+        },
+        {
+          "en": "survive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "생존하다",
+          "ex": "The fruit trees did not survive the harsh winter.",
+          "tip": ""
+        },
+        {
+          "en": "instrument",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "악기",
+          "ex": "Some musicians enjoy inventing new kinds of instruments to play.",
+          "tip": ""
+        },
+        {
+          "en": "invent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발명하다",
+          "ex": "People have always tried to invent things in order to make their life easier.",
+          "tip": ""
+        },
+        {
+          "en": "temperature",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "온도",
+          "ex": "There was a sudden fall in temperature.",
+          "tip": ""
+        },
+        {
+          "en": "below",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "아래에",
+          "ex": "Night temperatures can drop below 15 degrees Celsius.",
+          "tip": ""
+        },
+        {
+          "en": "igloo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이글루",
+          "ex": "The music was recorded inside a group of igloos in Sweden.",
+          "tip": ""
+        },
+        {
+          "en": "material",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소재",
+          "ex": "Unlike many other materials, nickel can be recycled again and again.",
+          "tip": ""
+        },
+        {
+          "en": "please",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기쁘게 하다",
+          "ex": "Ice music may not be very pleasing to everyone's taste.",
+          "tip": ""
+        },
+        {
+          "en": "exist",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "존재하다",
+          "ex": "He believes that ghosts really do exist.",
+          "tip": ""
+        },
+        {
+          "en": "keep",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "유지하다",
+          "ex": "The musicians had to keep remaking the instruments.",
+          "tip": ""
+        },
+        {
+          "en": "carve",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "조각하다",
+          "ex": "He made an album with instruments carved from blocks of ice.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "동물이 만든 커피",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "digest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소화하다",
+          "ex": "He has trouble digesting certain foods.",
+          "tip": ""
+        },
+        {
+          "en": "particularly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "특히",
+          "ex": "The process seems to add a particularly delicious flavor to the coffee.",
+          "tip": ""
+        },
+        {
+          "en": "process",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과정",
+          "ex": "The whole process is expected to take a few months.",
+          "tip": ""
+        },
+        {
+          "en": "incredibly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "믿기 힘들게도",
+          "ex": "Incredibly, they pick up the undigested beans from the cat's droppings.",
+          "tip": ""
+        },
+        {
+          "en": "roast",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "볶다",
+          "ex": "Then the beans are washed and roasted.",
+          "tip": ""
+        },
+        {
+          "en": "rare",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "드문",
+          "ex": "These colors are rare among birds of North America.",
+          "tip": ""
+        },
+        {
+          "en": "adventurous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "모험심이 강한",
+          "ex": "The island attracts adventurous travelers.",
+          "tip": ""
+        },
+        {
+          "en": "sensation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "느낌",
+          "ex": "Kopi Luwak is the newest taste sensation for some adventurous people.",
+          "tip": ""
+        },
+        {
+          "en": "thoroughly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "철저히",
+          "ex": "The coffee beans are washed thoroughly before they are sold.",
+          "tip": ""
+        },
+        {
+          "en": "take place",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "일어나다",
+          "ex": "The wedding is set to take place this August.",
+          "tip": ""
+        },
+        {
+          "en": "in fact",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "사실은",
+          "ex": "In fact, the rarest coffee in the world comes from Indonesia.",
+          "tip": ""
+        },
+        {
+          "en": "expert",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전문가",
+          "ex": "Coffee experts say that it tastes a little like caramel.",
+          "tip": ""
+        },
+        {
+          "en": "local",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "현지의",
+          "ex": "This is a local shop for local people: we don't get many outsiders here.",
+          "tip": ""
+        },
+        {
+          "en": "opinion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의견",
+          "ex": "In many people's opinions, Kopi Luwak is the finest coffee in the world.",
+          "tip": ""
+        },
+        {
+          "en": "jungle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정글",
+          "ex": "Some people say they can taste the jungle in the coffee.",
+          "tip": ""
+        },
+        {
+          "en": "nervous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "걱정하는",
+          "ex": "The idea of drinking coffee that came out of a cat makes people nervous.",
+          "tip": ""
+        },
+        {
+          "en": "make into",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~으로 만들어지다",
+          "ex": "The novel was made into a movie of the same title in 2012.",
+          "tip": ""
+        },
+        {
+          "en": "expensive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비싼",
+          "ex": "Kopi Luwak is the most expensive coffee in the world.",
+          "tip": ""
+        },
+        {
+          "en": "taste",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "맛을 보다",
+          "ex": "She said there was garlic in the sauce, but I couldn't really taste it.",
+          "tip": ""
+        },
+        {
+          "en": "bacteria",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세균",
+          "ex": "This means they have a lower bacteria level than other coffee beans.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "반려동물 통역기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "muzzle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코와 주둥이 부분",
+          "ex": "You must input the size and shape of your dog's muzzle.",
+          "tip": ""
+        },
+        {
+          "en": "identify",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알아보다",
+          "ex": "The developers identified these emotions based on the dogs' body language.",
+          "tip": ""
+        },
+        {
+          "en": "assertive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "확신에 찬",
+          "ex": "Dogs can be happy, sad, frustrated, needy, on guard and assertive.",
+          "tip": ""
+        },
+        {
+          "en": "translate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "번역하다",
+          "ex": "The device does not actually translate the bark of your dog into words.",
+          "tip": ""
+        },
+        {
+          "en": "breed",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "품종",
+          "ex": "The dog's breed must be specified for the device to work correctly.",
+          "tip": ""
+        },
+        {
+          "en": "collar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목걸이",
+          "ex": "I bought a new collar for the dog.",
+          "tip": ""
+        },
+        {
+          "en": "frustrated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "좌절감을 느끼는",
+          "ex": "They were getting pretty frustrated with the delay.",
+          "tip": ""
+        },
+        {
+          "en": "ensure",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "반드시 ~하게하다",
+          "ex": "There is also a medical checklist to help you ensure your dog's health.",
+          "tip": ""
+        },
+        {
+          "en": "correspond",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "해당하다",
+          "ex": "The pictures correspond to the emotions of the dog.",
+          "tip": ""
+        },
+        {
+          "en": "in addition to",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "~에 더하여",
+          "ex": "In addition to directing the play, she designed most of the scenery.",
+          "tip": ""
+        },
+        {
+          "en": "curious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "궁금한",
+          "ex": "It is invented to help curious pet owners communicate with their pets.",
+          "tip": ""
+        },
+        {
+          "en": "determine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알아내다",
+          "ex": "It uses sound patterns in dogs' barks to determine their emotions.",
+          "tip": ""
+        },
+        {
+          "en": "display",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "내보이다",
+          "ex": "Dogs bark or move in different ways to display different emotions.",
+          "tip": ""
+        },
+        {
+          "en": "specify",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "명시하다",
+          "ex": "Specify the color and quantity when you order.",
+          "tip": ""
+        },
+        {
+          "en": "phrase",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관용구",
+          "ex": "Answer the questions in complete sentences, not phrases.",
+          "tip": ""
+        },
+        {
+          "en": "feature",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "특징",
+          "ex": "The device offers other features as well.",
+          "tip": ""
+        },
+        {
+          "en": "figure out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이해하다",
+          "ex": "I couldn't figure out how to upload the file.",
+          "tip": ""
+        },
+        {
+          "en": "advance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발전",
+          "ex": "With technological advances, one day people may have nice conversations with their pets.",
+          "tip": ""
+        },
+        {
+          "en": "tip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조언",
+          "ex": "The device offers tips on dog training.",
+          "tip": ""
+        },
+        {
+          "en": "input",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "입력하다",
+          "ex": "All this information has to be input onto the computer.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "비엘리치카 소금 광산",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "tourist attraction",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "관광명소",
+          "ex": "The house has become a tourist attraction.",
+          "tip": ""
+        },
+        {
+          "en": "staggering",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "충격적인",
+          "ex": "The Mine's size is staggering.",
+          "tip": ""
+        },
+        {
+          "en": "runoff",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유출 액체, 땅 위를 흐르는 빗물",
+          "ex": "The estimation of runoff can be used to assess other impacts.",
+          "tip": ""
+        },
+        {
+          "en": "book",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "예약하다",
+          "ex": "Today people book weddings in the chapel.",
+          "tip": ""
+        },
+        {
+          "en": "majestic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "장엄한",
+          "ex": "It took 68 years for workers to create this majestic chapel.",
+          "tip": ""
+        },
+        {
+          "en": "invisible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "보이지 않는, 볼 수 없는",
+          "ex": "It's a secret message written in invisible ink.",
+          "tip": ""
+        },
+        {
+          "en": "odorless",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무취의",
+          "ex": "Invisible, odorless methane gas could build up down in the mine.",
+          "tip": ""
+        },
+        {
+          "en": "cause",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 야기하다",
+          "ex": "If a lamp or spark touched it, the gas would cause an explosion.",
+          "tip": ""
+        },
+        {
+          "en": "pollen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꽃가루",
+          "ex": "Seeds and pollen are spread by the wind.",
+          "tip": ""
+        },
+        {
+          "en": "fungus",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곰팡이류",
+          "ex": "This will stop the spread of the fungus.",
+          "tip": ""
+        },
+        {
+          "en": "valuable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "값비싼",
+          "ex": "Long ago, salt was almost as valuable as gold.",
+          "tip": ""
+        },
+        {
+          "en": "risk",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~을 걸다",
+          "ex": "Men risked their lives working in underground salt mines.",
+          "tip": ""
+        },
+        {
+          "en": "mine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "광산",
+          "ex": "The museum is located in a working salt mine.",
+          "tip": ""
+        },
+        {
+          "en": "passageway",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "통로",
+          "ex": "There are nine levels of passageways.",
+          "tip": ""
+        },
+        {
+          "en": "rock salt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "암염",
+          "ex": "All of its features are made of rock salt.",
+          "tip": ""
+        },
+        {
+          "en": "altar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "제단",
+          "ex": "The chapel has a salt altar and salt statues.",
+          "tip": ""
+        },
+        {
+          "en": "deadly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "생명을 담보로 하는",
+          "ex": "The black mamba is considered the world's most deadly snake.",
+          "tip": ""
+        },
+        {
+          "en": "spark",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불꽃, 불똥",
+          "ex": "A spark from the fireplace set the rug on fire.",
+          "tip": ""
+        },
+        {
+          "en": "explosion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폭발",
+          "ex": "They heard the explosion of fireworks in the distance.",
+          "tip": ""
+        },
+        {
+          "en": "stay",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "머무르다",
+          "ex": "The store will stay open until midnight tonight.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "어린 일꾼",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "soot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그을음",
+          "ex": "Chimney sweeps cleaned the black soot out of chimneys.",
+          "tip": ""
+        },
+        {
+          "en": "babysit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "아이를 봐주다",
+          "ex": "Some older children babysit their neighbors' young children.",
+          "tip": ""
+        },
+        {
+          "en": "deliver",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "배달하다",
+          "ex": "She delivers the mail on my street.",
+          "tip": ""
+        },
+        {
+          "en": "assistant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "조수",
+          "ex": "Some children work as assistants to adults.",
+          "tip": ""
+        },
+        {
+          "en": "load",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "싣다",
+          "ex": "They loaded gunpowder into cannons on warships.",
+          "tip": ""
+        },
+        {
+          "en": "chore",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "일",
+          "ex": "Taking out the garbage is her least favorite chore.",
+          "tip": ""
+        },
+        {
+          "en": "sweep",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쓸다",
+          "ex": "They had to climb up into the chimney and sweep it out.",
+          "tip": ""
+        },
+        {
+          "en": "exhausting",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "기진맥진하게 만드는",
+          "ex": "Some of their jobs were both exhausting and dangerous.",
+          "tip": ""
+        },
+        {
+          "en": "choke",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨이 막히다",
+          "ex": "They often became trapped, got burned, choked or fell down the chimney.",
+          "tip": ""
+        },
+        {
+          "en": "make a living",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "생계를 꾸리다",
+          "ex": "Children worked to help their families make a living.",
+          "tip": ""
+        },
+        {
+          "en": "illegal",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불법적인",
+          "ex": "Today it is illegal in many countries to hire young children.",
+          "tip": ""
+        },
+        {
+          "en": "hire",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "고용하다",
+          "ex": "We hired someone to clean the office once a week.",
+          "tip": ""
+        },
+        {
+          "en": "chimney",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "굴뚝",
+          "ex": "Cleaning a chimney can be difficult if you don't know the proper steps to take.",
+          "tip": ""
+        },
+        {
+          "en": "narrow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "좁은",
+          "ex": "Chimneys were narrow and children were small enough to do the job.",
+          "tip": ""
+        },
+        {
+          "en": "equipment",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장비",
+          "ex": "They did not have any safety equipment.",
+          "tip": ""
+        },
+        {
+          "en": "evaluate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "평가하다",
+          "ex": "Maybe in the future, today's jobs will be evaluated in a different way.",
+          "tip": ""
+        },
+        {
+          "en": "blow up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "폭파하다",
+          "ex": "If they made a small mistake, the gunpowder could catch fire and blow up.",
+          "tip": ""
+        },
+        {
+          "en": "military",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "군사의",
+          "ex": "Loblolly boys helped military surgeons.",
+          "tip": ""
+        },
+        {
+          "en": "dawn",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "새벽",
+          "ex": "They required the children to work all day-from dawn until after dark.",
+          "tip": ""
+        },
+        {
+          "en": "mow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "베다",
+          "ex": "He mowed grass to earn some money.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Review 1",
+      "name": "선글라스 이야기",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "essential",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "필수적인",
+          "ex": "Salt is an essential nutrient.",
+          "tip": ""
+        },
+        {
+          "en": "accessory",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "액세서리",
+          "ex": "Today, sunglasses are an essential fashion accessory for many people.",
+          "tip": ""
+        },
+        {
+          "en": "protect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보호하다",
+          "ex": "They wanted to protect their eyes from the intense light.",
+          "tip": ""
+        },
+        {
+          "en": "intense",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "강렬한",
+          "ex": "He shielded his eyes from the intense flash of light.",
+          "tip": ""
+        },
+        {
+          "en": "reflect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "비추다",
+          "ex": "The light reflected off the mirror.",
+          "tip": ""
+        },
+        {
+          "en": "probably",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "아마도",
+          "ex": "Sunglasses in 12th-century China would probably look more like sunglasses today,.",
+          "tip": ""
+        },
+        {
+          "en": "mineral",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "광물",
+          "ex": "They were heavy and had lenses made of quartz, a glass-like mineral.",
+          "tip": ""
+        },
+        {
+          "en": "shield",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보호하다",
+          "ex": "The man shielded his eyes from the sunlight.",
+          "tip": ""
+        },
+        {
+          "en": "harsh",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가혹한",
+          "ex": "My cheeks hurt because of the harsh wind.",
+          "tip": ""
+        },
+        {
+          "en": "frames",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "안경테",
+          "ex": "I need new frames for my glasses.",
+          "tip": ""
+        },
+        {
+          "en": "nonetheless",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "그럼에도 불구하고",
+          "ex": "Nonetheless, the movie stars in the early 1900s were not trying to make a fashion statement.",
+          "tip": ""
+        },
+        {
+          "en": "statement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "진술",
+          "ex": "The way you dress can make a statement about you.",
+          "tip": ""
+        },
+        {
+          "en": "considerably",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "상당히",
+          "ex": "Sunglasses have changed considerably since then.",
+          "tip": ""
+        },
+        {
+          "en": "customer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손님",
+          "ex": "She is one of our regular customers.",
+          "tip": ""
+        },
+        {
+          "en": "beachgoer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해수욕 가는 사람",
+          "ex": "His main customers were beachgoers.",
+          "tip": ""
+        },
+        {
+          "en": "available",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "이용 가능한",
+          "ex": "The baseball field is now available for the next two teams.",
+          "tip": ""
+        },
+        {
+          "en": "associate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "연상하다",
+          "ex": "During the 1960s, sunglasses became associated with rock stars and other celebrities.",
+          "tip": ""
+        },
+        {
+          "en": "celebrity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "유명인사",
+          "ex": "There were many celebrities at the party.",
+          "tip": ""
+        },
+        {
+          "en": "expect",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기대하다",
+          "ex": "I expect to do well on the exam.",
+          "tip": ""
+        },
+        {
+          "en": "digital",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "디지털의",
+          "ex": "Inventors have developed sunglasses with digital music players built into them.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "관상어 훈련",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "present",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "제시하다",
+          "ex": "People who own fish as pets are also beginning to present evidence.",
+          "tip": ""
+        },
+        {
+          "en": "repetition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "반복",
+          "ex": "Children's songs involve lots of repetition.",
+          "tip": ""
+        },
+        {
+          "en": "reinforcement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "강화",
+          "ex": "The bridge is in need of reinforcement.",
+          "tip": ""
+        },
+        {
+          "en": "capacity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "능력",
+          "ex": "People thought that the size of the brain represented the capacity to think.",
+          "tip": ""
+        },
+        {
+          "en": "adapt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "적응하다",
+          "ex": "Fish can think and change their behavior to adapt to different situations.",
+          "tip": ""
+        },
+        {
+          "en": "indicate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "나타내다",
+          "ex": "Studies indicate that this chemical could cause cancer.",
+          "tip": ""
+        },
+        {
+          "en": "accomplish",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "성취하다",
+          "ex": "There are several different ways to accomplish the same task.",
+          "tip": ""
+        },
+        {
+          "en": "recall",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기억해내다",
+          "ex": "She wanted to send him a letter but couldn't recall his address.",
+          "tip": ""
+        },
+        {
+          "en": "span",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기간",
+          "ex": "People believed that fish had a very short memory span.",
+          "tip": ""
+        },
+        {
+          "en": "derive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끌어내다",
+          "ex": "Another experiment with trout derived the same results.",
+          "tip": ""
+        },
+        {
+          "en": "intelligent",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "똑똑한",
+          "ex": "He's a hard worker but he's not very intelligent.",
+          "tip": ""
+        },
+        {
+          "en": "evidence",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "증거",
+          "ex": "There is no evidence that these devices actually work.",
+          "tip": ""
+        },
+        {
+          "en": "patience",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인내",
+          "ex": "With a little patience, fish can actually be trained.",
+          "tip": ""
+        },
+        {
+          "en": "at least",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "적어도",
+          "ex": "According to one research, goldfish can remember pain for at least a day.",
+          "tip": ""
+        },
+        {
+          "en": "positive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "긍정적인",
+          "ex": "The book had a positive influence on me.",
+          "tip": ""
+        },
+        {
+          "en": "reward",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보상하다",
+          "ex": "She rewarded her children with ice cream for being so patient.",
+          "tip": ""
+        },
+        {
+          "en": "repeated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "반복되는",
+          "ex": "With repeated trainings, Albert mastered the skill.",
+          "tip": ""
+        },
+        {
+          "en": "master",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~에 숙달하다",
+          "ex": "She mastered French in college.",
+          "tip": ""
+        },
+        {
+          "en": "behavior",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "행동",
+          "ex": "Students will be rewarded for good behavior.",
+          "tip": ""
+        },
+        {
+          "en": "situation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상황",
+          "ex": "I'm worried about the current economic situation.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "세네갈의 레트바 호수",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lump",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "덩어리",
+          "ex": "The lake's shore is covered by large white salt lumps.",
+          "tip": ""
+        },
+        {
+          "en": "saline",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "염분",
+          "ex": "The saline makes them buoyant.",
+          "tip": ""
+        },
+        {
+          "en": "buoyant",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "뜰 수 있는",
+          "ex": "Cork is very buoyant.",
+          "tip": ""
+        },
+        {
+          "en": "dune",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모래 언덕",
+          "ex": "Sand dunes are formed by the action of wind.",
+          "tip": ""
+        },
+        {
+          "en": "separate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "가르다",
+          "ex": "They separated the lake from the sea.",
+          "tip": ""
+        },
+        {
+          "en": "evaporate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "증발하다",
+          "ex": "During the dry summer months, some of the lake's water evaporates.",
+          "tip": ""
+        },
+        {
+          "en": "thrive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잘 자라다",
+          "ex": "Bacteria and viruses thrive in the water around us.",
+          "tip": ""
+        },
+        {
+          "en": "concentration",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "농도",
+          "ex": "The high concentration of these algae makes the lake look like it's full of strawberry milk.",
+          "tip": ""
+        },
+        {
+          "en": "consume",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "먹다",
+          "ex": "The algae are good for people to consume.",
+          "tip": ""
+        },
+        {
+          "en": "antioxidant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "산화 방지제",
+          "ex": "Beta-carotene is an antioxidant.",
+          "tip": ""
+        },
+        {
+          "en": "coast",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해안",
+          "ex": "Senegal is a nation on the west coast of Africa.",
+          "tip": ""
+        },
+        {
+          "en": "scoop",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "한 숟갈",
+          "ex": "They look like scoops of vanilla ice cream.",
+          "tip": ""
+        },
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뜨다",
+          "ex": "People can easily float in the lake.",
+          "tip": ""
+        },
+        {
+          "en": "layer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "막",
+          "ex": "Put on a thick layer of shea butter before diving in.",
+          "tip": ""
+        },
+        {
+          "en": "body",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모음",
+          "ex": "This lake is the largest body of water in the state.",
+          "tip": ""
+        },
+        {
+          "en": "cell",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "세포",
+          "ex": "Living things are made of cells.",
+          "tip": ""
+        },
+        {
+          "en": "algae",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "말, 조류",
+          "ex": "This algae produces large amounts of beta-carotene.",
+          "tip": ""
+        },
+        {
+          "en": "produce",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "생산하다",
+          "ex": "The tree produces good fruit.",
+          "tip": ""
+        },
+        {
+          "en": "harvest",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수확하다",
+          "ex": "The villagers harvest the algae.",
+          "tip": ""
+        },
+        {
+          "en": "supplement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보충물",
+          "ex": "The doctor recommended that I take a vitamin supplement.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "허리케인 사냥꾼",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "ashore",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "해안으로",
+          "ex": "We docked our boat and went ashore to visit the island.",
+          "tip": ""
+        },
+        {
+          "en": "evacuate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠나다",
+          "ex": "Residents were ordered to evacuate the building.",
+          "tip": ""
+        },
+        {
+          "en": "predict",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "예측하다",
+          "ex": "That is why predicting the storm's path is essential.",
+          "tip": ""
+        },
+        {
+          "en": "essential",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "필수적인",
+          "ex": "Reservations are essential if you plan to eat there on a Saturday.",
+          "tip": ""
+        },
+        {
+          "en": "violently",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "격렬하게",
+          "ex": "The plane began to shake violently.",
+          "tip": ""
+        },
+        {
+          "en": "turbulent",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "난기류의",
+          "ex": "Turbulent waters caused the boat to turn over.",
+          "tip": ""
+        },
+        {
+          "en": "communicate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "의사소통을 하다",
+          "ex": "Everyone on the plane wears headphones in order to communicate.",
+          "tip": ""
+        },
+        {
+          "en": "intense",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "극심한, 강렬한",
+          "ex": "The plane broke through the most intense band of weather.",
+          "tip": ""
+        },
+        {
+          "en": "spot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곳",
+          "ex": "The pilot's goal is to find the spot in the eye where there is no wind at all.",
+          "tip": ""
+        },
+        {
+          "en": "harrowing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "끔찍한, 참혹한",
+          "ex": "She gave a harrowing description of her battle with cancer.",
+          "tip": ""
+        },
+        {
+          "en": "eye",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "태풍의 눈",
+          "ex": "The eye of the storm should reach the coast by morning.",
+          "tip": ""
+        },
+        {
+          "en": "damage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "피해",
+          "ex": "It will cause great damage and often loss of life.",
+          "tip": ""
+        },
+        {
+          "en": "loss",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "죽음",
+          "ex": "She mourned the loss of her parents.",
+          "tip": ""
+        },
+        {
+          "en": "path",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "길",
+          "ex": "The fire destroyed everything in its path.",
+          "tip": ""
+        },
+        {
+          "en": "official",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공무원",
+          "ex": "A company official responded to our request.",
+          "tip": ""
+        },
+        {
+          "en": "measurement",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "크기, 양",
+          "ex": "We always suggest you to take measurement before making order.",
+          "tip": ""
+        },
+        {
+          "en": "band",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "띠",
+          "ex": "A band of thunderstorms crossed the area late last night.",
+          "tip": ""
+        },
+        {
+          "en": "strike",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "치다, 부딪치다",
+          "ex": "The tree was struck by lightning.",
+          "tip": ""
+        },
+        {
+          "en": "roar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "울부짖는 듯한 소리",
+          "ex": "The roar of the wind and thunder are loud.",
+          "tip": ""
+        },
+        {
+          "en": "base",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "근거지",
+          "ex": "Then the pilot must fly back through the eye wall and the storm to return to base.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "우주에서 달라지는 몸",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "flesh",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "살",
+          "ex": "In space, any loose flesh rises, so the skin on the face moves upward.",
+          "tip": ""
+        },
+        {
+          "en": "extreme",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "상당한/대단한",
+          "ex": "Living in space for a long time can cause extreme changes to the human body.",
+          "tip": ""
+        },
+        {
+          "en": "shift",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "이동하다",
+          "ex": "He nervously shifted from foot to foot.",
+          "tip": ""
+        },
+        {
+          "en": "drastically",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "과감하게",
+          "ex": "Her thighs and calves became drastically thinner.",
+          "tip": ""
+        },
+        {
+          "en": "posture",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자세",
+          "ex": "A relaxed posture for an astronaut may not look so comfortable.",
+          "tip": ""
+        },
+        {
+          "en": "swell",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "부풀어오르다",
+          "ex": "The eyes get bags under them and veins on the forehead swell.",
+          "tip": ""
+        },
+        {
+          "en": "reduce",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "줄이다",
+          "ex": "The new roads reduced traffic jams.",
+          "tip": ""
+        },
+        {
+          "en": "lengthen",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "늘어나다",
+          "ex": "The days lengthened as summer approached.",
+          "tip": ""
+        },
+        {
+          "en": "fit",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "탄탄한",
+          "ex": "I swim twice a week to try and keep fit.",
+          "tip": ""
+        },
+        {
+          "en": "shrug",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "어깨를 으쓱 이다",
+          "ex": "The shoulders rise up, like a shrug, and the arms float up and forward, like a zombie.",
+          "tip": ""
+        },
+        {
+          "en": "astronaut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주비행사",
+          "ex": "One way an astronaut's body changes in space is that it grows taller.",
+          "tip": ""
+        },
+        {
+          "en": "reality",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현실",
+          "ex": "However, this might not be the case in reality.",
+          "tip": ""
+        },
+        {
+          "en": "gravity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "중력",
+          "ex": "On Earth, objects fall to the ground because of gravity's pull.",
+          "tip": ""
+        },
+        {
+          "en": "comfortable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "편안한",
+          "ex": "He was just getting comfortable when the doorbell rang.",
+          "tip": ""
+        },
+        {
+          "en": "backward",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "뒤의",
+          "ex": "In space, the head tilts backward.",
+          "tip": ""
+        },
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떠있다",
+          "ex": "She looked up at the clouds floating in the sky.",
+          "tip": ""
+        },
+        {
+          "en": "muscle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "근육",
+          "ex": "The muscles in the legs naturally push fluid and blood upward.",
+          "tip": ""
+        },
+        {
+          "en": "waist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "허리",
+          "ex": "The waist becomes smaller because the internal organs shift upward.",
+          "tip": ""
+        },
+        {
+          "en": "prevent",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "방지하다",
+          "ex": "Scientists are now busy working on ways to prevent the problems.",
+          "tip": ""
+        },
+        {
+          "en": "physical",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "신체의",
+          "ex": "Physical changes to the body can be very shocking for an astronaut.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "프랑스 왕실의 개",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "continental",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유럽 대륙의",
+          "ex": "Back then, people called them continental toy spaniels.",
+          "tip": ""
+        },
+        {
+          "en": "floppy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "늘어진",
+          "ex": "The papillons had floppy ears and a \"mask\" of color on their faces.",
+          "tip": ""
+        },
+        {
+          "en": "irritate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "짜증나게 하다",
+          "ex": "It really irritates me when you chew your gum noisily.",
+          "tip": ""
+        },
+        {
+          "en": "council",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자문 위원회",
+          "ex": "He irritated the members of his council.",
+          "tip": ""
+        },
+        {
+          "en": "ferociously",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "사납게",
+          "ex": "The wind tossed the snow around so ferociously that airport runways could not be kept clear.",
+          "tip": ""
+        },
+        {
+          "en": "stab",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "찌르다",
+          "ex": "He stabbed the man with a knife.",
+          "tip": ""
+        },
+        {
+          "en": "heed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "주의를 기울이다",
+          "ex": "She failed to heed the warnings.",
+          "tip": ""
+        },
+        {
+          "en": "trait",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "특성",
+          "ex": "This dog breed has a number of desirable traits.",
+          "tip": ""
+        },
+        {
+          "en": "endearing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "사랑스러운",
+          "ex": "People found that trait so endearing that they bred the dogs to get it.",
+          "tip": ""
+        },
+        {
+          "en": "erect",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "똑바로 선",
+          "ex": "Most papillons have erect ears.",
+          "tip": ""
+        },
+        {
+          "en": "warm",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "따뜻하게 하다, 데우다",
+          "ex": "These dogs warmed the laps of the French royal family.",
+          "tip": ""
+        },
+        {
+          "en": "patch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부분",
+          "ex": "Their fur was always white with red patches.",
+          "tip": ""
+        },
+        {
+          "en": "monk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수도승",
+          "ex": "He gave up his life of luxury and became a monk.",
+          "tip": ""
+        },
+        {
+          "en": "dagger",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "단도, 단검",
+          "ex": "Clement had a dagger hidden in his robes.",
+          "tip": ""
+        },
+        {
+          "en": "robe",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "예복",
+          "ex": "The king was dressed in red robes.",
+          "tip": ""
+        },
+        {
+          "en": "appearance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모습, 외모",
+          "ex": "The museum restored the painting to its original appearance.",
+          "tip": ""
+        },
+        {
+          "en": "growl",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "으르렁거리는 소리",
+          "ex": "The dog growled and struggled in the arms of the servant.",
+          "tip": ""
+        },
+        {
+          "en": "struggle",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "몸부림치다",
+          "ex": "She struggled to free herself.",
+          "tip": ""
+        },
+        {
+          "en": "servant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "하인",
+          "ex": "It took many servants to take care of such a large house.",
+          "tip": ""
+        },
+        {
+          "en": "breed",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사육하다",
+          "ex": "These dogs were originally bred in Scotland to round up sheep.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Review 2",
+      "name": "0의 역사",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "possession",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소유",
+          "ex": "People needed an easy way to show how many animals and possessions they had.",
+          "tip": ""
+        },
+        {
+          "en": "count",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "세다",
+          "ex": "The ancient Babylonian people used the number system to count real objects.",
+          "tip": ""
+        },
+        {
+          "en": "represent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "대변하다",
+          "ex": "There was no need for a number that represented nothing.",
+          "tip": ""
+        },
+        {
+          "en": "calculation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "계산",
+          "ex": "The computer can do millions of calculations each second.",
+          "tip": ""
+        },
+        {
+          "en": "widely",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "널리",
+          "ex": "The dangers of smoking are widely known.",
+          "tip": ""
+        },
+        {
+          "en": "placeholder",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "플레이스 홀더",
+          "ex": "Today, the number zero is used as a kind of placeholder.",
+          "tip": ""
+        },
+        {
+          "en": "confuse",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "혼동하다",
+          "ex": "I always confuse her with her sister - they look so alike.",
+          "tip": ""
+        },
+        {
+          "en": "value",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가치",
+          "ex": "In mathematics, zero actually has a much more important value.",
+          "tip": ""
+        },
+        {
+          "en": "negative",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "영 이하의",
+          "ex": "-2 is a negative number.",
+          "tip": ""
+        },
+        {
+          "en": "punctuation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구두점",
+          "ex": "The idea of zero began as a punctuation mark to represent an empty space between numbers.",
+          "tip": ""
+        },
+        {
+          "en": "empty",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비어있는",
+          "ex": "This pill should not be taken on an empty stomach.",
+          "tip": ""
+        },
+        {
+          "en": "nothing",
+          "ipa": "",
+          "pos": "대명사",
+          "ko": "아무것도 아닌 것",
+          "ex": "The Greeks had a concept of nothing, but they did not actually have the number zero.",
+          "tip": ""
+        },
+        {
+          "en": "multiply",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "곱하다",
+          "ex": "Two multiplied by zero equals zero.",
+          "tip": ""
+        },
+        {
+          "en": "brilliant",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "똑똑한",
+          "ex": "It took many brilliant mathematicians to finally invent the idea of zero.",
+          "tip": ""
+        },
+        {
+          "en": "act",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~역할을 하다",
+          "ex": "Zero acts as the dividing point between real numbers and negative numbers.",
+          "tip": ""
+        },
+        {
+          "en": "around",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "~쯤",
+          "ex": "The Babylonians began to use two small marks to represent zero around 400 BC.",
+          "tip": ""
+        },
+        {
+          "en": "make up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만들다",
+          "ex": "Brahmagupta made up the rules for calculating with zero around 630 AD.",
+          "tip": ""
+        },
+        {
+          "en": "equal",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "같다",
+          "ex": "Three plus two equals five.",
+          "tip": ""
+        },
+        {
+          "en": "imagine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "상상하다",
+          "ex": "It is hard to imagine a number being 'invented.'.",
+          "tip": ""
+        },
+        {
+          "en": "invent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "발명하다",
+          "ex": "The man who invented the computer must have been very intelligent.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "마초 자전거",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "disadvantage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불리한 점",
+          "ex": "This program has the disadvantage of being more expensive than the others.",
+          "tip": ""
+        },
+        {
+          "en": "stepladder",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "발판사다리",
+          "ex": "The rider had to use a stepladder to mount the seat.",
+          "tip": ""
+        },
+        {
+          "en": "vehicle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "차량",
+          "ex": "He claims the value of the vehicle is more than $3,000.",
+          "tip": ""
+        },
+        {
+          "en": "mount",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "오르다",
+          "ex": "He mounted his bicycle and rode on.",
+          "tip": ""
+        },
+        {
+          "en": "advanced",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "선진의",
+          "ex": "The system has many advanced features.",
+          "tip": ""
+        },
+        {
+          "en": "macho",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "남자다움을 과시하는",
+          "ex": "He thinks he's a real macho man.",
+          "tip": ""
+        },
+        {
+          "en": "simplistic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "단순한",
+          "ex": "This is a very simplistic approach to the problem.",
+          "tip": ""
+        },
+        {
+          "en": "crash",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "부딪히다",
+          "ex": "Today the expression 'taking a header' is still used when someone crashes on a bicycle or on skis.",
+          "tip": ""
+        },
+        {
+          "en": "impeccable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "흠 잡을 데 없는",
+          "ex": "Riders had to have impeccable balance.",
+          "tip": ""
+        },
+        {
+          "en": "throw over",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뒤집히다",
+          "ex": "A rider could easily be thrown over the handlebars onto the ground.",
+          "tip": ""
+        },
+        {
+          "en": "nickname",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "별명",
+          "ex": "We had nicknames for all the teachers.",
+          "tip": ""
+        },
+        {
+          "en": "porch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현관",
+          "ex": "We sat on our front porch and watched the sunset.",
+          "tip": ""
+        },
+        {
+          "en": "rubber",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고무",
+          "ex": "He was wearing rubber gloves and safety goggles.",
+          "tip": ""
+        },
+        {
+          "en": "balance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "균형",
+          "ex": "The skater suddenly lost her balance and fell.",
+          "tip": ""
+        },
+        {
+          "en": "injured",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "부상을 입은",
+          "ex": "The car accident left him seriously injured.",
+          "tip": ""
+        },
+        {
+          "en": "expression",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "표현",
+          "ex": "My grandma often uses some very odd expressions.",
+          "tip": ""
+        },
+        {
+          "en": "compare",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "비교하다",
+          "ex": "Compared to my small flat, his house seemed like a palace.",
+          "tip": ""
+        },
+        {
+          "en": "athlete",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "운동선수",
+          "ex": "They held races, and the winners became popular athletes.",
+          "tip": ""
+        },
+        {
+          "en": "disappear",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "사라지다",
+          "ex": "The two boys disappeared around the corner.",
+          "tip": ""
+        },
+        {
+          "en": "fall off",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "떨어지다",
+          "ex": "If they fell off the bicycle, they could be seriously injured.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "존슨의 사전",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "scholar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "학자",
+          "ex": "She's a renowned scholar of African-American history.",
+          "tip": ""
+        },
+        {
+          "en": "fascinated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "매혹된",
+          "ex": "He was always fascinated by the English language.",
+          "tip": ""
+        },
+        {
+          "en": "incomplete",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불완전한",
+          "ex": "The definitions were incomplete and difficult to understand.",
+          "tip": ""
+        },
+        {
+          "en": "abroad",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "해외로",
+          "ex": "We never travelled abroad when we were kids.",
+          "tip": ""
+        },
+        {
+          "en": "impact",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영향/충격",
+          "ex": "We need to assess the impact on climate change.",
+          "tip": ""
+        },
+        {
+          "en": "decade",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "10년",
+          "ex": "It took him almost a decade to complete the project.",
+          "tip": ""
+        },
+        {
+          "en": "incorrectly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "부정확하게",
+          "ex": "He saw a big problem with English-too many people used it incorrectly.",
+          "tip": ""
+        },
+        {
+          "en": "slang",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "속어",
+          "ex": "Slang is more common in speech than in writing.",
+          "tip": ""
+        },
+        {
+          "en": "practical",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "실용적인",
+          "ex": "The early English dictionaries were not very practical.",
+          "tip": ""
+        },
+        {
+          "en": "relate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "연관시키다",
+          "ex": "The readings relate to the class discussions.",
+          "tip": ""
+        },
+        {
+          "en": "dictionary",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사전",
+          "ex": "If I don't understand a word or an expression, I look it up in the dictionary.",
+          "tip": ""
+        },
+        {
+          "en": "rare",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "드문",
+          "ex": "She had the rare opportunity of meeting the President.",
+          "tip": ""
+        },
+        {
+          "en": "definition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의미",
+          "ex": "The dictionary gives two definitions for the word \"scholar.\"",
+          "tip": ""
+        },
+        {
+          "en": "expand",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "확장하다",
+          "ex": "In the 1700s, the English language was expanding quickly.",
+          "tip": ""
+        },
+        {
+          "en": "spelling",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "맞춤법",
+          "ex": "She quickly gave the correct spelling.",
+          "tip": ""
+        },
+        {
+          "en": "almost",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "거의",
+          "ex": "Analysts predict that rates will rise by almost 40 percent.",
+          "tip": ""
+        },
+        {
+          "en": "realize",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "알아채리다",
+          "ex": "She slowly realized what he was trying to say.",
+          "tip": ""
+        },
+        {
+          "en": "out of date",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "시대에 뒤떨어진",
+          "ex": "As soon as the dictionary was published, it was out of date.",
+          "tip": ""
+        },
+        {
+          "en": "quickly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "빠르게",
+          "ex": "The world is changing too quickly.",
+          "tip": ""
+        },
+        {
+          "en": "confuse",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "혼동하다",
+          "ex": "I understand the text but the diagrams are confusing me.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "살을 먹는 로봇",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "explore",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "탐사하다",
+          "ex": "Seoul is a wonderful city to explore.",
+          "tip": ""
+        },
+        {
+          "en": "beneficial",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "유익한",
+          "ex": "Researchers believe there are many ways robots would be beneficial.",
+          "tip": ""
+        },
+        {
+          "en": "drawback",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문제점",
+          "ex": "The trip sounds great, but cost is a major drawback.",
+          "tip": ""
+        },
+        {
+          "en": "surveillance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감시",
+          "ex": "The robot can be sent into enemy camps for surveillance.",
+          "tip": ""
+        },
+        {
+          "en": "lure",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "유혹하다",
+          "ex": "Explorers were lured to the area by tales of a city of gold.",
+          "tip": ""
+        },
+        {
+          "en": "generate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "만들어 내다",
+          "ex": "The robot is able to generate its own power.",
+          "tip": ""
+        },
+        {
+          "en": "pesky",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "성가신",
+          "ex": "Future robots will keep the area clear of pesky flies.",
+          "tip": ""
+        },
+        {
+          "en": "decompose",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "부패하다",
+          "ex": "These bacteria decompose animal matter and plants.",
+          "tip": ""
+        },
+        {
+          "en": "ordinary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "일반의",
+          "ex": "The robot uses bacteria to make ordinary house flies into energy.",
+          "tip": ""
+        },
+        {
+          "en": "conduct",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "하다",
+          "ex": "The robot can go into the depths of the ocean to conduct research.",
+          "tip": ""
+        },
+        {
+          "en": "awesome",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "놀라운",
+          "ex": "Robots are awesome creations.",
+          "tip": ""
+        },
+        {
+          "en": "vacuum",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "진공청소기로 청소하다",
+          "ex": "She vacuumed the downstairs this morning.",
+          "tip": ""
+        },
+        {
+          "en": "electron",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "전자",
+          "ex": "Every electron is identical to every other electron.",
+          "tip": ""
+        },
+        {
+          "en": "although",
+          "ipa": "",
+          "pos": "접속사",
+          "ko": "~이긴 하지만",
+          "ex": "Although we rarely see each other, we're still very good friends.",
+          "tip": ""
+        },
+        {
+          "en": "hopeful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "희망찬",
+          "ex": "Scientists are hopeful about self-powered robots in the future.",
+          "tip": ""
+        },
+        {
+          "en": "sewer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "하수구",
+          "ex": "Underground city sewers can be perfect places for the robot to work.",
+          "tip": ""
+        },
+        {
+          "en": "be able to",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "할 수 있다",
+          "ex": "The robot is able to read humans emotions and react accordingly.",
+          "tip": ""
+        },
+        {
+          "en": "steady",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "안정된",
+          "ex": "They do a steady business at the restaurant.",
+          "tip": ""
+        },
+        {
+          "en": "perform",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "행하다",
+          "ex": "A team of four scientists performed the experiment.",
+          "tip": ""
+        },
+        {
+          "en": "as long as",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "~하는 동안에는",
+          "ex": "As long as there is a steady supply of flies, the robots will keep working.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "위기를 넘긴 소녀",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "plunge",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "거꾸러지다",
+          "ex": "The man lost his balance and plunged into the water.",
+          "tip": ""
+        },
+        {
+          "en": "capsize",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뒤집다",
+          "ex": "They were 3.2 km from shore when a wave capsized their boat.",
+          "tip": ""
+        },
+        {
+          "en": "crate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상자",
+          "ex": "A plastic fish crate and its lid were left floating.",
+          "tip": ""
+        },
+        {
+          "en": "flotation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뜸",
+          "ex": "He grabbed the fish crate lid to use as a flotation aid.",
+          "tip": ""
+        },
+        {
+          "en": "blend in",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "눈에 띄지 않다, 어울리다",
+          "ex": "Ryan's fish crate was blue and blended in with the water.",
+          "tip": ""
+        },
+        {
+          "en": "hoist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "승강 장치",
+          "ex": "We used a hoist to lift the furniture to the second floor.",
+          "tip": ""
+        },
+        {
+          "en": "attribute to",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~의 덕분으로 돌리다",
+          "ex": "He attributed his survival to his positive attitude.",
+          "tip": ""
+        },
+        {
+          "en": "panic",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "겁에 질려 어쩔 줄 모르다, 공황 상태에 빠지다",
+          "ex": "He sang nursery rhymes to keep himself from panicking.",
+          "tip": ""
+        },
+        {
+          "en": "ordeal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시련",
+          "ex": "He was beginning to wonder if he would survive the ordeal.",
+          "tip": ""
+        },
+        {
+          "en": "frostbite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동상",
+          "ex": "He wore gloves to prevent frostbite.",
+          "tip": ""
+        },
+        {
+          "en": "rescue",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구조하다",
+          "ex": "A fireman rescued a family from the burning building.",
+          "tip": ""
+        },
+        {
+          "en": "frigid",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "몹시 추운",
+          "ex": "They rescued a young man from the frigid Alaskan Sea.",
+          "tip": ""
+        },
+        {
+          "en": "dock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부두",
+          "ex": "A crowd was waiting at the dock to greet them.",
+          "tip": ""
+        },
+        {
+          "en": "grab",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "붙잡다",
+          "ex": "She grabbed my bag and ran off.",
+          "tip": ""
+        },
+        {
+          "en": "aid",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "보조 기구",
+          "ex": "He teaches art with visual aids.",
+          "tip": ""
+        },
+        {
+          "en": "current",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해류",
+          "ex": "Sea currents pulled Ryan out to sea.",
+          "tip": ""
+        },
+        {
+          "en": "land",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "도착하다",
+          "ex": "We expect to be landing in Tokyo in about fifty minutes.",
+          "tip": ""
+        },
+        {
+          "en": "positive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "긍정적인",
+          "ex": "You've got to have a positive attitude to do well in life.",
+          "tip": ""
+        },
+        {
+          "en": "strap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "끈으로 묶다",
+          "ex": "They strapped the bags to the top of the car.",
+          "tip": ""
+        },
+        {
+          "en": "attitude",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사고방식",
+          "ex": "People with a positive attitude feel good about themselves and often make friends easily.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "자화상",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "revealing",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "흥미로운 사실을 보여주는",
+          "ex": "His painting is both very sad and revealing.",
+          "tip": ""
+        },
+        {
+          "en": "immortality",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "불멸",
+          "ex": "He achieved immortality through his paintings.",
+          "tip": ""
+        },
+        {
+          "en": "prosperous",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "번영한",
+          "ex": "He was rich and prosperous through his grandfather's inheritance.",
+          "tip": ""
+        },
+        {
+          "en": "confident",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "자신감 있는",
+          "ex": "She is a confident young woman who is used to making quick decisions.",
+          "tip": ""
+        },
+        {
+          "en": "commit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "저지르다",
+          "ex": "Women commit fewer crimes than men.",
+          "tip": ""
+        },
+        {
+          "en": "suffer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "고통 받다",
+          "ex": "At the time he was suffering from mental illness.",
+          "tip": ""
+        },
+        {
+          "en": "capture",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "잡다",
+          "ex": "He captured his own image after he cut off a part of his left ear.",
+          "tip": ""
+        },
+        {
+          "en": "remarkable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "놀랄만한",
+          "ex": "The girl has a remarkable talent for dancing.",
+          "tip": ""
+        },
+        {
+          "en": "disturbed",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "불안해하는",
+          "ex": "These paintings show confused and disturbed images of a young man.",
+          "tip": ""
+        },
+        {
+          "en": "express",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "표현하다",
+          "ex": "Many artists used self-portraits to express their emotions.",
+          "tip": ""
+        },
+        {
+          "en": "emotion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "감정",
+          "ex": "I always find it hard to express my emotions.",
+          "tip": ""
+        },
+        {
+          "en": "through",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~을 통해",
+          "ex": "He is known as the first artist to seriously study the self through art.",
+          "tip": ""
+        },
+        {
+          "en": "shadow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그림자",
+          "ex": "He used light and shadow to develop his self-portraits.",
+          "tip": ""
+        },
+        {
+          "en": "final",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "마지막의",
+          "ex": "The final episode will be shown tonight.",
+          "tip": ""
+        },
+        {
+          "en": "available",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "이용 가능한",
+          "ex": "She was always available to help us at anytime.",
+          "tip": ""
+        },
+        {
+          "en": "represent",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "대표하다",
+          "ex": "The self-portraits may represent artists' desire for immortality.",
+          "tip": ""
+        },
+        {
+          "en": "desire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "욕구",
+          "ex": "Her decisions are guided by her desire for change.",
+          "tip": ""
+        },
+        {
+          "en": "outlive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~보다 더 오래 지속되다",
+          "ex": "She outlived her husband by twelve years.",
+          "tip": ""
+        },
+        {
+          "en": "additionally",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "게다가",
+          "ex": "Additionally, a self-portrait records a memory of the artist.",
+          "tip": ""
+        },
+        {
+          "en": "record",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기록하다",
+          "ex": "A self-portrait records a memory of the artist.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Review 3",
+      "name": "음악 영재",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "feat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "솜씨",
+          "ex": "With enough training, they can perform many amazing feats.",
+          "tip": ""
+        },
+        {
+          "en": "composition",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "작품",
+          "ex": "He can write three or four different compositions at the same time.",
+          "tip": ""
+        },
+        {
+          "en": "prodigy",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "영재",
+          "ex": "The boy is one of the greatest child prodigies in history.",
+          "tip": ""
+        },
+        {
+          "en": "symphony",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "교향곡",
+          "ex": "He wrote his first symphony at the age of 8.",
+          "tip": ""
+        },
+        {
+          "en": "grasp",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "완전히 이해하다",
+          "ex": "The detective immediately grasped the importance of the new evidence.",
+          "tip": ""
+        },
+        {
+          "en": "complexity",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "복잡함",
+          "ex": "He was amazed by the complexity of the music.",
+          "tip": ""
+        },
+        {
+          "en": "dictation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "받아쓰기",
+          "ex": "He hears the music in his head and then writes it down, almost like dictation.",
+          "tip": ""
+        },
+        {
+          "en": "note",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "음표",
+          "ex": "She has a good voice but has trouble hitting the high notes.",
+          "tip": ""
+        },
+        {
+          "en": "perfectly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "완전히",
+          "ex": "He played the notes perfectly, but with little feeling.",
+          "tip": ""
+        },
+        {
+          "en": "incredible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대단한",
+          "ex": "His incredible abilities did not come from his parents.",
+          "tip": ""
+        },
+        {
+          "en": "senior",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선배",
+          "ex": "He studies musical theory with university seniors.",
+          "tip": ""
+        },
+        {
+          "en": "sensitive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "민감한",
+          "ex": "The patient has very sensitive skin.",
+          "tip": ""
+        },
+        {
+          "en": "soundproof",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "방음장치가 되어있는",
+          "ex": "He has very sensitive hearing, so he must sleep in a soundproofed room.",
+          "tip": ""
+        },
+        {
+          "en": "noise",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소리",
+          "ex": "We closed the windows to block out the traffic noise.",
+          "tip": ""
+        },
+        {
+          "en": "professional",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "전문적인",
+          "ex": "He deals with the customers in a very professional way.",
+          "tip": ""
+        },
+        {
+          "en": "quality",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "질",
+          "ex": "The restaurant serves food of high quality.",
+          "tip": ""
+        },
+        {
+          "en": "potential",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "가능성",
+          "ex": "He has the potential to be one of the greatest composers in modern history.",
+          "tip": ""
+        },
+        {
+          "en": "revise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "수정하다",
+          "ex": "As he got older, he learn to revise his compositions.",
+          "tip": ""
+        },
+        {
+          "en": "critical",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "비판적인",
+          "ex": "He must develop the professional skills of working hard and being critical.",
+          "tip": ""
+        },
+        {
+          "en": "well-adjusted",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "적응한",
+          "ex": "He is a well-adjusted, happy young man.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "빙하기의 시작",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "meteorite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "운석",
+          "ex": "A meteorite has smashed into the ground in Mexico.",
+          "tip": ""
+        },
+        {
+          "en": "catastrophic",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "파멸의",
+          "ex": "With a catastrophic climate change, the Earth would have turned into the Ice Age.",
+          "tip": ""
+        },
+        {
+          "en": "massive",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "Massive amounts of gold were lost during the great battle.",
+          "tip": ""
+        },
+        {
+          "en": "roam",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "돌아다니다",
+          "ex": "We roamed around town for a while before dinner.",
+          "tip": ""
+        },
+        {
+          "en": "theory",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이론",
+          "ex": "There have been several theories for what caused the Ice Age.",
+          "tip": ""
+        },
+        {
+          "en": "current",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해류",
+          "ex": "Strong currents pulled the swimmer out to sea.",
+          "tip": ""
+        },
+        {
+          "en": "concern",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우려",
+          "ex": "There is great concern about global warming.",
+          "tip": ""
+        },
+        {
+          "en": "explosion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폭발",
+          "ex": "The explosion would have caused wildfires and fireballs.",
+          "tip": ""
+        },
+        {
+          "en": "climate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날씨",
+          "ex": "The country's climate is ideal for growing pineapples.",
+          "tip": ""
+        },
+        {
+          "en": "wipe out",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "파괴하다",
+          "ex": "The whole village was wiped out by the flood.",
+          "tip": ""
+        },
+        {
+          "en": "woolly",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "털북숭이의",
+          "ex": "He was wearing a woolly hat and a black coat.",
+          "tip": ""
+        },
+        {
+          "en": "sloth",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나무늘보",
+          "ex": "The sloth is the slowest animal on Earth.",
+          "tip": ""
+        },
+        {
+          "en": "smash",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "충돌하다",
+          "ex": "The car smashed into a tree.",
+          "tip": ""
+        },
+        {
+          "en": "earthquake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지진",
+          "ex": "A strong earthquake can wipe out thousands of homes and businesses.",
+          "tip": ""
+        },
+        {
+          "en": "comet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "혜성",
+          "ex": "The scientist explained ways to identify the comet.",
+          "tip": ""
+        },
+        {
+          "en": "wildfire",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "산불",
+          "ex": "The recent wildfires were made worse by the strong winds.",
+          "tip": ""
+        },
+        {
+          "en": "debate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "토론",
+          "ex": "Scientists still continue to debate what actually started the Ice Age.",
+          "tip": ""
+        },
+        {
+          "en": "lead",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "인도하다",
+          "ex": "Her investigations led to the discovery of the missing documents.",
+          "tip": ""
+        },
+        {
+          "en": "examine",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "조사하다",
+          "ex": "The police examined the evidence carefully.",
+          "tip": ""
+        },
+        {
+          "en": "turn into",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~이 되다",
+          "ex": "A few weeks later, winter had turned into spring.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 17",
+      "name": "이그노벨상",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "monetary",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "화폐의",
+          "ex": "The contest does not offer any monetary awards.",
+          "tip": ""
+        },
+        {
+          "en": "emit",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "내뿜다",
+          "ex": "The device emits a buzz like a mosquito's.",
+          "tip": ""
+        },
+        {
+          "en": "candidate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "후보자",
+          "ex": "The candidates for the contest are backed up with solid research by scientists.",
+          "tip": ""
+        },
+        {
+          "en": "parody",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "패러디",
+          "ex": "The spring musical is a parody of \"Romeo and Juliet.\"",
+          "tip": ""
+        },
+        {
+          "en": "goof",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바보 같은 실수",
+          "ex": "I'll admit it's my goof.",
+          "tip": ""
+        },
+        {
+          "en": "nominate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지명하다",
+          "ex": "Two U.S. researchers were nominated for the prize.",
+          "tip": ""
+        },
+        {
+          "en": "expense",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비용",
+          "ex": "Participants have to pay their own travel expenses.",
+          "tip": ""
+        },
+        {
+          "en": "formal",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "공식적인",
+          "ex": "The lg Nobel Prizes are not as formal or serious as the real Nobel Prizes.",
+          "tip": ""
+        },
+        {
+          "en": "ignoble",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "천한",
+          "ex": "We should have a prize for ignoble ideas.",
+          "tip": ""
+        },
+        {
+          "en": "back up",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "지지하다",
+          "ex": "His claims are not backed up by any scientific evidence.",
+          "tip": ""
+        },
+        {
+          "en": "award",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "상",
+          "ex": "There have been very interesting winners since the awards started.",
+          "tip": ""
+        },
+        {
+          "en": "intend",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "의도하다",
+          "ex": "He didn't intend to hurt anybody.",
+          "tip": ""
+        },
+        {
+          "en": "device",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장치",
+          "ex": "He invented a device called \"the Mosquito.\"",
+          "tip": ""
+        },
+        {
+          "en": "supposedly",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "아마",
+          "ex": "This new fabric is supposedly warmer than anything else on the market.",
+          "tip": ""
+        },
+        {
+          "en": "hilarious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아주 우스운",
+          "ex": "The award goes to hilarious scientists from various fields.",
+          "tip": ""
+        },
+        {
+          "en": "blink",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "눈을 깜박이다",
+          "ex": "The mathematicians found a formula to get a good picture where no one blinks.",
+          "tip": ""
+        },
+        {
+          "en": "offer",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "제안하다",
+          "ex": "I was offered a position at a bank, but I turned it down.",
+          "tip": ""
+        },
+        {
+          "en": "farewell",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "작별",
+          "ex": "The ceremony always ends with a cheerful farewell from the host.",
+          "tip": ""
+        },
+        {
+          "en": "formula",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공식",
+          "ex": "The lesson will discuss how the formula is used to solve problems.",
+          "tip": ""
+        },
+        {
+          "en": "woodpecker",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "딱따구리",
+          "ex": "The scientist explained why woodpeckers are headache-free.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 18",
+      "name": "빅토리아 폭포의 악마의 연못",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "attention",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주목",
+          "ex": "The movie holds your attention right to the very end.",
+          "tip": ""
+        },
+        {
+          "en": "bare",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "아무것도 안 덮인",
+          "ex": "The ground was bare where the statue had stood for years.",
+          "tip": ""
+        },
+        {
+          "en": "barrier",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장벽",
+          "ex": "The mountains form a natural barrier between the two countries.",
+          "tip": ""
+        },
+        {
+          "en": "brink",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "끝",
+          "ex": "The flow of water is separated by a rock at the brink of the fall.",
+          "tip": ""
+        },
+        {
+          "en": "current",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "흐름, 해류",
+          "ex": "There is almost no water current in the pool during the dry season.",
+          "tip": ""
+        },
+        {
+          "en": "face",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "표면",
+          "ex": "You can actually look straight down the falls' face!",
+          "tip": ""
+        },
+        {
+          "en": "peak",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "최고조에 달하다",
+          "ex": "Each year the river’s flow peaks in April.",
+          "tip": ""
+        },
+        {
+          "en": "cataract",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폭포",
+          "ex": "In April, 500 million liters of water flow over the cataract.",
+          "tip": ""
+        },
+        {
+          "en": "deafening",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "귀청이 터질 듯한",
+          "ex": "The water fell with a deafening noise.",
+          "tip": ""
+        },
+        {
+          "en": "spray",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물보라",
+          "ex": "A cloud of spray rose to a height of over 400 m.",
+          "tip": ""
+        },
+        {
+          "en": "magnificent",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "참으로 아름다운",
+          "ex": "The magnificent waterfall is 128 m tall.",
+          "tip": ""
+        },
+        {
+          "en": "stand",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "~이다",
+          "ex": "The trophy stands 5 feet high.",
+          "tip": ""
+        },
+        {
+          "en": "period",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기간, 시기",
+          "ex": "The period between Christmas and New Year's Eve is a very busy one for us.",
+          "tip": ""
+        },
+        {
+          "en": "seeker",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "~을 추구하는 사람",
+          "ex": "The amusement park is a thrill seeker's heaven.",
+          "tip": ""
+        },
+        {
+          "en": "crash",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "부딪치다",
+          "ex": "One hundred meters below, the water crashes onto the rocks.",
+          "tip": ""
+        },
+        {
+          "en": "upstream",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "상류로",
+          "ex": "A rainstorm far upstream can cause the water level to rise without warning.",
+          "tip": ""
+        },
+        {
+          "en": "sweep",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휩쓸고 가다",
+          "ex": "She was swept toward the door by the crowd.",
+          "tip": ""
+        },
+        {
+          "en": "value",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "소중하게 여기다",
+          "ex": "No one who values his life would enter the pool from late November through April.",
+          "tip": ""
+        },
+        {
+          "en": "roar",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "울부짖는 듯한 소리",
+          "ex": "The roar of the machines could be heard outside the building.",
+          "tip": ""
+        },
+        {
+          "en": "edge",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가장자리",
+          "ex": "They peered over the edge of the roof.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 19",
+      "name": "똑똑한 거미",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "behave",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "행동하다",
+          "ex": "It's interesting to study how animals behave.",
+          "tip": ""
+        },
+        {
+          "en": "sneak",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "몰래 다가가다",
+          "ex": "The spider can sneak up close to its prey without being seen.",
+          "tip": ""
+        },
+        {
+          "en": "calculate",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "계산하다",
+          "ex": "These instruments calculate distances precisely.",
+          "tip": ""
+        },
+        {
+          "en": "remarkable",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "놀라운",
+          "ex": "The results of the test are remarkable.",
+          "tip": ""
+        },
+        {
+          "en": "defeat",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "패배시키다",
+          "ex": "They hoped to defeat the enemy at sea.",
+          "tip": ""
+        },
+        {
+          "en": "specific",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "구체적인, 특정한",
+          "ex": "We were each given a specific topic to talk about.",
+          "tip": ""
+        },
+        {
+          "en": "entomologist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곤충학자",
+          "ex": "Entomologists have always believed that spiders can't think.",
+          "tip": ""
+        },
+        {
+          "en": "disguise",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "변장",
+          "ex": "His disguise didn't fool anyone.",
+          "tip": ""
+        },
+        {
+          "en": "lower",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "낮추다",
+          "ex": "He slowly lowered himself into the chair.",
+          "tip": ""
+        },
+        {
+          "en": "run away",
+          "ipa": "",
+          "pos": "표현",
+          "ko": "도망가다",
+          "ex": "He ran away from home at the age of 15.",
+          "tip": ""
+        },
+        {
+          "en": "insect",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌레",
+          "ex": "Most people think insects and spiders are like small robots.",
+          "tip": ""
+        },
+        {
+          "en": "towards",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "~쪽으로",
+          "ex": "He noticed two policemen coming towards him.",
+          "tip": ""
+        },
+        {
+          "en": "prove",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "증명하다",
+          "ex": "One little spider seems to prove the scientists wrong.",
+          "tip": ""
+        },
+        {
+          "en": "ability",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "능력",
+          "ex": "Scientists have tested the spider's abilities.",
+          "tip": ""
+        },
+        {
+          "en": "finally",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "마침내",
+          "ex": "Finally, we managed to get the car to start.",
+          "tip": ""
+        },
+        {
+          "en": "climb",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "오르다",
+          "ex": "Boys were climbing trees along the river bank.",
+          "tip": ""
+        },
+        {
+          "en": "swing",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "빙 돌다",
+          "ex": "The spider slowly began to swing towards its enemy.",
+          "tip": ""
+        },
+        {
+          "en": "incredible",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "대단한",
+          "ex": "We have put an incredible amount of work into this project.",
+          "tip": ""
+        },
+        {
+          "en": "mistake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "실수",
+          "ex": "Luke's work is always full of mistakes.",
+          "tip": ""
+        },
+        {
+          "en": "whether",
+          "ipa": "",
+          "pos": "접속사",
+          "ko": "~이든",
+          "ex": "Scientists are still not sure whether the spider can actually think.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 20",
+      "name": "독특한 인사법",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "granted",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "인정하는",
+          "ex": "Losing my job taught me never to take anything for granted.",
+          "tip": ""
+        },
+        {
+          "en": "fragrance",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "향기",
+          "ex": "The fragrance of roses filled the room.",
+          "tip": ""
+        },
+        {
+          "en": "seem",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "보이다",
+          "ex": "It seems a foolish decision now.",
+          "tip": ""
+        },
+        {
+          "en": "snap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "딱 소리를 내며 부러뜨리다",
+          "ex": "They snapped their fingers and clapped along with the tunes.",
+          "tip": ""
+        },
+        {
+          "en": "precious",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "소중한",
+          "ex": "We cannot afford to waste precious time.",
+          "tip": ""
+        },
+        {
+          "en": "intention",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "의도",
+          "ex": "People began shaking hands to show that they had no intention of using a weapon.",
+          "tip": ""
+        },
+        {
+          "en": "sniff",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "냄새를 맡다",
+          "ex": "He opened the milk and sniffed it.",
+          "tip": ""
+        },
+        {
+          "en": "fist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "주먹",
+          "ex": "Dooley stood up and shook his fist in her face.",
+          "tip": ""
+        },
+        {
+          "en": "squeeze",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "쥐다",
+          "ex": "He squeezed her hand gently and smiled.",
+          "tip": ""
+        },
+        {
+          "en": "depression",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우울증",
+          "ex": "The lack of sunlight can cause depression, or serious sadness.",
+          "tip": ""
+        },
+        {
+          "en": "stranger",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "낮 선 사람",
+          "ex": "Children must not talk to strangers.",
+          "tip": ""
+        },
+        {
+          "en": "meaningful",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "의미 있는",
+          "ex": "The trip turned out to be very meaningful for both of them.",
+          "tip": ""
+        },
+        {
+          "en": "clap",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "박수 치다",
+          "ex": "One man began to clap, and others joined in.",
+          "tip": ""
+        },
+        {
+          "en": "anthropologist",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "인류학자",
+          "ex": "Anthropologists think there is a good reason for using hands for greetings.",
+          "tip": ""
+        },
+        {
+          "en": "weapon",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "무기",
+          "ex": "Long ago, people usually carried swords or other weapons.",
+          "tip": ""
+        },
+        {
+          "en": "further",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "더 멀리",
+          "ex": "Their house is further down the street.",
+          "tip": ""
+        },
+        {
+          "en": "lack",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부족",
+          "ex": "He has been suffering from a lack of sleep lately.",
+          "tip": ""
+        },
+        {
+          "en": "breathe",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨을 내쉬다",
+          "ex": "Breathe deeply and then exhale.",
+          "tip": ""
+        },
+        {
+          "en": "raise",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "올리다",
+          "ex": "She raised her eyes from her book and stared at me.",
+          "tip": ""
+        },
+        {
+          "en": "sword",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "검",
+          "ex": "The sword was shaped like a cross.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Review 4",
+      "name": "물속 호텔",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "stick",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "집어넣다",
+          "ex": "Roy opened the door and stuck his head out.",
+          "tip": ""
+        },
+        {
+          "en": "yard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마당, 뜰",
+          "ex": "They ran across the yard with the hotel owners’ dog.",
+          "tip": ""
+        },
+        {
+          "en": "manmade",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "인공의",
+          "ex": "The park has a manmade lake, BBQ area, and a kids playground.",
+          "tip": ""
+        },
+        {
+          "en": "float",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "뜨다",
+          "ex": "She spent the afternoon floating on her back in the pool.",
+          "tip": ""
+        },
+        {
+          "en": "sail",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돛",
+          "ex": "The hotel is shaped like a huge ship's sail filled with air.",
+          "tip": ""
+        },
+        {
+          "en": "simulated",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "모조의",
+          "ex": "A simulated submarine ride brings diners to the underwater restaurant.",
+          "tip": ""
+        },
+        {
+          "en": "submarine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잠수함",
+          "ex": "The lost submarine was found last weekend.",
+          "tip": ""
+        },
+        {
+          "en": "aquarium",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "수족관",
+          "ex": "A huge aquarium surrounds the hotel's restaurant.",
+          "tip": ""
+        },
+        {
+          "en": "surround",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "둘러싸다, 에워싸다",
+          "ex": "The cornfield was surrounded by trees.",
+          "tip": ""
+        },
+        {
+          "en": "lean",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "기울다",
+          "ex": "The building lean to one side.",
+          "tip": ""
+        },
+        {
+          "en": "degree",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도",
+          "ex": "The top floors lean 18 degrees.",
+          "tip": ""
+        },
+        {
+          "en": "tilt",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기울기",
+          "ex": "That is about four times greater than the tilt of the Leaning Tower of Pisa.",
+          "tip": ""
+        },
+        {
+          "en": "midair",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공중, 상공",
+          "ex": "We watched birds catching insects in midair.",
+          "tip": ""
+        },
+        {
+          "en": "canal",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "운하, 수로",
+          "ex": "The hotel floats in a canal in the Netherlands.",
+          "tip": ""
+        },
+        {
+          "en": "reservation",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "예약",
+          "ex": "The hotel is so popular that it is hard to get a reservation.",
+          "tip": ""
+        },
+        {
+          "en": "rescue",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구조",
+          "ex": "Brian is the leader of the rescue team.",
+          "tip": ""
+        },
+        {
+          "en": "pod",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "포드: 본체에서 분리 가능한 부분",
+          "ex": "Each room is a small orange rescue pod.",
+          "tip": ""
+        },
+        {
+          "en": "rig",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "굴착 장치",
+          "ex": "The pods were built for people who work on oil rigs out at the sea.",
+          "tip": ""
+        },
+        {
+          "en": "abandon",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "버리고 떠나다",
+          "ex": "The captain gave the order to abandon ship.",
+          "tip": ""
+        },
+        {
+          "en": "hammock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해먹",
+          "ex": "Each capsule has just one seat, a toilet, and a hammock made of fish nets.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

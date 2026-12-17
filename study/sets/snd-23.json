@@ -1,0 +1,542 @@
+{
+  "id": "snd-23",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "🔤",
+  "soft": "var(--mint-soft)",
+  "tag": "Phonics Unit 1~8",
+  "title": "파닉스 핵심 단어 (Unit 1~8)",
+  "short": "파닉스 단어 8",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "장모음 a (-ake, -ame)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bake",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "빵을 굽다",
+          "ex": "We bake cookies at home.",
+          "tip": ""
+        },
+        {
+          "en": "cake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "케이크",
+          "ex": "We have cake today.",
+          "tip": ""
+        },
+        {
+          "en": "lake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호수",
+          "ex": "We swim in the lake.",
+          "tip": ""
+        },
+        {
+          "en": "rake",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "갈퀴",
+          "ex": "Dad has a rake.",
+          "tip": ""
+        },
+        {
+          "en": "game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "게임",
+          "ex": "Let us play a game.",
+          "tip": ""
+        },
+        {
+          "en": "name",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이름",
+          "ex": "Write your name here.",
+          "tip": ""
+        },
+        {
+          "en": "same",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "똑같은",
+          "ex": "We have the same bag.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "장모음 a (-ane, -ate, -ape)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지팡이",
+          "ex": "My grandpa walks with a cane.",
+          "tip": ""
+        },
+        {
+          "en": "lane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "길",
+          "ex": "A car is in the lane.",
+          "tip": ""
+        },
+        {
+          "en": "mane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "갈기",
+          "ex": "The lion has a big mane.",
+          "tip": ""
+        },
+        {
+          "en": "gate",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문",
+          "ex": "The gate is open.",
+          "tip": ""
+        },
+        {
+          "en": "date",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "날짜",
+          "ex": "Write the date here.",
+          "tip": ""
+        },
+        {
+          "en": "late",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "늦은",
+          "ex": "I am late for school.",
+          "tip": ""
+        },
+        {
+          "en": "cape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "망토",
+          "ex": "The hero has a cape.",
+          "tip": ""
+        },
+        {
+          "en": "tape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "테이프",
+          "ex": "I fix the box with tape.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "장모음 a (-ave, -ase, -age)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cave",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동굴",
+          "ex": "A bear lives in the cave.",
+          "tip": ""
+        },
+        {
+          "en": "save",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "구하다",
+          "ex": "Save your money in a bank.",
+          "tip": ""
+        },
+        {
+          "en": "wave",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파도",
+          "ex": "A big wave comes to the beach.",
+          "tip": ""
+        },
+        {
+          "en": "vase",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꽃병",
+          "ex": "The flowers are in the vase.",
+          "tip": ""
+        },
+        {
+          "en": "case",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "통, 용기",
+          "ex": "My glasses are in the case.",
+          "tip": ""
+        },
+        {
+          "en": "page",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "페이지, 쪽",
+          "ex": "Open your book to page ten.",
+          "tip": ""
+        },
+        {
+          "en": "cage",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우리",
+          "ex": "The bird is in the cage.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "장모음 i (-ine, -ike)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소나무",
+          "ex": "A pine is a tall tree.",
+          "tip": ""
+        },
+        {
+          "en": "line",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "줄, 선",
+          "ex": "Draw a line here.",
+          "tip": ""
+        },
+        {
+          "en": "nine",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "9, 아홉",
+          "ex": "I have nine pens.",
+          "tip": ""
+        },
+        {
+          "en": "vine",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "덩굴",
+          "ex": "A vine grows on the wall.",
+          "tip": ""
+        },
+        {
+          "en": "bike",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자전거",
+          "ex": "My bike is new.",
+          "tip": ""
+        },
+        {
+          "en": "hike",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "하이킹하다, 도보여행을 하다",
+          "ex": "We hike in the hills.",
+          "tip": ""
+        },
+        {
+          "en": "like",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "좋아하다",
+          "ex": "I like apples.",
+          "tip": ""
+        },
+        {
+          "en": "mike",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "마이크",
+          "ex": "He talks into the mike.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "장모음 i (-ide, -ite, -ive)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "hide",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "숨다",
+          "ex": "I hide behind the tree.",
+          "tip": ""
+        },
+        {
+          "en": "ride",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "타다",
+          "ex": "I ride my bike to school.",
+          "tip": ""
+        },
+        {
+          "en": "wide",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "넓은",
+          "ex": "The road is wide.",
+          "tip": ""
+        },
+        {
+          "en": "kite",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연",
+          "ex": "We fly a kite in the park.",
+          "tip": ""
+        },
+        {
+          "en": "bite",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "베어 물다",
+          "ex": "Do not bite your nails.",
+          "tip": ""
+        },
+        {
+          "en": "five",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "다섯 5,",
+          "ex": "I have five apples.",
+          "tip": ""
+        },
+        {
+          "en": "dive",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "다이빙하다",
+          "ex": "I can dive in the pool.",
+          "tip": ""
+        },
+        {
+          "en": "hive",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벌집",
+          "ex": "Many bees are in the hive.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "장모음 o (-one, -ome, -ose)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "뼈",
+          "ex": "The dog has a bone.",
+          "tip": ""
+        },
+        {
+          "en": "cone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "원뿔",
+          "ex": "The ice cream is on a cone.",
+          "tip": ""
+        },
+        {
+          "en": "zone",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지역",
+          "ex": "This is a quiet zone.",
+          "tip": ""
+        },
+        {
+          "en": "home",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "집",
+          "ex": "I go home after school.",
+          "tip": ""
+        },
+        {
+          "en": "dome",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돔, 반구형",
+          "ex": "The church has a dome.",
+          "tip": ""
+        },
+        {
+          "en": "rose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "장미",
+          "ex": "The rose is red.",
+          "tip": ""
+        },
+        {
+          "en": "nose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코",
+          "ex": "My nose is small.",
+          "tip": ""
+        },
+        {
+          "en": "hose",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호스",
+          "ex": "Dad waters the plants with a hose.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "장모음 o (-ope, -ole, -ote)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "rope",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밧줄",
+          "ex": "Pull the rope hard.",
+          "tip": ""
+        },
+        {
+          "en": "hope",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "바라다",
+          "ex": "I hope you feel better.",
+          "tip": ""
+        },
+        {
+          "en": "mole",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "두더지",
+          "ex": "A mole lives under the ground.",
+          "tip": ""
+        },
+        {
+          "en": "hole",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "구멍",
+          "ex": "The mouse runs into a hole.",
+          "tip": ""
+        },
+        {
+          "en": "pole",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "막대기, 장대",
+          "ex": "The flag is on a pole.",
+          "tip": ""
+        },
+        {
+          "en": "note",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노트",
+          "ex": "I write a note for Mom.",
+          "tip": ""
+        },
+        {
+          "en": "vote",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "투표하다",
+          "ex": "We vote for a class leader.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "장모음 u (-ube, -ule, -ute)",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "cube",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "정육면체",
+          "ex": "The box is a cube.",
+          "tip": ""
+        },
+        {
+          "en": "tube",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "튜브, 통",
+          "ex": "The water goes through the tube.",
+          "tip": ""
+        },
+        {
+          "en": "huge",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "거대한",
+          "ex": "The truck is huge.",
+          "tip": ""
+        },
+        {
+          "en": "mule",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "노새",
+          "ex": "The mule carries a bag.",
+          "tip": ""
+        },
+        {
+          "en": "cute",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "귀여운",
+          "ex": "The puppy is very cute.",
+          "tip": ""
+        },
+        {
+          "en": "mute",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "무음의",
+          "ex": "The phone is on mute.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

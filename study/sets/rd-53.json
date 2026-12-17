@@ -1,0 +1,254 @@
+{
+  "id": "rd-53",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~12",
+  "title": "리딩 핵심 단어 (Unit 1~12)",
+  "short": "리딩 단어 12",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "식물의 이름과 특징",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "sensitive", "ipa": "", "pos": "형용사", "ko": "민감한", "ex": "The plant is sensitive to touch.", "tip": "be sensitive to ~" },
+        { "en": "stalk", "ipa": "", "pos": "명사", "ko": "줄기", "ex": "The plant has a green stalk.", "tip": "" },
+        { "en": "suggest", "ipa": "", "pos": "동사", "ko": "암시하다", "ex": "The name suggests its shape.", "tip": "" },
+        { "en": "fold up", "say": "fold up", "ipa": "", "pos": "표현", "ko": "오므라들다, 접다", "ex": "The leaves fold up at night.", "tip": "" },
+        { "en": "reopen", "ipa": "", "pos": "동사", "ko": "다시 펴지다", "ex": "The flowers reopen in the morning.", "tip": "" },
+        { "en": "last for", "say": "last for one day", "ipa": "", "pos": "표현", "ko": "지속되다", "ex": "The flowers last for one day.", "tip": "" },
+        { "en": "feather-like", "ipa": "", "pos": "형용사", "ko": "깃털 같은", "ex": "The leaves are feather-like.", "tip": "" },
+        { "en": "several", "ipa": "", "pos": "형용사", "ko": "몇몇의", "ex": "There are several flowers.", "tip": "" },
+        { "en": "daylily", "ipa": "", "pos": "명사", "ko": "원추리", "ex": "The daylily blooms in summer.", "tip": "" },
+        { "en": "bloom", "ipa": "", "pos": "동사", "ko": "꽃이 피다", "ex": "The daylily blooms in the morning.", "tip": "" },
+        { "en": "set", "ipa": "", "pos": "동사", "ko": "(해가) 지다", "ex": "The sun sets in the west.", "tip": "반대말: rise" },
+        { "en": "morning glory", "ipa": "", "pos": "명사", "ko": "나팔꽃", "ex": "The morning glory opens in the morning.", "tip": "" },
+        { "en": "bell-shaped", "ipa": "", "pos": "형용사", "ko": "종 모양의", "ex": "The flower is bell-shaped.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "크고 냄새나는 꽃",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "stinky", "ipa": "", "pos": "형용사", "ko": "악취 나는, 역겨운", "ex": "The flower is stinky.", "tip": "" },
+        { "en": "rot", "ipa": "", "pos": "동사", "ko": "썩다", "ex": "The meat begins to rot.", "tip": "" },
+        { "en": "corpse", "ipa": "", "pos": "명사", "ko": "시체", "ex": "The flower smells like a corpse.", "tip": "" },
+        { "en": "attract", "ipa": "", "pos": "동사", "ko": "끌어들이다, 유인하다", "ex": "The smell attracts flies.", "tip": "" },
+        { "en": "produce", "ipa": "", "pos": "동사", "ko": "생산하다, (꽃을) 피우다", "ex": "The plant produces a big flower.", "tip": "" },
+        { "en": "reproduce", "ipa": "", "pos": "동사", "ko": "번식하다", "ex": "The flies help the plant reproduce.", "tip": "" },
+        { "en": "smell", "ipa": "", "pos": "동사", "ko": "냄새가 나다", "ex": "The flower smells bad.", "tip": "smell + 형용사" },
+        { "en": "rarely", "ipa": "", "pos": "부사", "ko": "드물게, 거의 ~ 않다", "ex": "This flower rarely blooms.", "tip": "" },
+        { "en": "be called", "say": "be called the corpse flower", "ipa": "", "pos": "표현", "ko": "~라고 불리다", "ex": "It is called the corpse flower.", "tip": "" },
+        { "en": "be known as", "say": "be known as the stinky flower", "ipa": "", "pos": "표현", "ko": "~로 알려져 있다", "ex": "It is known as the stinky flower.", "tip": "" },
+        { "en": "insect", "ipa": "", "pos": "명사", "ko": "곤충", "ex": "An insect goes inside the flower.", "tip": "" },
+        { "en": "beetle", "ipa": "", "pos": "명사", "ko": "딱정벌레", "ex": "A beetle is a kind of insect.", "tip": "" },
+        { "en": "far away", "say": "far away", "ipa": "", "pos": "표현", "ko": "멀리 떨어져", "ex": "Flies can smell it from far away.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "우리 몸의 기관계",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "bone", "ipa": "", "pos": "명사", "ko": "뼈", "ex": "Bones hold up your body.", "tip": "" },
+        { "en": "muscle", "ipa": "", "pos": "명사", "ko": "근육", "ex": "Muscles help you move.", "tip": "" },
+        { "en": "brain", "ipa": "", "pos": "명사", "ko": "뇌", "ex": "The brain tells your body what to do.", "tip": "" },
+        { "en": "nerve", "ipa": "", "pos": "명사", "ko": "신경", "ex": "Nerves carry messages to the brain.", "tip": "" },
+        { "en": "attach", "ipa": "", "pos": "동사", "ko": "붙이다", "ex": "Muscles attach to the bones.", "tip": "" },
+        { "en": "digest", "ipa": "", "pos": "동사", "ko": "소화시키다", "ex": "The body digests the food.", "tip": "" },
+        { "en": "skeletal system", "ipa": "", "pos": "명사", "ko": "골격계", "ex": "The skeletal system has many bones.", "tip": "" },
+        { "en": "muscular system", "ipa": "", "pos": "명사", "ko": "근육계", "ex": "The muscular system helps you move.", "tip": "" },
+        { "en": "nervous system", "ipa": "", "pos": "명사", "ko": "신경계", "ex": "The nervous system includes the brain.", "tip": "" },
+        { "en": "lung", "ipa": "", "pos": "명사", "ko": "폐, 허파", "ex": "The lungs help you breathe.", "tip": "" },
+        { "en": "respiratory system", "ipa": "", "pos": "명사", "ko": "호흡계", "ex": "The respiratory system includes the lungs.", "tip": "" },
+        { "en": "digestive system", "ipa": "", "pos": "명사", "ko": "소화계", "ex": "The digestive system breaks down food.", "tip": "" },
+        { "en": "intestine", "ipa": "", "pos": "명사", "ko": "장, 창자", "ex": "Food goes through the intestine.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "신기한 몸의 털",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "hair", "ipa": "", "pos": "명사", "ko": "털", "ex": "Hair covers most of your body.", "tip": "" },
+        { "en": "palm", "ipa": "", "pos": "명사", "ko": "손바닥", "ex": "There is no hair on your palm.", "tip": "" },
+        { "en": "sole", "ipa": "", "pos": "명사", "ko": "발바닥", "ex": "Hair does not grow on your sole.", "tip": "" },
+        { "en": "dust", "ipa": "", "pos": "명사", "ko": "먼지, 티끌", "ex": "Dust sticks to your eyelashes.", "tip": "" },
+        { "en": "lose", "ipa": "", "pos": "동사", "ko": "빠지다, 잃다", "ex": "You lose many hairs every day.", "tip": "" },
+        { "en": "replace", "ipa": "", "pos": "동사", "ko": "교체하다", "ex": "Your body replaces them.", "tip": "" },
+        { "en": "almost", "ipa": "", "pos": "부사", "ko": "거의", "ex": "You have almost 100,000 hairs.", "tip": "비슷한 말: nearly" },
+        { "en": "protein", "ipa": "", "pos": "명사", "ko": "단백질", "ex": "Hair is made of protein.", "tip": "" },
+        { "en": "depending on", "say": "depending on your age", "ipa": "", "pos": "표현", "ko": "~에 따라", "ex": "Hair grows fast depending on your age.", "tip": "" },
+        { "en": "eyelash", "ipa": "", "pos": "명사", "ko": "속눈썹", "ex": "An eyelash keeps dust out of your eye.", "tip": "" },
+        { "en": "normally", "ipa": "", "pos": "부사", "ko": "보통, 정상적으로", "ex": "People normally lose 100 hairs a day.", "tip": "" },
+        { "en": "constantly", "ipa": "", "pos": "부사", "ko": "끊임없이", "ex": "Your hair grows constantly.", "tip": "" },
+        { "en": "it takes (time) to...", "say": "it takes a long time to grow hair", "ipa": "", "pos": "표현", "ko": "...하는 데 시간이 ~가 걸리다", "ex": "It takes a long time to grow hair.", "tip": "It takes + 시간 + to + 동사원형" }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "허리케인",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "tropical", "ipa": "", "pos": "형용사", "ko": "열대의", "ex": "Hurricanes start over tropical seas.", "tip": "" },
+        { "en": "calm", "ipa": "", "pos": "형용사", "ko": "잠잠한, 잔잔한", "ex": "The sea is calm before the storm.", "tip": "" },
+        { "en": "form", "ipa": "", "pos": "동사", "ko": "형성하다", "ex": "A hurricane forms over warm water.", "tip": "" },
+        { "en": "destroy", "ipa": "", "pos": "동사", "ko": "파괴하다", "ex": "Strong winds destroy houses.", "tip": "" },
+        { "en": "spin", "ipa": "", "pos": "동사", "ko": "빙빙 돌다", "ex": "The winds spin around the center.", "tip": "" },
+        { "en": "surround", "ipa": "", "pos": "동사", "ko": "둘러싸다", "ex": "Thick clouds surround the eye.", "tip": "" },
+        { "en": "over", "say": "over the ocean", "ipa": "", "pos": "전치사", "ko": "~ 위에서", "ex": "The storm moves over the ocean.", "tip": "" },
+        { "en": "the Atlantic Ocean", "ipa": "", "pos": "표현", "ko": "대서양", "ex": "The hurricane is over the Atlantic Ocean.", "tip": "" },
+        { "en": "flooding", "ipa": "", "pos": "명사", "ko": "홍수", "ex": "The storm causes flooding.", "tip": "" },
+        { "en": "center", "ipa": "", "pos": "명사", "ko": "중심", "ex": "The center is calm.", "tip": "" },
+        { "en": "eye wall", "ipa": "", "pos": "표현", "ko": "눈의 벽", "ex": "The eye wall has the strongest winds.", "tip": "" },
+        { "en": "typhoon", "ipa": "", "pos": "명사", "ko": "태풍", "ex": "A typhoon is a big storm in Asia.", "tip": "" },
+        { "en": "location", "ipa": "", "pos": "명사", "ko": "위치", "ex": "The location of the storm changes.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "토네이도",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "funnel-shaped", "ipa": "", "pos": "형용사", "ko": "깔때기 모양의", "ex": "A tornado is funnel-shaped.", "tip": "" },
+        { "en": "vacuum cleaner", "ipa": "", "pos": "명사", "ko": "진공 청소기", "ex": "It looks like a vacuum cleaner.", "tip": "" },
+        { "en": "cover", "ipa": "", "pos": "동사", "ko": "뒤덮다", "ex": "Dark clouds cover the sky.", "tip": "" },
+        { "en": "suck up", "say": "suck up cars", "ipa": "", "pos": "표현", "ko": "빨아올리다", "ex": "The wind sucks up cars.", "tip": "" },
+        { "en": "lift", "ipa": "", "pos": "동사", "ko": "들어올리다", "ex": "The wind lifts things into the air.", "tip": "" },
+        { "en": "occur", "ipa": "", "pos": "동사", "ko": "일어나다, 발생하다", "ex": "Tornadoes occur in spring.", "tip": "" },
+        { "en": "greenish", "ipa": "", "pos": "형용사", "ko": "초록빛을 띤", "ex": "The sky looks greenish.", "tip": "" },
+        { "en": "in the distance", "say": "in the distance", "ipa": "", "pos": "표현", "ko": "멀리서", "ex": "I see a tornado in the distance.", "tip": "" },
+        { "en": "known as", "say": "known as a twister", "ipa": "", "pos": "표현", "ko": "~로 알려진", "ex": "It is known as a twister.", "tip": "" },
+        { "en": "in a circle", "say": "in a circle", "ipa": "", "pos": "표현", "ko": "원을 그리며", "ex": "The wind spins in a circle.", "tip": "" },
+        { "en": "path", "ipa": "", "pos": "명사", "ko": "길", "ex": "The tornado leaves a long path.", "tip": "" },
+        { "en": "happen", "ipa": "", "pos": "동사", "ko": "발생하다, 일어나다", "ex": "Tornadoes happen quickly.", "tip": "" },
+        { "en": "region", "ipa": "", "pos": "명사", "ko": "지역", "ex": "This region has many tornadoes.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "지구의 운동",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "rotate", "ipa": "", "pos": "동사", "ko": "자전하다, 회전하다", "ex": "The Earth rotates every day.", "tip": "" },
+        { "en": "orbit", "ipa": "", "pos": "동사", "ko": "궤도를 돌다, 공전하다", "ex": "The Earth orbits the sun.", "tip": "" },
+        { "en": "face", "ipa": "", "pos": "동사", "ko": "마주 보다", "ex": "The sun faces one side of the Earth.", "tip": "" },
+        { "en": "turn toward", "say": "turn toward the sun", "ipa": "", "pos": "표현", "ko": "~을/으로 향하다", "ex": "The Earth turns toward the sun.", "tip": "" },
+        { "en": "turn away from", "say": "turn away from the sun", "ipa": "", "pos": "표현", "ko": "~을 등지다, ~에서 멀어지다", "ex": "It turns away from the sun.", "tip": "" },
+        { "en": "lean toward", "say": "lean toward the sun", "ipa": "", "pos": "표현", "ko": "~을 향해 기울다", "ex": "The North Pole leans toward the sun.", "tip": "" },
+        { "en": "seem to", "say": "seem to move", "ipa": "", "pos": "표현", "ko": "~하는 것처럼 보이다", "ex": "The sun seems to move across the sky.", "tip": "seem to + 동사원형" },
+        { "en": "top", "ipa": "", "pos": "명사", "ko": "팽이", "ex": "A top spins like the Earth.", "tip": "" },
+        { "en": "cause", "ipa": "", "pos": "동사", "ko": "야기하다, 원인이 되다", "ex": "This tilt causes the seasons.", "tip": "" },
+        { "en": "look as if", "say": "look as if the sun moves", "ipa": "", "pos": "표현", "ko": "~처럼 보이다", "ex": "It looks as if the sun moves.", "tip": "" },
+        { "en": "while", "ipa": "", "pos": "접속사", "ko": "~하면서, ~하는 동안", "ex": "The Earth spins while it orbits.", "tip": "" },
+        { "en": "lean away from", "say": "lean away from the sun", "ipa": "", "pos": "표현", "ko": "~을 등지며 기울다", "ex": "The North Pole leans away from the sun.", "tip": "" },
+        { "en": "season", "ipa": "", "pos": "명사", "ko": "계절", "ex": "Summer is a warm season.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "태양과 지구",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "universe", "ipa": "", "pos": "명사", "ko": "우주", "ex": "The sun is one star in the universe.", "tip": "" },
+        { "en": "theory", "ipa": "", "pos": "명사", "ko": "이론", "ex": "This is an old theory.", "tip": "" },
+        { "en": "founder", "ipa": "", "pos": "명사", "ko": "창시자", "ex": "He is the founder of the theory.", "tip": "" },
+        { "en": "consider", "ipa": "", "pos": "동사", "ko": "~라고 여기다, 생각하다", "ex": "People consider him a great scientist.", "tip": "" },
+        { "en": "publish", "ipa": "", "pos": "동사", "ko": "출판하다", "ex": "He publishes a book.", "tip": "" },
+        { "en": "accept", "ipa": "", "pos": "동사", "ko": "받아들이다", "ex": "Many people did not accept the idea.", "tip": "" },
+        { "en": "observe", "ipa": "", "pos": "동사", "ko": "관찰하다", "ex": "He observes the night sky.", "tip": "" },
+        { "en": "for years", "say": "for years", "ipa": "", "pos": "표현", "ko": "수년 동안", "ex": "He studies the sky for years.", "tip": "" },
+        { "en": "solar system", "ipa": "", "pos": "표현", "ko": "태양계", "ex": "The Earth is in the solar system.", "tip": "" },
+        { "en": "right", "ipa": "", "pos": "형용사", "ko": "옳은", "ex": "His theory was right.", "tip": "반대말: wrong" },
+        { "en": "modern", "ipa": "", "pos": "형용사", "ko": "현대의", "ex": "Modern science tells us it is true.", "tip": "" },
+        { "en": "astronomy", "ipa": "", "pos": "명사", "ko": "천문학", "ex": "Astronomy is the study of stars.", "tip": "" },
+        { "en": "heliocentric", "ipa": "", "pos": "형용사", "ko": "태양을 중심으로 하는", "ex": "The heliocentric idea puts the sun in the center.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "첫 번째 추수감사절",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "holiday", "ipa": "", "pos": "명사", "ko": "명절, 휴일", "ex": "Thanksgiving is a holiday in the U.S.", "tip": "" },
+        { "en": "tradition", "ipa": "", "pos": "명사", "ko": "전통", "ex": "It is a tradition in many homes.", "tip": "" },
+        { "en": "religion", "ipa": "", "pos": "명사", "ko": "종교", "ex": "People came for freedom of religion.", "tip": "" },
+        { "en": "tribe", "ipa": "", "pos": "명사", "ko": "부족", "ex": "The tribe lives near the sea.", "tip": "" },
+        { "en": "harvest", "ipa": "", "pos": "명사", "ko": "수확", "ex": "The harvest was good that year.", "tip": "" },
+        { "en": "gather together", "say": "gather together", "ipa": "", "pos": "표현", "ko": "(함께) 모이다", "ex": "The people gather together.", "tip": "" },
+        { "en": "Thanksgiving", "ipa": "", "pos": "명사", "ko": "추수감사절", "ex": "We eat turkey on Thanksgiving.", "tip": "" },
+        { "en": "meal", "ipa": "", "pos": "명사", "ko": "식사", "ex": "They share a big meal.", "tip": "" },
+        { "en": "go back to", "say": "go back to 1621", "ipa": "", "pos": "표현", "ko": "~로 거슬러 올라가다", "ex": "The holiday goes back to 1621.", "tip": "" },
+        { "en": "Native Americans", "ipa": "", "pos": "명사", "ko": "아메리카 원주민들", "ex": "Native Americans helped the Pilgrims.", "tip": "" },
+        { "en": "Pilgrim", "ipa": "", "pos": "명사", "ko": "필그림 (영국 청교도)", "ex": "The Pilgrims came by ship.", "tip": "" },
+        { "en": "sail", "ipa": "", "pos": "동사", "ko": "항해하다", "ex": "They sail across the ocean.", "tip": "" },
+        { "en": "invite", "ipa": "", "pos": "동사", "ko": "초대하다", "ex": "The Pilgrims invite Native Americans.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "아프리카의 수확 축제",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "chief", "ipa": "", "pos": "명사", "ko": "추장, 족장", "ex": "The chief leads the tribe.", "tip": "" },
+        { "en": "warrior", "ipa": "", "pos": "명사", "ko": "전사", "ex": "The warrior is brave.", "tip": "" },
+        { "en": "feast", "ipa": "", "pos": "명사", "ko": "잔치", "ex": "There is a big feast.", "tip": "" },
+        { "en": "essential", "ipa": "", "pos": "형용사", "ko": "필수적인", "ex": "Water is essential for life.", "tip": "" },
+        { "en": "celebrate", "ipa": "", "pos": "동사", "ko": "기념하다", "ex": "They celebrate the harvest.", "tip": "" },
+        { "en": "perform", "ipa": "", "pos": "동사", "ko": "공연하다", "ex": "People perform dances.", "tip": "" },
+        { "en": "hold", "ipa": "", "pos": "동사", "ko": "열다, 개최하다", "ex": "The village holds a festival.", "tip": "" },
+        { "en": "local", "ipa": "", "pos": "형용사", "ko": "현지의, 지역의", "ex": "Local people join the feast.", "tip": "" },
+        { "en": "during", "say": "during the festival", "ipa": "", "pos": "전치사", "ko": "~ 동안에", "ex": "There is music during the festival.", "tip": "" },
+        { "en": "crop", "ipa": "", "pos": "명사", "ko": "(수확한) 농작물", "ex": "The crop is good this year.", "tip": "" },
+        { "en": "costume", "ipa": "", "pos": "명사", "ko": "의상", "ex": "They wear colorful costumes.", "tip": "" },
+        { "en": "made of", "say": "made of leaves", "ipa": "", "pos": "표현", "ko": "~으로 만든", "ex": "The costume is made of leaves.", "tip": "" },
+        { "en": "traditional", "ipa": "", "pos": "형용사", "ko": "전통적인", "ex": "They sing traditional songs.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "자석",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "magnetic field", "ipa": "", "pos": "명사", "ko": "자기장", "ex": "A magnet has a magnetic field.", "tip": "" },
+        { "en": "opposite", "ipa": "", "pos": "형용사", "ko": "반대의, 다른 편의", "ex": "Opposite poles attract each other.", "tip": "" },
+        { "en": "needle", "ipa": "", "pos": "명사", "ko": "바늘, 자침", "ex": "The needle points north.", "tip": "" },
+        { "en": "attract", "ipa": "", "pos": "동사", "ko": "끌어당기다", "ex": "Magnets attract iron.", "tip": "반대말: repel" },
+        { "en": "repel", "ipa": "", "pos": "동사", "ko": "밀어내다", "ex": "Two same poles repel each other.", "tip": "반대말: attract" },
+        { "en": "push away", "say": "push away", "ipa": "", "pos": "표현", "ko": "밀어내다", "ex": "The magnets push away from each other.", "tip": "" },
+        { "en": "pull", "ipa": "", "pos": "동사", "ko": "끌어당기다", "ex": "The magnet pulls the nail.", "tip": "" },
+        { "en": "iron", "ipa": "", "pos": "명사", "ko": "철, 쇠", "ex": "The magnet attracts iron.", "tip": "" },
+        { "en": "pole", "ipa": "", "pos": "명사", "ko": "극", "ex": "Every magnet has two poles.", "tip": "" },
+        { "en": "refrigerator", "ipa": "", "pos": "명사", "ko": "냉장고", "ex": "The magnets are on the refrigerator.", "tip": "" },
+        { "en": "compass", "ipa": "", "pos": "명사", "ko": "나침반", "ex": "A compass uses a magnet.", "tip": "" },
+        { "en": "store", "ipa": "", "pos": "동사", "ko": "저장하다", "ex": "The card stores information with a magnet.", "tip": "" },
+        { "en": "useful", "ipa": "", "pos": "형용사", "ko": "유용한", "ex": "Magnets are useful.", "tip": "" }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "어제와 오늘의 기술",
+      "note": "핵심 단어",
+      "items": [
+        { "en": "technology", "ipa": "", "pos": "명사", "ko": "기술", "ex": "Technology changes our lives.", "tip": "" },
+        { "en": "self-driving car", "ipa": "", "pos": "명사", "ko": "자율주행차", "ex": "A self-driving car has no driver.", "tip": "" },
+        { "en": "satellite", "ipa": "", "pos": "명사", "ko": "인공위성", "ex": "A satellite sends pictures from space.", "tip": "" },
+        { "en": "robotic arm", "ipa": "", "pos": "표현", "ko": "로봇 팔", "ex": "A robotic arm helps the doctor.", "tip": "" },
+        { "en": "robot vacuum cleaner", "ipa": "", "pos": "표현", "ko": "로봇 진공 청소기", "ex": "The robot vacuum cleaner cleans the floor.", "tip": "" },
+        { "en": "surgery", "ipa": "", "pos": "명사", "ko": "수술", "ex": "The robot helps in surgery.", "tip": "" },
+        { "en": "wagon", "ipa": "", "pos": "명사", "ko": "마차", "ex": "Long ago, people used wagons.", "tip": "" },
+        { "en": "GPS", "ipa": "", "pos": "명사", "ko": "위치 확인 시스템", "ex": "GPS tells us where we are.", "tip": "" },
+        { "en": "navigation", "ipa": "", "pos": "명사", "ko": "내비게이션, 운항", "ex": "GPS helps with navigation.", "tip": "" },
+        { "en": "get lost", "say": "get lost", "ipa": "", "pos": "표현", "ko": "길을 잃다", "ex": "You do not get lost with GPS.", "tip": "" },
+        { "en": "more and more", "say": "more and more people", "ipa": "", "pos": "표현", "ko": "더욱더, 갈수록 더", "ex": "More and more people use robots.", "tip": "" },
+        { "en": "tiny", "ipa": "", "pos": "형용사", "ko": "아주 작은", "ex": "The robot is tiny.", "tip": "반대말: huge" },
+        { "en": "emotion", "ipa": "", "pos": "명사", "ko": "감정", "ex": "A robot has no emotion.", "tip": "" }
+      ]
+    }
+  ]
+}

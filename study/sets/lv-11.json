@@ -1,0 +1,866 @@
+{
+ "id": "lv-11",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "이것은 꽃인가요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "rainforest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(열대) 우림",
+     "ex": "Kelly’s family visits the Malaysian rainforest.",
+     "tip": ""
+    },
+    {
+     "en": "guide",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "안내인, 가이드",
+     "ex": "A guide goes with them.",
+     "tip": ""
+    },
+    {
+     "en": "in front of",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~앞쪽에, 앞에",
+     "ex": "Kelly stops in front of a white and pink flower.",
+     "tip": ""
+    },
+    {
+     "en": "mantis",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사마귀",
+     "ex": "It’s an orchid mantis.",
+     "tip": ""
+    },
+    {
+     "en": "catch",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잡다",
+     "ex": "The mantis catches the butterfly and eats it.",
+     "tip": ""
+    },
+    {
+     "en": "flying insects",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "날아다니는 곤충류",
+     "ex": "The mantis eats flying insects.",
+     "tip": ""
+    },
+    {
+     "en": "female",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "암컷",
+     "ex": "Sometimes, hungry females eat the males.",
+     "tip": ""
+    },
+    {
+     "en": "parents",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "부모",
+     "ex": "Kelly runs to her parents.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "모기들을 조심해요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "mosquito",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "모기",
+     "ex": "Mosquitoes are very dangerous.",
+     "tip": ""
+    },
+    {
+     "en": "bite",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(곤충 등이) 물다",
+     "ex": "And only females bite!",
+     "tip": ""
+    },
+    {
+     "en": "smell",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "냄새를 맡다",
+     "ex": "They smell our breath and sweat!",
+     "tip": ""
+    },
+    {
+     "en": "sweat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "땀",
+     "ex": "When we exercise, we sweat.",
+     "tip": ""
+    },
+    {
+     "en": "exercise",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "운동하다",
+     "ex": "When we exercise, we sweat.",
+     "tip": ""
+    },
+    {
+     "en": "breathe out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "숨을 내쉬다",
+     "ex": "We breathe out more air.",
+     "tip": ""
+    },
+    {
+     "en": "blood",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "피, 혈액",
+     "ex": "They take our blood.",
+     "tip": ""
+    },
+    {
+     "en": "adult",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "성인, 어른",
+     "ex": "And children sweat more than adults.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "월드컵 유니폼들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "country",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "국가, 나라",
+     "ex": "How about your country?",
+     "tip": ""
+    },
+    {
+     "en": "uniform",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "제복, 유니폼",
+     "ex": "The players of the Netherlands wear orange uniforms.",
+     "tip": ""
+    },
+    {
+     "en": "wear",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "입고 있다",
+     "ex": "Brazilian players wear their flag colors.",
+     "tip": ""
+    },
+    {
+     "en": "flag",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기, 깃발",
+     "ex": "Brazilian players wear their flag colors.",
+     "tip": ""
+    },
+    {
+     "en": "jersey",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(운동 경기용) 셔츠",
+     "ex": "They wear a green and yellow jersey with blue shorts.",
+     "tip": ""
+    },
+    {
+     "en": "national flower",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "국화, 나라꽃",
+     "ex": "The yellow is for Australia’s national flower.",
+     "tip": ""
+    },
+    {
+     "en": "nature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자연",
+     "ex": "The green is for Australia’s nature.",
+     "tip": ""
+    },
+    {
+     "en": "royal family",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "왕실, 황족",
+     "ex": "The orange is the color of the Dutch royal family.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "암벽 등반은 재미있어요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "monkey bars",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "정글짐",
+     "ex": "Are the monkey bars at the playground not fun anymore?",
+     "tip": ""
+    },
+    {
+     "en": "rock climbing",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "암벽 등반",
+     "ex": "Rock climbing is safe.",
+     "tip": ""
+    },
+    {
+     "en": "climbing wall",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "암벽 등반 인공 벽",
+     "ex": "The climbing wall is very high.",
+     "tip": ""
+    },
+    {
+     "en": "choose",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "선택하다",
+     "ex": "You carefully choose some rocks.",
+     "tip": ""
+    },
+    {
+     "en": "fall",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "떨어지다",
+     "ex": "You try not to fall.",
+     "tip": ""
+    },
+    {
+     "en": "stay focused",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "집중하다",
+     "ex": "You stay focused and calm.",
+     "tip": ""
+    },
+    {
+     "en": "safety belt",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "안전 벨트",
+     "ex": "A safety belt and rope keep you from falling!",
+     "tip": ""
+    },
+    {
+     "en": "rope",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "밧줄, 로프",
+     "ex": "A safety belt and rope keep you from falling!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "욱하는 성미가 있는 물고기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "popular",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "인기 있는",
+     "ex": "Flowerhorns are becoming popular as pets.",
+     "tip": ""
+    },
+    {
+     "en": "pet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "애완동물",
+     "ex": "Flowerhorns are becoming popular as pets.",
+     "tip": ""
+    },
+    {
+     "en": "aquarium",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수족관",
+     "ex": "A flowerhorn lives only in an aquarium.",
+     "tip": ""
+    },
+    {
+     "en": "vivid color",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "선명한 색상",
+     "ex": "It has vivid colors like red, orange, and yellow.",
+     "tip": ""
+    },
+    {
+     "en": "hot-tempered",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "욱하는 성미가 있는",
+     "ex": "But a flowerhorn is hot-tempered.",
+     "tip": ""
+    },
+    {
+     "en": "fight",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "싸우다",
+     "ex": "It likes to fight!",
+     "tip": ""
+    },
+    {
+     "en": "finger",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "손가락",
+     "ex": "The flowerhorn will follow your finger and bite it!",
+     "tip": ""
+    },
+    {
+     "en": "follow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "따라가다",
+     "ex": "The flowerhorn will follow your finger and bite it!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "파이퍼, 공항 개",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "airport",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공항",
+     "ex": "He works at an airport in Michigan, USA.",
+     "tip": ""
+    },
+    {
+     "en": "herd",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(짐승을) 몰다",
+     "ex": "Border collies are very good at herding animals.",
+     "tip": ""
+    },
+    {
+     "en": "chase",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "쫓아내다, 쫓아버리다",
+     "ex": "Piper chases wild animals away from planes and runways.",
+     "tip": ""
+    },
+    {
+     "en": "runway",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "활주로",
+     "ex": "Piper chases wild animals away from planes and runways.",
+     "tip": ""
+    },
+    {
+     "en": "safety glasses",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "보안경",
+     "ex": "When Piper works, he wears safety glasses, earmuffs, and a vest.",
+     "tip": ""
+    },
+    {
+     "en": "vest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조끼",
+     "ex": "When Piper works, he wears safety glasses, earmuffs, and a vest.",
+     "tip": ""
+    },
+    {
+     "en": "owner",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주인, 소유주",
+     "ex": "Piper’s owner and trainer, Brian Edwards, works with Piper.",
+     "tip": ""
+    },
+    {
+     "en": "talent",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재주, 재능",
+     "ex": "He found Piper’s talent when Piper was seven.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "네가 데이비드를 구했구나!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sandwich",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "샌드위치",
+     "ex": "They were eating sandwiches.",
+     "tip": ""
+    },
+    {
+     "en": "face",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "얼굴",
+     "ex": "His face turned red.",
+     "tip": ""
+    },
+    {
+     "en": "turn red",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "빨개지다",
+     "ex": "His face turned red.",
+     "tip": ""
+    },
+    {
+     "en": "throat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목구멍",
+     "ex": "My throat hurts when I talk.",
+     "tip": ""
+    },
+    {
+     "en": "hit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "때리다, 치다",
+     "ex": "He hit the ball over the wall.",
+     "tip": ""
+    },
+    {
+     "en": "back",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "등",
+     "ex": "My back hurts after sitting all day.",
+     "tip": ""
+    },
+    {
+     "en": "save",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "구하다",
+     "ex": "You saved David, Julie!",
+     "tip": ""
+    },
+    {
+     "en": "first aid",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "응급 처치",
+     "ex": "I learned first aid at school!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "희망 비누 덕분에",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "die",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "죽다, 사망하다",
+     "ex": "Many children in South Africa die every year.",
+     "tip": ""
+    },
+    {
+     "en": "get sick",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "병이 나다, 아프다",
+     "ex": "They get sick because they have dirty water and food.",
+     "tip": ""
+    },
+    {
+     "en": "dirty",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "더러운",
+     "ex": "They also get sick because they eat with dirty hands.",
+     "tip": ""
+    },
+    {
+     "en": "wash",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "씻다",
+     "ex": "They wash their hands more often than before!",
+     "tip": ""
+    },
+    {
+     "en": "have an idea",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "생각이 있다",
+     "ex": "They had an idea for them.",
+     "tip": ""
+    },
+    {
+     "en": "soap",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "비누",
+     "ex": "That was Hope Soap!",
+     "tip": ""
+    },
+    {
+     "en": "toy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "장난감",
+     "ex": "It has a small toy inside.",
+     "tip": ""
+    },
+    {
+     "en": "become healthy",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "건강하게 되다",
+     "ex": "If you exercise every day, you become healthy.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "마무드 가족과의 저녁 식사",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "invite",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "초대하다",
+     "ex": "My friend Mahmoud invited me to his family dinner.",
+     "tip": ""
+    },
+    {
+     "en": "family dinner",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가족 저녁 식사",
+     "ex": "My friend Mahmoud invited me to his family dinner.",
+     "tip": ""
+    },
+    {
+     "en": "taste",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "맛이 ~하다",
+     "ex": "How does it taste?",
+     "tip": ""
+    },
+    {
+     "en": "thumbs-up sign",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "엄지손가락을 세우는 손짓",
+     "ex": "So, I gave the thumbs-up sign.",
+     "tip": ""
+    },
+    {
+     "en": "rude",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무례한",
+     "ex": "That means something rude in Iraq.",
+     "tip": ""
+    },
+    {
+     "en": "grab",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "붙잡다, 움켜쥐다",
+     "ex": "I grabbed some kebab with my left hand.",
+     "tip": ""
+    },
+    {
+     "en": "left hand",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "왼손",
+     "ex": "We think the left hand is dirty.",
+     "tip": ""
+    },
+    {
+     "en": "right hand",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "오른손",
+     "ex": "Write your name with your right hand.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "크리스마스 악마",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "demon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "악마",
+     "ex": "Krampus is the Christmas demon.",
+     "tip": ""
+    },
+    {
+     "en": "hairy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "털이 많은",
+     "ex": "He is a scary, hairy beast with two horns.",
+     "tip": ""
+    },
+    {
+     "en": "beast",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "짐승, 야수",
+     "ex": "He is a scary, hairy beast with two horns.",
+     "tip": ""
+    },
+    {
+     "en": "horn",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뿔",
+     "ex": "He is a scary, hairy beast with two horns.",
+     "tip": ""
+    },
+    {
+     "en": "naughty",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "버릇없는, 말을 안 듣는",
+     "ex": "But, Krampus puts naughty children in a basket.",
+     "tip": ""
+    },
+    {
+     "en": "basket",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "바구니",
+     "ex": "But, Krampus puts naughty children in a basket.",
+     "tip": ""
+    },
+    {
+     "en": "costume",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "의상, 분장",
+     "ex": "Many people wear Krampus costumes.",
+     "tip": ""
+    },
+    {
+     "en": "parade",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "행진하다, 퍼레이드를 하다",
+     "ex": "They parade through the streets.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "눈물에 대한 모든 것",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "tear",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "눈물",
+     "ex": "Tears show our feelings.",
+     "tip": ""
+    },
+    {
+     "en": "laugh",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "웃다",
+     "ex": "Our eyes also make tears when we laugh.",
+     "tip": ""
+    },
+    {
+     "en": "protect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보호하다, 지키다",
+     "ex": "They also protect our eyes.",
+     "tip": ""
+    },
+    {
+     "en": "blink",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "눈을 깜박이다",
+     "ex": "We blink our eyes a lot.",
+     "tip": ""
+    },
+    {
+     "en": "spread",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "퍼지다",
+     "ex": "When we blink, tears spread in our eyes.",
+     "tip": ""
+    },
+    {
+     "en": "wet",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "젖은, 축축한",
+     "ex": "They keep our eyes wet and clean.",
+     "tip": ""
+    },
+    {
+     "en": "dust",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "먼지",
+     "ex": "We sometimes get dust in our eyes.",
+     "tip": ""
+    },
+    {
+     "en": "relax",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "안심[진정]하다",
+     "ex": "These tears help us relax.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "차가운 유리컵 위의 물방울들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "icy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "얼음같이 찬",
+     "ex": "There is a glass of icy water on the table.",
+     "tip": ""
+    },
+    {
+     "en": "tiny",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "아주 작은",
+     "ex": "Soon, you can see tiny water drops on the cold glass.",
+     "tip": ""
+    },
+    {
+     "en": "water drop",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "물방울",
+     "ex": "The water drops come from the air.",
+     "tip": ""
+    },
+    {
+     "en": "cool",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "시원한",
+     "ex": "That is because the warm air meets the cool mirror.",
+     "tip": ""
+    },
+    {
+     "en": "mirror",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거울",
+     "ex": "Look at the mirror after a shower.",
+     "tip": ""
+    },
+    {
+     "en": "be covered with",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~로 뒤덮이다",
+     "ex": "The mirror is covered with very small water drops.",
+     "tip": ""
+    },
+    {
+     "en": "warm",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "따뜻한",
+     "ex": "That is because the warm air meets the cool mirror.",
+     "tip": ""
+    },
+    {
+     "en": "find",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "찾다",
+     "ex": "You can find them easily!",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

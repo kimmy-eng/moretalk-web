@@ -1,0 +1,694 @@
+{
+  "id": "snd-11",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "🔤",
+  "soft": "var(--mint-soft)",
+  "tag": "Phonics Unit 1~9",
+  "title": "파닉스 핵심 단어 (Unit 1~9)",
+  "short": "파닉스 단어 8",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "Aa · Bb · Cc 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "ant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개미",
+          "ex": "An ant is on the cake.",
+          "tip": ""
+        },
+        {
+          "en": "alligator",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "악어",
+          "ex": "The alligator is in the water.",
+          "tip": ""
+        },
+        {
+          "en": "apple",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사과",
+          "ex": "I eat an apple every day.",
+          "tip": ""
+        },
+        {
+          "en": "ball",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "공",
+          "ex": "Throw the ball to me.",
+          "tip": ""
+        },
+        {
+          "en": "book",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책",
+          "ex": "This book is fun.",
+          "tip": ""
+        },
+        {
+          "en": "bear",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곰",
+          "ex": "The bear is big and brown.",
+          "tip": ""
+        },
+        {
+          "en": "car",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자동차",
+          "ex": "My dad washes the car.",
+          "tip": ""
+        },
+        {
+          "en": "cow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소",
+          "ex": "The cow is on the farm.",
+          "tip": ""
+        },
+        {
+          "en": "cat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고양이",
+          "ex": "The cat is on the bed.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "Dd · Ee · Ff 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "door",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문",
+          "ex": "Open the door, please.",
+          "tip": ""
+        },
+        {
+          "en": "dog",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개",
+          "ex": "My dog likes to run.",
+          "tip": ""
+        },
+        {
+          "en": "desk",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "책상",
+          "ex": "My books are on the desk.",
+          "tip": ""
+        },
+        {
+          "en": "egg",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "달걀",
+          "ex": "I eat an egg for breakfast.",
+          "tip": ""
+        },
+        {
+          "en": "elephant",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "코끼리",
+          "ex": "The elephant has a long nose.",
+          "tip": ""
+        },
+        {
+          "en": "elbow",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "팔꿈치",
+          "ex": "My elbow is on the desk.",
+          "tip": ""
+        },
+        {
+          "en": "fish",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물고기",
+          "ex": "A fish lives in water.",
+          "tip": ""
+        },
+        {
+          "en": "five",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "5, 다섯",
+          "ex": "I have five apples.",
+          "tip": ""
+        },
+        {
+          "en": "fox",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여우",
+          "ex": "The fox runs into the woods.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "Gg · Hh · Ii 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "green",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "녹색의, 녹색",
+          "ex": "The leaf is green.",
+          "tip": ""
+        },
+        {
+          "en": "girl",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "소녀",
+          "ex": "The girl sings well.",
+          "tip": ""
+        },
+        {
+          "en": "gorilla",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "고릴라",
+          "ex": "The gorilla is very strong.",
+          "tip": ""
+        },
+        {
+          "en": "hat",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모자",
+          "ex": "My hat is on the chair.",
+          "tip": ""
+        },
+        {
+          "en": "hand",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "손",
+          "ex": "Wash your hand, please.",
+          "tip": ""
+        },
+        {
+          "en": "house",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "집",
+          "ex": "My house is small.",
+          "tip": ""
+        },
+        {
+          "en": "igloo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이글루",
+          "ex": "The igloo is made of ice.",
+          "tip": ""
+        },
+        {
+          "en": "insect",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "곤충",
+          "ex": "An insect is on the leaf.",
+          "tip": ""
+        },
+        {
+          "en": "iguana",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "이구아나",
+          "ex": "The iguana sits on a rock.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "Jj · Kk · Ll 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "jet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "제트기",
+          "ex": "The jet flies very fast.",
+          "tip": ""
+        },
+        {
+          "en": "jam",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잼",
+          "ex": "I put jam on my bread.",
+          "tip": ""
+        },
+        {
+          "en": "jacket",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "재킷",
+          "ex": "My jacket is blue.",
+          "tip": ""
+        },
+        {
+          "en": "kangaroo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "캥거루",
+          "ex": "The kangaroo can hop.",
+          "tip": ""
+        },
+        {
+          "en": "kid",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "아이",
+          "ex": "The kid plays with a ball.",
+          "tip": ""
+        },
+        {
+          "en": "king",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "왕",
+          "ex": "The king has a crown.",
+          "tip": ""
+        },
+        {
+          "en": "lamp",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "램프",
+          "ex": "Turn on the lamp.",
+          "tip": ""
+        },
+        {
+          "en": "lion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사자",
+          "ex": "The lion has a big head.",
+          "tip": ""
+        },
+        {
+          "en": "leaf",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "잎",
+          "ex": "A leaf falls from the tree.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "Mm · Nn · Oo 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "monster",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "괴물",
+          "ex": "The monster has big eyes.",
+          "tip": ""
+        },
+        {
+          "en": "mouse",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쥐",
+          "ex": "A mouse runs under the bed.",
+          "tip": ""
+        },
+        {
+          "en": "map",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지도",
+          "ex": "The map is on the wall.",
+          "tip": ""
+        },
+        {
+          "en": "nest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "둥지",
+          "ex": "A bird is in the nest.",
+          "tip": ""
+        },
+        {
+          "en": "nut",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "견과",
+          "ex": "A squirrel eats a nut.",
+          "tip": ""
+        },
+        {
+          "en": "neck",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "목",
+          "ex": "My neck is cold.",
+          "tip": ""
+        },
+        {
+          "en": "ox",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "황소",
+          "ex": "The ox pulls the cart.",
+          "tip": ""
+        },
+        {
+          "en": "octopus",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "문어",
+          "ex": "The octopus has eight arms.",
+          "tip": ""
+        },
+        {
+          "en": "ostrich",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "타조",
+          "ex": "The ostrich runs very fast.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "Pp · Qq · Rr 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "pen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "펜",
+          "ex": "This pen is blue.",
+          "tip": ""
+        },
+        {
+          "en": "pig",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돼지",
+          "ex": "The pig is very fat.",
+          "tip": ""
+        },
+        {
+          "en": "pizza",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "피자",
+          "ex": "We eat pizza on Friday.",
+          "tip": ""
+        },
+        {
+          "en": "question",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "질문",
+          "ex": "I have a question.",
+          "tip": ""
+        },
+        {
+          "en": "queen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여왕",
+          "ex": "The queen has a crown.",
+          "tip": ""
+        },
+        {
+          "en": "quiet",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "조용한",
+          "ex": "The room is quiet.",
+          "tip": ""
+        },
+        {
+          "en": "robot",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "로봇",
+          "ex": "The robot can walk.",
+          "tip": ""
+        },
+        {
+          "en": "ring",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "반지",
+          "ex": "She has a gold ring.",
+          "tip": ""
+        },
+        {
+          "en": "rabbit",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "토끼",
+          "ex": "The rabbit eats a carrot.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "Ss · Tt · Uu · Vv 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "sun",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "해, 태양",
+          "ex": "The sun is hot today.",
+          "tip": ""
+        },
+        {
+          "en": "sock",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "양말",
+          "ex": "My sock is wet.",
+          "tip": ""
+        },
+        {
+          "en": "six",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "6, 여섯",
+          "ex": "I have six pencils.",
+          "tip": ""
+        },
+        {
+          "en": "tiger",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호랑이",
+          "ex": "The tiger has black stripes.",
+          "tip": ""
+        },
+        {
+          "en": "tape",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "테이프",
+          "ex": "I fix the box with tape.",
+          "tip": ""
+        },
+        {
+          "en": "tent",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "텐트",
+          "ex": "We sleep in a tent.",
+          "tip": ""
+        },
+        {
+          "en": "up",
+          "ipa": "",
+          "pos": "부사",
+          "ko": "위로",
+          "ex": "Look up at the sky.",
+          "tip": ""
+        },
+        {
+          "en": "under",
+          "ipa": "",
+          "pos": "전치사",
+          "ko": "아래로",
+          "ex": "The cat is under the table.",
+          "tip": ""
+        },
+        {
+          "en": "umbrella",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우산",
+          "ex": "Take an umbrella. It is raining.",
+          "tip": ""
+        },
+        {
+          "en": "van",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "밴",
+          "ex": "The van is white.",
+          "tip": ""
+        },
+        {
+          "en": "vase",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "꽃병",
+          "ex": "The flowers are in the vase.",
+          "tip": ""
+        },
+        {
+          "en": "violin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "바이올린",
+          "ex": "She plays the violin.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "Ww · Xx · Yy · Zz 소리",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "web",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거미줄",
+          "ex": "A spider makes a web.",
+          "tip": ""
+        },
+        {
+          "en": "wolf",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "늑대",
+          "ex": "The wolf runs in the snow.",
+          "tip": ""
+        },
+        {
+          "en": "watch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "시계",
+          "ex": "My watch is new.",
+          "tip": ""
+        },
+        {
+          "en": "box",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "박스",
+          "ex": "The toy is in the box.",
+          "tip": ""
+        },
+        {
+          "en": "fox",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여우",
+          "ex": "A fox is under the tree.",
+          "tip": ""
+        },
+        {
+          "en": "ax",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "도끼",
+          "ex": "He cuts wood with an ax.",
+          "tip": ""
+        },
+        {
+          "en": "yo-yo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요요",
+          "ex": "I play with my yo-yo.",
+          "tip": ""
+        },
+        {
+          "en": "yacht",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "요트",
+          "ex": "The yacht is at the sea.",
+          "tip": ""
+        },
+        {
+          "en": "yellow",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "노란색의, 노랑",
+          "ex": "The sun is yellow.",
+          "tip": ""
+        },
+        {
+          "en": "zebra",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "얼룩말",
+          "ex": "A zebra has black and white stripes.",
+          "tip": ""
+        },
+        {
+          "en": "zero",
+          "ipa": "",
+          "pos": "수사",
+          "ko": "0, 영",
+          "ex": "I have zero candies.",
+          "tip": ""
+        },
+        {
+          "en": "zoo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동물원",
+          "ex": "We see lions at the zoo.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}

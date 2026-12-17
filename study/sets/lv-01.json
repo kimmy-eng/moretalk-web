@@ -1,0 +1,674 @@
+{
+ "id": "lv-01",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "안녕!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "hello",
+     "ipa": "",
+     "pos": "감탄사",
+     "ko": "안녕",
+     "ex": "Hello, my name is Minsu.",
+     "tip": ""
+    },
+    {
+     "en": "friend",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "친구",
+     "ex": "Tom is my best friend.",
+     "tip": ""
+    },
+    {
+     "en": "monkey",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "원숭이",
+     "ex": "The monkey is in the tree.",
+     "tip": ""
+    },
+    {
+     "en": "tiger",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "호랑이",
+     "ex": "The tiger is very big.",
+     "tip": ""
+    },
+    {
+     "en": "lion",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사자",
+     "ex": "The lion runs very fast.",
+     "tip": ""
+    },
+    {
+     "en": "giraffe",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기린",
+     "ex": "The giraffe has a long neck.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "나의 가족",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "dad",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "아빠",
+     "ex": "This is my dad.",
+     "tip": ""
+    },
+    {
+     "en": "mom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "엄마",
+     "ex": "This is my mom.",
+     "tip": ""
+    },
+    {
+     "en": "brother",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "형, 오빠, 남동생",
+     "ex": "This is my brother.",
+     "tip": ""
+    },
+    {
+     "en": "sister",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "언니, 누나, 여동생",
+     "ex": "This is my sister.",
+     "tip": ""
+    },
+    {
+     "en": "me",
+     "ipa": "",
+     "pos": "대명사",
+     "ko": "나(를)",
+     "ex": "And this is me.",
+     "tip": ""
+    },
+    {
+     "en": "family",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가족",
+     "ex": "This is my family.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "나의 개",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "walk",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "걷다",
+     "ex": "I walk to school every day.",
+     "tip": ""
+    },
+    {
+     "en": "run",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "뛰다",
+     "ex": "We run in the park.",
+     "tip": ""
+    },
+    {
+     "en": "jump",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "점프하다",
+     "ex": "The cat can jump high.",
+     "tip": ""
+    },
+    {
+     "en": "dance",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "춤을 추다",
+     "ex": "Spot can sing and dance.",
+     "tip": ""
+    },
+    {
+     "en": "talk",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "말하다",
+     "ex": "I talk to my mom every day.",
+     "tip": ""
+    },
+    {
+     "en": "robot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "로봇",
+     "ex": "Spot is a robot dog.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "하나는 너를 위해",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "share",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "나누다, 함께 쓰다",
+     "ex": "We share a pizza.",
+     "tip": ""
+    },
+    {
+     "en": "cookie",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "쿠키",
+     "ex": "I want a chocolate cookie.",
+     "tip": ""
+    },
+    {
+     "en": "toy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "장난감",
+     "ex": "This toy is my favorite.",
+     "tip": ""
+    },
+    {
+     "en": "umbrella",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우산",
+     "ex": "We share an umbrella.",
+     "tip": ""
+    },
+    {
+     "en": "for you",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "너를 위한; 너를 위해",
+     "ex": "For you and for me.",
+     "tip": ""
+    },
+    {
+     "en": "for me",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "나를 위한; 나를 위해",
+     "ex": "For you and for me.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "보세요! 색깔들!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "red",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "빨간; 빨간색",
+     "ex": "My bag is red.",
+     "tip": ""
+    },
+    {
+     "en": "blue",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "파란; 파란색",
+     "ex": "The sky is blue today.",
+     "tip": ""
+    },
+    {
+     "en": "yellow",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "노란; 노란색",
+     "ex": "I have a yellow ball.",
+     "tip": ""
+    },
+    {
+     "en": "color",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "색, 색깔",
+     "ex": "Look at the colors.",
+     "tip": ""
+    },
+    {
+     "en": "fish",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "물고기",
+     "ex": "Look at the fish.",
+     "tip": ""
+    },
+    {
+     "en": "rainbow",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "무지개",
+     "ex": "Look at the rainbow in the sky!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "형형색색의 정원",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "bird",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "새",
+     "ex": "I see a bird.",
+     "tip": ""
+    },
+    {
+     "en": "butterfly",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "나비",
+     "ex": "I see a butterfly.",
+     "tip": ""
+    },
+    {
+     "en": "flower",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "꽃",
+     "ex": "I see a flower.",
+     "tip": ""
+    },
+    {
+     "en": "tree",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "나무",
+     "ex": "I see a tree.",
+     "tip": ""
+    },
+    {
+     "en": "garden",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "정원",
+     "ex": "I see a colorful garden.",
+     "tip": ""
+    },
+    {
+     "en": "colorful",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "형형색색의, 다채로운",
+     "ex": "I see a colorful garden.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "동물원에서",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "elephant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "코끼리",
+     "ex": "Look at the elephant.",
+     "tip": ""
+    },
+    {
+     "en": "panda",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "판다",
+     "ex": "Look at the panda.",
+     "tip": ""
+    },
+    {
+     "en": "big",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(크기가) 큰",
+     "ex": "It is very big.",
+     "tip": ""
+    },
+    {
+     "en": "small",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(크기가) 작은",
+     "ex": "It is very small.",
+     "tip": ""
+    },
+    {
+     "en": "tall",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(키가) 큰",
+     "ex": "It is very tall.",
+     "tip": ""
+    },
+    {
+     "en": "cute",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "귀여운",
+     "ex": "It is very cute.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "작고 큰",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "balloon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "풍선, 열기구 풍선",
+     "ex": "That balloon is big.",
+     "tip": ""
+    },
+    {
+     "en": "truck",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "트럭",
+     "ex": "That truck is big.",
+     "tip": ""
+    },
+    {
+     "en": "puppy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "강아지",
+     "ex": "This puppy is little.",
+     "tip": ""
+    },
+    {
+     "en": "little",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(크기가) 작은, 어린",
+     "ex": "This truck is little.",
+     "tip": ""
+    },
+    {
+     "en": "this",
+     "ipa": "",
+     "pos": "대명사",
+     "ko": "이; 이것",
+     "ex": "This house is little.",
+     "tip": ""
+    },
+    {
+     "en": "that",
+     "ipa": "",
+     "pos": "대명사",
+     "ko": "저; 저것",
+     "ex": "That dog is BIG!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "나는 누굴까요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "eye",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "눈",
+     "ex": "I have one eye.",
+     "tip": ""
+    },
+    {
+     "en": "nose",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "코",
+     "ex": "I have no noses.",
+     "tip": ""
+    },
+    {
+     "en": "mouth",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "입",
+     "ex": "I have one mouth.",
+     "tip": ""
+    },
+    {
+     "en": "hand",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "손",
+     "ex": "I have two hands.",
+     "tip": ""
+    },
+    {
+     "en": "arm",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "팔",
+     "ex": "I have no arms.",
+     "tip": ""
+    },
+    {
+     "en": "leg",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "다리",
+     "ex": "I have no legs.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "당신은 어떻게 보나요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "see",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보다",
+     "ex": "You see a flower.",
+     "tip": ""
+    },
+    {
+     "en": "hear",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "듣다",
+     "ex": "You hear with your ears.",
+     "tip": ""
+    },
+    {
+     "en": "smell",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "냄새 맡다; 냄새가 나다",
+     "ex": "You smell with your nose.",
+     "tip": ""
+    },
+    {
+     "en": "taste",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "맛보다; ~맛이 나다",
+     "ex": "You taste with your mouth.",
+     "tip": ""
+    },
+    {
+     "en": "touch",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "만지다",
+     "ex": "You touch your dog.",
+     "tip": ""
+    },
+    {
+     "en": "ears",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "귀",
+     "ex": "You hear with your ears.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "나의 새로운 양말",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "four",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "4, 넷",
+     "ex": "I have four new socks.",
+     "tip": ""
+    },
+    {
+     "en": "six",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "6, 여섯",
+     "ex": "I have six blue socks.",
+     "tip": ""
+    },
+    {
+     "en": "eight",
+     "ipa": "",
+     "pos": "수사",
+     "ko": "8, 여덟",
+     "ex": "I have eight yellow socks.",
+     "tip": ""
+    },
+    {
+     "en": "lots of",
+     "ipa": "",
+     "pos": "한정사",
+     "ko": "많은",
+     "ex": "Lots of new socks!",
+     "tip": ""
+    },
+    {
+     "en": "sock",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "양말",
+     "ex": "Do you see my socks?",
+     "tip": ""
+    },
+    {
+     "en": "new",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "새, 새로운",
+     "ex": "I have two new socks.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "이것은 무엇일까?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "shadow",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "그림자",
+     "ex": "Look at the shadow.",
+     "tip": ""
+    },
+    {
+     "en": "wolf",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "늑대",
+     "ex": "Oh, it’s a wolf.",
+     "tip": ""
+    },
+    {
+     "en": "rabbit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "토끼",
+     "ex": "The rabbit has long ears.",
+     "tip": ""
+    },
+    {
+     "en": "good",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "좋은, 착한",
+     "ex": "She is a good friend.",
+     "tip": ""
+    },
+    {
+     "en": "right",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "옳은, 맞는",
+     "ex": "Your answer is right.",
+     "tip": ""
+    },
+    {
+     "en": "wrong",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "틀린, 잘못된",
+     "ex": "This is the wrong number.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

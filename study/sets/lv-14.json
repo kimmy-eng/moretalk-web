@@ -1,0 +1,1058 @@
+{
+ "id": "lv-14",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "토끼섬",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "ferry",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "여객선, 페리",
+     "ex": "Becky shouts on a ferry.",
+     "tip": ""
+    },
+    {
+     "en": "island",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "섬",
+     "ex": "We are finally going to Rabbit Island!",
+     "tip": ""
+    },
+    {
+     "en": "pet",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "어루만지다",
+     "ex": "She pets some rabbits.",
+     "tip": ""
+    },
+    {
+     "en": "empty",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "비어 있는, 빈",
+     "ex": "They see an old, empty building.",
+     "tip": ""
+    },
+    {
+     "en": "spooky",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "으스스한",
+     "ex": "The old house looks spooky at night.",
+     "tip": ""
+    },
+    {
+     "en": "military facility",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "군사시설",
+     "ex": "The island has a military facility.",
+     "tip": ""
+    },
+    {
+     "en": "travel brochure",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "여행안내 책자",
+     "ex": "Becky’s mom opens her travel brochure.",
+     "tip": ""
+    },
+    {
+     "en": "poisonous",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "독이 있는",
+     "ex": "Japanese scientists tested poisonous gas on rabbits there.",
+     "tip": ""
+    },
+    {
+     "en": "friendly",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "우호적인; 상냥한",
+     "ex": "They are very friendly towards people.",
+     "tip": ""
+    },
+    {
+     "en": "leave",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "남기다",
+     "ex": "Leave your bag here and come in.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "공원 또는 호수?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "tourist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "관광객",
+     "ex": "Green Lake in Austria is a popular place for tourists.",
+     "tip": ""
+    },
+    {
+     "en": "lake",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "호수",
+     "ex": "It turns into a lake!",
+     "tip": ""
+    },
+    {
+     "en": "mountain",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "산",
+     "ex": "Every spring, snow melts from the mountains near the park.",
+     "tip": ""
+    },
+    {
+     "en": "downhill",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "비탈 아래로",
+     "ex": "The snowmelt runs downhill and flows into the park.",
+     "tip": ""
+    },
+    {
+     "en": "flow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "흐르다",
+     "ex": "The snowmelt runs downhill and flows into the park.",
+     "tip": ""
+    },
+    {
+     "en": "become flooded",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "물에 잠기다",
+     "ex": "Then, the park becomes flooded.",
+     "tip": ""
+    },
+    {
+     "en": "path",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "작은 길, 오솔길",
+     "ex": "Trees, paths, and benches are under water.",
+     "tip": ""
+    },
+    {
+     "en": "surface",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(사물의) 표면",
+     "ex": "People can even see the underwater park from its surface.",
+     "tip": ""
+    },
+    {
+     "en": "clear",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "투명한, 맑은",
+     "ex": "The water is also very clean and clear.",
+     "tip": ""
+    },
+    {
+     "en": "allow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "허락[허용]하다",
+     "ex": "But now, water activities are no longer allowed so its environment can stay clean.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "돌란의 삶이 달라졌어요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "street",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거리",
+     "ex": "Dolan is a famous street artist.",
+     "tip": ""
+    },
+    {
+     "en": "draw",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "그리다",
+     "ex": "Dolan realized he had a talent for drawing.",
+     "tip": ""
+    },
+    {
+     "en": "artist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "화가",
+     "ex": "Dolan is a famous street artist.",
+     "tip": ""
+    },
+    {
+     "en": "homeless",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "노숙자의",
+     "ex": "Surprisingly, he was homeless in the past.",
+     "tip": ""
+    },
+    {
+     "en": "beg for money",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "돈을 구걸하다",
+     "ex": "The man begs for money on the street.",
+     "tip": ""
+    },
+    {
+     "en": "go to jail",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "감옥에 가다",
+     "ex": "Dolan didn’t beg or go to jail anymore.",
+     "tip": ""
+    },
+    {
+     "en": "drawing",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "그림",
+     "ex": "Luckily, many people liked Dolan’s drawings.",
+     "tip": ""
+    },
+    {
+     "en": "success",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "성공",
+     "ex": "The show was a big success.",
+     "tip": ""
+    },
+    {
+     "en": "past",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "과거",
+     "ex": "Surprisingly, he was homeless in the past.",
+     "tip": ""
+    },
+    {
+     "en": "several",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "몇몇의",
+     "ex": "He begged for money on the streets and went to jail several times.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "침팬지들과의 삶",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "chimpanzee",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "침팬지",
+     "ex": "The chimpanzees were afraid of Goodall.",
+     "tip": ""
+    },
+    {
+     "en": "age",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "나이",
+     "ex": "She began her study at the age of 26 in 1960.",
+     "tip": ""
+    },
+    {
+     "en": "afraid",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "두려워[무서워]하는",
+     "ex": "The chimpanzees were afraid of Goodall.",
+     "tip": ""
+    },
+    {
+     "en": "observe",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "관찰하다",
+     "ex": "So they observed each other from far away.",
+     "tip": ""
+    },
+    {
+     "en": "sociable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "사교적인",
+     "ex": "She is sociable and makes friends easily.",
+     "tip": ""
+    },
+    {
+     "en": "discover",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발견하다",
+     "ex": "Goodall discovered many new and interesting things about chimpanzees.",
+     "tip": ""
+    },
+    {
+     "en": "hunt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "사냥하다",
+     "ex": "She watched the chimpanzees hunting and eating meat.",
+     "tip": ""
+    },
+    {
+     "en": "article",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "글, 기사",
+     "ex": "Goodall wrote many articles and books about her experiences with chimpanzees.",
+     "tip": ""
+    },
+    {
+     "en": "feeling",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "감정",
+     "ex": "She observed that the chimpanzees had feelings like humans.",
+     "tip": ""
+    },
+    {
+     "en": "experience",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "경험",
+     "ex": "Goodall wrote many articles and books about her experiences with chimpanzees.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "체육 시간",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "PE",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "체육",
+     "ex": "We have PE class after lunch.",
+     "tip": ""
+    },
+    {
+     "en": "visible",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "눈에 보이는",
+     "ex": "Ultrafine dust is not visible, but it’s very dangerous.",
+     "tip": ""
+    },
+    {
+     "en": "air pollutant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대기 오염물질",
+     "ex": "It’s a kind of air pollutant.",
+     "tip": ""
+    },
+    {
+     "en": "coal-fired",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "석탄 화력의",
+     "ex": "It comes from cars and coal-fired power plants.",
+     "tip": ""
+    },
+    {
+     "en": "power plant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "발전소",
+     "ex": "It comes from cars and coal-fired power plants.",
+     "tip": ""
+    },
+    {
+     "en": "the elderly",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "노인들",
+     "ex": "Children and the elderly should stay indoors.",
+     "tip": ""
+    },
+    {
+     "en": "indoors",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "실내에서",
+     "ex": "Children and the elderly should stay indoors.",
+     "tip": ""
+    },
+    {
+     "en": "purchase",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "구입[구매]하다",
+     "ex": "Some people in China purchase cans of fresh air from Canada.",
+     "tip": ""
+    },
+    {
+     "en": "serious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "심각한",
+     "ex": "His face looked serious.",
+     "tip": ""
+    },
+    {
+     "en": "happen",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "일어나다, 생기다",
+     "ex": "What happened at school today?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "쓰레기로 투표해요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "festival",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "축제",
+     "ex": "Festivals or concerts are exciting events for many people.",
+     "tip": ""
+    },
+    {
+     "en": "concert",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연주회, 콘서트",
+     "ex": "Festivals or concerts are exciting events for many people.",
+     "tip": ""
+    },
+    {
+     "en": "vote",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "투표하다",
+     "ex": "Vote with your trash!",
+     "tip": ""
+    },
+    {
+     "en": "trash bin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "쓰레기통",
+     "ex": "The project team sets up two big clear trash bins on the street.",
+     "tip": ""
+    },
+    {
+     "en": "above",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~보다 위에[위로]",
+     "ex": "They put two statements above them.",
+     "tip": ""
+    },
+    {
+     "en": "plastic bottle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "플라스틱 병",
+     "ex": "They shoot their empty plastic bottles or cups into the bin under the statement.",
+     "tip": ""
+    },
+    {
+     "en": "environment",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(자연) 환경",
+     "ex": "It also helps clean up the environment.",
+     "tip": ""
+    },
+    {
+     "en": "creative",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "창의적인",
+     "ex": "Wecup is an interesting and creative idea.",
+     "tip": ""
+    },
+    {
+     "en": "plan",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "계획하다",
+     "ex": "They planned a special project, Wecup.",
+     "tip": ""
+    },
+    {
+     "en": "statement",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "성명; 의견",
+     "ex": "They put two statements above them.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "윔피키드 다이어리",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "secret",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "비밀",
+     "ex": "Many kids write their secrets in a diary.",
+     "tip": ""
+    },
+    {
+     "en": "diary",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "일기",
+     "ex": "In 2007, Kinney published Diary of a Wimpy Kid.",
+     "tip": ""
+    },
+    {
+     "en": "novel",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "소설",
+     "ex": "It is a realistic comedy novel for children and teenagers.",
+     "tip": ""
+    },
+    {
+     "en": "teenager",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "십대",
+     "ex": "It is a realistic comedy novel for children and teenagers.",
+     "tip": ""
+    },
+    {
+     "en": "cartoon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "만화",
+     "ex": "Kinney wrote the stories and also drew cartoons.",
+     "tip": ""
+    },
+    {
+     "en": "post",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "올리다, 게시하다",
+     "ex": "Kinney first posted his stories for adults on a website in 2004.",
+     "tip": ""
+    },
+    {
+     "en": "website",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "웹사이트",
+     "ex": "Kinney first posted his stories for adults on a website in 2004.",
+     "tip": ""
+    },
+    {
+     "en": "publish",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "출간[발표]하다",
+     "ex": "In 2007, Kinney published Diary of a Wimpy Kid.",
+     "tip": ""
+    },
+    {
+     "en": "realistic",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "사실적인",
+     "ex": "It is a realistic comedy novel for children and teenagers.",
+     "tip": ""
+    },
+    {
+     "en": "bestseller",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "베스트셀러",
+     "ex": "The book became a bestseller in only two weeks.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "전설적인 바다 괴물",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "legendary",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "전설적인",
+     "ex": "The kraken is a legendary sea monster in literature.",
+     "tip": ""
+    },
+    {
+     "en": "literature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "문학",
+     "ex": "The kraken is a legendary sea monster in literature.",
+     "tip": ""
+    },
+    {
+     "en": "giant",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "거대한",
+     "ex": "It looks like a giant octopus and lives in the deep blue sea.",
+     "tip": ""
+    },
+    {
+     "en": "scare",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "겁주다",
+     "ex": "It sometimes comes out of the water and scares people.",
+     "tip": ""
+    },
+    {
+     "en": "sailor",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "선원, 뱃사람",
+     "ex": "The poor sailors landed on the kraken.",
+     "tip": ""
+    },
+    {
+     "en": "sink ships",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "배를 가라앉히다",
+     "ex": "The rocks sink ships near the coast.",
+     "tip": ""
+    },
+    {
+     "en": "confuse",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "혼동하다",
+     "ex": "They confused the body parts with small islands.",
+     "tip": ""
+    },
+    {
+     "en": "land",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "내려앉다, 착륙하다",
+     "ex": "The poor sailors landed on the kraken.",
+     "tip": ""
+    },
+    {
+     "en": "deep",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "깊은",
+     "ex": "It looks like a giant octopus and lives in the deep blue sea.",
+     "tip": ""
+    },
+    {
+     "en": "death",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "죽음, 사망",
+     "ex": "They soon met their deaths.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "최초의 안전핀",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "safety pin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "안전핀",
+     "ex": "The safety pin does, too.",
+     "tip": ""
+    },
+    {
+     "en": "mechanic",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "정비공",
+     "ex": "Walter Hunt (1796-1859) was a mechanic in New York.",
+     "tip": ""
+    },
+    {
+     "en": "borrow money",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "돈을 빌리다",
+     "ex": "He was very poor and often borrowed money from the people around him.",
+     "tip": ""
+    },
+    {
+     "en": "pay off debts",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "빚을 갚다",
+     "ex": "He pays off his debts slowly.",
+     "tip": ""
+    },
+    {
+     "en": "fasten",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "여미다, 고정시키다",
+     "ex": "During the time, people fastened clothing with pins.",
+     "tip": ""
+    },
+    {
+     "en": "sharp",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "날카로운, 뾰족한",
+     "ex": "The pins were very sharp, so they often got hurt.",
+     "tip": ""
+    },
+    {
+     "en": "twist a wire",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "철사를 구부리다",
+     "ex": "Hunt twisted a wire for a few hours.",
+     "tip": ""
+    },
+    {
+     "en": "business sense",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사업 감각",
+     "ex": "Unfortunately, Hunt had no business sense.",
+     "tip": ""
+    },
+    {
+     "en": "origin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기원, 근원",
+     "ex": "Great inventions have interesting origins.",
+     "tip": ""
+    },
+    {
+     "en": "fail",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "실패하다",
+     "ex": "He tried to pay off his debts, but he often failed.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "폼페이 최후의 날",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "erupt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(화산이) 분출하다",
+     "ex": "In 79 AD, a volcano named Mount Vesuvius suddenly erupted.",
+     "tip": ""
+    },
+    {
+     "en": "ash",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재",
+     "ex": "Volcanic gas and ash covered it.",
+     "tip": ""
+    },
+    {
+     "en": "bury",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "묻다, 매장하다",
+     "ex": "The volcano buried Pompeii.",
+     "tip": ""
+    },
+    {
+     "en": "archaeologist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "고고학자",
+     "ex": "The archaeologist studies old cities.",
+     "tip": ""
+    },
+    {
+     "en": "pour",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "붓다, 따르다",
+     "ex": "He poured plaster into them and took plaster casts.",
+     "tip": ""
+    },
+    {
+     "en": "plaster cast",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "석고 모형",
+     "ex": "He poured plaster into them and took plaster casts.",
+     "tip": ""
+    },
+    {
+     "en": "have a meal",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "식사하다",
+     "ex": "We have a meal together at noon.",
+     "tip": ""
+    },
+    {
+     "en": "pray",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기도하다",
+     "ex": "They pray before dinner.",
+     "tip": ""
+    },
+    {
+     "en": "site",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "장소; 현장",
+     "ex": "The site was damaged.",
+     "tip": ""
+    },
+    {
+     "en": "hold",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "안고 있다",
+     "ex": "Some were holding children.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "나를 도와줘, 무인 항공기야!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "drone",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "무인 항공기",
+     "ex": "These days, drones are really popular.",
+     "tip": ""
+    },
+    {
+     "en": "remote control",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "리모컨",
+     "ex": "People control them with a remote control.",
+     "tip": ""
+    },
+    {
+     "en": "deliver",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "배달하다",
+     "ex": "It delivered a life vest to the other.",
+     "tip": ""
+    },
+    {
+     "en": "play on tubes",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "튜브를 타고 놀다",
+     "ex": "In 2015, two boys were playing on tubes in a river in Maine, USA.",
+     "tip": ""
+    },
+    {
+     "en": "get stuck",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "꼼짝 못하게 되다",
+     "ex": "They got stuck on a large rock!",
+     "tip": ""
+    },
+    {
+     "en": "call",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "전화하다",
+     "ex": "Luckily, someone called 911.",
+     "tip": ""
+    },
+    {
+     "en": "rescue team",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구조대",
+     "ex": "A rescue team came and found the boys.",
+     "tip": ""
+    },
+    {
+     "en": "life vest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구명조끼",
+     "ex": "They saw only one boy wearing a life vest.",
+     "tip": ""
+    },
+    {
+     "en": "pilot",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조종사, 비행사",
+     "ex": "Drones are small flying machines without pilots.",
+     "tip": ""
+    },
+    {
+     "en": "in a hurry",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "서둘러, 급히",
+     "ex": "The rescue team flew a drone over the boys in a hurry.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "스마트 홈",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "network",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "네트워크, 통신망",
+     "ex": "The Internet of Things (IoT) is the network for things.",
+     "tip": ""
+    },
+    {
+     "en": "connect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "연결하다",
+     "ex": "It connects home devices to the Internet.",
+     "tip": ""
+    },
+    {
+     "en": "home device",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가정용 전자 기기",
+     "ex": "Smart home devices have the IoT sensors inside.",
+     "tip": ""
+    },
+    {
+     "en": "wireless",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무선의",
+     "ex": "The sensors connect the devices to the wireless Internet.",
+     "tip": ""
+    },
+    {
+     "en": "communicate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(정보 등을) 전달하다, 소통하다",
+     "ex": "Then the devices communicate with each other.",
+     "tip": ""
+    },
+    {
+     "en": "smartphone",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "스마트폰",
+     "ex": "Your smartphone communicated with the air conditioner and turned it on.",
+     "tip": ""
+    },
+    {
+     "en": "air conditioner",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "에어컨",
+     "ex": "Your smartphone communicated with the air conditioner and turned it on.",
+     "tip": ""
+    },
+    {
+     "en": "turn on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 켜다",
+     "ex": "Turn on the light, please.",
+     "tip": ""
+    },
+    {
+     "en": "sensor",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "센서, 감지기",
+     "ex": "Smart home devices have the IoT sensors inside.",
+     "tip": ""
+    },
+    {
+     "en": "already",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "이미, 벌써",
+     "ex": "But when you get home, your house is already cool.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

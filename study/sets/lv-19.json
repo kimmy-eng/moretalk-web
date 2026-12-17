@@ -1,0 +1,1665 @@
+{
+ "id": "lv-19",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~16",
+ "title": "리딩 핵심 단어 (Unit 1~16)",
+ "short": "리딩 단어 16",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "대비하세요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "earthquake",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지진",
+     "ex": "It is an earthquake!",
+     "tip": ""
+    },
+    {
+     "en": "survival kit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "생존 키트",
+     "ex": "But if you live in a place that frequently gets earthquakes, you had better prepare a survival kit.",
+     "tip": ""
+    },
+    {
+     "en": "first-aid kit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "구급 상자",
+     "ex": "It should contain a first-aid kit, bottled water, canned food, a radio, a flashlight, sleeping bags, and some cash.",
+     "tip": ""
+    },
+    {
+     "en": "aftershock",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "여진",
+     "ex": "These shakes are called aftershocks.",
+     "tip": ""
+    },
+    {
+     "en": "canned",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "통조림으로 된",
+     "ex": "It should contain a first-aid kit, bottled water, canned food, a radio, a flashlight, sleeping bags, and some cash.",
+     "tip": ""
+    },
+    {
+     "en": "take cover",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "숨다, 피난하다",
+     "ex": "If you are indoors, drop to the ground and take cover under a strong table or desk.",
+     "tip": ""
+    },
+    {
+     "en": "hold on",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "붙잡다, 기다리다",
+     "ex": "Drop, cover, and hold on.",
+     "tip": ""
+    },
+    {
+     "en": "leak",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "새는 곳",
+     "ex": "Make sure your home has no gas or water leaks.",
+     "tip": ""
+    },
+    {
+     "en": "stay away",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "접근하지 않다, 떨어져 있다",
+     "ex": "If there is no table or desk, cover your head and stay away from windows or anything that can fall.",
+     "tip": ""
+    },
+    {
+     "en": "suffer damage",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "손상[피해]을 입다",
+     "ex": "Then, check your house to see if anything has suffered damage.",
+     "tip": ""
+    },
+    {
+     "en": "back and forth",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "앞뒤로",
+     "ex": "Everything is moving back and forth.",
+     "tip": ""
+    },
+    {
+     "en": "prepare",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "준비하다, 대비하다",
+     "ex": "And be prepared for possible shaking after the main quake.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "나의 발리 휴가",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "lava",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "용암",
+     "ex": "Anyway, the volcano spewed lots of ash high into the sky, and it’s threatening to spew lava soon.",
+     "tip": ""
+    },
+    {
+     "en": "ash",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재, 화산재",
+     "ex": "Anyway, the volcano spewed lots of ash high into the sky, and it’s threatening to spew lava soon.",
+     "tip": ""
+    },
+    {
+     "en": "violent",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "난폭한, 맹렬한",
+     "ex": "I should take the ferry because this volcano has had some violent eruptions before.",
+     "tip": ""
+    },
+    {
+     "en": "spew",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "뿜어 내다",
+     "ex": "Anyway, the volcano spewed lots of ash high into the sky, and it’s threatening to spew lava soon.",
+     "tip": ""
+    },
+    {
+     "en": "erupt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "분출하다",
+     "ex": "In 1963, it erupted and killed more than 1,000 people.",
+     "tip": ""
+    },
+    {
+     "en": "evacuate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "떠나다, 피난하다",
+     "ex": "The Indonesian government just ordered 100,000 people to evacuate the area because Mount Agung is going to erupt soon.",
+     "tip": ""
+    },
+    {
+     "en": "threaten to",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~할 조짐을 보이다",
+     "ex": "Anyway, the volcano spewed lots of ash high into the sky, and it’s threatening to spew lava soon.",
+     "tip": ""
+    },
+    {
+     "en": "close down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "폐쇄하다",
+     "ex": "But the airport has been closed down.",
+     "tip": ""
+    },
+    {
+     "en": "apparently",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "보아하니, 듣자 하니",
+     "ex": "Apparently, there are two active volcanoes on Bali, and Mount Agung is one of them.",
+     "tip": ""
+    },
+    {
+     "en": "active volcano",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "활화산",
+     "ex": "I knew that Indonesia is in *the Ring of Fire, so it has lots of active volcanoes.",
+     "tip": ""
+    },
+    {
+     "en": "order",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "명령하다",
+     "ex": "The Indonesian government just ordered 100,000 people to evacuate the area because Mount Agung is going to erupt soon.",
+     "tip": ""
+    },
+    {
+     "en": "eruption",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "분출",
+     "ex": "I should take the ferry because this volcano has had some violent eruptions before.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "상자에 담긴 시간",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "celebrity",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "유명 인사, 명사",
+     "ex": "Harold Davisson, a local celebrity in Seward, Nebraska, wanted his grandchildren to know what life was like in 1975.",
+     "tip": ""
+    },
+    {
+     "en": "vault",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "금고",
+     "ex": "The vault was sealed on July 4, 1975.",
+     "tip": ""
+    },
+    {
+     "en": "generation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "세대",
+     "ex": "A time capsule is a way for a current generation to tell a future generation about past lives.",
+     "tip": ""
+    },
+    {
+     "en": "current",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "현재의",
+     "ex": "A time capsule is a way for a current generation to tell a future generation about past lives.",
+     "tip": ""
+    },
+    {
+     "en": "bullet-shaped",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "총알 모양의",
+     "ex": "The company buried a 2.3-meter bullet-shaped container for the 1939 New York World’s Fair.",
+     "tip": ""
+    },
+    {
+     "en": "stuff",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "채워 넣다, 채우다",
+     "ex": "He stuffed it full of toys, books, records, and clothes.",
+     "tip": ""
+    },
+    {
+     "en": "seal",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "봉하다, 밀봉하다",
+     "ex": "Time capsules are usually buried in the ground with sealed containers.",
+     "tip": ""
+    },
+    {
+     "en": "certify",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "증명하다, 인증하다",
+     "ex": "The 1977 Guinness Book of World Records certified it as the largest time capsule in the world.",
+     "tip": ""
+    },
+    {
+     "en": "indicate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "보여 주다, 명시하다",
+     "ex": "And a sign is set up near the time capsule which indicates the date when it should be opened.",
+     "tip": ""
+    },
+    {
+     "en": "coin",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(새로운 낱말, 어구를) 만들다",
+     "ex": "The name “time capsule” was coined by the Westinghouse Electric & Manufacturing Company.",
+     "tip": ""
+    },
+    {
+     "en": "set up",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "~을 세우다[놓다]",
+     "ex": "And a sign is set up near the time capsule which indicates the date when it should be opened.",
+     "tip": ""
+    },
+    {
+     "en": "container",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "용기",
+     "ex": "Time capsules are usually buried in the ground with sealed containers.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "수화",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "communication",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "의사소통",
+     "ex": "It is a system of communication that uses hand gestures along with facial expressions.",
+     "tip": ""
+    },
+    {
+     "en": "hand gesture",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "손동작",
+     "ex": "It is a system of communication that uses hand gestures along with facial expressions.",
+     "tip": ""
+    },
+    {
+     "en": "sign language",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수화",
+     "ex": "How does sign language work?",
+     "tip": ""
+    },
+    {
+     "en": "facial",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "얼굴의",
+     "ex": "It is a system of communication that uses hand gestures along with facial expressions.",
+     "tip": ""
+    },
+    {
+     "en": "unique",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "독특한, 고유의, 특유의",
+     "ex": "Each letter and word has a unique sign.",
+     "tip": ""
+    },
+    {
+     "en": "universal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "일반적인, 보편적인",
+     "ex": "However, there is no universal sign language.",
+     "tip": ""
+    },
+    {
+     "en": "tongue",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "혀",
+     "ex": "Speaking is difficult because babies need to use their tongues and vocal cords.",
+     "tip": ""
+    },
+    {
+     "en": "vocal cords",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "성대",
+     "ex": "Speaking is difficult because babies need to use their tongues and vocal cords.",
+     "tip": ""
+    },
+    {
+     "en": "diaper",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기저귀",
+     "ex": "Some common words are mom, dad, hungry, thirsty, eat, and change my diaper.",
+     "tip": ""
+    },
+    {
+     "en": "represent",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "나타내다, 표현하다",
+     "ex": "Signs can also represent complete ideas or phrases, not just individual words.",
+     "tip": ""
+    },
+    {
+     "en": "take a class",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "수업을 듣다",
+     "ex": "I take a class on cooking.",
+     "tip": ""
+    },
+    {
+     "en": "individual",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "각각의, 개개의, 개별적인",
+     "ex": "Signs can also represent complete ideas or phrases, not just individual words.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "우주 프로그램에서 나온 발명품들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "portable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "휴대가 쉬운, 휴대용의",
+     "ex": "When you clean your room with a portable cordless vacuum cleaner, you are using technology that astronauts used on the moon.",
+     "tip": ""
+    },
+    {
+     "en": "considerable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "상당한, 많은",
+     "ex": "NASA has also done considerable work in the field of solar energy.",
+     "tip": ""
+    },
+    {
+     "en": "insulation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "단열재",
+     "ex": "Space is very cold, so NASA invented insulation to protect spaceships from the cold.",
+     "tip": ""
+    },
+    {
+     "en": "solar energy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "태양 에너지",
+     "ex": "NASA has also done considerable work in the field of solar energy.",
+     "tip": ""
+    },
+    {
+     "en": "benefit",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "혜택, 이득, 이점",
+     "ex": "Some even say that there have been no benefits from space exploration.",
+     "tip": ""
+    },
+    {
+     "en": "-resistant",
+     "say": "resistant",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "~에 강한[잘 견디는]",
+     "ex": "CT scanners, water filters, and scratch-resistant lenses come from NASA, too.",
+     "tip": ""
+    },
+    {
+     "en": "impact",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영향을 주다",
+     "ex": "Have you ever wondered how space exploration impacts your daily life?",
+     "tip": ""
+    },
+    {
+     "en": "set foot in",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 발을 들여놓다",
+     "ex": "You may have never set foot in space.",
+     "tip": ""
+    },
+    {
+     "en": "complain",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "불평하다",
+     "ex": "Some people complain that NASA spends too much money on the space program.",
+     "tip": ""
+    },
+    {
+     "en": "come into contact with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 접하다, ~와 접촉하다",
+     "ex": "But you have probably come into contact with a lot of space technology in your everyday life.",
+     "tip": ""
+    },
+    {
+     "en": "cordless",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "무선의",
+     "ex": "When you clean your room with a portable cordless vacuum cleaner, you are using technology that astronauts used on the moon.",
+     "tip": ""
+    },
+    {
+     "en": "field",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "분야",
+     "ex": "NASA has also done considerable work in the field of solar energy.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "눈이 말할 수 있다",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "detector",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "탐지기",
+     "ex": "As you see in movies, the police often use lie detectors to catch criminals.",
+     "tip": ""
+    },
+    {
+     "en": "criminal",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "범인, 범죄자",
+     "ex": "As you see in movies, the police often use lie detectors to catch criminals.",
+     "tip": ""
+    },
+    {
+     "en": "thermal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "열의",
+     "ex": "It uses thermal imaging technology, the science of analyzing images captured from thermal cameras.",
+     "tip": ""
+    },
+    {
+     "en": "defeat",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "패배시키다, 이기다",
+     "ex": "But there are some people who defeat lie detectors by controlling parts of their bodies.",
+     "tip": ""
+    },
+    {
+     "en": "control",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "통제하다",
+     "ex": "But there are some people who defeat lie detectors by controlling parts of their bodies.",
+     "tip": ""
+    },
+    {
+     "en": "analyze",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "분석하다",
+     "ex": "Basically, the new lie detector analyzes people’s faces to determine if they are lying or not.",
+     "tip": ""
+    },
+    {
+     "en": "capture",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "포착하다, 캡쳐하다",
+     "ex": "It uses thermal imaging technology, the science of analyzing images captured from thermal cameras.",
+     "tip": ""
+    },
+    {
+     "en": "determine",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "알아내다, 결정하다",
+     "ex": "Then, the information was put into a computer to determine if they were telling the truth.",
+     "tip": ""
+    },
+    {
+     "en": "detect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발견하다, 감지하다",
+     "ex": "It detects the temperature of the face.",
+     "tip": ""
+    },
+    {
+     "en": "flow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "흐르다",
+     "ex": "As warm blood flows to that area, that part of the face heats up.",
+     "tip": ""
+    },
+    {
+     "en": "participant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "참가자",
+     "ex": "While participants were asked questions, the heat-sensing camera filmed their faces, especially the area around the eyes.",
+     "tip": ""
+    },
+    {
+     "en": "film",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "촬영하다",
+     "ex": "While participants were asked questions, the heat-sensing camera filmed their faces, especially the area around the eyes.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "재활용 물질",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "recycling bin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재활용 쓰레기통",
+     "ex": "Have you ever wondered what happens after your recycling bins are collected?",
+     "tip": ""
+    },
+    {
+     "en": "paper mill",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "제지 공장",
+     "ex": "Paper items such as newspapers and magazines are put into large bundles and taken to paper mills.",
+     "tip": ""
+    },
+    {
+     "en": "electronics",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전자제품",
+     "ex": "But modern electronics often contain precious metals such as gold and silver.",
+     "tip": ""
+    },
+    {
+     "en": "precious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "귀중한, 소중한",
+     "ex": "Before electronics are melted, the precious metals are collected and used for various purposes.",
+     "tip": ""
+    },
+    {
+     "en": "purpose",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목적",
+     "ex": "Before electronics are melted, the precious metals are collected and used for various purposes.",
+     "tip": ""
+    },
+    {
+     "en": "transform",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "변형시키다, 완전히 바꾸다",
+     "ex": "There, they are transformed into pulp.",
+     "tip": ""
+    },
+    {
+     "en": "shred",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(갈가리) 자르다, 찢다",
+     "ex": "Cans are shredded into small pieces.",
+     "tip": ""
+    },
+    {
+     "en": "melt down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "녹다; 녹이다",
+     "ex": "Some parts of them get melted down.",
+     "tip": ""
+    },
+    {
+     "en": "harden",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "굳어지다",
+     "ex": "As they cool, they harden.",
+     "tip": ""
+    },
+    {
+     "en": "weave",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "짜다, 엮다",
+     "ex": "They can also be weaved into cloth called fleece.",
+     "tip": ""
+    },
+    {
+     "en": "bundle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "꾸러미, 묶음",
+     "ex": "Paper items such as newspapers and magazines are put into large bundles and taken to paper mills.",
+     "tip": ""
+    },
+    {
+     "en": "recycle",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "재활용하다",
+     "ex": "They are all things that are recycled.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "지구종말시계",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "doomsday",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지구의 종말[멸망]",
+     "ex": "Have you heard about the Doomsday Clock?",
+     "tip": ""
+    },
+    {
+     "en": "threat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "위협, 협박",
+     "ex": "That was due to the global threat of nuclear war and climate change.",
+     "tip": ""
+    },
+    {
+     "en": "disaster",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재난",
+     "ex": "It is a symbolic clock that shows the threat level of global disasters.",
+     "tip": ""
+    },
+    {
+     "en": "bulletin",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(학회 등의) 회보",
+     "ex": "They were members of the Bulletin of the Atomic Scientists of Chicago.",
+     "tip": ""
+    },
+    {
+     "en": "nuclear",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "핵의, 원자력의",
+     "ex": "Midnight means global nuclear war and the end of humanity.",
+     "tip": ""
+    },
+    {
+     "en": "humanity",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인류",
+     "ex": "Midnight means global nuclear war and the end of humanity.",
+     "tip": ""
+    },
+    {
+     "en": "bioweapon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "생물 무기",
+     "ex": "Since 2007, they have also taken into account other nonnuclear factors, like climate change and bioweapons.",
+     "tip": ""
+    },
+    {
+     "en": "approach",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "다가감, 가까이 감",
+     "ex": "This setting is the clock’s closest approach to midnight since 1953.",
+     "tip": ""
+    },
+    {
+     "en": "adjust",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조정하다",
+     "ex": "Since then, the bulletin has regularly adjusted the clock face when the scientists notice a change in threat level.",
+     "tip": ""
+    },
+    {
+     "en": "take into account",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "고려하다",
+     "ex": "Since 2007, they have also taken into account other nonnuclear factors, like climate change and bioweapons.",
+     "tip": ""
+    },
+    {
+     "en": "atomic",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "원자의, 원자력의",
+     "ex": "They were members of the Bulletin of the Atomic Scientists of Chicago.",
+     "tip": ""
+    },
+    {
+     "en": "notice",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "알아차리다",
+     "ex": "Since then, the bulletin has regularly adjusted the clock face when the scientists notice a change in threat level.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "빅 브라더가 당신을 지켜보고 있다",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "self-aware",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "자기를 인식하는, 자각하는",
+     "ex": "In the movie Terminator, a computer AI system becomes self-aware and comes to life.",
+     "tip": ""
+    },
+    {
+     "en": "surveillance",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "감시",
+     "ex": "Recently, China installed the world’s most advanced video surveillance system.",
+     "tip": ""
+    },
+    {
+     "en": "operation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "작전, 활동",
+     "ex": "According to the government, the system is part of an operation to track down criminals.",
+     "tip": ""
+    },
+    {
+     "en": "privacy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사생활",
+     "ex": "They claim the government is using Sky Net to monitor their daily lives, so they are losing privacy.",
+     "tip": ""
+    },
+    {
+     "en": "launch",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "발사하다",
+     "ex": "Then, it launches nuclear weapons to end the world.",
+     "tip": ""
+    },
+    {
+     "en": "recognize",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "알아보다, 식별하다",
+     "ex": "It can also scan vehicles and recognize their types and colors.",
+     "tip": ""
+    },
+    {
+     "en": "be equipped with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 갖추고 있다",
+     "ex": "These cameras are equipped with AI.",
+     "tip": ""
+    },
+    {
+     "en": "identify",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(신원 등을) 확인하다, 알아보다",
+     "ex": "The cameras can identify a person’s age, gender, and even the color of clothes the person is wearing.",
+     "tip": ""
+    },
+    {
+     "en": "track down",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 찾아내다",
+     "ex": "According to the government, the system is part of an operation to track down criminals.",
+     "tip": ""
+    },
+    {
+     "en": "be opposed to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 반대하다",
+     "ex": "But many people are opposed to the use of these cameras.",
+     "tip": ""
+    },
+    {
+     "en": "star in",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에서 주연을 맡다",
+     "ex": "She stars in the new movie.",
+     "tip": ""
+    },
+    {
+     "en": "gender",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "성별",
+     "ex": "The cameras can identify a person’s age, gender, and even the color of clothes the person is wearing.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "만화책",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "historian",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "역사가",
+     "ex": "The historian studies old letters.",
+     "tip": ""
+    },
+    {
+     "en": "age",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시대",
+     "ex": "The time before 1938 is called the Platinum Age.",
+     "tip": ""
+    },
+    {
+     "en": "newspaper strip",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "신문 연재 만화",
+     "ex": "They were usually reprints of newspaper strips.",
+     "tip": ""
+    },
+    {
+     "en": "appearance",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "출현, 등장",
+     "ex": "The Golden Age is from the appearance of Superman to the 1950s.",
+     "tip": ""
+    },
+    {
+     "en": "incredible",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "믿을 수 없는, 믿기 힘든",
+     "ex": "Spider-Man, the X-Men, and the Incredible Hulk are characters from Marvel.",
+     "tip": ""
+    },
+    {
+     "en": "collector",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수집가",
+     "ex": "Some collectors collect them for personal interest, but others prefer to collect them to make a profit.",
+     "tip": ""
+    },
+    {
+     "en": "rare",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "드문, 진귀한, 희귀한",
+     "ex": "Some rare issues can sell for thousands of dollars if they are in perfect condition.",
+     "tip": ""
+    },
+    {
+     "en": "issue",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(잡지, 신문 등의) 호",
+     "ex": "Some rare issues can sell for thousands of dollars if they are in perfect condition.",
+     "tip": ""
+    },
+    {
+     "en": "prefer to",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~하는 것을 선호하다",
+     "ex": "Some collectors collect them for personal interest, but others prefer to collect them to make a profit.",
+     "tip": ""
+    },
+    {
+     "en": "make a profit",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이익을 얻다, 이윤을 내다",
+     "ex": "Some collectors collect them for personal interest, but others prefer to collect them to make a profit.",
+     "tip": ""
+    },
+    {
+     "en": "character",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "등장인물, 캐릭터",
+     "ex": "Superman and Batman are characters from DC Comics.",
+     "tip": ""
+    },
+    {
+     "en": "divide ~ into",
+     "say": "divide A into B",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 나누다",
+     "ex": "Divide the class into four groups.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "공포증",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "phobia",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "공포증",
+     "ex": "Some phobias are common.",
+     "tip": ""
+    },
+    {
+     "en": "symptom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "증상",
+     "ex": "People with a phobia might experience various symptoms, such as sweating, difficulty breathing, an accelerated heartbeat, and fainting.",
+     "tip": ""
+    },
+    {
+     "en": "irrational",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "비이성적인",
+     "ex": "But some people have an extreme and irrational fear of certain situations or objects.",
+     "tip": ""
+    },
+    {
+     "en": "fainting",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기절, 졸도, 실신",
+     "ex": "People with a phobia might experience various symptoms, such as sweating, difficulty breathing, an accelerated heartbeat, and fainting.",
+     "tip": ""
+    },
+    {
+     "en": "crowded",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "혼잡한, 붐비는",
+     "ex": "And people with agoraphobia get nervous when they are in open or crowded spaces.",
+     "tip": ""
+    },
+    {
+     "en": "treatment",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "치료",
+     "ex": "Most phobias can be cured with the appropriate treatment.",
+     "tip": ""
+    },
+    {
+     "en": "suffer from",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~로 고통받다, ~에 시달리다",
+     "ex": "They suffer from coulrophobia.",
+     "tip": ""
+    },
+    {
+     "en": "be trapped",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "갇히다",
+     "ex": "Claustrophobia is the fear of being trapped in small places.",
+     "tip": ""
+    },
+    {
+     "en": "get nervous",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "긴장하다, 불안해하다",
+     "ex": "And people with agoraphobia get nervous when they are in open or crowded spaces.",
+     "tip": ""
+    },
+    {
+     "en": "cure",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "치료하다",
+     "ex": "Most phobias can be cured with the appropriate treatment.",
+     "tip": ""
+    },
+    {
+     "en": "accelerated",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "빨라지는, 속도가 붙은",
+     "ex": "People with a phobia might experience various symptoms, such as sweating, difficulty breathing, an accelerated heartbeat, and fainting.",
+     "tip": ""
+    },
+    {
+     "en": "appropriate",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "적절한",
+     "ex": "Most phobias can be cured with the appropriate treatment.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "글을 읽는 데 어려움이 있나요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "upside down",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "(위아래가) 거꾸로; 거꾸로의",
+     "ex": "Certain letters or words might look upside down or backward.",
+     "tip": ""
+    },
+    {
+     "en": "backward",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "뒤로, 거꾸로, 역행하여",
+     "ex": "Certain letters or words might look upside down or backward.",
+     "tip": ""
+    },
+    {
+     "en": "reversed",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "반대로 된",
+     "ex": "In addition, letters that look similar might appear reversed.",
+     "tip": ""
+    },
+    {
+     "en": "disability",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(신체적, 정신적) 장애",
+     "ex": "These people have a reading disability called dyslexia.",
+     "tip": ""
+    },
+    {
+     "en": "dyslexia",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "난독증",
+     "ex": "Dyslexia usually appears in children.",
+     "tip": ""
+    },
+    {
+     "en": "director",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "감독",
+     "ex": "Actor Tom Cruise and director Steven Spielberg are two of them.",
+     "tip": ""
+    },
+    {
+     "en": "hold ~ up to",
+     "say": "hold A up to B",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 …높이로 들다",
+     "ex": "Hold the paper up to the light.",
+     "tip": ""
+    },
+    {
+     "en": "affect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영향을 미치다",
+     "ex": "Dyslexia is a condition that affects a person’s ability to read and write.",
+     "tip": ""
+    },
+    {
+     "en": "struggle with",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~와 씨름하다, ~하느라 애쓰다",
+     "ex": "People with dyslexia mainly have trouble reading, but they may also struggle with spelling, writing, and listening.",
+     "tip": ""
+    },
+    {
+     "en": "overcome",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "극복하다",
+     "ex": "Fortunately, if it is caught early, dyslexia can be overcome.",
+     "tip": ""
+    },
+    {
+     "en": "condition",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "질환, 병",
+     "ex": "But it is a lifelong condition that makes it difficult for people to read.",
+     "tip": ""
+    },
+    {
+     "en": "expert",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전문가",
+     "ex": "Some experts believe that 5 to 10 percent of kids suffer from dyslexia.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 13",
+   "name": "동물의 이빨",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "herbivore",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "초식 동물",
+     "ex": "For instance, horses and cows are herbivores.",
+     "tip": ""
+    },
+    {
+     "en": "carnivore",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "육식 동물",
+     "ex": "Lions, tigers, and wolves are carnivores.",
+     "tip": ""
+    },
+    {
+     "en": "omnivore",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "잡식 동물",
+     "ex": "Omnivores have sharp canine teeth for eating meat and flat molars for chewing plants.",
+     "tip": ""
+    },
+    {
+     "en": "canine teeth",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "송곳니",
+     "ex": "Meat eaters have sharp canine teeth for tearing meat.",
+     "tip": ""
+    },
+    {
+     "en": "molar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "어금니",
+     "ex": "Omnivores have sharp canine teeth for eating meat and flat molars for chewing plants.",
+     "tip": ""
+    },
+    {
+     "en": "chew",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "씹다",
+     "ex": "Wide, flat teeth help them chew and grind plants more easily.",
+     "tip": ""
+    },
+    {
+     "en": "tear",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "찢다, 뜯다",
+     "ex": "Sharp, pointy canine teeth help them grip their prey and tear into meat more easily.",
+     "tip": ""
+    },
+    {
+     "en": "swallow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "삼키다",
+     "ex": "These animals do not have flat chewing teeth because they swallow their food in chunks.",
+     "tip": ""
+    },
+    {
+     "en": "adapt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "적응하다",
+     "ex": "People adapt to new places.",
+     "tip": ""
+    },
+    {
+     "en": "be specialized for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 전문화되어 있다",
+     "ex": "The beak is specialized for cracking nuts.",
+     "tip": ""
+    },
+    {
+     "en": "tough",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "질긴, 억센",
+     "ex": "They have rows of wide, flat teeth for chewing grass and other tough plant matter.",
+     "tip": ""
+    },
+    {
+     "en": "flat",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "평평한",
+     "ex": "Wide, flat teeth help them chew and grind plants more easily.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 14",
+   "name": "동물들은 어둠 속에서 어떻게 볼까?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "nocturnal",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "야행성의",
+     "ex": "Unlike humans, nocturnal animals adjust instantly.",
+     "tip": ""
+    },
+    {
+     "en": "outstanding",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "뛰어난",
+     "ex": "They have outstanding eyesight.",
+     "tip": ""
+    },
+    {
+     "en": "vision",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시력",
+     "ex": "The vision of some nocturnal animals is so sharp that they can pick out small objects in total darkness.",
+     "tip": ""
+    },
+    {
+     "en": "typical",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "전형적인",
+     "ex": "Owls and bats are typical nocturnal animals.",
+     "tip": ""
+    },
+    {
+     "en": "retina",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "망막",
+     "ex": "Owls have great night vision thanks to eyes with very wide retinas and lenses that work like a telescope.",
+     "tip": ""
+    },
+    {
+     "en": "sound wave",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "음파",
+     "ex": "These sound waves travel through the air and hit an object.",
+     "tip": ""
+    },
+    {
+     "en": "echo",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "울림, 메아리, 반향",
+     "ex": "Then, an echo is reflected back.",
+     "tip": ""
+    },
+    {
+     "en": "echolocation",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "반향정위",
+     "ex": "Bats not only have a good sense of sight, but they also have a special sense of hearing called echolocation.",
+     "tip": ""
+    },
+    {
+     "en": "pick out",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 알아보다",
+     "ex": "The vision of some nocturnal animals is so sharp that they can pick out small objects in total darkness.",
+     "tip": ""
+    },
+    {
+     "en": "reflect",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "반사하다",
+     "ex": "Then, an echo is reflected back.",
+     "tip": ""
+    },
+    {
+     "en": "locate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~의 (정확한) 위치를 알아내다",
+     "ex": "Bats use these echoes to locate objects around them.",
+     "tip": ""
+    },
+    {
+     "en": "instantly",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "즉각, 즉시",
+     "ex": "Unlike humans, nocturnal animals adjust instantly.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 15",
+   "name": "우리만 있을까?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "civilization",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "문명",
+     "ex": "The myths and legends of many civilizations tell about visitors from other planets.",
+     "tip": ""
+    },
+    {
+     "en": "incident",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사건",
+     "ex": "It was reported in the local newspaper shortly after the incident.",
+     "tip": ""
+    },
+    {
+     "en": "debris",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(파괴된 후의) 잔해",
+     "ex": "In July of 1947, a rancher found debris from a crash on his land.",
+     "tip": ""
+    },
+    {
+     "en": "crash",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(자동차, 비행기 등의 추락) 사고",
+     "ex": "He thought a UFO had crash-landed there.",
+     "tip": ""
+    },
+    {
+     "en": "trench",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "고랑, 도랑, 참호",
+     "ex": "There was also a large trench hundreds of meters long.",
+     "tip": ""
+    },
+    {
+     "en": "crash-land",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "불시착하다",
+     "ex": "He thought a UFO had crash-landed there.",
+     "tip": ""
+    },
+    {
+     "en": "get involved",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "관여하다",
+     "ex": "The government quickly got involved and denied that.",
+     "tip": ""
+    },
+    {
+     "en": "cover up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "숨기다, 은폐하다",
+     "ex": "They try to cover up the mistake.",
+     "tip": ""
+    },
+    {
+     "en": "investigate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "조사하다",
+     "ex": "Then, the aliens and the debris were transported to a secret site to be investigated by the government.",
+     "tip": ""
+    },
+    {
+     "en": "close encounter",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가깝게 맞닥뜨림, 근접 조우",
+     "ex": "But there are many other stories about close encounters with aliens.",
+     "tip": ""
+    },
+    {
+     "en": "certain",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "확신하는",
+     "ex": "Others are certain that they have seen UFOs.",
+     "tip": ""
+    },
+    {
+     "en": "deny",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "부인하다",
+     "ex": "The government quickly got involved and denied that.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 16",
+   "name": "특별한 날",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "solar eclipse",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "일식",
+     "ex": "There was a total solar eclipse.",
+     "tip": ""
+    },
+    {
+     "en": "totality",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "개기식",
+     "ex": "During totality, when the sun’s disk is completely covered by the moon, it is safe to view the eclipse with the naked eye.",
+     "tip": ""
+    },
+    {
+     "en": "damage",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "손상, 피해",
+     "ex": "Looking directly at the sun can cause serious eye damage.",
+     "tip": ""
+    },
+    {
+     "en": "gaze",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "응시하다",
+     "ex": "From schoolchildren to patrol officers, millions of people gazed upward while wearing dark glasses.",
+     "tip": ""
+    },
+    {
+     "en": "block",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "막다, 가리다",
+     "ex": "The moon blocks only part of the sun’s disk.",
+     "tip": ""
+    },
+    {
+     "en": "occur",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "일어나다, 발생하다",
+     "ex": "A total eclipse occurs when the sun’s disk is completely covered by the moon.",
+     "tip": ""
+    },
+    {
+     "en": "partially",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "부분적으로",
+     "ex": "The moon fully or partially blocks the sun, so less or none of its light reaches Earth.",
+     "tip": ""
+    },
+    {
+     "en": "in line",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "일직선을 이루는",
+     "ex": "During a partial eclipse, the sun and the moon are not in line.",
+     "tip": ""
+    },
+    {
+     "en": "the naked eye",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "육안",
+     "ex": "During totality, when the sun’s disk is completely covered by the moon, it is safe to view the eclipse with the naked eye.",
+     "tip": ""
+    },
+    {
+     "en": "proper",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "적절한",
+     "ex": "But you should never look at a partial solar eclipse without proper eye protection.",
+     "tip": ""
+    },
+    {
+     "en": "serious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "심각한",
+     "ex": "Looking directly at the sun can cause serious eye damage.",
+     "tip": ""
+    },
+    {
+     "en": "completely",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "완전히",
+     "ex": "Suddenly, the sky went completely dark.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

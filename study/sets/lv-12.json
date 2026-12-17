@@ -1,0 +1,866 @@
+{
+ "id": "lv-12",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "고양이들에게 책 읽어주기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "animal shelter",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "동물 보호소",
+     "ex": "He visits an animal shelter three times a week.",
+     "tip": ""
+    },
+    {
+     "en": "meet",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "만나다",
+     "ex": "He meets shelter cats and reads a book to them.",
+     "tip": ""
+    },
+    {
+     "en": "shy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "겁이 많은",
+     "ex": "Children take the books and read to shy, nervous shelter cats.",
+     "tip": ""
+    },
+    {
+     "en": "nervous",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "불안해하는",
+     "ex": "Children take the books and read to shy, nervous shelter cats.",
+     "tip": ""
+    },
+    {
+     "en": "buddy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "친구",
+     "ex": "Through the program, the cats and the children become buddies.",
+     "tip": ""
+    },
+    {
+     "en": "comfortable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "편안한",
+     "ex": "Also, the cats become more comfortable around humans.",
+     "tip": ""
+    },
+    {
+     "en": "human",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인간, 사람",
+     "ex": "Also, the cats become more comfortable around humans.",
+     "tip": ""
+    },
+    {
+     "en": "lucky",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "운이 좋은, 행운의",
+     "ex": "Some lucky cats can find a new family.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "우리는 피난민들이에요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "bomb",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "폭탄",
+     "ex": "A few months ago, bombs fell on our town.",
+     "tip": ""
+    },
+    {
+     "en": "feel safe",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "안전함을 느끼다, 안심이 되다",
+     "ex": "We didn’t feel safe.",
+     "tip": ""
+    },
+    {
+     "en": "leave",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "떠나다",
+     "ex": "So, we left Syria.",
+     "tip": ""
+    },
+    {
+     "en": "refugee",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "난민",
+     "ex": "We finally arrived at Türkiye and moved into a refugee camp.",
+     "tip": ""
+    },
+    {
+     "en": "arrive",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "도착하다",
+     "ex": "We finally arrived at Türkiye and moved into a refugee camp.",
+     "tip": ""
+    },
+    {
+     "en": "meal",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "식사",
+     "ex": "My mom cooked tasty meals.",
+     "tip": ""
+    },
+    {
+     "en": "crowded",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "붐비는, 복잡한",
+     "ex": "But now in Türkiye, we sleep in a crowded tent.",
+     "tip": ""
+    },
+    {
+     "en": "go back",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "돌아가다",
+     "ex": "I want to go back home.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "말하는 북",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "village",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "마을",
+     "ex": "Adebayo lives in a village in Nigeria.",
+     "tip": ""
+    },
+    {
+     "en": "pregnant",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "임신한",
+     "ex": "His mother is pregnant.",
+     "tip": ""
+    },
+    {
+     "en": "wood",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "나무, 목재",
+     "ex": "This table is made of wood.",
+     "tip": ""
+    },
+    {
+     "en": "gather",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "모으다",
+     "ex": "He gathers dry sticks.",
+     "tip": ""
+    },
+    {
+     "en": "stick",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "나뭇가지, 막대기",
+     "ex": "He gathers dry sticks.",
+     "tip": ""
+    },
+    {
+     "en": "message",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전갈, 메시지",
+     "ex": "It is a message for him!",
+     "tip": ""
+    },
+    {
+     "en": "surprise",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "놀라운 일",
+     "ex": "The news was a big surprise to us.",
+     "tip": ""
+    },
+    {
+     "en": "newborn",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "갓 태어난, 신생의",
+     "ex": "There is a newborn baby.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "쇼팽의 빗방울",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "famous",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "유명한",
+     "ex": "Frédéric Chopin (1810-1849) is famous for his piano music.",
+     "tip": ""
+    },
+    {
+     "en": "melody",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "멜로디, 선율",
+     "ex": "His music has beautiful melodies.",
+     "tip": ""
+    },
+    {
+     "en": "composer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "작곡가",
+     "ex": "Chopin was a great composer and pianist.",
+     "tip": ""
+    },
+    {
+     "en": "fall in love",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "사랑에 빠지다",
+     "ex": "They soon fell in love.",
+     "tip": ""
+    },
+    {
+     "en": "name",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이름을 지어주다",
+     "ex": "Her name was Aurore Dupin.",
+     "tip": ""
+    },
+    {
+     "en": "repeat",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "반복하다",
+     "ex": "In Raindrop, Chopin repeated the A-flat note.",
+     "tip": ""
+    },
+    {
+     "en": "note",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "음",
+     "ex": "In Raindrop, Chopin repeated the A-flat note.",
+     "tip": ""
+    },
+    {
+     "en": "raindrop",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "빗방울",
+     "ex": "Listen to Chopin’s Raindrop.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "과일을 먹을 시간",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "sweet",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "달콤한, 단",
+     "ex": "Fruit is sweet and tasty.",
+     "tip": ""
+    },
+    {
+     "en": "sugar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "설탕",
+     "ex": "Rich sugar in apples can give you energy.",
+     "tip": ""
+    },
+    {
+     "en": "energy",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "힘, 활기",
+     "ex": "Rich sugar in apples can give you energy.",
+     "tip": ""
+    },
+    {
+     "en": "fat",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "뚱뚱한, 살찐",
+     "ex": "The sugar can make you fat while you sleep.",
+     "tip": ""
+    },
+    {
+     "en": "watermelon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수박",
+     "ex": "Watermelons give your body enough water.",
+     "tip": ""
+    },
+    {
+     "en": "body",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "몸, 신체",
+     "ex": "Your body needs water after a long sleep.",
+     "tip": ""
+    },
+    {
+     "en": "breakfast",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "아침",
+     "ex": "Bananas are also good for breakfast.",
+     "tip": ""
+    },
+    {
+     "en": "feel tired",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "피곤하다",
+     "ex": "Sugar in bananas will make you feel tired and hungry later!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "오랑캐들의 머리",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "lead",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "이끌다",
+     "ex": "The captain leads the team.",
+     "tip": ""
+    },
+    {
+     "en": "army",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "군대",
+     "ex": "His army crossed it safely.",
+     "tip": ""
+    },
+    {
+     "en": "battle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전투",
+     "ex": "His army won a battle against a barbarian’s king.",
+     "tip": ""
+    },
+    {
+     "en": "reach",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~에 도착[도달]하다",
+     "ex": "On the way back, Zhuge’s army reached a dangerous river.",
+     "tip": ""
+    },
+    {
+     "en": "bun",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(작고 둥글 납작한) 빵",
+     "ex": "Then, he made buns.",
+     "tip": ""
+    },
+    {
+     "en": "meat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "고기",
+     "ex": "He filled the buns with the animal meat.",
+     "tip": ""
+    },
+    {
+     "en": "cross",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "건너다",
+     "ex": "His army crossed it safely.",
+     "tip": ""
+    },
+    {
+     "en": "dumpling",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "만두",
+     "ex": "Today, mantou is known as dumplings.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "기계들이 우리의 일자리를 빼앗을까?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "machine",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기계",
+     "ex": "Machines may take our jobs.",
+     "tip": ""
+    },
+    {
+     "en": "traffic rule",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "교통 규칙",
+     "ex": "It follows traffic rules well.",
+     "tip": ""
+    },
+    {
+     "en": "rider",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "타는 사람; 승객",
+     "ex": "It drives the best way for riders.",
+     "tip": ""
+    },
+    {
+     "en": "patient",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "환자",
+     "ex": "IBM’s Watson can review patient records like a doctor.",
+     "tip": ""
+    },
+    {
+     "en": "million",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "100만",
+     "ex": "It can read 1.5 million records in just two seconds.",
+     "tip": ""
+    },
+    {
+     "en": "second",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(시간 단위인) 초",
+     "ex": "It can read 1.5 million records in just two seconds.",
+     "tip": ""
+    },
+    {
+     "en": "suggestion",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "제안, 의견",
+     "ex": "Then, it gives the best suggestion.",
+     "tip": ""
+    },
+    {
+     "en": "solve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "해결하다",
+     "ex": "Humans also can help each other and solve problems together.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "비디오 게임 스토리 쓰기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "play video games",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "비디오게임을 하다",
+     "ex": "Many people like playing video games.",
+     "tip": ""
+    },
+    {
+     "en": "wonder",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "궁금하다",
+     "ex": "Do you wonder who plans and writes video games?",
+     "tip": ""
+    },
+    {
+     "en": "character",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "등장인물",
+     "ex": "What will the characters do?",
+     "tip": ""
+    },
+    {
+     "en": "ancient",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "고대의",
+     "ex": "It is ancient England.",
+     "tip": ""
+    },
+    {
+     "en": "knight",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기사",
+     "ex": "How did the knights fight?",
+     "tip": ""
+    },
+    {
+     "en": "weapon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "무기",
+     "ex": "What types of weapons did they use?",
+     "tip": ""
+    },
+    {
+     "en": "imagination",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "상상력",
+     "ex": "He also uses his imagination to make characters.",
+     "tip": ""
+    },
+    {
+     "en": "exciting",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "신나는, 흥미진진한",
+     "ex": "Finally, he creates an exciting story.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "글자들과 숫자들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "clock face",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "시계 문자판",
+     "ex": "Can you read numbers on clock faces?",
+     "tip": ""
+    },
+    {
+     "en": "letter",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "글자, 문자",
+     "ex": "The letters are actually numbers.",
+     "tip": ""
+    },
+    {
+     "en": "Roman numerals",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "로마 숫자",
+     "ex": "They are called Roman numerals.",
+     "tip": ""
+    },
+    {
+     "en": "same",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "같은, 동일한",
+     "ex": "Do not use the same letters more than three times in a row.",
+     "tip": ""
+    },
+    {
+     "en": "in a row",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "잇달아, 연이어",
+     "ex": "Do not use the same letters more than three times in a row.",
+     "tip": ""
+    },
+    {
+     "en": "add",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "더하다",
+     "ex": "When smaller letters come after bigger letters, add all the letters together.",
+     "tip": ""
+    },
+    {
+     "en": "subtract",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "빼다",
+     "ex": "Subtract three from ten and you get seven.",
+     "tip": ""
+    },
+    {
+     "en": "blank",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "빈칸",
+     "ex": "Can you fill in the blanks with Roman numerals?",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "르네 데카르트",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "philosopher",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "철학자",
+     "ex": "Rene Descartes (1596-1650) was a French philosopher.",
+     "tip": ""
+    },
+    {
+     "en": "mathematician",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "수학자",
+     "ex": "He was also a mathematician.",
+     "tip": ""
+    },
+    {
+     "en": "fly",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "파리",
+     "ex": "The fly is four over, seven up.",
+     "tip": ""
+    },
+    {
+     "en": "ceiling",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "천장",
+     "ex": "He drew lines on the ceiling.",
+     "tip": ""
+    },
+    {
+     "en": "locate",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~의 위치를 찾아내다",
+     "ex": "How can I locate it?",
+     "tip": ""
+    },
+    {
+     "en": "draw lines",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "줄[선]을 긋다",
+     "ex": "Draw lines with your ruler.",
+     "tip": ""
+    },
+    {
+     "en": "number",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "숫자를 매기다",
+     "ex": "Then he numbered each line.",
+     "tip": ""
+    },
+    {
+     "en": "map",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "지도",
+     "ex": "Thanks to this system, people now read and make maps!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "똥 버스",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "gasoline",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "휘발유, 가솔린",
+     "ex": "Most buses run on gasoline.",
+     "tip": ""
+    },
+    {
+     "en": "electric battery",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전지",
+     "ex": "This car runs on an electric battery.",
+     "tip": ""
+    },
+    {
+     "en": "poo",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "똥",
+     "ex": "The bus doesn’t smell like poo!",
+     "tip": ""
+    },
+    {
+     "en": "food waste",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "음식 쓰레기",
+     "ex": "Machines mix human poo and food waste with special bacteria.",
+     "tip": ""
+    },
+    {
+     "en": "bacteria",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "박테리아, 세균",
+     "ex": "The bacteria change the waste into natural gas.",
+     "tip": ""
+    },
+    {
+     "en": "power",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "동력을 공급하다",
+     "ex": "The gas powers the bus to move.",
+     "tip": ""
+    },
+    {
+     "en": "recycle",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "재활용하다",
+     "ex": "That recycles the poo of five people for a year!",
+     "tip": ""
+    },
+    {
+     "en": "eco-friendly",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "환경 친화적인",
+     "ex": "This shopping bag is eco-friendly.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "쓰레기를 줄여요!",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "eggshell",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "달걀 껍질",
+     "ex": "Break up some eggshells.",
+     "tip": ""
+    },
+    {
+     "en": "trash",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "쓰레기",
+     "ex": "The eggshells all become trash.",
+     "tip": ""
+    },
+    {
+     "en": "soil",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "흙, 토양",
+     "ex": "Put soil and seedlings in the eggshells.",
+     "tip": ""
+    },
+    {
+     "en": "seedling",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "묘목",
+     "ex": "The eggshells give nutrition to the soil and seedlings.",
+     "tip": ""
+    },
+    {
+     "en": "plant",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "심다",
+     "ex": "Put the eggshells around your plants.",
+     "tip": ""
+    },
+    {
+     "en": "give nutrition",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "영양을 주다",
+     "ex": "The eggshells give nutrition to the soil and seedlings.",
+     "tip": ""
+    },
+    {
+     "en": "snail",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "달팽이",
+     "ex": "Snails will not eat them.",
+     "tip": ""
+    },
+    {
+     "en": "mixture",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "혼합물",
+     "ex": "You can use the mixture when you clean your house.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

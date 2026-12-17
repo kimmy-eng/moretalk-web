@@ -4795,10 +4795,113 @@
 
 
   /* 세트의 전체 표현 = Day 회차를 이어 붙인 것 (홈 집계·공개 훅용) */
-  SETS.forEach(function (s) {
+  function prepareSet(s) {
     s.items = s.days.reduce(function (acc, d) { return acc.concat(d.items); }, []);
     if (!s.grp) s.grp = "news";   /* 처음 8세트 = 뉴스·일상 */
-  });
+  }
+  SETS.forEach(prepareSet);
+
+  /* ============================================================
+     교재 단어 세트 (91권) — study/sets/<id>.json 한 권씩만 내려받습니다
+       · LMS가 보내는 ?set=<id>&unit=<n> 링크로만 열립니다 (홈 목록에는 넣지 않음)
+       · 교재 이름은 드러내지 않고 중립 제목(t)과 중립 id 만 씁니다
+       · t = 세트 제목 · d = 회차(Unit) 수 · n = 표현 수
+     ============================================================ */
+  var CATALOG = {
+    "grd-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-14": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-15": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 95},
+    "grd-16": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 95},
+    "grd-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-24": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-25": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-26": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "grd-31": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
+    "grd-32": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
+    "grd-33": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
+    "grd-34": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
+    "grd-35": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
+    "grd-36": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
+    "kid-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "kid-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "kid-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 68},
+    "kid-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "kid-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 73},
+    "kid-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "kid-31": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64},
+    "kid-32": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64},
+    "kid-33": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64},
+    "lv-01": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "lv-02": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 76},
+    "lv-03": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 76},
+    "lv-04": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "lv-05": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "lv-06": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
+    "lv-07": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 152},
+    "lv-08": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 144},
+    "lv-09": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 167},
+    "lv-10": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 164},
+    "lv-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "lv-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "lv-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120},
+    "lv-14": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120},
+    "lv-15": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
+    "lv-16": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
+    "lv-17": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
+    "lv-18": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
+    "lv-19": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 192},
+    "lv-20": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 192},
+    "rd-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "rd-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "rd-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
+    "rd-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108},
+    "rd-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108},
+    "rd-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108},
+    "rd-31": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 121},
+    "rd-32": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120},
+    "rd-33": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 121},
+    "rd-41": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132},
+    "rd-42": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132},
+    "rd-43": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132},
+    "rd-51": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156},
+    "rd-52": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156},
+    "rd-53": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156},
+    "rd-61": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 154},
+    "rd-62": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 153},
+    "rd-63": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 151},
+    "rd-c1": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 160},
+    "rd-c2": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 200},
+    "rd-c3": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 300},
+    "rd-cp1": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 500},
+    "rd-cp2": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 559},
+    "rd-cp3": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 600},
+    "rd-k1": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 95},
+    "rd-k2": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 95},
+    "rd-k3": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 80},
+    "rd-k4": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 80},
+    "rd-p1": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
+    "rd-p2": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
+    "rd-p3": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
+    "rd-p4": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
+    "snd-11": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 78},
+    "snd-12": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 69},
+    "snd-13": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 70},
+    "snd-21": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 78},
+    "snd-22": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 66},
+    "snd-23": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 59},
+    "snd-24": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 67},
+    "snd-25": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 67},
+    "snd-31": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 91},
+    "snd-32": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 84},
+    "snd-33": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 81},
+    "snd-34": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 83}
+  };
+  var CATALOG_SETS = [];     /* ?set= 으로 한 번 불러온 교재 세트 */
+  var CATALOG_LOADING = {};  /* 같은 세트를 두 번 내려받지 않도록 */
 
   /* ============================================================
      ARTICLE — 기사 하나를 위한 전용 미니노트
@@ -6096,6 +6199,10 @@
   }
 
   var toastTimer = null;
+  function hideToast() {
+    clearTimeout(toastTimer);
+    $("#toast").classList.remove("show");
+  }
   function toast(msg) {
     var t = $("#toast");
     t.textContent = msg;
@@ -6307,7 +6414,54 @@
     var i;
     for (i = 0; i < SETS.length; i++) { if (SETS[i].id === key) return SETS[i]; }
     for (i = 0; i < ARTICLE_SETS.length; i++) { if (ARTICLE_SETS[i].id === key) return ARTICLE_SETS[i]; }
+    for (i = 0; i < CATALOG_SETS.length; i++) { if (CATALOG_SETS[i].id === key) return CATALOG_SETS[i]; }
     return null;
+  }
+
+  /* 유닛 번호 → days 인덱스 — 회차 라벨("Unit 6", "Review 1")을 먼저 보고,
+     빠진 유닛(예: Unit 5 없음)은 다음 유닛으로, 넘치면 마지막 회차로 맞춥니다. */
+  function dayIndexForUnit(set, n) {
+    var want = parseInt(n, 10);
+    if (!want || want < 1) return 0;
+    var nums = [], i;
+    for (i = 0; i < set.days.length; i++) {
+      var m = /unit\s*0*(\d{1,3})/i.exec(String(set.days[i].label || ""));
+      nums.push(m ? parseInt(m[1], 10) : null);
+      if (nums[i] === want) return i;
+    }
+    for (i = 0; i < nums.length; i++) {
+      if (nums[i] !== null && nums[i] > want) return i;
+    }
+    return set.days.length - 1;
+  }
+
+  /* 교재 단어 세트 한 권만 내려받아 연다 — ?set=<id>&unit=<n> */
+  function loadCatalogSet(id, dayQ) {
+    if (!CATALOG[id]) return false;
+    if (CATALOG_LOADING[id]) return true;
+    CATALOG_LOADING[id] = 1;
+    toast("단어 세트를 불러오는 중…");
+    fetch("sets/" + id + ".json")
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || !data.days || !data.days.length) throw new Error("empty set");
+        data.id = id;
+        if (!data.grp) data.grp = "book";
+        prepareSet(data);
+        CATALOG_SETS.push(data);
+        CATALOG_LOADING[id] = 0;
+        hideToast();   /* "불러오는 중" 안내가 학습 카드를 가리지 않게 바로 닫습니다 */
+        openSet(id, dayIndexForUnit(data, dayQ), { solo: true });
+      })
+      .catch(function () {
+        CATALOG_LOADING[id] = 0;
+        toast("단어 세트를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.");
+        show("scrHome");
+      });
+    return true;
   }
 
   function findArticle(slug) {
@@ -6335,6 +6489,12 @@
     renderDays();
     applyDay();
     show("scrLearn");
+    /* 고른 회차(유닛)가 많을 때 지금 회차 알약이 화면 안에 보이게 가로로 맞춥니다 */
+    var activeDay = $("#dayRow .day-pill.on");
+    if (activeDay && !$("#dayRow").hidden) {
+      var dayRow = $("#dayRow");
+      dayRow.scrollLeft += activeDay.getBoundingClientRect().left - dayRow.getBoundingClientRect().left - 8;
+    }
     $("#bottomBar").hidden = false;
     setDocTitle(set);
   }
@@ -6444,7 +6604,8 @@
     try { q = new URLSearchParams(window.location.search); } catch (e) { q = null; }
     if (!q) return false;
 
-    var dayQ = parseInt(q.get("day") || "1", 10);
+    /* ?day=3 · ?unit=3 모두 3회차(유닛)로 엽니다 (LMS 링크는 unit 을 씁니다) */
+    var dayQ = parseInt(q.get("day") || q.get("unit") || "1", 10);
     if (isNaN(dayQ) || dayQ < 1) dayQ = 1;
 
     /* 묶음 모드 — 전체 홈 대신 지정된 기사만 목록으로 */
@@ -6474,6 +6635,8 @@
     if (sid) {
       var s = findSet(sid);
       if (s) { openSet(s.id, Math.min(dayQ, s.days.length) - 1, { solo: true }); return true; }
+      /* 교재 단어 세트 — 아직 안 받았으면 이 한 권만 내려받아 연다 */
+      if (CATALOG[sid]) { loadCatalogSet(sid, dayQ); return true; }
       toast("요청한 회차를 찾지 못했어요");
     }
     return false;
@@ -6724,7 +6887,23 @@
       else if (c === "s" ? cls === "s" : cls !== "s") wordy.push(it);
       else rest.push(it);
     });
-    return shuffle(same).concat(shuffle(wordy), shuffle(rest)).slice(0, count);
+    /* 같은 뜻·같은 영어가 보기에 두 번 나오지 않게 걸러 냅니다 */
+    var taken = {};
+    var koKey = function (it) { return "K:" + String(it.ko); };
+    var enKey = function (it) { return "E:" + String(it.en).toLowerCase(); };
+    taken[koKey(items[idx])] = 1;
+    taken[enKey(items[idx])] = 1;
+    var out = [];
+    [shuffle(same), shuffle(wordy), shuffle(rest)].forEach(function (pool) {
+      pool.forEach(function (it) {
+        if (out.length >= count) return;
+        if (taken[koKey(it)] || taken[enKey(it)]) return;
+        taken[koKey(it)] = 1;
+        taken[enKey(it)] = 1;
+        out.push(it);
+      });
+    });
+    return out;
   }
 
   function buildQuiz(items) {
@@ -7075,6 +7254,9 @@
     version: "4.4-solo-mode",
     sets: SETS,
     articles: ARTICLE_SETS,
+    catalog: CATALOG,           /* 교재 단어 세트 91권 목록 (?set=<id>&unit=<n>) */
+    catalogSets: CATALOG_SETS,  /* 이번에 불러온 교재 세트 */
+    loadSet: loadCatalogSet,
     articleSource: artSrcName,   /* 기사 출처 표기 규칙 확인용 */
     findSet: findSet,
     openSet: openSet,

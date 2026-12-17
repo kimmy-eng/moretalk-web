@@ -1,0 +1,1058 @@
+{
+ "id": "lv-13",
+ "grp": "book",
+ "cat": "reading",
+ "icon": "📘",
+ "soft": "var(--mint-soft)",
+ "tag": "Reading Unit 1~12",
+ "title": "리딩 핵심 단어 (Unit 1~12)",
+ "short": "리딩 단어 12",
+ "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+ "time": "5분",
+ "days": [
+  {
+   "label": "Unit 1",
+   "name": "똑똑한 동물들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "tool",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연장, 도구",
+     "ex": "They make and use tools.",
+     "tip": ""
+    },
+    {
+     "en": "remember",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "기억하다",
+     "ex": "They even remember human faces.",
+     "tip": ""
+    },
+    {
+     "en": "caveman",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "원시인",
+     "ex": "Two men wore caveman masks.",
+     "tip": ""
+    },
+    {
+     "en": "attack",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "공격하다",
+     "ex": "The crows attacked the masked men whenever they saw them!",
+     "tip": ""
+    },
+    {
+     "en": "jar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "병",
+     "ex": "Then, they gave the jars to Ozy in the aquarium.",
+     "tip": ""
+    },
+    {
+     "en": "crab",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "게",
+     "ex": "Then, he ate the crabs!",
+     "tip": ""
+    },
+    {
+     "en": "twist off",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "비틀어 열다",
+     "ex": "Ozy used his arms and twisted off the lids.",
+     "tip": ""
+    },
+    {
+     "en": "lid",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뚜껑",
+     "ex": "Ozy used his arms and twisted off the lids.",
+     "tip": ""
+    },
+    {
+     "en": "wild",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "야생",
+     "ex": "Then, they caught seven crows from the wild.",
+     "tip": ""
+    },
+    {
+     "en": "set free",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 풀어주다",
+     "ex": "They set free the baby turtle.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 2",
+   "name": "동물원들은 동물들에게 좋을까요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "jaguar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "재규어, 아메리카 표범",
+     "ex": "They stop at the jaguar’s cage.",
+     "tip": ""
+    },
+    {
+     "en": "cage",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(짐승의) 우리",
+     "ex": "They stop at the jaguar’s cage.",
+     "tip": ""
+    },
+    {
+     "en": "lonely",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "외로운",
+     "ex": "The old man feels lonely in the big house.",
+     "tip": ""
+    },
+    {
+     "en": "freedom",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "자유",
+     "ex": "But they’re taking animals’ freedom away.",
+     "tip": ""
+    },
+    {
+     "en": "miss",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "그리워하다",
+     "ex": "The animals will miss their homes.",
+     "tip": ""
+    },
+    {
+     "en": "endangered animal",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "멸종위기의 동물",
+     "ex": "Gorillas are endangered animals.",
+     "tip": ""
+    },
+    {
+     "en": "destroy",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "파괴하다",
+     "ex": "But people are destroying their habitats.",
+     "tip": ""
+    },
+    {
+     "en": "habitat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "서식지",
+     "ex": "But people are destroying their habitats.",
+     "tip": ""
+    },
+    {
+     "en": "different",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "다른",
+     "ex": "I have a different idea.",
+     "tip": ""
+    },
+    {
+     "en": "feel sorry for",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~를 안쓰럽게 여기다",
+     "ex": "But I feel sorry for him.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 3",
+   "name": "유령 무지개",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "go camping",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "캠핑 가다",
+     "ex": "Kevin and his dad go camping near a waterfall.",
+     "tip": ""
+    },
+    {
+     "en": "waterfall",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "폭포",
+     "ex": "Kevin points above the waterfall.",
+     "tip": ""
+    },
+    {
+     "en": "full moon",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "보름달",
+     "ex": "After dinner, the full moon rises.",
+     "tip": ""
+    },
+    {
+     "en": "point",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "가리키다",
+     "ex": "Kevin points above the waterfall.",
+     "tip": ""
+    },
+    {
+     "en": "curved",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "곡선의, 구부러진",
+     "ex": "The road is curved like the letter S.",
+     "tip": ""
+    },
+    {
+     "en": "dark",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "어두운",
+     "ex": "The room is dark at night.",
+     "tip": ""
+    },
+    {
+     "en": "low",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "(높이∙위치 등이) 낮은",
+     "ex": "And the full moon must be bright and low.",
+     "tip": ""
+    },
+    {
+     "en": "mist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "엷은 안개",
+     "ex": "Of course, it needs water such as rain or the mist from a waterfall.",
+     "tip": ""
+    },
+    {
+     "en": "rise",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(해·달이) 뜨다",
+     "ex": "After dinner, the full moon rises.",
+     "tip": ""
+    },
+    {
+     "en": "perfect",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "완벽한",
+     "ex": "Then, this is the perfect place for it!",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 4",
+   "name": "모든 사막들이 더운 것은 아니다",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "desert",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "사막",
+     "ex": "There are cold and icy deserts, too.",
+     "tip": ""
+    },
+    {
+     "en": "temperature",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "온도",
+     "ex": "The temperature can fall to -25 degrees Celsius in the winter.",
+     "tip": ""
+    },
+    {
+     "en": "plant",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "식물",
+     "ex": "Arctic plants cover themselves in snow like a blanket.",
+     "tip": ""
+    },
+    {
+     "en": "arctic",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "북극의",
+     "ex": "Arctic foxes grow thick fur on their body and paws.",
+     "tip": ""
+    },
+    {
+     "en": "paw",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(발톱이 달린) 발",
+     "ex": "Arctic foxes grow thick fur on their body and paws.",
+     "tip": ""
+    },
+    {
+     "en": "burrow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "굴을 파다",
+     "ex": "Jackrabbits burrow into the ground and avoid cold weather.",
+     "tip": ""
+    },
+    {
+     "en": "ground",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "땅",
+     "ex": "Jackrabbits burrow into the ground and avoid cold weather.",
+     "tip": ""
+    },
+    {
+     "en": "blanket",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "담요",
+     "ex": "Arctic plants cover themselves in snow like a blanket.",
+     "tip": ""
+    },
+    {
+     "en": "survive",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "살아남다, 생존하다",
+     "ex": "However, many animals and plants survive in their own way.",
+     "tip": ""
+    },
+    {
+     "en": "avoid",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "피하다",
+     "ex": "Jackrabbits burrow into the ground and avoid cold weather.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 5",
+   "name": "실제 엄지공주",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "thumb-sized",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "엄지손가락 크기의",
+     "ex": "Thumbelina is a thumb-sized girl in a fairy tale.",
+     "tip": ""
+    },
+    {
+     "en": "fairy tale",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "동화",
+     "ex": "Thumbelina is a thumb-sized girl in a fairy tale.",
+     "tip": ""
+    },
+    {
+     "en": "be born",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "태어나다",
+     "ex": "In 2007, a real-life Thumbelina was born in England.",
+     "tip": ""
+    },
+    {
+     "en": "give up",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "포기하다",
+     "ex": "However, Charlotte’s parents didn’t give up.",
+     "tip": ""
+    },
+    {
+     "en": "doll clothes",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인형 옷",
+     "ex": "Her mom put doll clothes on her.",
+     "tip": ""
+    },
+    {
+     "en": "carry",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "가지고 다니다",
+     "ex": "She carried Charlotte in her sweater pocket.",
+     "tip": ""
+    },
+    {
+     "en": "pocket",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주머니",
+     "ex": "She carried Charlotte in her sweater pocket.",
+     "tip": ""
+    },
+    {
+     "en": "curious",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "호기심이 많은",
+     "ex": "She was curious and bright just like any other student.",
+     "tip": ""
+    },
+    {
+     "en": "take care of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 돌보다",
+     "ex": "She takes care of the kittens every day.",
+     "tip": ""
+    },
+    {
+     "en": "grow",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "자라다[크다]",
+     "ex": "They also said she would not grow up to be 70 centimeters tall.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 6",
+   "name": "당신의 심장에 대해",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "heart",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "심장",
+     "ex": "How does your heart work?",
+     "tip": ""
+    },
+    {
+     "en": "muscle",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "근육",
+     "ex": "Your heart is made of a muscle.",
+     "tip": ""
+    },
+    {
+     "en": "chest",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "가슴",
+     "ex": "It is on the left side of your chest.",
+     "tip": ""
+    },
+    {
+     "en": "fist",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "주먹",
+     "ex": "It is only the size of your fist.",
+     "tip": ""
+    },
+    {
+     "en": "beat",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "(심장이) 고동치다",
+     "ex": "It beats about 72 times a minute!",
+     "tip": ""
+    },
+    {
+     "en": "pump",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "펌프",
+     "ex": "It works like a big pump.",
+     "tip": ""
+    },
+    {
+     "en": "oxygen",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "산소",
+     "ex": "Then, your heart pumps the blood out to the lungs for fresh oxygen.",
+     "tip": ""
+    },
+    {
+     "en": "lung",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "폐",
+     "ex": "The left side of your heart gets the blood with fresh oxygen from your lungs.",
+     "tip": ""
+    },
+    {
+     "en": "be made of",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~로 구성되다",
+     "ex": "Your heart is made of a muscle.",
+     "tip": ""
+    },
+    {
+     "en": "fresh",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "신선한",
+     "ex": "Then, your heart pumps the blood out to the lungs for fresh oxygen.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 7",
+   "name": "나의 걱정거리",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "play basketball",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "농구하다",
+     "ex": "I love playing basketball, but I’m not tall.",
+     "tip": ""
+    },
+    {
+     "en": "pick",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "고르다, 선택하다",
+     "ex": "I’m always picked last when I play basketball with my friends.",
+     "tip": ""
+    },
+    {
+     "en": "advice",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "조언, 충고",
+     "ex": "Here is my advice.",
+     "tip": ""
+    },
+    {
+     "en": "height",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "키",
+     "ex": "He was only 160 centimeters in height.",
+     "tip": ""
+    },
+    {
+     "en": "improve",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "향상시키다",
+     "ex": "Improve your basketball skills first.",
+     "tip": ""
+    },
+    {
+     "en": "skill",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "기술",
+     "ex": "Improve your basketball skills first.",
+     "tip": ""
+    },
+    {
+     "en": "shoot",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "슛을 하다",
+     "ex": "Practice shooting and dribbling every day.",
+     "tip": ""
+    },
+    {
+     "en": "dribble",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "드리블하다",
+     "ex": "He dribbles the ball down the court.",
+     "tip": ""
+    },
+    {
+     "en": "worry",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "걱정하다",
+     "ex": "Frank Dear Frank, Many kids worry about their height.",
+     "tip": ""
+    },
+    {
+     "en": "practice",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "연습하다",
+     "ex": "Practice shooting and dribbling every day.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 8",
+   "name": "당신은 스트레스를 받고 있나요?",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "give a speech",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "연설하다",
+     "ex": "Soon, you will give a speech in front of your class.",
+     "tip": ""
+    },
+    {
+     "en": "forget",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "잊다",
+     "ex": "‘What is the first part?’ You suddenly forget everything.",
+     "tip": ""
+    },
+    {
+     "en": "under stress",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "스트레스를 받는",
+     "ex": "You are under stress.",
+     "tip": ""
+    },
+    {
+     "en": "heartbeat",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "심장 박동",
+     "ex": "A fast heartbeat, a headache, a shaky voice, and heavy breathing are signs of stress.",
+     "tip": ""
+    },
+    {
+     "en": "voice",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "목소리",
+     "ex": "A fast heartbeat, a headache, a shaky voice, and heavy breathing are signs of stress.",
+     "tip": ""
+    },
+    {
+     "en": "heavy breathing",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "거친 숨",
+     "ex": "A fast heartbeat, a headache, a shaky voice, and heavy breathing are signs of stress.",
+     "tip": ""
+    },
+    {
+     "en": "confident",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "자신감 있는",
+     "ex": "She is confident about her speech.",
+     "tip": ""
+    },
+    {
+     "en": "have an exam",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "시험이 있다",
+     "ex": "When you have an exam or give a speech, get ready early.",
+     "tip": ""
+    },
+    {
+     "en": "headache",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "두통",
+     "ex": "A fast heartbeat, a headache, a shaky voice, and heavy breathing are signs of stress.",
+     "tip": ""
+    },
+    {
+     "en": "helpful",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "도움이 되는",
+     "ex": "Here are some helpful tips.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 9",
+   "name": "바나나들에게 작별 인사를 하세요",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "seed",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "씨, 씨앗",
+     "ex": "They had lots of seeds.",
+     "tip": ""
+    },
+    {
+     "en": "root",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "뿌리",
+     "ex": "People didn’t eat bananas, but they ate the roots of banana plants.",
+     "tip": ""
+    },
+    {
+     "en": "clone",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "복제하다",
+     "ex": "But cloned bananas got sick easily.",
+     "tip": ""
+    },
+    {
+     "en": "farmer",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "농부",
+     "ex": "Cloning helped farmers grow lots of bananas.",
+     "tip": ""
+    },
+    {
+     "en": "creamy",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "크림 같은",
+     "ex": "The Gros Michel bananas were big and yellow, creamy and very sweet.",
+     "tip": ""
+    },
+    {
+     "en": "disease",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "질병, 병",
+     "ex": "But a disease killed most of them.",
+     "tip": ""
+    },
+    {
+     "en": "kill",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "죽이다",
+     "ex": "But a disease killed most of them.",
+     "tip": ""
+    },
+    {
+     "en": "replace",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "대신[대체]하다",
+     "ex": "Sadly, we don’t have any other bananas to replace the Cavendish!",
+     "tip": ""
+    },
+    {
+     "en": "without",
+     "ipa": "",
+     "pos": "전치사",
+     "ko": "~없이",
+     "ex": "Then one day, people found bananas without seeds!",
+     "tip": ""
+    },
+    {
+     "en": "recently",
+     "ipa": "",
+     "pos": "부사",
+     "ko": "최근에",
+     "ex": "But recently, the Cavendish also started getting sick.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 10",
+   "name": "악마의 음식, 감자들",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "feed",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "먹이를 주다",
+     "ex": "So they only used the potatoes to feed pigs.",
+     "tip": ""
+    },
+    {
+     "en": "scholar",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "학자",
+     "ex": "A French scholar, Antoine Parmentier, had a different idea.",
+     "tip": ""
+    },
+    {
+     "en": "war",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "전쟁",
+     "ex": "Years ago, there was a war in Europe.",
+     "tip": ""
+    },
+    {
+     "en": "prison",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "감옥",
+     "ex": "Parmentier was in a Russian prison and ate potatoes.",
+     "tip": ""
+    },
+    {
+     "en": "enter",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "들어가다[오다]",
+     "ex": "Please enter the room quietly.",
+     "tip": ""
+    },
+    {
+     "en": "spread a rumor",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "소문을 퍼뜨리다",
+     "ex": "Do not spread a rumor about your friend.",
+     "tip": ""
+    },
+    {
+     "en": "valuable",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "값비싼",
+     "ex": "This old watch is very valuable.",
+     "tip": ""
+    },
+    {
+     "en": "sneak",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "살금살금[몰래] 가다",
+     "ex": "They sneaked into the field.",
+     "tip": ""
+    },
+    {
+     "en": "devil",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "악마",
+     "ex": "Until the 18th century, people in France thought that potatoes were devil’s food.",
+     "tip": ""
+    },
+    {
+     "en": "century",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "세기",
+     "ex": "Until the 18th century, people in France thought that potatoes were devil’s food.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 11",
+   "name": "다이아몬드 비",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "diamond",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "다이아몬드",
+     "ex": "Many people love diamonds.",
+     "tip": ""
+    },
+    {
+     "en": "planet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "행성",
+     "ex": "On these planets, thunderstorms often occur.",
+     "tip": ""
+    },
+    {
+     "en": "thunderstorm",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "폭풍우",
+     "ex": "On these planets, thunderstorms often occur.",
+     "tip": ""
+    },
+    {
+     "en": "lightning",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "번개",
+     "ex": "The storms cause lightning, too.",
+     "tip": ""
+    },
+    {
+     "en": "burn",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "태우다",
+     "ex": "This lightning burns methane gas in the atmosphere and makes carbon.",
+     "tip": ""
+    },
+    {
+     "en": "atmosphere",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "대기",
+     "ex": "This lightning burns methane gas in the atmosphere and makes carbon.",
+     "tip": ""
+    },
+    {
+     "en": "turn into",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~으로 변하다",
+     "ex": "Then, the carbon turns into diamonds!",
+     "tip": ""
+    },
+    {
+     "en": "melt",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "녹다",
+     "ex": "However, when the diamond rain falls to the ground, it melts right away.",
+     "tip": ""
+    },
+    {
+     "en": "occur",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "일어나다, 발생하다",
+     "ex": "On these planets, thunderstorms often occur.",
+     "tip": ""
+    },
+    {
+     "en": "cause",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~을 야기[초래]하다",
+     "ex": "The storms cause lightning, too.",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "label": "Unit 12",
+   "name": "우주 쓰레기",
+   "note": "핵심 단어",
+   "items": [
+    {
+     "en": "spaceship",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주선",
+     "ex": "Spaceships travel in space.",
+     "tip": ""
+    },
+    {
+     "en": "fuel tank",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "연료 탱크",
+     "ex": "They leave engines, fuel tanks, and even astronauts’ gloves!",
+     "tip": ""
+    },
+    {
+     "en": "astronaut",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주 비행사",
+     "ex": "It can put spacewalking astronauts in danger.",
+     "tip": ""
+    },
+    {
+     "en": "space junk",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "우주 쓰레기",
+     "ex": "Then, they become space junk.",
+     "tip": ""
+    },
+    {
+     "en": "satellite",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "인공위성",
+     "ex": "It can crash into spaceships or satellites.",
+     "tip": ""
+    },
+    {
+     "en": "bullet",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "총알",
+     "ex": "Space junk is seven times faster than a bullet!",
+     "tip": ""
+    },
+    {
+     "en": "crash into",
+     "ipa": "",
+     "pos": "동사",
+     "ko": "~와 충돌하다",
+     "ex": "It can crash into spaceships or satellites.",
+     "tip": ""
+    },
+    {
+     "en": "be surrounded",
+     "ipa": "",
+     "pos": "표현",
+     "ko": "둘러싸이다",
+     "ex": "If nothing changes, the Earth will be surrounded by space junk!",
+     "tip": ""
+    },
+    {
+     "en": "spacewalking",
+     "ipa": "",
+     "pos": "형용사",
+     "ko": "우주 유영을 하는",
+     "ex": "It can put spacewalking astronauts in danger.",
+     "tip": ""
+    },
+    {
+     "en": "amount",
+     "ipa": "",
+     "pos": "명사",
+     "ko": "(무엇의) 양",
+     "ex": "According to NASA, the amount of space junk is growing bigger.",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

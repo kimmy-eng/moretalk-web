@@ -1,0 +1,638 @@
+{
+  "id": "kid-33",
+  "grp": "book",
+  "cat": "reading",
+  "icon": "📘",
+  "soft": "var(--mint-soft)",
+  "tag": "Reading Unit 1~16",
+  "title": "리딩 핵심 단어 (Unit 1~16)",
+  "short": "리딩 단어 16",
+  "sub": "유닛별 핵심 단어 · 짧은 예문으로 5분 복습",
+  "time": "5분",
+  "days": [
+    {
+      "label": "Unit 1",
+      "name": "파티",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "party",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "파티",
+          "ex": "We have a party.",
+          "tip": ""
+        },
+        {
+          "en": "game",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "게임, 놀이",
+          "ex": "We play games.",
+          "tip": ""
+        },
+        {
+          "en": "present",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "선물",
+          "ex": "Now it is time for presents.",
+          "tip": ""
+        },
+        {
+          "en": "clown",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "광대",
+          "ex": "It is a clown!",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 2",
+      "name": "사자와 쥐",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "lion",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "사자",
+          "ex": "The lion is in a net.",
+          "tip": ""
+        },
+        {
+          "en": "trapped",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "갇힌",
+          "ex": "The lion is trapped.",
+          "tip": "동사 trap의 과거분사"
+        },
+        {
+          "en": "net",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그물",
+          "ex": "The mouse bites the net.",
+          "tip": ""
+        },
+        {
+          "en": "mouse",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "쥐",
+          "ex": "A mouse is very small.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 3",
+      "name": "친구와 과학",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "friend",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "친구",
+          "ex": "My friend lives here.",
+          "tip": ""
+        },
+        {
+          "en": "science",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "과학",
+          "ex": "Science is fun.",
+          "tip": ""
+        },
+        {
+          "en": "oil",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기름",
+          "ex": "We need some oil.",
+          "tip": ""
+        },
+        {
+          "en": "stir",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "휘젓다",
+          "ex": "Stir the water with a stick.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 4",
+      "name": "놀이터",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "playground",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "놀이터, 운동장",
+          "ex": "We play in the playground.",
+          "tip": ""
+        },
+        {
+          "en": "slide",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "미끄럼틀",
+          "ex": "The slide is very tall.",
+          "tip": ""
+        },
+        {
+          "en": "sandbox",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "모래 놀이통",
+          "ex": "The baby plays in the sandbox.",
+          "tip": ""
+        },
+        {
+          "en": "swings",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "그네들",
+          "ex": "I play on the swings.",
+          "tip": "swing의 복수형"
+        }
+      ]
+    },
+    {
+      "label": "Unit 5",
+      "name": "집 안의 방들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "bedroom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "침실",
+          "ex": "My bedroom is small.",
+          "tip": ""
+        },
+        {
+          "en": "living room",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "거실",
+          "ex": "We watch TV in the living room.",
+          "tip": ""
+        },
+        {
+          "en": "kitchen",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "부엌",
+          "ex": "Mom cooks in the kitchen.",
+          "tip": ""
+        },
+        {
+          "en": "bathroom",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "화장실",
+          "ex": "The cat is in the bathroom.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 6",
+      "name": "집의 겉모습",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "roof",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지붕",
+          "ex": "The roof is red.",
+          "tip": ""
+        },
+        {
+          "en": "window",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "창문",
+          "ex": "Open the window, please.",
+          "tip": ""
+        },
+        {
+          "en": "porch",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "현관",
+          "ex": "Grandma sits on the porch.",
+          "tip": ""
+        },
+        {
+          "en": "bush",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "덤불",
+          "ex": "A bird is in the bush.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 7",
+      "name": "아기 돼지의 집",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "house",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "집",
+          "ex": "The pig makes a house.",
+          "tip": ""
+        },
+        {
+          "en": "straw",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "지푸라기",
+          "ex": "His house is made of straw.",
+          "tip": ""
+        },
+        {
+          "en": "stick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "나뭇가지",
+          "ex": "The second pig uses sticks.",
+          "tip": ""
+        },
+        {
+          "en": "brick",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "벽돌",
+          "ex": "The last house is made of brick.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 8",
+      "name": "개구리와 연못",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "frog",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "개구리",
+          "ex": "A frog is in the pond.",
+          "tip": ""
+        },
+        {
+          "en": "pond",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "연못",
+          "ex": "The pond is near the tree.",
+          "tip": ""
+        },
+        {
+          "en": "nest",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "둥지",
+          "ex": "A bird is in the nest.",
+          "tip": ""
+        },
+        {
+          "en": "ground",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "땅",
+          "ex": "The frog sits on the ground.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 9",
+      "name": "눈과 바람",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "windy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "바람이 많이 부는",
+          "ex": "It is windy today.",
+          "tip": ""
+        },
+        {
+          "en": "snowy",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "눈이 많이 내리는",
+          "ex": "It is snowy in winter.",
+          "tip": ""
+        },
+        {
+          "en": "sled",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "썰매를 타다",
+          "ex": "We sled down the hill.",
+          "tip": ""
+        },
+        {
+          "en": "rain",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "비가 내리다",
+          "ex": "It will rain soon.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 10",
+      "name": "폭풍",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "storm",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "폭풍",
+          "ex": "A big storm is coming.",
+          "tip": ""
+        },
+        {
+          "en": "blow",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "불다",
+          "ex": "The wind blows hard.",
+          "tip": "바람이 불 때"
+        },
+        {
+          "en": "flood",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "넘치다, 범람하다",
+          "ex": "The rain can flood the town.",
+          "tip": ""
+        },
+        {
+          "en": "strong",
+          "ipa": "",
+          "pos": "형용사",
+          "ko": "강한",
+          "ex": "The wind is strong.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 11",
+      "name": "사계절",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "spring",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "봄",
+          "ex": "Flowers come in spring.",
+          "tip": ""
+        },
+        {
+          "en": "summer",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여름",
+          "ex": "Summer is hot and long.",
+          "tip": ""
+        },
+        {
+          "en": "fall",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "가을",
+          "ex": "Leaves fall in fall.",
+          "tip": ""
+        },
+        {
+          "en": "winter",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "겨울",
+          "ex": "Winter is cold.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 12",
+      "name": "봄이 오면",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "grass",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "풀, 잔디",
+          "ex": "The grass is green.",
+          "tip": ""
+        },
+        {
+          "en": "bloom",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "꽃이 피다",
+          "ex": "The flowers bloom in May.",
+          "tip": ""
+        },
+        {
+          "en": "melt",
+          "ipa": "",
+          "pos": "동사",
+          "ko": "녹다",
+          "ex": "The snow melts in the sun.",
+          "tip": ""
+        },
+        {
+          "en": "puddle",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "물웅덩이",
+          "ex": "I jump in the puddle.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 13",
+      "name": "우주",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "space",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주",
+          "ex": "He goes to space.",
+          "tip": ""
+        },
+        {
+          "en": "spaceship",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "우주선",
+          "ex": "The spaceship is small.",
+          "tip": ""
+        },
+        {
+          "en": "planet",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "행성",
+          "ex": "Mars is a planet.",
+          "tip": ""
+        },
+        {
+          "en": "alien",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "외계인",
+          "ex": "A green alien is here.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 14",
+      "name": "호주의 동물들",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "Australia",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "호주",
+          "ex": "I want to visit Australia.",
+          "tip": ""
+        },
+        {
+          "en": "dolphin",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "돌고래",
+          "ex": "A dolphin is very smart.",
+          "tip": ""
+        },
+        {
+          "en": "zoo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "동물원",
+          "ex": "We see pandas at the zoo.",
+          "tip": ""
+        },
+        {
+          "en": "kangaroo",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "캥거루",
+          "ex": "A kangaroo can jump high.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 15",
+      "name": "탈것",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "car",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자동차",
+          "ex": "My dad has a red car.",
+          "tip": ""
+        },
+        {
+          "en": "bike",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "자전거",
+          "ex": "I ride my bike.",
+          "tip": ""
+        },
+        {
+          "en": "bus",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "버스",
+          "ex": "The bus is slow.",
+          "tip": ""
+        },
+        {
+          "en": "skateboard",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "스케이트보드",
+          "ex": "He rides a skateboard.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "label": "Unit 16",
+      "name": "여행",
+      "note": "핵심 단어",
+      "items": [
+        {
+          "en": "trip",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "여행",
+          "ex": "We go on a trip.",
+          "tip": ""
+        },
+        {
+          "en": "plane",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "비행기",
+          "ex": "The plane is very fast.",
+          "tip": ""
+        },
+        {
+          "en": "truck",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "트럭",
+          "ex": "A big truck is on the road.",
+          "tip": ""
+        },
+        {
+          "en": "train",
+          "ipa": "",
+          "pos": "명사",
+          "ko": "기차",
+          "ex": "The train is long.",
+          "tip": ""
+        }
+      ]
+    }
+  ]
+}
