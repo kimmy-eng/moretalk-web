@@ -4904,6 +4904,17 @@
   var CATALOG_LOADING = {};  /* 같은 세트를 두 번 내려받지 않도록 */
 
   /* ============================================================
+     오늘의 최신 단어장 — ?set=daily (프리톡 학생에게 가는 링크)
+       · 매일 아침 08:30 업데이트가 뉴스·일상 8개 주제 중 한 곳의 days 끝에
+         새 회차(Day)를 붙이고, 그 주제와 회차를 아래 DAILY_LATEST 에 적습니다.
+       · 새 회차는 항상 days 의 **마지막**에 붙으므로 ?set=daily 는
+         DAILY_LATEST.setId 세트의 마지막 회차를 엽니다
+         (DAILY_LATEST.day 는 그 회차와 같아야 하며, 어긋나도 마지막 회차를 엽니다).
+       · 회차를 직접 고르려면 ?set=daily&day=3 · ?set=daily&unit=3.
+     ============================================================ */
+  var DAILY_LATEST = { setId: "travel", day: 4 };
+
+  /* ============================================================
      ARTICLE — 기사 하나를 위한 전용 미니노트
      홈 타일(17세트)에는 넣지 않고, URL로만 바로 열린다.
        · ?article=pearl-harbor        → 이 기사 전용 학습 화면
@@ -6642,6 +6653,25 @@
     }
     var sid = q.get("set");
     if (sid) {
+      /* ?set=daily — 그날 아침 업데이트된 최신 회차 (프리톡 학생 링크)
+           · 회차를 주지 않으면 마지막 회차(가장 최근에 붙은 Day)를 연다
+           · ?set=daily&day=3 처럼 회차를 주면 그 회차를 연다 */
+      if (String(sid).trim().toLowerCase() === "daily") {
+        var latestId = (DAILY_LATEST && DAILY_LATEST.setId) ? String(DAILY_LATEST.setId) : "";
+        var latestSet = latestId ? findSet(latestId) : null;
+        var pickDay = q.get("day") || q.get("unit");
+        if (latestSet) {
+          var dailyDay = pickDay ? Math.min(dayQ, latestSet.days.length) : latestSet.days.length;
+          openSet(latestSet.id, Math.max(dailyDay, 1) - 1, { solo: true });
+          return true;
+        }
+        if (latestId && CATALOG[latestId]) {
+          loadCatalogSet(latestId, pickDay ? dayQ : (parseInt(DAILY_LATEST.day, 10) || 1));
+          return true;
+        }
+        toast("오늘의 단어장을 찾지 못했어요");
+        return false;   /* 일반 홈으로 */
+      }
       var s = findSet(sid);
       if (s) { openSet(s.id, Math.min(dayQ, s.days.length) - 1, { solo: true }); return true; }
       /* 교재 단어 세트 — 아직 안 받았으면 이 한 권만 내려받아 연다 */
@@ -7260,7 +7290,8 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.4-solo-mode",
+    version: "4.5-daily",
+    daily: DAILY_LATEST,        /* ?set=daily 가 여는 세트·회차 (매일 아침 업데이트가 갱신) */
     sets: SETS,
     articles: ARTICLE_SETS,
     catalog: CATALOG,           /* 교재 단어 세트 91권 목록 (?set=<id>&unit=<n>) */
