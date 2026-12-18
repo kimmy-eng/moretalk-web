@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="모어톡 미니노트">
-<meta name="description" content="모어톡 미니노트 — 모어톡 수강생 무료 학습 프로그램. 17개 세트 · 83개 회차 · 표현 907개. 뉴스·일상 주제 8개와 모어톡 자체 교재 9종을 원어민 발음으로 듣고 따라 말하고, 1분 테스트로 오늘의 스탬프를 받아요.">
+<meta name="description" content="모어톡 미니노트 — 모어톡 수강생 무료 학습 프로그램. 17개 세트 · 113개 회차 · 표현 1368개. 뉴스·일상 주제 8개와 모어톡 자체 교재 9종을 원어민 발음으로 듣고 따라 말하고, 1분 테스트로 오늘의 스탬프를 받아요.">
 <title>모어톡 미니노트 — 5분 예습·복습 단어장 | More Talk</title>
 <style>
   *{box-sizing:border-box}
@@ -613,7 +613,7 @@
           <h1>어떤 표현을<br>입에 붙여볼까요?</h1>
           <p class="home-note">수업 전에 미리 듣고, 수업 뒤에 다시 들으며 <b class="pp">예습·복습</b>하는 단어장이에요. 주제와 교재마다 회차로 나눴어요. 듣고 → 따라 말하고 → <b>1분 테스트</b>. 한 회차 <b>5~10분</b>이면 오늘의 스탬프 완성!</p>
 
-          <p class="set-summary" id="setSummary">세트 <b>17개</b> · 표현 <b>907개</b></p>
+          <p class="set-summary" id="setSummary">세트 <b>17개</b> · 표현 <b>1368개</b></p>
           <div class="set-filters" id="setGroups" role="group" aria-label="교재 구분 선택"></div>
           <div class="set-filters" id="setFilters" role="group" aria-label="세트 분류 선택"></div>
           <div class="set-grid" id="setList"></div>
@@ -4066,7 +4066,7 @@
   ];
 
   /* ============================================================
-     DATA 2 — 모어톡 자체 교재 세트 (교재 9종 · 609개 표현)
+     DATA 2 — 모어톡 자체 교재 세트 (교재 9종 · 1070개 표현)
      소스: work/study_sets/extract.py (교재 원본 content.py·build.py·deck.html·exam.html)
      ============================================================ */
   var BOOK_SETS = [
@@ -4079,7 +4079,7 @@
       "tag": "스타터 스토리북",
       "title": "스타터 스토리북 · 완전 왕초보",
       "short": "스타터 스토리북",
-      "sub": "6편 · 3~6단어 문장",
+      "sub": "12편 · 3~6단어 문장",
       "time": "5분",
       "days": [
         {"label": "Story 1", "name": "내 강아지 코코", "note": "Coco, My Little Dog", "items": [
@@ -4118,7 +4118,43 @@
           {"en": "window", "ipa": "/ˈwɪndoʊ/", "pos": "명사", "ko": "창문", "ex": "I sit by the window.", "tip": ""},
           {"en": "school", "ipa": "/skuːl/", "pos": "명사", "ko": "학교", "ex": "The bus goes to school.", "tip": ""}
         ]}
-      ]
+      ,
+        {"label": "Story 7", "name": "할머니의 정원", "note": "Grandma's Garden", "items": [
+          {"en": "garden", "ipa": "/ˈɡɑːr.dən/", "pos": "명사", "ko": "정원", "ex": "I go to Grandma's garden.", "tip": ""},
+          {"en": "flower", "ipa": "/ˈflaʊ.ər/", "pos": "명사", "ko": "꽃", "ex": "She has many flowers.", "tip": ""},
+          {"en": "water", "ipa": "/ˈwɔː.tər/", "pos": "동사", "ko": "물을 주다", "ex": "I water the red flowers.", "tip": ""},
+          {"en": "bee", "ipa": "/biː/", "pos": "명사", "ko": "벌", "ex": "A bee sits on one.", "tip": ""}
+        ]},
+        {"label": "Story 8", "name": "거품 목욕", "note": "Bubble Bath", "items": [
+          {"en": "bath", "ipa": "/bæθ/", "pos": "명사", "ko": "목욕", "ex": "My bath is nice and warm.", "tip": ""},
+          {"en": "bubble", "ipa": "/ˈbʌb.əl/", "pos": "명사", "ko": "거품", "ex": "Bubbles go up and up.", "tip": ""},
+          {"en": "duck", "ipa": "/dʌk/", "pos": "명사", "ko": "오리", "ex": "My duck floats on top.", "tip": ""},
+          {"en": "towel", "ipa": "/ˈtaʊ.əl/", "pos": "명사", "ko": "수건", "ex": "Mom brings a big towel.", "tip": ""}
+        ]},
+        {"label": "Story 9", "name": "잃어버린 벙어리장갑", "note": "The Lost Mitten", "items": [
+          {"en": "mitten", "ipa": "/ˈmɪt.ən/", "pos": "명사", "ko": "벙어리장갑", "ex": "I wear my red mittens.", "tip": ""},
+          {"en": "cold", "ipa": "/koʊld/", "pos": "형용사", "ko": "추운", "ex": "It is cold today.", "tip": ""},
+          {"en": "desk", "ipa": "/desk/", "pos": "명사", "ko": "책상", "ex": "I look under my desk.", "tip": ""},
+          {"en": "wear", "ipa": "/wer/", "pos": "동사", "ko": "입다", "ex": "I wear my red mittens.", "tip": ""}
+        ]},
+        {"label": "Story 10", "name": "팬케이크 시간", "note": "Pancake Time", "items": [
+          {"en": "pancake", "ipa": "/ˈpæn.keɪk/", "pos": "명사", "ko": "팬케이크", "ex": "We make pancakes today.", "tip": ""},
+          {"en": "flour", "ipa": "/ˈflaʊ.ər/", "pos": "명사", "ko": "밀가루", "ex": "Mom mixes the flour.", "tip": ""},
+          {"en": "pan", "ipa": "/pæn/", "pos": "명사", "ko": "프라이팬", "ex": "The pan is very hot.", "tip": ""},
+          {"en": "honey", "ipa": "/ˈhʌn.i/", "pos": "명사", "ko": "꿀", "ex": "I add sweet honey.", "tip": ""}
+        ]},
+        {"label": "Story 11", "name": "우리 아기 동생", "note": "My Baby Brother", "items": [
+          {"en": "baby", "ipa": "/ˈbeɪ.bi/", "pos": "명사", "ko": "아기", "ex": "My baby brother is here.", "tip": ""},
+          {"en": "brother", "ipa": "/ˈbrʌð.ər/", "pos": "명사", "ko": "형제, 남동생", "ex": "My baby brother is here.", "tip": ""},
+          {"en": "cry", "ipa": "/kraɪ/", "pos": "동사", "ko": "울다", "ex": "", "tip": ""},
+          {"en": "sing", "ipa": "/sɪŋ/", "pos": "동사", "ko": "노래하다", "ex": "I sing a soft song.", "tip": ""}
+        ]},
+        {"label": "Story 12", "name": "시장에서", "note": "At the Market", "items": [
+          {"en": "market", "ipa": "/ˈmɑːr.kɪt/", "pos": "명사", "ko": "시장", "ex": "We go to the market.", "tip": ""},
+          {"en": "fruit", "ipa": "/fruːt/", "pos": "명사", "ko": "과일", "ex": "I see fruit everywhere.", "tip": ""},
+          {"en": "buy", "ipa": "/baɪ/", "pos": "동사", "ko": "사다", "ex": "Mom buys yellow bananas.", "tip": ""},
+          {"en": "orange", "ipa": "/ˈɔːr.ɪndʒ/", "pos": "명사", "ko": "오렌지", "ex": "I pick big oranges.", "tip": ""}
+        ]}]
     },
     {
       "id": "bk-story1",
@@ -4126,10 +4162,10 @@
       "cat": "story",
       "icon": "📖",
       "soft": "var(--mint-soft)",
-      "tag": "스토리북 Vol.1 — 전래·명작 6편",
-      "title": "스토리북 Vol.1 — 전래·명작 6편",
+      "tag": "스토리북 Vol.1 — 전래·명작 12편",
+      "title": "스토리북 Vol.1 — 전래·명작 12편",
       "short": "스토리북 Vol.1",
-      "sub": "전래·명작 6편 · Part 1~4",
+      "sub": "전래·명작 12편 · Part 1~4",
       "time": "5분",
       "days": [
         {"label": "작품 1", "name": "호랑이와 곶감", "note": "Part 1~4", "items": [
@@ -4240,7 +4276,111 @@
           {"en": "give out", "ipa": "", "pos": "표현", "ko": "(힘이) 빠지다", "ex": "His breath gives out.", "tip": "비슷한 말: run out · stop working"},
           {"en": "empty", "ipa": "/ˈempti/", "pos": "단어", "ko": "빈", "ex": "He walks away with an empty stomach.", "tip": "비슷한 말: hungry · with nothing in it"}
         ]}
-      ]
+      ,
+        {"label": "작품 7", "name": "콩쥐팥쥐", "note": "Part 1~4", "items": [
+          {"en": "stepmother", "ipa": "/ˈstepˌmʌð.ər/", "pos": "단어", "ko": "새어머니", "ex": "Her stepmother is not kind to her.", "tip": "비슷한 말: stepmom · new mother"},
+          {"en": "lazy", "ipa": "/ˈleɪ.zi/", "pos": "단어", "ko": "게으른", "ex": "Lazy Patjwi sleeps all morning.", "tip": "비슷한 말: idle · slow"},
+          {"en": "cracked jar", "ipa": "", "pos": "표현", "ko": "금이 간 항아리", "ex": "The cracked jar cannot hold water.", "tip": "비슷한 말: broken pot · old jar"},
+          {"en": "toad", "ipa": "/toʊd/", "pos": "단어", "ko": "두꺼비", "ex": "A toad sits on the hole.", "tip": "비슷한 말: frog · pond frog"},
+          {"en": "festival", "ipa": "/ˈfes.tɪ.vəl/", "pos": "단어", "ko": "축제", "ex": "The village festival opens today.", "tip": "비슷한 말: party · holiday"},
+          {"en": "slip", "ipa": "/slɪp/", "pos": "단어", "ko": "미끄러지다", "ex": "She slips on a wet stone.", "tip": "비슷한 말: slide · fall"},
+          {"en": "straw sandal", "ipa": "", "pos": "표현", "ko": "짚신", "ex": "One straw sandal falls into the water.", "tip": "비슷한 말: grass shoe · old shoe"},
+          {"en": "try on", "ipa": "", "pos": "표현", "ko": "신어 보다", "ex": "Every girl wants to try on the sandal.", "tip": "비슷한 말: put on · test"},
+          {"en": "jealous", "ipa": "/ˈdʒel.əs/", "pos": "단어", "ko": "질투하는", "ex": "Jealous Patjwi visits her sister.", "tip": "비슷한 말: envious · unhappy"},
+          {"en": "push", "ipa": "/pʊʃ/", "pos": "단어", "ko": "밀다", "ex": "She pushes Kongjwi into the pond.", "tip": "비슷한 말: shove · press hard"},
+          {"en": "sink", "ipa": "/sɪŋk/", "pos": "단어", "ko": "가라앉다", "ex": "Kongjwi sinks into the dark water.", "tip": "비슷한 말: go down · fall"},
+          {"en": "pond", "ipa": "/pɑːnd/", "pos": "단어", "ko": "연못", "ex": "The pond is deep and quiet.", "tip": "비슷한 말: small lake · pool"},
+          {"en": "lotus flower", "ipa": "", "pos": "표현", "ko": "연꽃", "ex": "A white lotus flower opens at night.", "tip": "비슷한 말: water lily · pond flower"},
+          {"en": "glow", "ipa": "/ɡloʊ/", "pos": "단어", "ko": "빛나다", "ex": "The flower glows like a lamp.", "tip": "비슷한 말: shine · give light"}
+        ]},
+        {"label": "작품 8", "name": "선녀와 나무꾼", "note": "Part 1~4", "items": [
+          {"en": "woodcutter", "ipa": "/ˈwʊdˌkʌt.ər/", "pos": "단어", "ko": "나무꾼", "ex": "The woodcutter cuts wood every day.", "tip": "비슷한 말: woodman · logger"},
+          {"en": "deer", "ipa": "/dɪr/", "pos": "단어", "ko": "사슴", "ex": "A young deer cries in the trees.", "tip": "비슷한 말: fawn · small deer"},
+          {"en": "set free", "ipa": "", "pos": "표현", "ko": "풀어 주다", "ex": "He sets the deer free.", "tip": "비슷한 말: let go · save"},
+          {"en": "secret", "ipa": "/ˈsiː.krət/", "pos": "단어", "ko": "비밀", "ex": "The deer tells him a secret.", "tip": "비슷한 말: hidden plan · little truth"},
+          {"en": "pond", "ipa": "/pɑːnd/", "pos": "단어", "ko": "연못", "ex": "He goes to the quiet pond at night.", "tip": "비슷한 말: small lake · pool"},
+          {"en": "fairy", "ipa": "/ˈfer.i/", "pos": "단어", "ko": "선녀", "ex": "Seven fairies come down from the moon.", "tip": "비슷한 말: sky lady · angel"},
+          {"en": "winged robe", "ipa": "", "pos": "표현", "ko": "날개옷", "ex": "Her winged robe is on the rock.", "tip": "비슷한 말: flying coat · feather dress"},
+          {"en": "youngest", "ipa": "/ˈjʌŋ.ɡɪst/", "pos": "단어", "ko": "가장 어린", "ex": "The youngest fairy stays behind.", "tip": "비슷한 말: littlest · baby"},
+          {"en": "winged robe", "ipa": "", "pos": "표현", "ko": "날개옷", "ex": "She finds her winged robe in the woodpile.", "tip": "비슷한 말: flying coat · feather dress"},
+          {"en": "spread", "ipa": "/spred/", "pos": "단어", "ko": "펼치다", "ex": "She spreads her white wings.", "tip": "비슷한 말: open · stretch"},
+          {"en": "climb", "ipa": "/klaɪm/", "pos": "단어", "ko": "오르다", "ex": "He climbs the long rope.", "tip": "비슷한 말: go up · rise"},
+          {"en": "empty", "ipa": "/ˈemp.ti/", "pos": "단어", "ko": "텅 빈", "ex": "He sees the empty sky.", "tip": "비슷한 말: with nothing · bare"},
+          {"en": "rope", "ipa": "/roʊp/", "pos": "단어", "ko": "밧줄", "ex": "The rope goes up to the moon.", "tip": "비슷한 말: line · strong string"},
+          {"en": "break", "ipa": "/breɪk/", "pos": "단어", "ko": "끊어지다", "ex": "The rope breaks above the clouds.", "tip": "비슷한 말: snap · give way"},
+          {"en": "rooster", "ipa": "/ˈruː.stər/", "pos": "단어", "ko": "수탉", "ex": "He becomes a rooster at dawn.", "tip": "비슷한 말: cock · farm bird"},
+          {"en": "miss", "ipa": "/mɪs/", "pos": "단어", "ko": "그리워하다", "ex": "The fairy misses him too.", "tip": "비슷한 말: think of · long for"}
+        ]},
+        {"label": "작품 9", "name": "금도끼 은도끼", "note": "Part 1~4", "items": [
+          {"en": "woodcutter", "ipa": "/ˈwʊdˌkʌt.ər/", "pos": "단어", "ko": "나무꾼", "ex": "The woodcutter works near the forest.", "tip": "비슷한 말: woodman · logger"},
+          {"en": "wet", "ipa": "/wet/", "pos": "단어", "ko": "젖은", "ex": "His wet hands lose the axe.", "tip": "비슷한 말: not dry · damp"},
+          {"en": "pond", "ipa": "/pɑːnd/", "pos": "단어", "ko": "연못", "ex": "He sits by a deep pond.", "tip": "비슷한 말: small lake · pool"},
+          {"en": "sink", "ipa": "/sɪŋk/", "pos": "단어", "ko": "가라앉다", "ex": "The axe sinks out of sight.", "tip": "비슷한 말: go down · fall"},
+          {"en": "shake", "ipa": "/ʃeɪk/", "pos": "단어", "ko": "흔들리다", "ex": "The water shakes and an old man rises.", "tip": "비슷한 말: move · tremble"},
+          {"en": "spirit", "ipa": "/ˈspɪr.ɪt/", "pos": "단어", "ko": "산신령, 정령", "ex": "The mountain spirit has a white beard.", "tip": "비슷한 말: god · old soul"},
+          {"en": "golden axe", "ipa": "", "pos": "표현", "ko": "금도끼", "ex": "He holds up a golden axe.", "tip": "비슷한 말: gold axe · yellow axe"},
+          {"en": "bright", "ipa": "/braɪt/", "pos": "단어", "ko": "빛나는, 밝은", "ex": "The axe is bright as the sun.", "tip": "비슷한 말: shiny · full of light"},
+          {"en": "silver axe", "ipa": "", "pos": "표현", "ko": "은도끼", "ex": "Next comes a silver axe.", "tip": "비슷한 말: grey axe · moon axe"},
+          {"en": "honest", "ipa": "/ˈɑː.nɪst/", "pos": "단어", "ko": "정직한", "ex": "The honest man shakes his head.", "tip": "비슷한 말: true · never lies"},
+          {"en": "iron axe", "ipa": "", "pos": "표현", "ko": "쇠도끼", "ex": "He brings up the old iron axe.", "tip": "비슷한 말: own axe · old axe"},
+          {"en": "bow", "ipa": "/baʊ/", "pos": "단어", "ko": "절하다", "ex": "He bows to the spirit.", "tip": "비슷한 말: bend · say thank you"},
+          {"en": "greedy", "ipa": "/ˈɡriː.di/", "pos": "단어", "ko": "욕심 많은", "ex": "A greedy neighbour hears the story.", "tip": "비슷한 말: wanting more · selfish"},
+          {"en": "on purpose", "ipa": "", "pos": "표현", "ko": "일부러", "ex": "He throws his axe in on purpose.", "tip": "비슷한 말: by plan · not by accident"},
+          {"en": "shout", "ipa": "/ʃaʊt/", "pos": "단어", "ko": "소리치다", "ex": "“That is mine!” he shouts.", "tip": "비슷한 말: call out · yell"},
+          {"en": "empty-handed", "ipa": "", "pos": "단어", "ko": "빈손으로", "ex": "He walks home empty-handed.", "tip": "비슷한 말: with nothing · no axe"}
+        ]},
+        {"label": "작품 10", "name": "신데렐라", "note": "Part 1~4", "items": [
+          {"en": "mean", "ipa": "/miːn/", "pos": "단어", "ko": "심술궂은", "ex": "Her mean stepmother gives her old clothes.", "tip": "비슷한 말: unkind · bad"},
+          {"en": "chores", "ipa": "/tʃɔːrz/", "pos": "단어", "ko": "집안일", "ex": "She does all the chores alone.", "tip": "비슷한 말: housework · jobs"},
+          {"en": "gentle", "ipa": "/ˈdʒen.təl/", "pos": "단어", "ko": "다정한", "ex": "She stays gentle every day.", "tip": "비슷한 말: soft · kind"},
+          {"en": "wish", "ipa": "/wɪʃ/", "pos": "단어", "ko": "바라다", "ex": "She wishes she could go to a dance.", "tip": "비슷한 말: want · hope"},
+          {"en": "royal ball", "ipa": "", "pos": "표현", "ko": "왕실 무도회", "ex": "A royal ball is on Saturday night.", "tip": "비슷한 말: palace dance · big party"},
+          {"en": "invite", "ipa": "/ɪnˈvaɪt/", "pos": "단어", "ko": "초대하다", "ex": "Every girl is invited to the palace.", "tip": "비슷한 말: ask to come · call"},
+          {"en": "fairy godmother", "ipa": "", "pos": "표현", "ko": "요정 대모", "ex": "Her fairy godmother waves a wand.", "tip": "비슷한 말: good fairy · magic mother"},
+          {"en": "midnight", "ipa": "/ˈmɪd.naɪt/", "pos": "단어", "ko": "자정", "ex": "Be home by midnight.", "tip": "비슷한 말: twelve at night · last minute"},
+          {"en": "dance", "ipa": "/dæns/", "pos": "단어", "ko": "춤추다", "ex": "They dance all evening.", "tip": "비슷한 말: move to music · step"},
+          {"en": "right now", "ipa": "", "pos": "표현", "ko": "지금 당장", "ex": "I must go right now!", "tip": "비슷한 말: at once · this minute"},
+          {"en": "glass slipper", "ipa": "", "pos": "표현", "ko": "유리 구두", "ex": "One glass slipper stays on the step.", "tip": "비슷한 말: glass shoe · little shoe"},
+          {"en": "treasure", "ipa": "/ˈtreʒ.ər/", "pos": "단어", "ko": "보물", "ex": "He holds it like a treasure.", "tip": "비슷한 말: gold · precious thing"},
+          {"en": "squeeze", "ipa": "/skwiːz/", "pos": "단어", "ko": "비집어 넣다", "ex": "The stepsisters squeeze their feet in.", "tip": "비슷한 말: push in · press"},
+          {"en": "try on", "ipa": "", "pos": "표현", "ko": "신어 보다", "ex": "Cinderella tries it on.", "tip": "비슷한 말: put on · test"},
+          {"en": "pocket", "ipa": "/ˈpɑː.kɪt/", "pos": "단어", "ko": "주머니", "ex": "She takes the other one from her pocket.", "tip": "비슷한 말: small bag · clothes pocket"},
+          {"en": "palace", "ipa": "/ˈpæl.ɪs/", "pos": "단어", "ko": "궁전", "ex": "They live in the palace.", "tip": "비슷한 말: big house · king’s home"}
+        ]},
+        {"label": "작품 11", "name": "빨간 모자", "note": "Part 1~4", "items": [
+          {"en": "hood", "ipa": "/hʊd/", "pos": "단어", "ko": "쓰개, 모자", "ex": "She wears a red hood and cloak.", "tip": "비슷한 말: hat · head cover"},
+          {"en": "basket", "ipa": "/ˈbæs.kɪt/", "pos": "단어", "ko": "바구니", "ex": "She carries a basket of cakes.", "tip": "비슷한 말: bag · hamper"},
+          {"en": "path", "ipa": "/pæθ/", "pos": "단어", "ko": "오솔길", "ex": "Stay on the path.", "tip": "비슷한 말: small road · way"},
+          {"en": "stranger", "ipa": "/ˈstreɪn.dʒər/", "pos": "단어", "ko": "낯선 사람", "ex": "Do not talk to strangers.", "tip": "비슷한 말: new person · unknown man"},
+          {"en": "grandma", "ipa": "/ˈɡræn.mɑː/", "pos": "단어", "ko": "할머니", "ex": "She goes to her grandma’s house.", "tip": "비슷한 말: grandmother · granny"},
+          {"en": "knock", "ipa": "/nɑːk/", "pos": "단어", "ko": "두드리다", "ex": "He knocks on the door.", "tip": "비슷한 말: tap · hit the door"},
+          {"en": "nightcap", "ipa": "/ˈnaɪtˌkæp/", "pos": "단어", "ko": "잠자리 모자", "ex": "He puts on her nightcap.", "tip": "비슷한 말: sleep hat · soft cap"},
+          {"en": "ears", "ipa": "/ɪrz/", "pos": "단어", "ko": "귀", "ex": "What big ears you have!", "tip": "비슷한 말: hearing parts · long ears"},
+          {"en": "eyes", "ipa": "/aɪz/", "pos": "단어", "ko": "눈", "ex": "What big eyes you have!", "tip": "비슷한 말: seeing parts · big eyes"},
+          {"en": "teeth", "ipa": "/tiːθ/", "pos": "단어", "ko": "이빨", "ex": "What big teeth you have!", "tip": "비슷한 말: mouth bones · sharp teeth"},
+          {"en": "eat", "ipa": "/iːt/", "pos": "단어", "ko": "먹다", "ex": "All the better to eat you with!", "tip": "비슷한 말: bite · swallow"},
+          {"en": "woodcutter", "ipa": "/ˈwʊdˌkʌt.ər/", "pos": "단어", "ko": "나무꾼", "ex": "A woodcutter opens the door.", "tip": "비슷한 말: woodman · logger"},
+          {"en": "chase", "ipa": "/tʃeɪs/", "pos": "단어", "ko": "쫓아내다", "ex": "He chases the wolf outside.", "tip": "비슷한 말: run after · follow"},
+          {"en": "brave", "ipa": "/breɪv/", "pos": "단어", "ko": "용감한", "ex": "“You were brave,” says Grandma.", "tip": "비슷한 말: not afraid · strong"},
+          {"en": "safe", "ipa": "/seɪf/", "pos": "단어", "ko": "안전한", "ex": "You are safe now.", "tip": "비슷한 말: out of danger · all right"}
+        ]},
+        {"label": "작품 12", "name": "백설공주", "note": "Part 1~4", "items": [
+          {"en": "prettiest", "ipa": "/ˈprɪt.i.ɪst/", "pos": "단어", "ko": "가장 예쁜", "ex": "She is the prettiest princess.", "tip": "비슷한 말: most beautiful · fairest"},
+          {"en": "jealous", "ipa": "/ˈdʒel.əs/", "pos": "단어", "ko": "질투하는", "ex": "Her stepmother is jealous.", "tip": "비슷한 말: envious · unhappy"},
+          {"en": "fairest", "ipa": "/ˈfer.ɪst/", "pos": "단어", "ko": "가장 아름다운", "ex": "Who is the fairest of them all?", "tip": "비슷한 말: most beautiful · best"},
+          {"en": "obey", "ipa": "/əˈbeɪ/", "pos": "단어", "ko": "따르다", "ex": "The hunter obeys the queen.", "tip": "비슷한 말: do as told · follow"},
+          {"en": "cottage", "ipa": "/ˈkɑː.tɪdʒ/", "pos": "단어", "ko": "작은 집", "ex": "She finds a small cottage.", "tip": "비슷한 말: little house · hut"},
+          {"en": "fall asleep", "ipa": "", "pos": "표현", "ko": "잠들다", "ex": "She falls asleep on a small bed.", "tip": "비슷한 말: go to sleep · sleep"},
+          {"en": "dwarf", "ipa": "/dwɔːrf/", "pos": "단어", "ko": "난쟁이", "ex": "Seven dwarfs come home.", "tip": "비슷한 말: small man · little fellow"},
+          {"en": "lamp", "ipa": "/læmp/", "pos": "단어", "ko": "등불", "ex": "The dwarfs come home with lamps.", "tip": "비슷한 말: light · lantern"},
+          {"en": "anyone", "ipa": "/ˈen.i.wʌn/", "pos": "단어", "ko": "누구든", "ex": "Do not open the door to anyone.", "tip": "비슷한 말: any person · someone"},
+          {"en": "poisoned", "ipa": "/ˈpɔɪ.zənd/", "pos": "단어", "ko": "독이 든", "ex": "She makes a poisoned apple.", "tip": "비슷한 말: bad apple · deadly"},
+          {"en": "bite", "ipa": "/baɪt/", "pos": "단어", "ko": "한 입 베어 물다", "ex": "Snow White bites the apple.", "tip": "비슷한 말: eat · take a bite"},
+          {"en": "glass coffin", "ipa": "", "pos": "표현", "ko": "유리 관", "ex": "They put her in a glass coffin.", "tip": "비슷한 말: clear box · glass bed"},
+          {"en": "prince", "ipa": "/prɪns/", "pos": "단어", "ko": "왕자", "ex": "A young prince comes along the road.", "tip": "비슷한 말: king’s son · royal boy"},
+          {"en": "wake up", "ipa": "", "pos": "표현", "ko": "깨어나다", "ex": "Please, wake up.", "tip": "비슷한 말: open your eyes · get up"},
+          {"en": "palace", "ipa": "/ˈpæl.ɪs/", "pos": "단어", "ko": "궁전", "ex": "Come to my palace and be my wife.", "tip": "비슷한 말: big house · king’s home"}
+        ]}]
     },
     {
       "id": "bk-story2",
@@ -4248,10 +4388,10 @@
       "cat": "story",
       "icon": "📗",
       "soft": "var(--blue-soft)",
-      "tag": "스토리북 Lv.2 — 중급 6편",
-      "title": "스토리북 Lv.2 — 중급 6편",
+      "tag": "스토리북 Lv.2 — 중급 12편",
+      "title": "스토리북 Lv.2 — 중급 12편",
       "short": "스토리북 Lv.2",
-      "sub": "중급 6편 · Part 1~4",
+      "sub": "중급 12편 · Part 1~4",
       "time": "5분",
       "days": [
         {"label": "작품 1", "name": "호랑이와 곶감", "note": "Part 1~4", "items": [
@@ -4385,7 +4525,134 @@
           {"en": "change one’s mind", "ipa": "/tʃeɪndʒ wʌnz maɪnd/", "pos": "표현", "ko": "마음을 바꾸다", "ex": "The wolf changed his mind at the chimney.", "tip": "비슷한 말: think again · decide differently"},
           {"en": "last", "ipa": "/læst/", "pos": "단어", "ko": "오래가다, 견디다", "ex": "He wanted a house that would last.", "tip": "비슷한 말: keep going · stay in good shape"}
         ]}
-      ]
+      ,
+        {"label": "작품 7", "name": "피터 팬", "note": "Part 1~4", "items": [
+          {"en": "nursery", "ipa": "/ˈnɜːr.sər.i/", "pos": "단어", "ko": "아이방, 육아실", "ex": "The children slept in the nursery upstairs.", "tip": "비슷한 말: child’s room · playroom"},
+          {"en": "nurse dog", "ipa": "/nɜːrs dɔːɡ/", "pos": "표현", "ko": "개 보모", "ex": "Nana, the nurse dog, watched the children at night.", "tip": "비슷한 말: nanny dog · guard dog"},
+          {"en": "shadow", "ipa": "/ˈʃæd.oʊ/", "pos": "단어", "ko": "그림자", "ex": "Peter chased his shadow across the floor.", "tip": "비슷한 말: dark shape · shade"},
+          {"en": "stitch on", "ipa": "/stɪtʃ ɑːn/", "pos": "표현", "ko": "꿰매 붙이다", "ex": "Wendy helped Peter stitch on his shadow.", "tip": "비슷한 말: sew on · attach with thread"},
+          {"en": "fairy dust", "ipa": "/ˈfer.i dʌst/", "pos": "표현", "ko": "요정 가루", "ex": "A pinch of fairy dust made them fly.", "tip": "비슷한 말: pixie dust · magic powder"},
+          {"en": "lead the way", "ipa": "/liːd ðə weɪ/", "pos": "표현", "ko": "길을 이끌다, 앞장서다", "ex": "Peter led the way out over the city.", "tip": "비슷한 말: guide · go first"},
+          {"en": "Neverland", "ipa": "/ˈnev.ər.lænd/", "pos": "단어", "ko": "네버랜드", "ex": "Neverland was an island full of magic.", "tip": "비슷한 말: the island of dreams · a faraway land"},
+          {"en": "lost boys", "ipa": "/lɔːst bɔɪz/", "pos": "표현", "ko": "길 잃은 소년들", "ex": "The lost boys lived in a hollow tree.", "tip": "비슷한 말: orphan boys · boys without a home"},
+          {"en": "Captain Hook", "ipa": "/ˈkæp.tən hʊk/", "pos": "표현", "ko": "캡틴 후크", "ex": "Captain Hook was the captain of the Jolly Roger.", "tip": "비슷한 말: the pirate captain · Hook"},
+          {"en": "want revenge", "ipa": "/wɑːnt rɪˈvendʒ/", "pos": "표현", "ko": "복수하고 싶어 하다", "ex": "Hook wanted revenge on Peter Pan.", "tip": "비슷한 말: want to get even · wish to pay back"},
+          {"en": "creep ashore", "ipa": "/kriːp əˈʃɔːr/", "pos": "표현", "ko": "살금살금 상륙하다", "ex": "The pirates crept ashore in the dark.", "tip": "비슷한 말: sneak onto land · slip ashore"},
+          {"en": "on board", "ipa": "/ɑːn bɔːrd/", "pos": "표현", "ko": "배 위에, 탑승해", "ex": "Peter was hiding on board the pirate ship.", "tip": "비슷한 말: aboard · on the ship"},
+          {"en": "fear most", "ipa": "/fɪr moʊst/", "pos": "표현", "ko": "가장 두려워하다", "ex": "The crocodile was the thing Hook feared most.", "tip": "비슷한 말: dread most · be most afraid of"},
+          {"en": "tremble", "ipa": "/ˈtrem.bəl/", "pos": "단어", "ko": "떨다, 벌벌 떨다", "ex": "Hook trembled at the ticking sound.", "tip": "비슷한 말: shake · shiver"},
+          {"en": "leap out", "ipa": "/liːp aʊt/", "pos": "표현", "ko": "뛰어나오다", "ex": "Peter leapt out from behind the barrel.", "tip": "비슷한 말: jump out · spring out"},
+          {"en": "lose one’s balance", "ipa": "/luːz wʌnz ˈbæl.əns/", "pos": "표현", "ko": "균형을 잃다", "ex": "Hook lost his balance on the rail.", "tip": "비슷한 말: slip · stumble"},
+          {"en": "free", "ipa": "/friː/", "pos": "단어", "ko": "풀어 주다, 자유롭게 하다", "ex": "Peter freed Wendy and the lost boys.", "tip": "비슷한 말: set free · let go"},
+          {"en": "hug", "ipa": "/hʌɡ/", "pos": "단어", "ko": "껴안다", "ex": "Mr. Darling hugged his children tightly.", "tip": "비슷한 말: hold close · embrace"},
+          {"en": "grow up", "ipa": "/ɡroʊ ʌp/", "pos": "표현", "ko": "어른이 되다, 자라다", "ex": "Wendy chose to grow up.", "tip": "비슷한 말: become an adult · mature"}
+        ]},
+        {"label": "작품 8", "name": "오즈의 마법사", "note": "Part 1~4", "items": [
+          {"en": "twister", "ipa": "/ˈtwɪs.tər/", "pos": "단어", "ko": "회오리바람, 토네이도", "ex": "A twister swept across the fields of Kansas.", "tip": "비슷한 말: tornado · whirlwind"},
+          {"en": "storm cellar", "ipa": "/stɔːrm ˈsel.ər/", "pos": "표현", "ko": "폭풍 대피소", "ex": "Uncle Henry ran down to the storm cellar.", "tip": "비슷한 말: shelter · basement"},
+          {"en": "spin round and round", "ipa": "/spɪn raʊnd/", "pos": "표현", "ko": "빙글빙글 돌다", "ex": "The house spun round and round in the air.", "tip": "비슷한 말: turn in circles · whirl around"},
+          {"en": "come down", "ipa": "/kʌm daʊn/", "pos": "표현", "ko": "내려앉다, 떨어지다", "ex": "The house came down with a loud crash.", "tip": "비슷한 말: land · fall to the ground"},
+          {"en": "Wicked Witch", "ipa": "/ˈwɪk.ɪd wɪtʃ/", "pos": "표현", "ko": "못된 마녀", "ex": "The Wicked Witch of the East was gone.", "tip": "비슷한 말: evil witch · bad witch"},
+          {"en": "silver shoes", "ipa": "/ˈsɪl.vər ʃuːz/", "pos": "표현", "ko": "은색 구두", "ex": "Dorothy put on the silver shoes and left.", "tip": "비슷한 말: magic shoes · ruby slippers"},
+          {"en": "set off", "ipa": "/set ɔːf/", "pos": "표현", "ko": "출발하다, 길을 나서다", "ex": "She set off along the road with Toto.", "tip": "비슷한 말: set out · leave on a journey"},
+          {"en": "brain", "ipa": "/breɪn/", "pos": "단어", "ko": "뇌, 지혜", "ex": "The Scarecrow wanted a brain.", "tip": "비슷한 말: mind · head"},
+          {"en": "oil", "ipa": "/ɔɪl/", "pos": "단어", "ko": "기름을 치다", "ex": "Dorothy oiled the Tin Woodman’s stiff joints.", "tip": "비슷한 말: grease · put oil on"},
+          {"en": "join the group", "ipa": "/dʒɔɪn ðə ɡruːp/", "pos": "표현", "ko": "무리에 합류하다", "ex": "The lion joined the group on the road.", "tip": "비슷한 말: come along · join in"},
+          {"en": "Emerald City", "ipa": "/ˈem.ər.əld ˈsɪt.i/", "pos": "표현", "ko": "에메랄드 도시", "ex": "The Emerald City shone green on the hill.", "tip": "비슷한 말: city of green gems · the Wizard’s city"},
+          {"en": "thundering voice", "ipa": "/ˈθʌn.dər.ɪŋ vɔɪs/", "pos": "표현", "ko": "우렁찬 목소리", "ex": "The Wizard spoke in a thundering voice.", "tip": "비슷한 말: booming voice · loud roar"},
+          {"en": "defeat", "ipa": "/dɪˈfiːt/", "pos": "단어", "ko": "물리치다, 이기다", "ex": "They had to defeat the Wicked Witch.", "tip": "비슷한 말: beat · win against"},
+          {"en": "melt away", "ipa": "/melt əˈweɪ/", "pos": "표현", "ko": "녹아 사라지다", "ex": "The Wicked Witch melted away like ice.", "tip": "비슷한 말: dissolve · vanish"},
+          {"en": "hide", "ipa": "/haɪd/", "pos": "단어", "ko": "숨다", "ex": "The Wizard was still hiding behind his screen.", "tip": "비슷한 말: stay out of sight · conceal"},
+          {"en": "pull back", "ipa": "/pʊl bæk/", "pos": "표현", "ko": "뒤로 당기다", "ex": "Toto pulled back the curtain with his teeth.", "tip": "비슷한 말: draw back · tug open"},
+          {"en": "humbug", "ipa": "/ˈhʌm.bʌɡ/", "pos": "단어", "ko": "사기꾼, 속임수", "ex": "The Wizard was only a little old humbug.", "tip": "비슷한 말: fraud · imposter"},
+          {"en": "keep one’s promise", "ipa": "/kiːp wʌnz ˈprɑː.mɪs/", "pos": "표현", "ko": "약속을 지키다", "ex": "The Wizard kept his promise to the friends.", "tip": "비슷한 말: stay true to one’s word · fulfill a promise"},
+          {"en": "courage", "ipa": "/ˈkɜːr.ɪdʒ/", "pos": "단어", "ko": "용기", "ex": "The Lion found the courage inside himself.", "tip": "비슷한 말: bravery · boldness"},
+          {"en": "tap one’s heels", "ipa": "/tæp wʌnz hiːlz/", "pos": "표현", "ko": "발뒤꿈치를 톡톡 치다", "ex": "Dorothy tapped her heels three times.", "tip": "비슷한 말: click one’s heels · tap one’s shoes"}
+        ]},
+        {"label": "작품 9", "name": "알라딘과 요술 램프", "note": "Part 1~4", "items": [
+          {"en": "better life", "ipa": "/ˈbet.ər laɪf/", "pos": "표현", "ko": "더 나은 삶", "ex": "Aladdin dreamed of gold and a better life.", "tip": "비슷한 말: good life · finer future"},
+          {"en": "lamp", "ipa": "/læmp/", "pos": "단어", "ko": "램프, 등잔", "ex": "The stranger wanted the old lamp from the cave.", "tip": "비슷한 말: oil lamp · lantern"},
+          {"en": "refuse", "ipa": "/rɪˈfjuːz/", "pos": "단어", "ko": "거절하다", "ex": "The man refused to help Aladdin out.", "tip": "비슷한 말: say no · turn down"},
+          {"en": "rub", "ipa": "/rʌb/", "pos": "단어", "ko": "문지르다, 비비다", "ex": "Aladdin rubbed the lamp and made a wish.", "tip": "비슷한 말: wipe · polish"},
+          {"en": "bow", "ipa": "/baʊ/", "pos": "단어", "ko": "고개 숙여 절하다", "ex": "The genie bowed and called him master.", "tip": "비슷한 말: bend forward · nod low"},
+          {"en": "grant a wish", "ipa": "/ɡrænt ə wɪʃ/", "pos": "표현", "ko": "소원을 들어주다", "ex": "The genie granted every wish Aladdin made.", "tip": "비슷한 말: make a wish come true · give a wish"},
+          {"en": "in a blink of an eye", "ipa": "/ɪn ə blɪŋk əv ən aɪ/", "pos": "표현", "ko": "눈 깜짝할 사이에", "ex": "The genie crossed the city in a blink of an eye.", "tip": "비슷한 말: in an instant · in a moment"},
+          {"en": "magic carpet", "ipa": "/ˌmædʒ.ɪk ˈkɑːr.pɪt/", "pos": "표현", "ko": "마법 양탄자", "ex": "They flew over the city on a magic carpet.", "tip": "비슷한 말: flying rug · enchanted carpet"},
+          {"en": "palace garden", "ipa": "/ˈpæl.ɪs ˈɡɑːr.dən/", "pos": "표현", "ko": "궁전 정원", "ex": "Aladdin landed in the palace garden.", "tip": "비슷한 말: royal garden · court garden"},
+          {"en": "listen with wide eyes", "ipa": "/ˈlɪs.ən wɪð waɪd aɪz/", "pos": "표현", "ko": "눈이 커지며 듣다", "ex": "Jasmine listened with wide eyes to his story.", "tip": "비슷한 말: listen eagerly · hear in wonder"},
+          {"en": "want for oneself", "ipa": "/wɑːnt fɔːr wʌnˈself/", "pos": "표현", "ko": "혼자 차지하려 하다", "ex": "The magician wanted the lamp for himself.", "tip": "비슷한 말: desire for oneself · keep to oneself"},
+          {"en": "send a servant", "ipa": "/send ə ˈsɜːr.vənt/", "pos": "표현", "ko": "하인을 보내다", "ex": "Jasmine sent a servant to the street.", "tip": "비슷한 말: send a helper · call a messenger"},
+          {"en": "in no time at all", "ipa": "/ɪn noʊ taɪm ət ɔːl/", "pos": "표현", "ko": "금세, 금방", "ex": "In no time at all, the magician had the lamp.", "tip": "비슷한 말: very quickly · right away"},
+          {"en": "vanish", "ipa": "/ˈvæn.ɪʃ/", "pos": "단어", "ko": "사라지다", "ex": "The palace vanished in a second.", "tip": "비슷한 말: disappear · fade away"},
+          {"en": "ring", "ipa": "/rɪŋ/", "pos": "단어", "ko": "반지", "ex": "Aladdin had only a small ring on his finger.", "tip": "비슷한 말: band · finger ring"},
+          {"en": "rise in a cloud of dust", "ipa": "/raɪz ɪn ə klaʊd əv dʌst/", "pos": "표현", "ko": "먼지 구름 속에서 나타나다", "ex": "A smaller genie rose in a cloud of dust.", "tip": "비슷한 말: appear in smoke · emerge"},
+          {"en": "show off", "ipa": "/ʃoʊ ɔːf/", "pos": "표현", "ko": "뽐내다", "ex": "The magician showed off his magic lamp.", "tip": "비슷한 말: boast · brag"},
+          {"en": "hold up", "ipa": "/hoʊld ʌp/", "pos": "표현", "ko": "들어 올려 보이다", "ex": "Aladdin held up a shiny new lamp.", "tip": "비슷한 말: lift · raise"},
+          {"en": "change hands", "ipa": "/tʃeɪndʒ hændz/", "pos": "표현", "ko": "손을 바꾸다, 넘어가다", "ex": "The two lamps changed hands in a moment.", "tip": "비슷한 말: switch owners · pass to another"},
+          {"en": "cleverness", "ipa": "/ˈklev.ər.nəs/", "pos": "단어", "ko": "영리함, 재치", "ex": "Aladdin’s cleverness won the lamp back.", "tip": "비슷한 말: wisdom · quick thinking"}
+        ]},
+        {"label": "작품 10", "name": "피노키오", "note": "Part 1~4", "items": [
+          {"en": "carve", "ipa": "/kɑːrv/", "pos": "단어", "ko": "조각하다, 깎다", "ex": "Geppetto carved a little puppet from wood.", "tip": "비슷한 말: cut · shape from wood"},
+          {"en": "puppet", "ipa": "/ˈpʌp.ɪt/", "pos": "단어", "ko": "인형, 꼭두각시", "ex": "The puppet could walk and talk like a boy.", "tip": "비슷한 말: marionette · doll"},
+          {"en": "Blue Fairy", "ipa": "/bluː ˈfer.i/", "pos": "표현", "ko": "푸른 요정", "ex": "The Blue Fairy brought Pinocchio to life.", "tip": "비슷한 말: the fairy in blue · kind spirit"},
+          {"en": "blink", "ipa": "/blɪŋk/", "pos": "단어", "ko": "깜빡이다", "ex": "The puppet blinked his eyes and looked around.", "tip": "비슷한 말: flutter one’s eyes · wink"},
+          {"en": "hug", "ipa": "/hʌɡ/", "pos": "단어", "ko": "껴안다", "ex": "Pinocchio hugged Geppetto around the neck.", "tip": "비슷한 말: embrace · hold tight"},
+          {"en": "puppet show", "ipa": "/ˈpʌp.ɪt ʃoʊ/", "pos": "표현", "ko": "인형극", "ex": "He heard music from a puppet show in the square.", "tip": "비슷한 말: marionette play · doll theatre"},
+          {"en": "coachman", "ipa": "/ˈkoʊtʃ.mən/", "pos": "단어", "ko": "마부", "ex": "A wicked coachman invited him to a playground.", "tip": "비슷한 말: driver · wagon driver"},
+          {"en": "playground", "ipa": "/ˈpleɪ.ɡraʊnd/", "pos": "단어", "ko": "놀이 공원, 놀이터", "ex": "The boys played in the playground all night.", "tip": "비슷한 말: play park · fun land"},
+          {"en": "lie", "ipa": "/laɪ/", "pos": "단어", "ko": "거짓말", "ex": "Every time Pinocchio told a lie, his nose grew.", "tip": "비슷한 말: fib · untruth"},
+          {"en": "longer and longer", "ipa": "/ˈlɔːŋ.ɡər/", "pos": "표현", "ko": "점점 더 길게", "ex": "His nose grew longer and longer with each lie.", "tip": "비슷한 말: more and more · further and further"},
+          {"en": "whale", "ipa": "/weɪl/", "pos": "단어", "ko": "고래", "ex": "A giant whale swallowed Pinocchio.", "tip": "비슷한 말: giant fish · sea monster"},
+          {"en": "hold each other tight", "ipa": "/hoʊld iːtʃ ˈʌð.ər taɪt/", "pos": "표현", "ko": "서로 꼭 껴안다", "ex": "They held each other tight and cried.", "tip": "비슷한 말: hug tightly · cling to each other"},
+          {"en": "shoot out", "ipa": "/ʃuːt aʊt/", "pos": "표현", "ko": "뿅 하고 튀어나오다", "ex": "They shot out on a wave of foam.", "tip": "비슷한 말: rush out · burst out"},
+          {"en": "stay by one’s side", "ipa": "/steɪ baɪ wʌnz saɪd/", "pos": "표현", "ko": "곁을 지키다", "ex": "Pinocchio stayed by his side all night.", "tip": "비슷한 말: remain with · keep close to"},
+          {"en": "earn", "ipa": "/ɜːrn/", "pos": "단어", "ko": "벌다", "ex": "He worked hard to earn every coin.", "tip": "비슷한 말: gain · make money"},
+          {"en": "tell the truth", "ipa": "/tel ðə truːθ/", "pos": "표현", "ko": "사실대로 말하다", "ex": "For once, Pinocchio told the whole truth.", "tip": "비슷한 말: be honest · speak the truth"},
+          {"en": "stay the same", "ipa": "/steɪ ðə seɪm/", "pos": "표현", "ko": "그대로이다", "ex": "His nose stayed the same as he spoke.", "tip": "비슷한 말: remain unchanged · stay as it is"}
+        ]},
+        {"label": "작품 11", "name": "해와 달이 된 오누이", "note": "Part 1~4", "items": [
+          {"en": "work in the fields", "ipa": "/wɜːrk ɪn ðə fiːldz/", "pos": "표현", "ko": "밭일을 하다", "ex": "The mother worked in the fields every day.", "tip": "비슷한 말: farm · do field work"},
+          {"en": "basket of rice cakes", "ipa": "/ˈbæs.kɪt əv raɪs keɪks/", "pos": "표현", "ko": "떡 한 바구니", "ex": "She carried a basket of rice cakes for her children.", "tip": "비슷한 말: basket of tteok · rice cake basket"},
+          {"en": "tiger", "ipa": "/ˈtaɪ.ɡər/", "pos": "단어", "ko": "호랑이", "ex": "A hungry tiger stepped out from behind the rocks.", "tip": "비슷한 말: big cat · mountain tiger"},
+          {"en": "let someone pass", "ipa": "/let ˈsʌm.wʌn pæs/", "pos": "표현", "ko": "지나가게 해 주다", "ex": "The tiger let her pass after one cake.", "tip": "비슷한 말: allow to go by · let through"},
+          {"en": "swallow", "ipa": "/ˈswɑː.loʊ/", "pos": "단어", "ko": "삼키다", "ex": "The tiger swallowed the last cake whole.", "tip": "비슷한 말: eat up · gulp down"},
+          {"en": "knock on the door", "ipa": "/nɑːk ɑːn ðə dɔːr/", "pos": "표현", "ko": "문을 두드리다", "ex": "Someone knocked on the door after dark.", "tip": "비슷한 말: rap on the door · hit the door"},
+          {"en": "feel something was wrong", "ipa": "/fiːl ˈsʌm.θɪŋ wəz rɔːŋ/", "pos": "표현", "ko": "뭔가 잘못됐다고 느끼다", "ex": "The daughter felt something was wrong.", "tip": "비슷한 말: sense trouble · have a bad feeling"},
+          {"en": "striped fur", "ipa": "/straɪpt fɜːr/", "pos": "표현", "ko": "줄무늬 털", "ex": "She saw striped fur through the crack.", "tip": "비슷한 말: striped coat · tiger’s fur"},
+          {"en": "climb up", "ipa": "/klaɪm ʌp/", "pos": "표현", "ko": "올라가다, 기어오르다", "ex": "The children climbed up the tall tree.", "tip": "비슷한 말: go up · scale"},
+          {"en": "show one’s teeth", "ipa": "/ʃoʊ wʌnz tiːθ/", "pos": "표현", "ko": "이빨을 드러내다", "ex": "The tiger showed his teeth below the tree.", "tip": "비슷한 말: bare one’s teeth · snarl"},
+          {"en": "dig into", "ipa": "/dɪɡ ˈɪn.tuː/", "pos": "표현", "ko": "파고들다", "ex": "The tiger’s claws dug into the bark.", "tip": "비슷한 말: sink into · press into"},
+          {"en": "hold on tight", "ipa": "/hoʊld ɑːn taɪt/", "pos": "표현", "ko": "꽉 붙잡다", "ex": "The children held on tight to the rope.", "tip": "비슷한 말: grip hard · cling to"},
+          {"en": "strong rope", "ipa": "/strɔːŋ roʊp/", "pos": "표현", "ko": "튼튼한 동아줄", "ex": "A strong rope came down through the clouds.", "tip": "비슷한 말: firm rope · thick cord"},
+          {"en": "rotten", "ipa": "/ˈrɑː.tən/", "pos": "단어", "ko": "썩은", "ex": "The tiger climbed on a rotten old rope.", "tip": "비슷한 말: decayed · spoiled"},
+          {"en": "snap", "ipa": "/snæp/", "pos": "단어", "ko": "뚝 끊어지다", "ex": "The rope snapped with a loud crack.", "tip": "비슷한 말: break · crack"},
+          {"en": "moon", "ipa": "/muːn/", "pos": "단어", "ko": "달", "ex": "The brother became the moon in the night sky.", "tip": "비슷한 말: the moon in the sky · lunar disc"},
+          {"en": "warm the fields", "ipa": "/wɔːrm ðə fiːldz/", "pos": "표현", "ko": "들판을 따뜻하게 하다", "ex": "The sister wanted to warm the fields every morning.", "tip": "비슷한 말: heat the land · bring warmth"},
+          {"en": "glow like gold", "ipa": "/ɡloʊ laɪk ɡoʊld/", "pos": "표현", "ko": "금처럼 빛나다", "ex": "She glowed like gold in the morning sky.", "tip": "비슷한 말: shine like gold · shine brightly"},
+          {"en": "shy", "ipa": "/ʃaɪ/", "pos": "단어", "ko": "수줍은, 부끄러운", "ex": "The shy sister hid behind the clouds.", "tip": "비슷한 말: bashful · timid"},
+          {"en": "watch over", "ipa": "/wɑːtʃ ˈoʊ.vər/", "pos": "표현", "ko": "지켜보다, 돌보다", "ex": "The sun and the moon watch over good children.", "tip": "비슷한 말: look after · keep safe"}
+        ]},
+        {"label": "작품 12", "name": "혹부리 영감", "note": "Part 1~4", "items": [
+          {"en": "lump", "ipa": "/lʌmp/", "pos": "단어", "ko": "혹, 덩어리", "ex": "The old man had a big lump on his cheek.", "tip": "비슷한 말: bump · swelling"},
+          {"en": "gather firewood", "ipa": "/ˈɡæð.ər ˈfaɪr.wʊd/", "pos": "표현", "ko": "땔나무를 줍다", "ex": "He went into the woods to gather firewood.", "tip": "비슷한 말: collect wood · pick up sticks"},
+          {"en": "howl", "ipa": "/haʊl/", "pos": "단어", "ko": "울부짖다", "ex": "The wind howled through the dark trees.", "tip": "비슷한 말: roar · wail"},
+          {"en": "shrine", "ipa": "/ʃraɪn/", "pos": "단어", "ko": "사당, 신당", "ex": "He found a small shrine in the woods.", "tip": "비슷한 말: small temple · holy hut"},
+          {"en": "tremble with fear", "ipa": "/ˈtrem.bəl wɪð fɪr/", "pos": "표현", "ko": "무서워 벌벌 떨다", "ex": "He hid and trembled with fear.", "tip": "비슷한 말: shake with fear · shiver in fright"},
+          {"en": "light up", "ipa": "/laɪt ʌp/", "pos": "표현", "ko": "밝히다, 환하게 비추다", "ex": "A bright fire lit up the clearing.", "tip": "비슷한 말: brighten · illuminate"},
+          {"en": "goblin", "ipa": "/ˈɡɑːb.lɪn/", "pos": "단어", "ko": "도깨비, 괴물", "ex": "A band of goblins danced around the fire.", "tip": "비슷한 말: dokkaebi · little monster"},
+          {"en": "bow politely", "ipa": "/baʊ pəˈlaɪt.li/", "pos": "표현", "ko": "공손히 절하다", "ex": "He bowed politely to the goblins.", "tip": "비슷한 말: give a polite nod · greet with a bow"},
+          {"en": "forget one’s fear", "ipa": "/fərˈɡet wʌnz fɪr/", "pos": "표현", "ko": "두려움을 잊다", "ex": "He forgot his fear and began to sing.", "tip": "비슷한 말: lose one’s fear · stop being afraid"},
+          {"en": "grow quiet", "ipa": "/ɡroʊ ˈkwaɪ.ət/", "pos": "표현", "ko": "조용해지다", "ex": "The forest seemed to grow quiet to listen.", "tip": "비슷한 말: fall silent · become still"},
+          {"en": "whisper together", "ipa": "/ˈwɪs.pər təˈɡeð.ər/", "pos": "표현", "ko": "함께 수군거리다", "ex": "The goblins whispered together and nodded.", "tip": "비슷한 말: murmur together · talk softly"},
+          {"en": "reward", "ipa": "/rɪˈwɔːrd/", "pos": "단어", "ko": "보상, 선물", "ex": "The goblins took off the lump as a reward.", "tip": "비슷한 말: prize · gift"},
+          {"en": "take off", "ipa": "/teɪk ɔːf/", "pos": "표현", "ko": "떼어 내다, 벗기다", "ex": "They took the lump off his cheek.", "tip": "비슷한 말: remove · lift off"},
+          {"en": "magic club", "ipa": "/ˈmædʒ.ɪk klʌb/", "pos": "표현", "ko": "마법 몽둥이", "ex": "They gave him a magic club as a gift.", "tip": "비슷한 말: magic stick · wonder bat"},
+          {"en": "share", "ipa": "/ʃer/", "pos": "단어", "ko": "나누다", "ex": "He shared his rice with his neighbours.", "tip": "비슷한 말: divide · give a part of"},
+          {"en": "as loudly as one could", "ipa": "/æz ˈlaʊd.li æz wʌn kʊd/", "pos": "표현", "ko": "있는 힘껏 크게", "ex": "He sang as loudly as he could.", "tip": "비슷한 말: at the top of one’s voice · as loud as possible"},
+          {"en": "frown", "ipa": "/fraʊn/", "pos": "단어", "ko": "얼굴을 찌푸리다", "ex": "The goblins frowned in anger.", "tip": "비슷한 말: scowl · look angry"},
+          {"en": "in anger", "ipa": "/ɪn ˈæŋ.ɡər/", "pos": "표현", "ko": "화가 나서", "ex": "The goblins covered their ears in anger.", "tip": "비슷한 말: angrily · in a rage"},
+          {"en": "greed", "ipa": "/ɡriːd/", "pos": "단어", "ko": "탐욕, 욕심", "ex": "His greed brought him double trouble.", "tip": "비슷한 말: selfishness · hunger for more"}
+        ]}]
     },
     {
       "id": "bk-adult1",
@@ -4396,7 +4663,7 @@
       "tag": "성인 스토리북 Vol.1 — 명작·뮤지컬",
       "title": "성인 스토리북 Vol.1 — 명작·뮤지컬",
       "short": "성인 스토리북 Vol.1",
-      "sub": "명작·뮤지컬 6편 · Part 1~4",
+      "sub": "명작·뮤지컬 12편 · Part 1~4",
       "time": "5분",
       "days": [
         {"label": "작품 1", "name": "오페라의 유령", "note": "Part 1~4", "items": [
@@ -4531,7 +4798,136 @@
           {"en": "afraid", "ipa": "/əˈfreɪd/", "pos": "단어", "ko": "두려워하는", "ex": "He was not afraid to go home.", "tip": ""},
           {"en": "look up", "ipa": "/lʊk ʌp/", "pos": "표현", "ko": "올려다보다", "ex": "Look up at the stars and listen.", "tip": "비슷한 말: raise one's eyes · glance up"}
         ]}
-      ]
+      ,
+        {"label": "작품 7", "name": "제인 에어", "note": "Part 1~4", "items": [
+          {"en": "orphan", "ipa": "/ˈɔːrfn/", "pos": "단어", "ko": "고아", "ex": "Jane was a poor orphan with no home.", "tip": "비슷한 말: parentless child · foundling"},
+          {"en": "lock", "ipa": "/lɒk/", "pos": "단어", "ko": "잠그다, 가두다", "ex": "They locked her in the red room.", "tip": "비슷한 말: shut in · keep in"},
+          {"en": "fever", "ipa": "/ˈfiːvə(r)/", "pos": "단어", "ko": "열병, 발열", "ex": "A fever took many of her classmates.", "tip": "비슷한 말: high temperature · illness"},
+          {"en": "slip", "ipa": "/slɪp/", "pos": "단어", "ko": "미끄러지다", "ex": "The horse had slipped on the ice.", "tip": ""},
+          {"en": "governess", "ipa": "/ˈɡʌvərnəs/", "pos": "단어", "ko": "가정 교사", "ex": "Jane went to Thornfield as a governess.", "tip": ""},
+          {"en": "corridor", "ipa": "/ˈkɒrɪdɔː(r)/", "pos": "단어", "ko": "복도", "ex": "She heard a laugh in the corridor.", "tip": ""},
+          {"en": "curtain", "ipa": "/ˈkɜːtn/", "pos": "단어", "ko": "커튼", "ex": "His bed curtains were burning.", "tip": "비슷한 말: drape · hanging cloth"},
+          {"en": "flame", "ipa": "/fleɪm/", "pos": "단어", "ko": "불길, 화염", "ex": "She threw water over the flames.", "tip": "비슷한 말: fire · blaze"},
+          {"en": "plain", "ipa": "/pleɪn/", "pos": "단어", "ko": "수수한, 꾸밈없는", "ex": "Miss Ingram laughed at her plain grey dress.", "tip": "비슷한 말: simple · ordinary"},
+          {"en": "flatter", "ipa": "/ˈflætə(r)/", "pos": "단어", "ko": "아첨하다, 비위를 맞추다", "ex": "Jane listened without flattering him.", "tip": ""},
+          {"en": "orchard", "ipa": "/ˈɔːtʃəd/", "pos": "단어", "ko": "과수원", "ex": "He asked her to marry him in the orchard.", "tip": ""},
+          {"en": "obscure", "ipa": "/əbˈskjʊə(r)/", "pos": "단어", "ko": "눈에 띄지 않는, 이름 없는", "ex": "You think me a poor, obscure girl.", "tip": "비슷한 말: unknown · little known"},
+          {"en": "go on", "ipa": "/ɡəʊ ɒn/", "pos": "표현", "ko": "진행되다, 계속되다", "ex": "The wedding could not go on.", "tip": "비슷한 말: continue · carry on"},
+          {"en": "attic", "ipa": "/ˈætɪk/", "pos": "단어", "ko": "다락방", "ex": "His wife had been kept in the attic.", "tip": "비슷한 말: loft · top floor"},
+          {"en": "secret", "ipa": "/ˈsiːkrət/", "pos": "단어", "ko": "비밀, 숨겨진 존재", "ex": "She could not stay to be his secret.", "tip": ""},
+          {"en": "moor", "ipa": "/mʊə(r)/", "pos": "단어", "ko": "황무지, 들판", "ex": "Jane walked across the moors alone.", "tip": "비슷한 말: heath · open wasteland"},
+          {"en": "fortune", "ipa": "/ˈfɔːtʃuːn/", "pos": "단어", "ko": "재산, 큰돈", "ex": "A cousin left her a fortune.", "tip": "비슷한 말: wealth · inheritance"},
+          {"en": "belong", "ipa": "/bɪˈlɒŋ/", "pos": "단어", "ko": "속하다, 제자리다", "ex": "She felt at last that she belonged somewhere.", "tip": ""},
+          {"en": "in ruins", "ipa": "/ɪn ˈruːɪnz/", "pos": "표현", "ko": "폐허가 되어", "ex": "She found Thornfield in ruins.", "tip": "비슷한 말: destroyed · in ashes"},
+          {"en": "blind", "ipa": "/blaɪnd/", "pos": "단어", "ko": "눈이 먼", "ex": "Rochester was blind and alone.", "tip": ""}
+        ]},
+        {"label": "작품 8", "name": "크리스마스 캐럴", "note": "Part 1~4", "items": [
+          {"en": "miser", "ipa": "/ˈmaɪzə(r)/", "pos": "단어", "ko": "구두쇠", "ex": "Scrooge was a miser who loved gold.", "tip": "비슷한 말: skinflint · hoarder"},
+          {"en": "clerk", "ipa": "/klɑːk/", "pos": "단어", "ko": "사무원, 점원", "ex": "Bob Cratchit was his poor clerk.", "tip": ""},
+          {"en": "humbug", "ipa": "/ˈhʌmbʌɡ/", "pos": "단어", "ko": "허튼소리, 속임수", "ex": "He called Christmas humbug.", "tip": ""},
+          {"en": "crutch", "ipa": "/krʌtʃ/", "pos": "단어", "ko": "목발", "ex": "Tiny Tim walked with a crutch.", "tip": "비슷한 말: walking stick · support"},
+          {"en": "change one's ways", "ipa": "", "pos": "표현", "ko": "태도를 바꾸다, 마음을 고치다", "ex": "Marley told him to change his ways.", "tip": "비슷한 말: reform · turn over a new leaf"},
+          {"en": "spirit", "ipa": "/ˈspɪrɪt/", "pos": "단어", "ko": "영혼, 유령", "ex": "The first spirit was small and strange.", "tip": "비슷한 말: ghost · phantom"},
+          {"en": "warehouse", "ipa": "/ˈweəhaʊs/", "pos": "단어", "ko": "창고", "ex": "They danced at Fezziwig's warehouse.", "tip": ""},
+          {"en": "leap", "ipa": "/liːp/", "pos": "단어", "ko": "뛰어오르다", "ex": "Scrooge watched himself leap up in joy.", "tip": "비슷한 말: jump · spring"},
+          {"en": "ashamed", "ipa": "/əˈʃeɪmd/", "pos": "단어", "ko": "부끄러운", "ex": "He began to feel ashamed.", "tip": ""},
+          {"en": "vanish", "ipa": "/ˈvænɪʃ/", "pos": "단어", "ko": "사라지다", "ex": "The spirit vanished.", "tip": "비슷한 말: disappear · fade away"},
+          {"en": "throne", "ipa": "/θrəʊn/", "pos": "단어", "ko": "왕좌", "ex": "The ghost sat on a throne of cakes and fruit.", "tip": "비슷한 말: seat of power · royal chair"},
+          {"en": "gather", "ipa": "/ˈɡæðə(r)/", "pos": "단어", "ko": "모이다", "ex": "The family gathered for Christmas dinner.", "tip": "비슷한 말: come together · assemble"},
+          {"en": "bless", "ipa": "/bles/", "pos": "단어", "ko": "축복하다", "ex": "“God bless us, every one!” said Tiny Tim.", "tip": ""},
+          {"en": "ignorance", "ipa": "/ˈɪɡnərəns/", "pos": "단어", "ko": "무지, 모름", "ex": "The ghost named the children Ignorance and Want.", "tip": ""},
+          {"en": "grave", "ipa": "/ɡreɪv/", "pos": "단어", "ko": "무덤", "ex": "The ghost showed him a grave with his own name.", "tip": "비슷한 말: tomb · burial place"},
+          {"en": "promise", "ipa": "/ˈprɒmɪs/", "pos": "단어", "ko": "약속하다", "ex": "He promised to honor Christmas all the year.", "tip": ""},
+          {"en": "forgive", "ipa": "/fəˈɡɪv/", "pos": "단어", "ko": "용서하다", "ex": "He was forgiven by his nephew.", "tip": "비슷한 말: pardon · excuse"},
+          {"en": "raise", "ipa": "/reɪz/", "pos": "단어", "ko": "올리다, 인상하다", "ex": "He raised Bob's wages.", "tip": ""},
+          {"en": "keep Christmas", "ipa": "", "pos": "표현", "ko": "크리스마스를 마음에 새기다", "ex": "He learned to keep Christmas in his heart.", "tip": "비슷한 말: honor the season · celebrate in spirit"}
+        ]},
+        {"label": "작품 9", "name": "노인과 바다", "note": "Part 1~4", "items": [
+          {"en": "shack", "ipa": "/ʃæk/", "pos": "단어", "ko": "판잣집, 오두막", "ex": "The boy came every evening to his shack.", "tip": "비슷한 말: hut · shed"},
+          {"en": "scar", "ipa": "/skɑː(r)/", "pos": "단어", "ko": "흉터", "ex": "His hands were marked with old scars.", "tip": "비슷한 말: mark · wound"},
+          {"en": "bait", "ipa": "/beɪt/", "pos": "단어", "ko": "미끼", "ex": "A great marlin took the bait.", "tip": ""},
+          {"en": "marlin", "ipa": "/ˈmɑːlɪn/", "pos": "단어", "ko": "청새치", "ex": "A great marlin took the bait.", "tip": "비슷한 말: swordfish · big game fish"},
+          {"en": "brace", "ipa": "/breɪs/", "pos": "단어", "ko": "버티다, 팽팽히 잡다", "ex": "He braced the line across his back.", "tip": ""},
+          {"en": "bleed", "ipa": "/bliːd/", "pos": "단어", "ko": "피가 나다", "ex": "His hand bled on the line.", "tip": "비슷한 말: lose blood · run red"},
+          {"en": "tire", "ipa": "/ˈtaɪə(r)/", "pos": "단어", "ko": "지치게 하다", "ex": "He let the fish tire itself.", "tip": "비슷한 말: wear out · exhaust"},
+          {"en": "respect", "ipa": "/rɪˈspekt/", "pos": "단어", "ko": "존경하다", "ex": "“Fish, I love and respect you,” he said.", "tip": "비슷한 말: admire · honor"},
+          {"en": "circle", "ipa": "/ˈsɜːkl/", "pos": "단어", "ko": "빙 돌다", "ex": "The fish began to circle the boat.", "tip": ""},
+          {"en": "harpoon", "ipa": "/hɑːˈpuːn/", "pos": "단어", "ko": "작살", "ex": "He raised his harpoon high.", "tip": ""},
+          {"en": "jaw", "ipa": "/dʒɔː/", "pos": "단어", "ko": "턱, 아가리", "ex": "The shark's jaws took forty pounds of flesh.", "tip": ""},
+          {"en": "flesh", "ipa": "/fleʃ/", "pos": "단어", "ko": "살점, 고기", "ex": "Its jaws took forty pounds of flesh.", "tip": "비슷한 말: meat · muscle"},
+          {"en": "defeat", "ipa": "/dɪˈfiːt/", "pos": "단어", "ko": "패배, 꺾음", "ex": "A man is not made for defeat.", "tip": "비슷한 말: loss · beating"},
+          {"en": "club", "ipa": "/klʌb/", "pos": "단어", "ko": "몽둥이", "ex": "He struck back with a club.", "tip": ""},
+          {"en": "skeleton", "ipa": "/ˈskelɪtn/", "pos": "단어", "ko": "뼈대", "ex": "Only the skeleton of his prize was left.", "tip": "비슷한 말: bones · frame"},
+          {"en": "tiller", "ipa": "/ˈtɪlə(r)/", "pos": "단어", "ko": "키, 조타 손잡이", "ex": "He leaned on the tiller and thought of home.", "tip": ""},
+          {"en": "weigh on", "ipa": "/weɪ ɒn/", "pos": "표현", "ko": "마음에 짐이 되다", "ex": "The duty of the fish weighed on his heart.", "tip": "비슷한 말: burden · press on"},
+          {"en": "tourist", "ipa": "/ˈtʊərɪst/", "pos": "단어", "ko": "관광객", "ex": "The tourists laughed over the bones.", "tip": ""},
+          {"en": "weep", "ipa": "/wiːp/", "pos": "단어", "ko": "울다", "ex": "The boy wept when he saw the old man's hands.", "tip": "비슷한 말: cry · sob"},
+          {"en": "measure", "ipa": "/ˈmeʒə(r)/", "pos": "단어", "ko": "재다, 측정하다", "ex": "The fishermen measured the skeleton.", "tip": "비슷한 말: size up · calculate"}
+        ]},
+        {"label": "작품 10", "name": "프랑켄슈타인", "note": "Part 1~4", "items": [
+          {"en": "graveyard", "ipa": "/ˈɡreɪvjɑːd/", "pos": "단어", "ko": "묘지", "ex": "He dug bones from the graveyard.", "tip": ""},
+          {"en": "dissect", "ipa": "/dɪˈsekt/", "pos": "단어", "ko": "해부하다", "ex": "He worked in the dissecting rooms at night.", "tip": "비슷한 말: cut up · examine"},
+          {"en": "limb", "ipa": "/lɪm/", "pos": "단어", "ko": "팔다리", "ex": "The limbs were too big for the body.", "tip": ""},
+          {"en": "flee", "ipa": "/fliː/", "pos": "단어", "ko": "달아나다", "ex": "He fled to his room in horror.", "tip": "비슷한 말: run away · escape"},
+          {"en": "creature", "ipa": "/ˈkriːtʃə(r)/", "pos": "단어", "ko": "피조물, 괴물", "ex": "The creature had yellow eyes.", "tip": "비슷한 말: being · monster"},
+          {"en": "hide", "ipa": "/haɪd/", "pos": "단어", "ko": "숨다", "ex": "It learned to hide in a shed.", "tip": "비슷한 말: keep out of sight · conceal oneself"},
+          {"en": "crack", "ipa": "/kræk/", "pos": "단어", "ko": "틈, 갈라진 곳", "ex": "It watched them through a crack in the wall.", "tip": ""},
+          {"en": "violin", "ipa": "/ˌvaɪəˈlɪn/", "pos": "단어", "ko": "바이올린", "ex": "The old man played the violin.", "tip": ""},
+          {"en": "scream", "ipa": "/skriːm/", "pos": "단어", "ko": "비명을 지르다", "ex": "The daughter screamed when it walked in.", "tip": "비슷한 말: cry out · shriek"},
+          {"en": "mate", "ipa": "/meɪt/", "pos": "단어", "ko": "짝, 배우자", "ex": "Make me a mate, it begged.", "tip": ""},
+          {"en": "horror", "ipa": "/ˈhɒrə(r)/", "pos": "단어", "ko": "공포, 끔찍함", "ex": "Victor felt a cold horror at the promise.", "tip": "비슷한 말: terror · fright"},
+          {"en": "tear apart", "ipa": "/teə(r) əˈpɑːt/", "pos": "표현", "ko": "갈기갈기 찢다", "ex": "He tore the new body apart.", "tip": ""},
+          {"en": "strangle", "ipa": "/ˈstræŋɡl/", "pos": "단어", "ko": "목을 졸라 죽이다", "ex": "It strangled Henry Clerval on the shore.", "tip": "비슷한 말: choke · throttle"},
+          {"en": "guilt", "ipa": "/ɡɪlt/", "pos": "단어", "ko": "죄책감", "ex": "Victor was sick with guilt.", "tip": "비슷한 말: shame · remorse"},
+          {"en": "chase", "ipa": "/tʃeɪs/", "pos": "단어", "ko": "뒤쫓다, 추격하다", "ex": "Victor chased his enemy across the ice.", "tip": "비슷한 말: pursue · follow"},
+          {"en": "grief", "ipa": "/ɡriːf/", "pos": "단어", "ko": "깊은 슬픔, 비탄", "ex": "He went mad with grief.", "tip": "비슷한 말: sorrow · mourning"},
+          {"en": "careless", "ipa": "/ˈkeələs/", "pos": "단어", "ko": "경솔한, 부주의한", "ex": "A careless ambition can destroy your life.", "tip": ""},
+          {"en": "pole", "ipa": "/pəʊl/", "pos": "단어", "ko": "극, 극점", "ex": "Walton was sailing north to explore the pole.", "tip": "비슷한 말: far end of the earth · North Pole"},
+          {"en": "ambition", "ipa": "/æmˈbɪʃn/", "pos": "단어", "ko": "야망, 큰 뜻", "ex": "His ambition destroyed his life.", "tip": ""}
+        ]},
+        {"label": "작품 11", "name": "도리안 그레이의 초상", "note": "Part 1~4", "items": [
+          {"en": "portrait", "ipa": "/ˈpɔːtrət/", "pos": "단어", "ko": "초상화", "ex": "The painter finished Dorian's portrait.", "tip": "비슷한 말: painting · likeness"},
+          {"en": "youth", "ipa": "/juːθ/", "pos": "단어", "ko": "젊음, 청춘", "ex": "There is nothing like your youth.", "tip": "비슷한 말: young days · boyhood"},
+          {"en": "wish aloud", "ipa": "", "pos": "표현", "ko": "소리 내어 소원을 빌다", "ex": "He wished aloud that the portrait would age.", "tip": ""},
+          {"en": "soul", "ipa": "/səʊl/", "pos": "단어", "ko": "영혼, 넋", "ex": "He would give his soul for that.", "tip": "비슷한 말: spirit · inner self"},
+          {"en": "theatre", "ipa": "/ˈθɪətə(r)/", "pos": "단어", "ko": "극장", "ex": "She played Shakespeare in a shabby theatre.", "tip": ""},
+          {"en": "curtain", "ipa": "/ˈkɜːtn/", "pos": "단어", "ko": "막, 커튼", "ex": "When the curtain fell, Dorian went backstage.", "tip": "비슷한 말: drape · drop"},
+          {"en": "attic", "ipa": "/ˈætɪk/", "pos": "단어", "ko": "다락방", "ex": "The picture in the attic grew darker.", "tip": "비슷한 말: loft · top floor"},
+          {"en": "sin", "ipa": "/sɪn/", "pos": "단어", "ko": "죄, 잘못", "ex": "Every sin left a mark on the canvas.", "tip": "비슷한 말: wrongdoing · vice"},
+          {"en": "canvas", "ipa": "/ˈkænvəs/", "pos": "단어", "ko": "캔버스, 그림", "ex": "A mark on the canvas grew with every sin.", "tip": ""},
+          {"en": "whisper", "ipa": "/ˈwɪspə(r)/", "pos": "단어", "ko": "속삭이다", "ex": "The servants whispered about the locked room.", "tip": ""},
+          {"en": "beg", "ipa": "/beɡ/", "pos": "단어", "ko": "간청하다, 애원하다", "ex": "Basil begged him to say what was wrong.", "tip": "비슷한 말: plead · ask earnestly"},
+          {"en": "stare", "ipa": "/steə(r)/", "pos": "단어", "ko": "응시하다", "ex": "Basil stared at the monster on the canvas.", "tip": ""},
+          {"en": "fall to one's knees", "ipa": "", "pos": "표현", "ko": "무릎을 꿇다", "ex": "Basil fell to his knees before the picture.", "tip": "비슷한 말: kneel · drop down"},
+          {"en": "devil", "ipa": "/ˈdevl/", "pos": "단어", "ko": "악마", "ex": "He said it was the work of a devil.", "tip": "비슷한 말: demon · fiend"},
+          {"en": "chemist", "ipa": "/ˈkemɪst/", "pos": "단어", "ko": "약국 주인, 화학자", "ex": "He paid a chemist to destroy the body.", "tip": ""},
+          {"en": "faint", "ipa": "/feɪnt/", "pos": "단어", "ko": "기절하다", "ex": "Dorian fainted with fright.", "tip": "비슷한 말: pass out · black out"},
+          {"en": "fright", "ipa": "/fraɪt/", "pos": "단어", "ko": "공포, 놀람", "ex": "He fainted with fright.", "tip": ""},
+          {"en": "cruelty", "ipa": "/ˈkruːəlti/", "pos": "단어", "ko": "잔인함", "ex": "He wanted to be free of its cruelty.", "tip": "비슷한 말: harshness · brutality"},
+          {"en": "wrinkle", "ipa": "/ˈrɪŋkl/", "pos": "단어", "ko": "주름", "ex": "The dead man was wrinkled and horrible.", "tip": "비슷한 말: line · crease"},
+          {"en": "twist", "ipa": "/twɪst/", "pos": "단어", "ko": "일그러짐, 비틀린 표정", "ex": "The face wore a twist of cruel laughter.", "tip": ""}
+        ]},
+        {"label": "작품 12", "name": "노트르담의 꼽추", "note": "Part 1~4", "items": [
+          {"en": "cathedral", "ipa": "/kəˈθiːdrəl/", "pos": "단어", "ko": "대성당", "ex": "Quasimodo rang the bells of the cathedral.", "tip": "비슷한 말: great church · minster"},
+          {"en": "deform", "ipa": "/dɪˈfɔːm/", "pos": "단어", "ko": "기형으로 만들다", "ex": "He was deformed from birth.", "tip": "비슷한 말: misshapen · twisted"},
+          {"en": "pillory", "ipa": "/ˈpɪləri/", "pos": "단어", "ko": "형틀, 칼을 씌우는 기둥", "ex": "They tied him to the pillory wheel.", "tip": ""},
+          {"en": "obey", "ipa": "/əˈbeɪ/", "pos": "단어", "ko": "복종하다, 따르다", "ex": "The hunchback obeyed his master.", "tip": ""},
+          {"en": "accuse", "ipa": "/əˈkjuːz/", "pos": "단어", "ko": "고발하다, 죄를 묻다", "ex": "They accused Esmeralda of witchcraft.", "tip": ""},
+          {"en": "stab", "ipa": "/stæb/", "pos": "단어", "ko": "찌르다", "ex": "They said she had stabbed Phoebus.", "tip": ""},
+          {"en": "stake", "ipa": "/steɪk/", "pos": "단어", "ko": "화형 기둥", "ex": "She was tied to the stake in the square.", "tip": "비슷한 말: post · burning pile"},
+          {"en": "sanctuary", "ipa": "/ˈsæŋktʃuəri/", "pos": "단어", "ko": "성역, 피난처", "ex": "The church offered her sanctuary.", "tip": "비슷한 말: refuge · safe place"},
+          {"en": "threshold", "ipa": "/ˈθreʃhəʊld/", "pos": "단어", "ko": "문턱", "ex": "No soldier dared cross the threshold.", "tip": "비슷한 말: doorway · entrance"},
+          {"en": "jealousy", "ipa": "/ˈdʒeləsi/", "pos": "단어", "ko": "질투, 시기", "ex": "His love turned to jealousy.", "tip": "비슷한 말: envy · resentment"},
+          {"en": "rage", "ipa": "/reɪdʒ/", "pos": "단어", "ko": "격분, 분노", "ex": "His love turned to jealousy and rage.", "tip": ""},
+          {"en": "swear", "ipa": "/sweə(r)/", "pos": "단어", "ko": "맹세하다, 증언하다", "ex": "He swore that the dancer had used magic.", "tip": "비슷한 말: vow · declare under oath"},
+          {"en": "hang", "ipa": "/hæŋ/", "pos": "단어", "ko": "교수형에 처하다", "ex": "She was hanged before the whole crowd.", "tip": "비슷한 말: execute · put to death"},
+          {"en": "witch", "ipa": "/wɪtʃ/", "pos": "단어", "ko": "마녀", "ex": "The church could not protect a witch.", "tip": ""},
+          {"en": "vault", "ipa": "/vɔːlt/", "pos": "단어", "ko": "지하 묘실, 아치형 천장", "ex": "They opened the vault at Montfaucon.", "tip": "비슷한 말: crypt · tomb chamber"},
+          {"en": "execute", "ipa": "/ˈeksɪkjuːt/", "pos": "단어", "ko": "사형을 집행하다", "ex": "The executed were thrown into the vault.", "tip": "비슷한 말: put to death · kill by law"},
+          {"en": "apart", "ipa": "/əˈpɑːt/", "pos": "단어", "ko": "떨어져, 떼어 놓아", "ex": "They tried to pull the skeletons apart.", "tip": ""},
+          {"en": "crumble", "ipa": "/ˈkrʌmbl/", "pos": "단어", "ko": "부서지다, 가루가 되다", "ex": "The dry bones crumbled into dust.", "tip": "비슷한 말: break apart · fall to pieces"},
+          {"en": "false", "ipa": "/fɔːls/", "pos": "단어", "ko": "배신하는, 거짓된", "ex": "Esmeralda had been false to no one.", "tip": ""}
+        ]}]
     },
     {
       "id": "bk-adult2",
@@ -4542,7 +4938,7 @@
       "tag": "성인 스토리북 Vol.2 — 영화·드라마",
       "title": "성인 스토리북 Vol.2 — 영화·드라마",
       "short": "성인 스토리북 Vol.2",
-      "sub": "영화·드라마 6편 · Part 1~4",
+      "sub": "영화·드라마 12편 · Part 1~4",
       "time": "5분",
       "days": [
         {"label": "작품 1", "name": "위대한 개츠비", "note": "Part 1~4", "items": [
@@ -4677,7 +5073,132 @@
           {"en": "boarding house", "ipa": "/ˈbɔːrdɪŋ haʊs/", "pos": "표현", "ko": "하숙집", "ex": "She lived in a cheap boarding house in New York.", "tip": ""},
           {"en": "plain", "ipa": "/pleɪn/", "pos": "단어", "ko": "꾸밈없는, 소박한", "ex": "He asked her to keep the plain truth in the book.", "tip": ""}
         ]}
-      ]
+      ,
+        {"label": "작품 7", "name": "폭풍의 언덕", "note": "Part 1~4", "items": [
+          {"en": "moor", "ipa": "/mʊər/", "pos": "단어", "ko": "황무지, 들판", "ex": "They rode for miles across the empty moors.", "tip": "비슷한 말: heath · open wild land"},
+          {"en": "ragged", "ipa": "/ˈræɡɪd/", "pos": "단어", "ko": "남루한, 해진", "ex": "He came home with a ragged boy from the streets.", "tip": "비슷한 말: torn · worn out"},
+          {"en": "beg", "ipa": "/beɡ/", "pos": "단어", "ko": "간청하다, 애원하다", "ex": "A child’s voice begged to be let in.", "tip": "비슷한 말: plead · ask desperately"},
+          {"en": "look down on", "ipa": "/lʊk daʊn ɑːn/", "pos": "표현", "ko": "깔보다, 무시하다", "ex": "Hindley looked down on the orphan boy.", "tip": ""},
+          {"en": "landlord", "ipa": "/ˈlændlɔːrd/", "pos": "단어", "ko": "집주인, 건물주", "ex": "Lockwood rode over to meet his landlord.", "tip": ""},
+          {"en": "take in", "ipa": "/teɪk ɪn/", "pos": "표현", "ko": "받아들이다, 돌보다", "ex": "The family took in the injured girl.", "tip": "비슷한 말: shelter · care for"},
+          {"en": "difference", "ipa": "/ˈdɪfrəns/", "pos": "단어", "ko": "차이, 다름", "ex": "She saw the difference between them.", "tip": "비슷한 말: gap · contrast"},
+          {"en": "lower", "ipa": "/ˈloʊər/", "pos": "단어", "ko": "낮추다, 격을 떨어뜨리다", "ex": "She said marriage to him would lower her.", "tip": "비슷한 말: bring down · shame"},
+          {"en": "as if", "ipa": "/æz ɪf/", "pos": "표현", "ko": "마치 …인 것처럼", "ex": "She waited as if for a horse she could hear.", "tip": ""},
+          {"en": "fine", "ipa": "/faɪn/", "pos": "단어", "ko": "훌륭한, 고급의", "ex": "Her face was fine and calm.", "tip": ""},
+          {"en": "come back", "ipa": "/kʌm bæk/", "pos": "표현", "ko": "돌아오다", "ex": "He came back three years later, rich.", "tip": ""},
+          {"en": "take over", "ipa": "/teɪk ˈoʊvər/", "pos": "표현", "ko": "장악하다, 넘겨받다", "ex": "Heathcliff took over the house.", "tip": "비슷한 말: seize · take control of"},
+          {"en": "fall in love", "ipa": "/fɔːl ɪn lʌv/", "pos": "표현", "ko": "사랑에 빠지다", "ex": "Isabella fell in love with him.", "tip": ""},
+          {"en": "out of spite", "ipa": "/aʊt əv spaɪt/", "pos": "표현", "ko": "앙심으로, 보복하려고", "ex": "He married her out of spite.", "tip": "비슷한 말: out of malice · to get even"},
+          {"en": "haunt", "ipa": "/hɔːnt/", "pos": "단어", "ko": "출몰하다, 떠나지 않다", "ex": "He begged her ghost to haunt him.", "tip": "비슷한 말: return as a ghost · never leave"},
+          {"en": "inheritance", "ipa": "/ɪnˈherɪtəns/", "pos": "단어", "ko": "상속 재산", "ex": "Her inheritance would pass to Heathcliff.", "tip": "비슷한 말: legacy · property left to you"},
+          {"en": "grief", "ipa": "/ɡriːf/", "pos": "단어", "ko": "슬픔, 비탄", "ex": "She was left alone with her grief.", "tip": "비슷한 말: sorrow · deep sadness"},
+          {"en": "give way", "ipa": "/ɡɪv weɪ/", "pos": "표현", "ko": "물러가다, 바뀌다", "ex": "The old hatred gave way to something gentler.", "tip": "비슷한 말: yield · turn softer"},
+          {"en": "cruelty", "ipa": "/ˈkruːəlti/", "pos": "단어", "ko": "잔인함, 학대", "ex": "He lost his taste for cruelty.", "tip": ""},
+          {"en": "figure", "ipa": "/ˈfɪɡjər/", "pos": "단어", "ko": "인영, 모습", "ex": "Two figures still walk the moor.", "tip": ""}
+        ]},
+        {"label": "작품 8", "name": "삼총사", "note": "Part 1~4", "items": [
+          {"en": "quarrel", "ipa": "/ˈkwɒrəl/", "pos": "단어", "ko": "말다툼하다, 싸우다", "ex": "By noon he had quarreled with three musketeers.", "tip": ""},
+          {"en": "side by side", "ipa": "/saɪd baɪ saɪd/", "pos": "표현", "ko": "나란히, 함께", "ex": "The four men fought side by side.", "tip": "비슷한 말: shoulder to shoulder · together"},
+          {"en": "quick temper", "ipa": "/kwɪk ˈtempər/", "pos": "표현", "ko": "급한 성미", "ex": "His quick temper had a steady hand behind it.", "tip": "비슷한 말: hot temper · short fuse"},
+          {"en": "inseparable", "ipa": "/ɪnˈsepərəbl/", "pos": "단어", "ko": "떨어질 수 없는, 매우 친밀한", "ex": "From that day the four were inseparable.", "tip": "비슷한 말: devoted · like brothers"},
+          {"en": "back down", "ipa": "/bæk daʊn/", "pos": "표현", "ko": "물러서다, 양보하다", "ex": "He did not back down from the Cardinal’s men.", "tip": ""},
+          {"en": "expose", "ipa": "/ɪkˈspoʊz/", "pos": "단어", "ko": "폭로하다, 드러내다", "ex": "Her secret would be exposed at the ball.", "tip": "비슷한 말: reveal · uncover"},
+          {"en": "set off", "ipa": "/set ɔːf/", "pos": "표현", "ko": "출발하다, 길을 떠나다", "ex": "He set off for London with his three friends.", "tip": "비슷한 말: set out · leave on a journey"},
+          {"en": "wounded", "ipa": "/ˈwuːndɪd/", "pos": "단어", "ko": "부상한, 다친", "ex": "Athos was wounded on the road.", "tip": ""},
+          {"en": "jeweler", "ipa": "/ˈdʒuːələr/", "pos": "단어", "ko": "보석상", "ex": "A jeweler copied the two missing studs.", "tip": ""},
+          {"en": "siege", "ipa": "/siːdʒ/", "pos": "단어", "ko": "포위, 공성", "ex": "The army laid siege to the port.", "tip": "비슷한 말: blockade · encirclement"},
+          {"en": "hold out", "ipa": "/hoʊld aʊt/", "pos": "표현", "ko": "버티다, 끝까지 요구하다", "ex": "The Cardinal held out for one thing only.", "tip": "비슷한 말: stand firm · insist"},
+          {"en": "slip out", "ipa": "/slɪp aʊt/", "pos": "표현", "ko": "몰래 빠져나가다", "ex": "He slipped out to the bastion.", "tip": "비슷한 말: sneak out · leave quietly"},
+          {"en": "brand", "ipa": "/brænd/", "pos": "단어", "ko": "낙인", "ex": "The brand of the lily was on her shoulder.", "tip": ""},
+          {"en": "starve", "ipa": "/stɑːrv/", "pos": "단어", "ko": "굶기다, 굶주리다", "ex": "She was starved in a castle by the sea.", "tip": ""},
+          {"en": "would rather", "ipa": "/wʊd ˈræðər/", "pos": "표현", "ko": "차라리 …하겠다", "ex": "He would rather be a lieutenant with his friends.", "tip": "비슷한 말: prefer to · sooner"},
+          {"en": "at last", "ipa": "/ət læst/", "pos": "표현", "ko": "마침내, 드디어", "ex": "He had been made an officer at last.", "tip": "비슷한 말: finally · in the end"},
+          {"en": "executioner", "ipa": "/ˌeksɪˈkjuːʃənər/", "pos": "단어", "ko": "사형 집행인", "ex": "The executioner of Lille carried out the sentence.", "tip": ""},
+          {"en": "promise", "ipa": "/ˈprɒmɪs/", "pos": "단어", "ko": "약속", "ex": "The motto went round the table like a promise.", "tip": ""}
+        ]},
+        {"label": "작품 9", "name": "두 도시 이야기", "note": "Part 1~4", "items": [
+          {"en": "lock away", "ipa": "/lɑːk əˈweɪ/", "pos": "표현", "ko": "가두다, 가둬 두다", "ex": "Dr. Manette was locked away for eighteen years.", "tip": "비슷한 말: shut up · imprison"},
+          {"en": "come back to life", "ipa": "/kʌm bæk tə laɪf/", "pos": "표현", "ko": "되살아나다", "ex": "He slowly came back to life.", "tip": "비슷한 말: revive · return to himself"},
+          {"en": "rise up", "ipa": "/raɪz ʌp/", "pos": "표현", "ko": "봉기하다, 일어나다", "ex": "The people of Paris rose up in 1789.", "tip": ""},
+          {"en": "errand", "ipa": "/ˈerənd/", "pos": "단어", "ko": "심부름, 볼일", "ex": "Lorry traveled to Paris on a secret errand.", "tip": ""},
+          {"en": "treason", "ipa": "/ˈtriːzn/", "pos": "단어", "ko": "반역죄", "ex": "He was tried for treason against England.", "tip": "비슷한 말: betrayal · disloyalty"},
+          {"en": "certainty", "ipa": "/ˈsɜːrtnti/", "pos": "단어", "ko": "확신, 확실성", "ex": "The witnesses pointed with perfect certainty.", "tip": "비슷한 말: confidence · sureness"},
+          {"en": "let off", "ipa": "/let ɔːf/", "pos": "표현", "ko": "풀어 주다, 처벌을 면하게 하다", "ex": "The judge let him off.", "tip": "비슷한 말: acquit · set free"},
+          {"en": "give one’s life", "ipa": "/ɡɪv wʌnz laɪf/", "pos": "표현", "ko": "목숨을 바치다", "ex": "He would give his life for Lucie.", "tip": ""},
+          {"en": "swear", "ipa": "/swer/", "pos": "단어", "ko": "맹세하다, 증언하다", "ex": "The witnesses swore they had seen him.", "tip": ""},
+          {"en": "bring to trial", "ipa": "/brɪŋ tə ˈtraɪəl/", "pos": "표현", "ko": "재판에 회부하다", "ex": "Darnay was brought to trial a second time.", "tip": "비슷한 말: put on trial · take to court"},
+          {"en": "buried alive", "ipa": "/ˈberid əˈlaɪv/", "pos": "표현", "ko": "산 채로 묻힌", "ex": "A man had been buried alive in the Bastille.", "tip": "비슷한 말: entombed · shut in a grave"},
+          {"en": "tear apart", "ipa": "/ter əˈpɑːrt/", "pos": "표현", "ko": "마음을 찢다, 산산조각 내다", "ex": "He was torn apart by his own words.", "tip": "비슷한 말: destroy · break to pieces"},
+          {"en": "charge", "ipa": "/tʃɑːrdʒ/", "pos": "단어", "ko": "혐의, 고발", "ex": "He was arrested on a charge made by Defarge.", "tip": ""},
+          {"en": "guillotine", "ipa": "/ˈɡɪlətiːn/", "pos": "단어", "ko": "단두대, 기요틴", "ex": "The guillotine stood in the square.", "tip": ""},
+          {"en": "change places", "ipa": "/tʃeɪndʒ ˈpleɪsɪz/", "pos": "표현", "ko": "자리를 바꾸다", "ex": "He asked Darnay to change places with him.", "tip": "비슷한 말: swap places · trade places"},
+          {"en": "condemned", "ipa": "/kənˈdemd/", "pos": "단어", "ko": "유죄 선고를 받은, 사형을 선고받은", "ex": "The seamstress had also been condemned.", "tip": "비슷한 말: sentenced · doomed"},
+          {"en": "give up", "ipa": "/ɡɪv ʌp/", "pos": "표현", "ko": "포기하다, 내놓다", "ex": "He gave up his life for that picture.", "tip": "비슷한 말: sacrifice · surrender"},
+          {"en": "blade", "ipa": "/bleɪd/", "pos": "단어", "ko": "칼날", "ex": "The blade fell, and the crowd cheered.", "tip": ""},
+          {"en": "remembered", "ipa": "/rɪˈmembərd/", "pos": "단어", "ko": "기억되는", "ex": "His name was remembered by one family.", "tip": ""}
+        ]},
+        {"label": "작품 10", "name": "안나 카레니나", "note": "Part 1~4", "items": [
+          {"en": "blizzard", "ipa": "/ˈblɪzərd/", "pos": "단어", "ko": "눈보라", "ex": "A blizzard stopped the whole railway.", "tip": "비슷한 말: snowstorm · whiteout"},
+          {"en": "scandal", "ipa": "/ˈskændl/", "pos": "단어", "ko": "스캔들, 추문", "ex": "Soon the whole city was talking about the scandal.", "tip": "비슷한 말: gossip · public disgrace"},
+          {"en": "grace", "ipa": "/ɡreɪs/", "pos": "단어", "ko": "우아함, 기품", "ex": "She moved with easy grace.", "tip": ""},
+          {"en": "crack", "ipa": "/kræk/", "pos": "단어", "ko": "금, 틈", "ex": "Her laugh was the first crack in the ice.", "tip": ""},
+          {"en": "duty", "ipa": "/ˈduːti/", "pos": "단어", "ko": "의무, 본분", "ex": "Karenin was a man of duty.", "tip": "비슷한 말: obligation · responsibility"},
+          {"en": "appearances", "ipa": "/əˈpɪrənsɪz/", "pos": "단어", "ko": "체면, 겉으로 보이는 것", "ex": "He said that appearances must be kept.", "tip": "비슷한 말: how things look · outward form"},
+          {"en": "improper", "ipa": "/ɪmˈprɒpər/", "pos": "단어", "ko": "부적절한, 버릇없는", "ex": "He said that it was improper beyond words.", "tip": "비슷한 말: unseemly · unacceptable"},
+          {"en": "races", "ipa": "/ˈreɪsɪz/", "pos": "단어", "ko": "경마, 경주", "ex": "At the horse races his horse fell.", "tip": ""},
+          {"en": "miss", "ipa": "/mɪs/", "pos": "단어", "ko": "그리워하다", "ex": "She missed her son every hour.", "tip": ""},
+          {"en": "avoid", "ipa": "/əˈvɔɪd/", "pos": "단어", "ko": "피하다, 멀리하다", "ex": "The great ladies avoided her.", "tip": "비슷한 말: keep away from · shun"},
+          {"en": "give up", "ipa": "/ɡɪv ʌp/", "pos": "표현", "ko": "포기하다, 잃다", "ex": "She had given up her place in society.", "tip": "비슷한 말: abandon · surrender"},
+          {"en": "apologize", "ipa": "/əˈpɒlədʒaɪz/", "pos": "단어", "ko": "사과하다", "ex": "She apologized, and it made things worse.", "tip": "비슷한 말: say sorry · make amends"},
+          {"en": "chain", "ipa": "/tʃeɪn/", "pos": "단어", "ko": "사슬, 족쇄", "ex": "He felt her love as a chain.", "tip": ""},
+          {"en": "patience", "ipa": "/ˈpeɪʃns/", "pos": "단어", "ko": "인내, 참을성", "ex": "He answered with patience that looked like pity.", "tip": ""},
+          {"en": "play a part", "ipa": "/pleɪ ə pɑːrt/", "pos": "표현", "ko": "역할을 하다, 연기하다", "ex": "She felt that everyone was playing a part.", "tip": "비슷한 말: pretend · act a role"},
+          {"en": "make up one’s mind", "ipa": "/meɪk ʌp wʌnz maɪnd/", "pos": "표현", "ko": "마음을 정하다", "ex": "She made up her mind on the platform.", "tip": "비슷한 말: decide · resolve"},
+          {"en": "in despair", "ipa": "/ɪn dɪˈsper/", "pos": "표현", "ko": "절망하여", "ex": "In despair, she stepped off the platform.", "tip": "비슷한 말: without hope · hopelessly"},
+          {"en": "break in two", "ipa": "/breɪk ɪn tuː/", "pos": "표현", "ko": "둘로 갈라지다, 마음이 무너지다", "ex": "He felt himself break in two.", "tip": ""},
+          {"en": "wheel", "ipa": "/wiːl/", "pos": "단어", "ko": "바퀴", "ex": "A cart had been shaken apart by its wheels.", "tip": ""}
+        ]},
+        {"label": "작품 11", "name": "드라큘라", "note": "Part 1~4", "items": [
+          {"en": "set off", "ipa": "/set ɔːf/", "pos": "표현", "ko": "출발하다, 길을 떠나다", "ex": "Harker set off for Transylvania in May.", "tip": "비슷한 말: set out · leave on a journey"},
+          {"en": "corpse", "ipa": "/kɔːrps/", "pos": "단어", "ko": "시체, 송장", "ex": "His hand was as cold as a corpse.", "tip": "비슷한 말: dead body · remains"},
+          {"en": "fright", "ipa": "/fraɪt/", "pos": "단어", "ko": "공포, 놀람", "ex": "He was sick with fright.", "tip": "비슷한 말: fear · terror"},
+          {"en": "warn", "ipa": "/wɔːrn/", "pos": "단어", "ko": "경고하다, 주의를 주다", "ex": "The Count warned him never to enter those rooms.", "tip": ""},
+          {"en": "prisoner", "ipa": "/ˈprɪzənər/", "pos": "단어", "ko": "죄수, 포로", "ex": "He understood that he was a prisoner.", "tip": ""},
+          {"en": "go missing", "ipa": "/ɡoʊ ˈmɪsɪŋ/", "pos": "표현", "ko": "사라지다, 행방불명되다", "ex": "One sailor at a time went missing.", "tip": "비슷한 말: disappear · vanish"},
+          {"en": "waste away", "ipa": "/weɪst əˈweɪ/", "pos": "표현", "ko": "쇠약해지다, 수척해지다", "ex": "Nothing stopped her wasting away.", "tip": "비슷한 말: grow weak · fade away"},
+          {"en": "storm", "ipa": "/stɔːrm/", "pos": "단어", "ko": "폭풍", "ex": "A black storm drove the ship onto the rocks.", "tip": "비슷한 말: gale · tempest"},
+          {"en": "crew", "ipa": "/kruː/", "pos": "단어", "ko": "선원들, 승무원", "ex": "There was no living crew on board.", "tip": ""},
+          {"en": "midnight", "ipa": "/ˈmɪdnaɪt/", "pos": "단어", "ko": "자정", "ex": "Mina found her at the churchyard wall at midnight.", "tip": ""},
+          {"en": "join", "ipa": "/dʒɔɪn/", "pos": "단어", "ko": "함께하다, 합류하다", "ex": "All of them joined in one plan.", "tip": "비슷한 말: unite · work together"},
+          {"en": "threaten", "ipa": "/ˈθretn/", "pos": "단어", "ko": "협박하다, 위협하다", "ex": "Dracula threatened them in the night.", "tip": "비슷한 말: menace · warn of harm"},
+          {"en": "stake", "ipa": "/steɪk/", "pos": "단어", "ko": "말뚝", "ex": "They drove a stake through her heart.", "tip": ""},
+          {"en": "asylum", "ipa": "/əˈsaɪləm/", "pos": "단어", "ko": "정신 병원, 보호 시설", "ex": "Renfield lived in Seward’s asylum.", "tip": ""},
+          {"en": "fade", "ipa": "/feɪd/", "pos": "단어", "ko": "희미해지다, 사라지다", "ex": "The look of hate faded into peace.", "tip": "비슷한 말: die away · grow faint"},
+          {"en": "put to rest", "ipa": "/pʊt tə rest/", "pos": "표현", "ko": "안식하게 하다, 끝내다", "ex": "They put him to rest at last.", "tip": "비슷한 말: lay to rest · bring to an end"},
+          {"en": "chase", "ipa": "/tʃeɪs/", "pos": "단어", "ko": "추격, 추적", "ex": "The chase went north by rail and cart.", "tip": ""},
+          {"en": "bury", "ipa": "/ˈberi/", "pos": "단어", "ko": "묻다, 매장하다", "ex": "They buried him at the foot of the hill.", "tip": ""}
+        ]},
+        {"label": "작품 12", "name": "시라노 드 베르주라크", "note": "Part 1~4", "items": [
+          {"en": "ridiculous", "ipa": "/rɪˈdɪkjələs/", "pos": "단어", "ko": "우스꽝스러운, 터무니없는", "ex": "He thought his face was ridiculous.", "tip": "비슷한 말: absurd · silly"},
+          {"en": "from a distance", "ipa": "/frəm ə ˈdɪstəns/", "pos": "표현", "ko": "멀리서", "ex": "He loved her from a distance for years.", "tip": "비슷한 말: from afar · at arm’s length"},
+          {"en": "duel", "ipa": "/ˈduːəl/", "pos": "단어", "ko": "결투", "ex": "He fought a duel with the actor in the dark.", "tip": ""},
+          {"en": "cloak", "ipa": "/kloʊk/", "pos": "단어", "ko": "망토", "ex": "He came home with a torn cloak.", "tip": ""},
+          {"en": "confess", "ipa": "/kənˈfes/", "pos": "단어", "ko": "털어놓다, 고백하다", "ex": "She confessed that she loved Christian.", "tip": "비슷한 말: admit · own up"},
+          {"en": "hopeless", "ipa": "/ˈhoʊpləs/", "pos": "단어", "ko": "가망 없는, 서투른", "ex": "Christian was hopeless with words.", "tip": "비슷한 말: useless at · no good at"},
+          {"en": "taken in", "ipa": "/ˈteɪkən ɪn/", "pos": "표현", "ko": "속아 넘어간", "ex": "He had been taken in by his friend’s love.", "tip": "비슷한 말: deceived · fooled"},
+          {"en": "copy", "ipa": "/ˈkɒpi/", "pos": "단어", "ko": "베끼다, 필사하다", "ex": "Christian copied the letters.", "tip": ""},
+          {"en": "whisper", "ipa": "/ˈwɪspər/", "pos": "단어", "ko": "속삭이다", "ex": "Cyrano whispered the words behind him.", "tip": ""},
+          {"en": "under fire", "ipa": "/ˈʌndər faɪər/", "pos": "표현", "ko": "포화 속에서", "ex": "He crossed the lines under fire.", "tip": "비슷한 말: in danger · under attack"},
+          {"en": "take aim", "ipa": "/teɪk eɪm/", "pos": "표현", "ko": "조준하다", "ex": "The soldiers took aim at the black cloak.", "tip": "비슷한 말: aim · point a gun"},
+          {"en": "take back", "ipa": "/teɪk bæk/", "pos": "표현", "ko": "취소하다, 물리다", "ex": "Cyrano did not take back a single word.", "tip": "비슷한 말: retract · withdraw"},
+          {"en": "surrounded", "ipa": "/səˈraʊndɪd/", "pos": "단어", "ko": "포위된", "ex": "The company was surrounded at Arras.", "tip": ""},
+          {"en": "cannon", "ipa": "/ˈkænən/", "pos": "단어", "ko": "대포", "ex": "The night was broken by cannon fire.", "tip": ""},
+          {"en": "hold on", "ipa": "/hoʊld ɑːn/", "pos": "표현", "ko": "버티다, 견디다", "ex": "The wounded Cyrano held on to the wall.", "tip": "비슷한 말: hang on · endure"},
+          {"en": "aloud", "ipa": "/əˈlaʊd/", "pos": "단어", "ko": "소리 내어", "ex": "She read the last letter aloud.", "tip": "비슷한 말: out loud · for others to hear"},
+          {"en": "fade", "ipa": "/feɪd/", "pos": "단어", "ko": "희미해지다, 약해지다", "ex": "He read in a fading voice.", "tip": "비슷한 말: die away · grow weak"},
+          {"en": "convent", "ipa": "/ˈkɒnvənt/", "pos": "단어", "ko": "수도원", "ex": "Roxane lived in a convent outside Paris.", "tip": ""},
+          {"en": "beam", "ipa": "/biːm/", "pos": "단어", "ko": "들보, 목재", "ex": "A servant dropped a beam on his head.", "tip": ""}
+        ]}]
     },
     {
       "id": "bk-life1",
