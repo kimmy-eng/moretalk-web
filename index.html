@@ -66,7 +66,7 @@
   :focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:6px;}
 
   .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px;}
-  .hero-grid > *,.phil-grid > *,.course-grid > *,.offer-card > *,.faq-grid > *,
+  .hero-grid > *,.course-grid > *,.offer-card > *,.faq-grid > *,
   .teacher-head > *,.footer-top > *,.value-grid > *,.price-grid > *{min-width:0;}
   .sr-only{
     position:absolute;width:1px;height:1px;padding:0;margin:-1px;
@@ -358,71 +358,8 @@
   .diff-head{max-width:740px;margin:0 auto clamp(26px,3.4vw,38px);text-align:center;}
   .diff-head h2{margin-bottom:12px;}
   .diff-head p{font-size:1rem;word-break:keep-all;}
-  .diff-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,20px);}
-  .diff-card{
-    position:relative;display:flex;flex-direction:column;
-    background:linear-gradient(180deg,#fff 0%,#FCFBF7 100%);
-    border:1px solid var(--line);border-radius:var(--radius-md);
-    padding:clamp(22px,2.6vw,30px);box-shadow:var(--shadow-sm);
-    transition:transform .28s ease, box-shadow .28s ease, border-color .28s ease;
-  }
-  .diff-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#DCE4F0;}
-  .diff-ic{
-    width:54px;height:54px;border-radius:17px;display:grid;place-items:center;
-    margin-bottom:16px;background:var(--mint-soft);color:var(--mint-deep);
-  }
-  .diff-ic svg{width:27px;height:27px;}
-  .diff-card:nth-child(2) .diff-ic{background:var(--amber-soft);color:#96620B;}
-  .diff-card:nth-child(3) .diff-ic{background:var(--cobalt-soft);color:var(--cobalt-deep);}
-  .diff-kicker{
-    font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
-    color:var(--muted-warm);margin-bottom:8px;
-  }
-  .diff-card h3{font-size:1.08rem;margin-bottom:10px;letter-spacing:-0.03em;}
-  .diff-card p{font-size:.92rem;line-height:1.8;word-break:keep-all;}
-  .diff-card p strong{color:var(--ink);font-weight:800;}
 
-  /* ============ Philosophy ============ */
-  .philosophy{background:var(--ivory);}
-  .phil-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(32px,5vw,64px);align-items:center;}
-  .phil-copy h2{margin-bottom:20px;}
-  .phil-copy .lead{margin-bottom:26px;}
-  .phil-points{display:grid;gap:14px;}
-  .phil-points li{display:flex;gap:12px;align-items:flex-start;}
-  .phil-points .tick{
-    width:24px;height:24px;border-radius:50%;flex:none;margin-top:3px;
-    background:var(--mint-soft);color:var(--mint-deep);display:grid;place-items:center;
-  }
-  .phil-points .tick svg{width:14px;height:14px;}
-  .phil-points strong{display:block;font-size:.98rem;color:var(--ink);letter-spacing:-0.02em;}
-  .phil-points span{font-size:.9rem;color:var(--muted);}
-
-  .compare-card{
-    background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);
-    padding:clamp(22px,3vw,30px);box-shadow:var(--shadow-md);
-    position:relative;overflow:hidden;
-  }
-  .compare-card::before{
-    content:"";position:absolute;inset:0;pointer-events:none;
-    background:radial-gradient(70% 50% at 100% 0%, rgba(20,190,156,.12), transparent 70%);
-  }
-  .compare-card h3{position:relative;font-size:1.02rem;color:var(--muted-warm);font-weight:700;margin-bottom:18px;letter-spacing:0;}
-  .compare-row{
-    position:relative;display:flex;gap:12px;align-items:flex-start;
-    padding:15px 16px;border-radius:16px;
-  }
-  .compare-row.off{background:#F6F5F2;margin-bottom:10px;opacity:.72;}
-  .compare-row.on{background:linear-gradient(135deg,#E9FBF5,#F3FDF9);border:1px solid rgba(20,190,156,.35);}
-  .compare-row.on + .compare-row.on{margin-top:10px;}
-  .compare-row .cr-ic{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;}
-  .compare-row.off .cr-ic{background:#E3E1DA;color:#8A8F99;}
-  .compare-row.on .cr-ic{background:var(--mint);color:#fff;}
-  .compare-row .cr-ic svg{width:14px;height:14px;}
-  .compare-row strong{display:block;font-size:.96rem;letter-spacing:-0.02em;margin-bottom:3px;color:var(--ink);}
-  .compare-row.off strong{color:#6E7480;text-decoration:line-through;text-decoration-thickness:1.5px;}
-  .compare-row p{font-size:.85rem;line-height:1.6;}
   /* ============ Value cards ============ */
-  .values{background:linear-gradient(180deg,#fff 0%,#FDFCF9 100%);}
   .value-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.2vw,24px);}
   .value-card{
     position:relative;background:#fff;border:1px solid var(--line);
@@ -1175,8 +1112,6 @@
     .lesson-card{margin:0 auto;}
     .fc-1{right:2%;}
     .fc-2{left:2%;}
-    .diff-grid{grid-template-columns:1fr;}
-    .phil-grid{grid-template-columns:1fr;gap:36px;}
     .teacher-grid{grid-template-columns:repeat(2,1fr);}
     .course-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
     .course-card,.course-card:nth-child(4){grid-column:auto;}
@@ -1491,111 +1426,13 @@
     </div>
   </section>
 
-  <!-- ============ Difference band: three things only More Talk does ============ -->
-  <section class="diff" id="diff" aria-label="모어톡의 세 가지 차별성">
+  <!-- ============ Difference band: four things only More Talk does ============ -->
+  <section class="diff" id="why" aria-label="모어톡이 다른 네 가지">
     <div class="wrap">
       <div class="diff-head" data-reveal>
         <span class="eyebrow mint">More Talk Difference</span>
-        <h2>모어톡이 다른 세 가지</h2>
-        <p>수업 시간만으로는 부족합니다. 수업 전 준비와 교재, 매일의 어휘까지 모어톡이 함께 챙깁니다.</p>
-      </div>
-
-      <div class="diff-grid">
-        <article class="diff-card" data-reveal>
-          <span class="diff-ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
-          <span class="diff-kicker">01 · 매 수업 30분 전</span>
-          <h3>알람 문자로 오늘 수업 미리보기</h3>
-          <p>
-            수업 30분 전, 그날 배울 내용을 담은 <strong>미니노트 링크</strong>를 문자로 보내드립니다.
-            일반 교재 수업이든 최신 영문 기사 수업이든, 미리 보고 들어오면 수업 시간이 온전히 말하기에 쓰입니다.
-          </p>
-        </article>
-
-        <article class="diff-card" data-reveal>
-          <span class="diff-ic"><svg aria-hidden="true"><use href="#i-book"/></svg></span>
-          <span class="diff-kicker">02 · 재미있는 스토리북 수업</span>
-          <h3>직접 만든 스토리북으로 읽고 말하기</h3>
-          <p>
-            연령과 목표에 맞춘 <strong>명작·전래·뮤지컬·영화 스토리북</strong>으로 수업합니다.
-            줄거리를 아는 이야기라 내용을 따라가느라 멈추지 않고, 읽은 장면을 자기 말로 다시 말합니다.
-          </p>
-        </article>
-
-        <article class="diff-card" data-reveal>
-          <span class="diff-ic"><svg aria-hidden="true"><use href="#i-c-news"/></svg></span>
-          <span class="diff-kicker">03 · 매번 업데이트</span>
-          <h3>최신 이슈 뉴스 어휘</h3>
-          <p>
-            그날의 이슈에서 고른 단어와 표현을 <strong>매일 새로</strong> 올립니다.
-            BBC·CNN·국내 영문 기사 어휘를 미니노트로 듣고 따라 말하면서 수업에 들어갑니다.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Philosophy ============ -->
-  <section class="section philosophy" id="why">
-    <div class="wrap phil-grid">
-      <div class="phil-copy" data-reveal>
-        <span class="eyebrow mint">Brand Philosophy</span>
-        <h2>화려함 대신,<br>수업에 씁니다</h2>
-        <p class="lead">
-          어디에 돈이 들어가는지 보면, 왜 이 가격인지 알 수 있습니다.
-        </p>
-
-        <ul class="phil-points">
-          <li>
-            <span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
-            <div>
-              <strong>레벨별 교재 + 전용 콘텐츠</strong>
-              <span>체계적인 레벨별 교재에 모어톡 전용 실전 교재를 더해, 기초부터 목표까지 차근차근 쌓습니다.</span>
-            </div>
-          </li>
-          <li>
-            <span class="tick"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
-            <div>
-              <strong>1:1 집중 수업</strong>
-              <span>수강생이 직접 말할 수 있도록 기다리고 이끄는 수업.</span>
-            </div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="compare-card" data-reveal>
-        <h3>같은 수강료, 무엇에 쓰이느냐의 차이</h3>
-        <div class="compare-row off">
-          <span class="cr-ic"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
-          <div>
-            <strong>화려한 화면 · 광고비</strong>
-            <p>보기엔 그럴듯하지만, 정작 실력과는 거리가 먼 비용.</p>
-          </div>
-        </div>
-        <div class="compare-row on">
-          <span class="cr-ic"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
-          <div>
-            <strong>실력 있는 강사 확보 · 수업의 밀도</strong>
-            <p>좋은 선생님을 오래 모시고, 수업 준비와 밀도에 투자합니다.</p>
-          </div>
-        </div>
-        <div class="compare-row on">
-          <span class="cr-ic"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
-          <div>
-            <strong>수강생 전용 무료 학습 프로그램</strong>
-            <p>수강료에 포함. 추가 결제 없이 바로 씁니다.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Values ============ -->
-  <section class="section values">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow">Why More Talk</span>
-        <h2>모어톡만의 네 가지 약속</h2>
-        <p>수업 전 준비부터 쓸 교재, 매일의 어휘까지 모어톡은 다르게 준비했습니다.</p>
+        <h2>모어톡이 다른 네 가지</h2>
+        <p>수업 전 준비부터 쓸 교재, 매일의 어휘, 1:1 밀착 관리까지 모어톡은 다르게 준비했습니다.</p>
       </div>
 
       <div class="value-grid">
@@ -1607,8 +1444,8 @@
           <h3>매 수업 30분 전, 알람 문자</h3>
           <span class="value-tag mint">그날 배울 미니노트 링크</span>
           <p>
-            수업 30분 전에 오늘 배울 내용을 담은 미니노트 링크를 문자로 보내드립니다.
-            일반 교재 수업이든 최신 영문 기사 수업이든, 이동 중에 한 번 훑을 수 있습니다.
+            수업 30분 전, 오늘 배울 내용을 담은 <strong>미니노트 링크</strong>를 문자로 보내드립니다.
+            일반 교재 수업이든 최신 영문 기사 수업이든, 이동 중에 한 번 훑고 들어오면 수업 시간이 온전히 말하기에 쓰입니다.
           </p>
         </article>
 
@@ -1621,7 +1458,7 @@
           <span class="value-tag amber">명작 · 전래 · 뮤지컬 · 영화</span>
           <p>
             연령과 목표에 맞춰 명작·전래동화·뮤지컬·영화 스토리를 읽고, 읽은 장면을 영어로 다시 말합니다.
-            한 편을 가볍게 읽는 단편과 4회차 깊이 읽는 정규 에디션으로 나뉩니다.
+            한 편을 가볍게 읽는 단편과 4회차 깊이 읽는 정규 4파트 에디션으로 나뉩니다.
           </p>
         </article>
 
@@ -1633,20 +1470,21 @@
           <h3>매번 업데이트되는 최신 이슈 뉴스 어휘</h3>
           <span class="value-tag">매일 아침 새 단어장</span>
           <p>
-            그날의 이슈에서 고른 단어와 표현을 매일 새로 올립니다.
-            BBC·CNN·국내 영문 기사 어휘를 미니노트로 듣고 따라 말해 수업에 들어갑니다.
+            그날의 이슈에서 고른 단어와 표현을 <strong>매일 새로</strong> 올립니다.
+            BBC·CNN·국내 영문 기사 어휘를 미니노트로 듣고 따라 말하면서 수업에 들어갑니다.
           </p>
         </article>
 
         <article class="value-card" data-reveal>
           <div class="value-top">
-            <span class="value-icon mint"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <span class="value-icon mint"><svg aria-hidden="true"><use href="#i-teacher"/></svg></span>
             <span class="value-num">04</span>
           </div>
-          <h3>최고 실력의 검증된 필리핀 강사진</h3>
-          <span class="value-tag mint">친절하고 밝은 선생님</span>
+          <h3>연령·목표별 1:1 밀착 수업과 관리</h3>
+          <span class="value-tag mint">친절하고 밝은 최고 실력 강사진</span>
           <p>
-            모두 필리핀 출신으로, 친절하고 밝은 에너지로 편하게 대화를 이끄는 최고 실력의 강사진입니다.
+            어린이부터 성인까지 연령과 목표에 맞춘 1:1 수업으로 밀착 관리합니다.
+            모두 필리핀 출신의 친절하고 밝은 최고 실력 강사진이 학생이 직접 말할 수 있도록 기다리고 이끕니다.
           </p>
         </article>
       </div>
@@ -1830,7 +1668,7 @@
             <span class="tb-body">
               <span class="tb-badge">기초 · 현재형</span>
               <span class="tb-name">스토리북 Vol.1</span>
-              <span class="tb-for">현재형 이야기 12편을 4파트로 나눠 읽기</span>
+              <span class="tb-for">현재형 이야기를 네 파트로 나눠 읽기</span>
               <span class="tb-open">첫 단원 맛보기 <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
             </span>
           </button>
@@ -1843,7 +1681,7 @@
             <span class="tb-body">
               <span class="tb-badge">중급 · 4파트</span>
               <span class="tb-name">스토리북 Lv.2</span>
-              <span class="tb-for">문장이 길어지고 어휘가 넓어지는 12편</span>
+              <span class="tb-for">문장이 길어지고 어휘가 넓어지는 중급 이야기</span>
               <span class="tb-open">첫 단원 맛보기 <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
             </span>
           </button>
@@ -1869,7 +1707,7 @@
             <span class="tb-body">
               <span class="tb-badge">성인 · 영화·드라마</span>
               <span class="tb-name">성인 스토리북 Vol.2</span>
-              <span class="tb-for">영화와 드라마 명작 12편으로 읽는 4파트</span>
+              <span class="tb-for">영화와 드라마 명작을 네 파트로 읽기</span>
               <span class="tb-open">첫 단원 맛보기 <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
             </span>
           </button>
@@ -2036,17 +1874,18 @@
             <span class="study-ic"><svg aria-hidden="true"><use href="#i-s-phone"/></svg></span>
             <span class="study-free">FREE</span>
           </div>
-          <h3>교재 연계 예습·복습 웹</h3>
-          <p class="study-en">Textbook Preview &amp; Review</p>
-          <div class="study-tags"><span>A*List 등 교재 연계</span><span>원어민 음성</span><span>셀프 복습</span></div>
+          <h3>모어톡 미니노트 (교재 연계 예습·복습 웹)</h3>
+          <p class="study-en">More Talk Mini Note · Textbook Preview &amp; Review</p>
+          <div class="study-tags"><span>정규 교재 연계</span><span>5분 이내 예습·복습</span><span>원어민 음성</span><span>셀프 복습</span></div>
           <p class="study-desc">
-            수업 전후로 오늘 배울 Unit의 핵심 단어·문장을 원어민 소리로 듣고 그대로 따라 말하는 셀프 복습.
+            수업 전후 <strong>5분 이내</strong>로 가볍게 끝내는 모어톡 미니노트.
+            오늘 배울 Unit의 핵심 단어·문장을 원어민 소리로 듣고 그대로 따라 말하며 예습하고 복습합니다.
             예습은 가볍게, 복습은 확실하게.
           </p>
           <ul class="study-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>수업 전후 5분 이내</strong>로 가볍게 예습·복습</span></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>오늘 배울 Unit</strong>을 골라 바로 시작</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>핵심 단어·문장을 <strong>원어민 소리</strong>로 듣기</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>들은 소리를 그대로 <strong>따라 말하며</strong> 입에 붙이기</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>핵심 단어·문장을 <strong>원어민 소리</strong>로 듣고 <strong>따라 말하며</strong> 입에 붙이기</span></li>
           </ul>
         </article>
 
@@ -2268,7 +2107,7 @@
       <div class="section-head" data-reveal>
         <span class="eyebrow">Tuition</span>
         <h2>수강료는 투명하게,<br>부담은 가볍게</h2>
-        <p>4주 기준 수강료입니다. 1:1 또는 2:1, 시간과 횟수를 고르면 수강료가 바로 보입니다. 주 2회는 4주에 8회, 주 3회는 12회, 주 5회는 20회 — 공휴일에도 등록한 횟수는 그대로 남고, 시간 변경·보강은 4주 안에서 1~3회, 여행·출장처럼 2주 이상 비는 경우에는 날짜 연기로 조율해 드립니다. 가벼운 주 1회 30분 코스는 42,000원부터.</p>
+        <p>4주 기준 수강료입니다. 1:1 또는 2:1, 시간과 횟수를 고르면 수강료가 바로 보입니다. 주 2회는 4주에 8회, 주 3회는 12회, 주 5회는 20회 — 공휴일에도 등록한 횟수는 그대로 남고, 시간 변경·보강은 월 1회(주 5회는 월 3회), 여행·출장처럼 2주 이상 비는 경우에는 날짜 연기로 조율해 드립니다. 가벼운 주 1회 30분 코스는 42,000원부터.</p>
       </div>
 
       <p class="price-promise" data-reveal>
@@ -2420,8 +2259,8 @@
         <div class="price-note">
           <span class="pn-ic"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
           <div>
-            <strong>변경·보강은 1회, 주 5회는 3회</strong>
-            <p>4주 수강 기간 안에서 주 2회(8회)·주 3회(12회) 수강은 <strong>1회</strong>, 주 5회(20회) 수강은 <strong>3회</strong>까지 시간 변경이나 보강 수업이 가능합니다. <strong>수업 시작 1시간 전까지</strong> 알려주시면 되고, 무단 결석이나 1시간 이내 연락은 해당 회차가 차감됩니다. 여행·출장으로 2주 이상 수업이 어려우면 날짜 연기(수업 정지 후 재개)도 신청하실 수 있습니다.</p>
+            <strong>변경·보강은 월 1회, 주 5회는 월 3회</strong>
+            <p>주 2회(8회)·주 3회(12회) 수강은 <strong>월 1회</strong>, 주 5회(20회) 수강은 <strong>월 3회</strong>까지 시간 변경이나 보강 수업이 가능합니다. <strong>수업 시작 1시간 전까지</strong> 알려주시면 되고, 무단 결석이나 1시간 이내 연락은 해당 회차가 차감됩니다. 여행·출장으로 2주 이상 수업이 어려우면 날짜 연기(수업 정지 후 재개)도 신청하실 수 있습니다.</p>
           </div>
         </div>
       </div>
@@ -2560,8 +2399,8 @@
               <p class="acc-body">
                 수업은 <strong>4주 횟수제</strong>로 운영됩니다. 주 2회는 4주에 8회, 주 3회는 12회, 주 5회는 20회이고,
                 공휴일에도 등록한 횟수는 줄지 않고 그대로 유지됩니다.
-                수업 시간을 바꾸거나 그날 수업이 어려울 때는 4주 수강 기간 안에서
-                <strong>주 2회(8회)·주 3회(12회) 수강은 1회, 주 5회(20회) 수강은 3회</strong>까지 <strong>시간 변경 또는 보강 수업</strong>이 가능합니다.
+                수업 시간을 바꾸거나 그날 수업이 어려울 때는
+                <strong>주 2회(8회)·주 3회(12회) 수강은 월 1회, 주 5회(20회) 수강은 월 3회</strong>까지 <strong>시간 변경 또는 보강 수업</strong>이 가능합니다.
                 <strong>수업 시작 1시간 전까지</strong> 미리 알려주시면 적용되고, 무단 결석이나 수업 직전 1시간 이내 연락은 해당 회차가 차감됩니다.
               </p>
               <p class="acc-body">
