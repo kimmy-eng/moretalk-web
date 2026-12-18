@@ -206,6 +206,19 @@ def parse_entries(block: str) -> list[dict]:
     return cleaned
 
 
+def dedupe(items: list[dict]) -> list[dict]:
+    """한 작품 안에서 같은 표현이 두 Part 에 나오면 한 번만 — 앞에 나온 쪽을 남깁니다."""
+    seen: set[str] = set()
+    result: list[dict] = []
+    for item in items:
+        key = item["en"].lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        result.append(item)
+    return result
+
+
 def extract(set_id: str) -> list[dict]:
     file_name, first_page, story_count, per_story, is_starter = SOURCES[set_id]
     days: list[dict] = []
@@ -224,7 +237,7 @@ def extract(set_id: str) -> list[dict]:
                     "label": f"Story {number}" if is_starter else f"작품 {number}",
                     "name": ko,
                     "note": en if is_starter else "Part 1~4",
-                    "items": items,
+                    "items": dedupe(items),
                 }
             )
     return days
