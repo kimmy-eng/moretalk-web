@@ -538,29 +538,32 @@
   .tb-card:hover .tb-open svg{transform:translateX(3px);}
   .tb-note{margin-top:14px;font-size:.84rem;color:var(--muted);}
 
-  /* 레벨별 자체 스토리북 · 코믹북 (기존 tb-card 구성요소 재사용) */
+  /* 레벨별 자체 스토리북 · 코믹북 — 한 섹션 (전체 / 스토리북 / 코믹북 탭) */
   .lv-sampler .tb-grid{margin-top:18px;}
+  .tb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 18px;}
+  .tb-tab{
+    display:inline-flex;align-items:center;gap:6px;font-size:.86rem;font-weight:700;
+    color:var(--ink-soft);background:var(--ivory);border:1px solid var(--line);
+    border-radius:999px;padding:9px 18px;
+    transition:background-color .2s ease,color .2s ease,border-color .2s ease;
+  }
+  .tb-tab:hover{background:#fff;border-color:#CDD8E8;}
+  .tb-tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;}
   .lv-card .tb-badge.lv-badge{color:#fff;background:var(--ink);font-size:.74rem;}
-  .lv-card.is-soon{background:var(--ivory);border-style:dashed;cursor:default;}
-  .lv-card.is-soon:hover{transform:none;box-shadow:none;border-color:var(--line);}
-  .lv-card.is-soon .tb-stack{background:var(--ivory);}
-  .lv-card.is-soon .tb-stack::before{display:none;}
-  .lv-card.is-soon .tb-badge.lv-badge{color:var(--muted);background:#E9EEF6;}
-  .lv-card.is-soon .tb-name{color:var(--muted);}
-  .lv-soon{
-    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
-    display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;
-    background:#fff;border:1px solid var(--line);
-    font-size:.86rem;font-weight:800;letter-spacing:.14em;color:var(--muted);white-space:nowrap;
+  .lv-card[data-lv-kind="comic"] .tb-badge.lv-badge{background:#B26A08;}
+  .lv-more{
+    display:flex;align-items:center;gap:8px;margin-top:16px;
+    background:var(--ivory);border:1px dashed var(--line);border-radius:var(--radius-sm);
+    padding:12px 16px;font-size:.88rem;font-weight:700;color:var(--ink-soft);word-break:keep-all;
   }
   @media (max-width:520px){
-    /* 레벨 카드는 모바일에서도 두 칸으로 — Level 1~7을 한눈에 훑을 수 있게 */
+    /* 레벨 카드는 모바일에서도 두 칸으로 — 스토리북·코믹북을 한눈에 */
     .tb-grid.lv-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
     .lv-grid .tb-body{padding:12px 12px 14px;}
     .lv-grid .tb-name{font-size:.9rem;}
     .lv-grid .tb-for{font-size:.78rem;line-height:1.6;}
     .lv-grid .tb-open{font-size:.76rem;}
-    .lv-soon{font-size:.76rem;padding:7px 13px;letter-spacing:.08em;}
+    .lv-grid .tb-badge.lv-badge{font-size:.66rem;}
   }
 
   /* 교재 맛보기 모달 */
@@ -1618,37 +1621,30 @@
         </div>
       </div>
 
-      <div class="tb-sampler lv-sampler" id="story-levels" data-reveal>
+      <div class="tb-sampler lv-sampler" id="level-books" data-reveal>
         <div class="tb-head">
           <div class="tb-head-main">
-            <span class="tb-eyebrow">Level Storybooks</span>
-            <h3>레벨별 자체 스토리북</h3>
+            <span class="tb-eyebrow">Storybooks &amp; Comic Books</span>
+            <h3>레벨별 자체 스토리북 · 코믹북</h3>
             <p class="tb-lead">
               같은 레벨이면 이야기의 길이와 어휘도 그 레벨에 맞춥니다.
               Level 1은 짧은 문장으로 시작하는 첫 읽기, 위로 갈수록 문장이 길어지고 어휘가 넓어집니다.
+              그림과 말풍선으로 읽는 코믹북도 같은 레벨 기준으로 만들고, 마지막 장에서는 핵심 단어와 말하기 질문으로 정리합니다.
               카드를 누르면 표지와 첫 장을 크게 볼 수 있습니다.
             </p>
           </div>
-          <span class="tb-count" id="storyLevelCount">Level 1 ~ Level 7</span>
+          <span class="tb-count" id="levelCount">Level 1 ~ Level 7</span>
         </div>
-        <div class="tb-grid lv-grid" id="storyLevelGrid"></div>
-        <p class="tb-note">레벨 구분은 모어톡 자체 제작 기준입니다. <strong>준비 중</strong>으로 표시된 레벨은 새 이야기가 나오는 대로 열립니다.</p>
-      </div>
 
-      <div class="tb-sampler lv-sampler" id="comic-levels" data-reveal>
-        <div class="tb-head">
-          <div class="tb-head-main">
-            <span class="tb-eyebrow">Level Comic Books</span>
-            <h3>레벨별 자체 코믹북</h3>
-            <p class="tb-lead">
-              그림과 말풍선으로 읽는 모어톡 자체 코믹북입니다.
-              스토리북과 같은 레벨 기준으로 만들고, 마지막 장에서는 핵심 단어와 말하기 질문으로 정리합니다.
-            </p>
-          </div>
-          <span class="tb-count" id="comicLevelCount">Level 1 ~ Level 7</span>
+        <div class="tb-tabs" role="group" aria-label="스토리북 · 코믹북 보기">
+          <button type="button" class="tb-tab" data-lv-filter="all" aria-pressed="true">전체</button>
+          <button type="button" class="tb-tab" data-lv-filter="story" aria-pressed="false">스토리북</button>
+          <button type="button" class="tb-tab" data-lv-filter="comic" aria-pressed="false">코믹북</button>
         </div>
-        <div class="tb-grid lv-grid" id="comicLevelGrid"></div>
-        <p class="tb-note">코믹북도 <strong>준비 중</strong>으로 표시된 레벨은 새 이야기가 나오는 대로 열립니다.</p>
+
+        <div class="tb-grid lv-grid" id="levelGrid"></div>
+        <p class="lv-more">🔜 Level 1~7 신간 스토리북·코믹북이 계속 추가됩니다</p>
+        <p class="tb-note">레벨 구분은 모어톡 자체 제작 기준입니다. 카드를 누르면 표지와 첫 장을 크게 볼 수 있습니다.</p>
       </div>
 
       <div class="tb-sampler" id="purpose-textbooks" data-reveal>
@@ -2686,14 +2682,15 @@
   function lvCardHtml(kind, e) {
     var conf = LEVEL_BOOKS[kind];
     var pagesAttr = conf.pages ? ' data-pages="' + lvEsc(conf.pages.join("|")) + '"' : "";
+    var kindLabel = kind === "story" ? "스토리북" : "코믹북";
     return "" +
-      '<button type="button" class="tb-card lv-card" data-tb="' + lvEsc(e.slug) + '"' + pagesAttr + ' aria-haspopup="dialog">' +
+      '<button type="button" class="tb-card lv-card" data-tb="' + lvEsc(e.slug) + '" data-lv-kind="' + kind + '"' + pagesAttr + ' aria-haspopup="dialog">' +
         '<span class="tb-stack">' +
           '<span class="tb-shot is-cover"><img src="assets/textbooks/' + lvEsc(e.slug) + '-1-sm.webp" alt="' + lvEsc(e.name) + ' 표지" width="560" height="315" loading="lazy" decoding="async"></span>' +
           '<span class="tb-shot is-unit"><img src="assets/textbooks/' + lvEsc(e.slug) + '-2-sm.webp" alt="' + lvEsc(e.name) + ' 미리보기" width="560" height="315" loading="lazy" decoding="async"></span>' +
         '</span>' +
         '<span class="tb-body">' +
-          '<span class="tb-badge lv-badge">Level ' + e.level + '</span>' +
+          '<span class="tb-badge lv-badge">' + kindLabel + ' · Level ' + e.level + '</span>' +
           '<span class="tb-name">' + lvEsc(e.name) + '</span>' +
           '<span class="tb-for">' + lvEsc(e.forText) + '</span>' +
           '<span class="tb-open">미리보기 <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>' +
@@ -2701,59 +2698,100 @@
       '</button>';
   }
 
-  function lvSoonHtml(kind, n) {
-    var conf = LEVEL_BOOKS[kind];
-    return "" +
-      '<div class="tb-card lv-card is-soon" data-lv-soon="' + n + '">' +
-        '<span class="tb-stack is-soon"><span class="lv-soon">준비 중</span></span>' +
-        '<span class="tb-body">' +
-          '<span class="tb-badge lv-badge">Level ' + n + '</span>' +
-          '<span class="tb-name">준비 중</span>' +
-          '<span class="tb-for">' + lvEsc(conf.soonText) + '</span>' +
-        '</span>' +
-      '</div>';
+  /* 열려 있는 교재(LEVEL_BOOKS 의 slug + LV_AUTO 로 감지된 레벨)만 레벨 순으로 모은다.
+     "준비 중" 카드는 만들지 않고, 아래 한 줄 안내 바(.lv-more)로만 알린다. */
+  function lvReadyItems() {
+    var out = [];
+    ["story", "comic"].forEach(function (kind) {
+      var conf = LEVEL_BOOKS[kind];
+      for (var n = 1; n <= 7; n++) {
+        var list = conf.levels.filter(function (x) { return x.level === n; });
+        var ready = list.filter(function (x) { return !!x.slug; });
+        if (ready.length) {
+          ready.forEach(function (e) { out.push({ kind: kind, level: n, e: e }); });
+        } else if (LV_AUTO[kind][n]) {
+          /* 이미지만(slug 없이) 추가된 레벨 — 파일 이름 규칙으로 자동으로 열림 */
+          var e0 = list[0] || {};
+          out.push({ kind: kind, level: n, e: {
+            level: n,
+            slug: conf.prefix + "-" + n,
+            name: e0.name || ("레벨 " + n + (kind === "story" ? " 스토리북" : " 코믹북")),
+            forText: e0.forText || "새 이야기"
+          } });
+        }
+      }
+    });
+    out.sort(function (a, b) {
+      if (a.level !== b.level) return a.level - b.level;
+      if (a.kind !== b.kind) return a.kind === "story" ? -1 : 1;
+      return 0;
+    });
+    return out;
   }
 
-  function lvBuild(kind) {
-    var grid = doc.getElementById(kind + "LevelGrid");
-    if (!grid) return;
-    var conf = LEVEL_BOOKS[kind];
-    var html = "";
-    for (var n = 1; n <= 7; n++) {
-      var list = conf.levels.filter(function (x) { return x.level === n; });
-      var ready = list.filter(function (x) { return !!x.slug; });
-      if (ready.length) {
-        ready.forEach(function (e) { html += lvCardHtml(kind, e); });
-      } else if (LV_AUTO[kind][n]) {
-        /* 이미지만(slug 없이) 추가된 레벨 — 파일 이름 규칙으로 자동으로 열림 */
-        var e0 = list[0] || {};
-        html += lvCardHtml(kind, {
-          level: n,
-          slug: conf.prefix + "-" + n,
-          name: e0.name || ("레벨 " + n + (kind === "story" ? " 스토리북" : " 코믹북")),
-          forText: e0.forText || "새 이야기"
-        });
-      } else {
-        html += lvSoonHtml(kind, n);
-      }
+  var lvFilter = "all";
+  var lvCounts = { story: 0, comic: 0 };
+  var lvTabs = Array.prototype.slice.call(doc.querySelectorAll(".tb-tab[data-lv-filter]"));
+  var lvCountEl = doc.getElementById("levelCount");
+
+  function lvCountText() {
+    if (lvFilter === "story") return "스토리북 " + lvCounts.story + "권";
+    if (lvFilter === "comic") return "코믹북 " + lvCounts.comic + "권";
+    if (!lvCounts.comic) return "스토리북 " + lvCounts.story + "권";
+    if (!lvCounts.story) return "코믹북 " + lvCounts.comic + "권";
+    return "스토리북 " + lvCounts.story + "권 · 코믹북 " + lvCounts.comic + "권";
+  }
+
+  function lvApplyFilter(filter) {
+    lvFilter = filter;
+    var grid = doc.getElementById("levelGrid");
+    if (grid) {
+      Array.prototype.forEach.call(grid.querySelectorAll(".lv-card[data-lv-kind]"), function (card) {
+        var show = filter === "all" || card.getAttribute("data-lv-kind") === filter;
+        if (show) card.removeAttribute("hidden");
+        else card.setAttribute("hidden", "");
+      });
     }
+    if (lvCountEl) lvCountEl.textContent = lvCountText();
+    lvTabs.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-lv-filter") === filter ? "true" : "false");
+    });
+  }
+
+  function lvBuild() {
+    var grid = doc.getElementById("levelGrid");
+    if (!grid) return;
+    var items = lvReadyItems();
+    var counts = { story: 0, comic: 0 };
+    var html = "";
+    items.forEach(function (item) {
+      counts[item.kind]++;
+      html += lvCardHtml(item.kind, item.e);
+    });
     grid.innerHTML = html;
+    lvCounts = counts;
+    lvApplyFilter(lvFilter);
   }
 
   function lvInit() {
+    lvBuild();
     Object.keys(LEVEL_BOOKS).forEach(function (kind) {
       var conf = LEVEL_BOOKS[kind];
-      lvBuild(kind);
       for (var n = 1; n <= 7; n++) {
         if (conf.levels.some(function (x) { return x.level === n && x.slug; })) continue;
         (function (lv) {
           var probe = new Image();
           probe.onload = function () {
-            if (probe.naturalWidth > 16) { LV_AUTO[kind][lv] = true; lvBuild(kind); }
+            if (probe.naturalWidth > 16) { LV_AUTO[kind][lv] = true; lvBuild(); }
           };
           probe.src = "assets/textbooks/" + conf.prefix + "-" + lv + "-1-sm.webp";
         })(n);
       }
+    });
+    lvTabs.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        lvApplyFilter(btn.getAttribute("data-lv-filter"));
+      });
     });
   }
   lvInit();
