@@ -1,10 +1,10 @@
 {
   "schema": "moretalk.daily-topics.v1",
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
   "note": "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01~08) 공용 원본. 수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. 성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다.",
   "dailyLatest": {
-    "setId": "phrasal",
+    "setId": "irregular",
     "day": 4
   },
   "sets": [
@@ -2814,10 +2814,137 @@
               "tip": "thought는 '소트'처럼 읽어요. gh는 무음."
             }
           ]
+        },
+        {
+          "label": "Day 4",
+          "name": "실전",
+          "note": "AAA형 동사",
+          "items": [
+            {
+              "en": "cut · cut · cut",
+              "say": "cut, cut, cut",
+              "ipa": "/kʌt/",
+              "pos": "동사 AAA",
+              "ko": "자르다, 삭감하다",
+              "ex": "I cut my finger while I was cooking dinner.",
+              "exKo": "저녁을 만들다가 손가락을 베었어요.",
+              "tip": "원형·과거·과거분사가 모두 '컷'으로 같아요. 뉴스에서는 'cut rates(금리를 내리다)', 'job cuts(감원)'로 자주 나와요."
+            },
+            {
+              "en": "put · put · put",
+              "say": "put, put, put",
+              "ipa": "/pʊt/",
+              "pos": "동사 AAA",
+              "ko": "놓다, 두다",
+              "ex": "She put the keys on the table.",
+              "exKo": "그녀는 열쇠를 테이블 위에 놓았어요.",
+              "tip": "'풋'으로 읽고 세 모양이 모두 put이에요. 'put pressure on(~에 압력을 가하다)'은 뉴스 단골 표현이에요."
+            },
+            {
+              "en": "set · set · set",
+              "say": "set, set, set",
+              "ipa": "/set/",
+              "pos": "동사 AAA",
+              "ko": "정하다, 설정하다",
+              "ex": "The government set a new deadline for the plan.",
+              "exKo": "정부는 그 계획에 새 마감 기한을 정했어요.",
+              "tip": "'셋'. 'set the table(식탁을 차리다)', 'set a record(기록을 세우다)'처럼 뜻이 넓어요."
+            },
+            {
+              "en": "let · let · let",
+              "say": "let, let, let",
+              "ipa": "/let/",
+              "pos": "동사 AAA",
+              "ko": "~하게 해 주다, 허락하다",
+              "ex": "My mom let me stay up late yesterday.",
+              "exKo": "어제 엄마가 늦게까지 깨어 있게 해 주셨어요.",
+              "tip": "'렛'. 과거형도 let이에요. 'Let me know.'는 '알려 주세요'라는 뜻이에요."
+            },
+            {
+              "en": "hit · hit · hit",
+              "say": "hit, hit, hit",
+              "ipa": "/hɪt/",
+              "pos": "동사 AAA",
+              "ko": "치다, 부딪치다",
+              "ex": "A heavy storm hit the south coast last night.",
+              "exKo": "어젯밤 남부 해안에 큰 폭풍이 몰아쳤어요.",
+              "tip": "'힛'. 과거도 그대로 hit이에요. 뉴스에서는 '폭풍·사건이 덮치다'라는 뜻으로 자주 쓰여요."
+            },
+            {
+              "en": "hurt · hurt · hurt",
+              "say": "hurt, hurt, hurt",
+              "ipa": "/hɜːrt/",
+              "pos": "동사 AAA",
+              "ko": "다치게 하다, 아프다",
+              "ex": "I hurt my back while I was lifting the box.",
+              "exKo": "상자를 들다가 허리를 다쳤어요.",
+              "tip": "'허트'. 과거·과거분사도 hurt. 'It hurts.'는 '아파요'예요."
+            },
+            {
+              "en": "read · read · read",
+              "say": "read, read, read",
+              "ipa": "/riːd/",
+              "pos": "동사 AAA",
+              "ko": "읽다",
+              "ex": "I read the news on my phone every morning.",
+              "exKo": "저는 매일 아침 휴대폰으로 뉴스를 읽어요.",
+              "tip": "철자는 셋 다 read지만 과거·과거분사는 '레드'로 읽어요. 소리가 달라지는 동사예요."
+            },
+            {
+              "en": "cost · cost · cost",
+              "say": "cost, cost, cost",
+              "ipa": "/kɔːst/",
+              "pos": "동사 AAA",
+              "ko": "비용이 들다",
+              "ex": "The flight cost me about 300 dollars round trip.",
+              "exKo": "그 항공권은 왕복에 약 300달러가 들었어요.",
+              "tip": "'코스트'. 과거도 cost예요. 'How much does it cost?'로 '얼마예요?'라고 물어요."
+            },
+            {
+              "en": "shut · shut · shut",
+              "say": "shut, shut, shut",
+              "ipa": "/ʃʌt/",
+              "pos": "동사 AAA",
+              "ko": "닫다",
+              "ex": "Please shut the window. It's cold in here.",
+              "exKo": "창문 좀 닫아 주세요. 여기가 추워요.",
+              "tip": "'샤트'. close와 같은 뜻이고 과거형도 shut이에요."
+            },
+            {
+              "en": "quit · quit · quit",
+              "say": "quit, quit, quit",
+              "ipa": "/kwɪt/",
+              "pos": "동사 AAA",
+              "ko": "그만두다, 끊다",
+              "ex": "He quit his job and started his own business.",
+              "exKo": "그는 직장을 그만두고 자기 사업을 시작했어요.",
+              "tip": "'퀛'. 과거·과거분사도 quit이에요. 'quit smoking'은 '담배를 끊다'예요."
+            },
+            {
+              "en": "spread · spread · spread",
+              "say": "spread, spread, spread",
+              "ipa": "/spred/",
+              "pos": "동사 AAA",
+              "ko": "퍼뜨리다, 퍼지다",
+              "ex": "The news spread quickly on social media.",
+              "exKo": "그 소식은 소셜 미디어에서 빠르게 퍼졌어요.",
+              "tip": "'스프레드'. 세 모양이 모두 그대로예요. 'spread the news'는 '소식을 퍼뜨리다'예요."
+            },
+            {
+              "en": "split · split · split",
+              "say": "split, split, split",
+              "ipa": "/splɪt/",
+              "pos": "동사 AAA",
+              "ko": "나누다, 쪼개다",
+              "ex": "We split the bill and paid twenty dollars each.",
+              "exKo": "우리는 계산서를 나눠서 각자 20달러씩 냈어요.",
+              "tip": "'스플릿'. 과거도 split이에요. 'split the bill'은 '더치페이하다'라는 뜻이에요."
+            }
+          ]
         }
       ],
-      "dayCount": 3,
-      "itemCount": 33
+      "dayCount": 4,
+      "itemCount": 45
     },
     {
       "id": "junior",
