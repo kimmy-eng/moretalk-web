@@ -577,6 +577,60 @@
   .card-ex p{font-size:12.5px; line-height:1.55; color:#4B5B73; font-style:italic}
   .card-ex p.ex-ko{margin-top:2px; font-size:11.5px; line-height:1.5; color:#7A879C; font-style:normal}
 
+  /* ---------- 기사 수업 키트 (요약·워밍업·이해 체크·토론·업그레이드) ---------- */
+  .kit{display:flex; flex-direction:column; gap:12px; margin-top:18px}
+  .kit-sec{
+    background:#fff; border:1px solid var(--line); border-radius:20px; padding:14px 14px 13px;
+    box-shadow:0 2px 6px rgba(16,35,60,.045);
+  }
+  .kit-h{
+    display:flex; align-items:baseline; flex-wrap:wrap; gap:6px;
+    font-size:14px; font-weight:900; letter-spacing:-.015em; color:var(--ink); margin:0 0 10px;
+  }
+  .kit-h small{font-size:10.5px; font-weight:800; color:var(--muted); letter-spacing:0}
+  .kit-q-en{
+    display:flex; align-items:flex-start; gap:7px; font-size:13.5px; font-weight:800;
+    line-height:1.5; color:var(--ink); word-break:keep-all; overflow-wrap:break-word;
+  }
+  .kit-q-en i{
+    flex:none; width:20px; height:20px; border-radius:7px; display:grid; place-items:center;
+    font-style:normal; font-size:10.5px; font-weight:900; color:var(--orange2);
+    background:var(--orange-soft); margin-top:1px;
+  }
+  .kit-q-ko{margin:4px 0 0 27px; font-size:12px; line-height:1.55; color:var(--muted); word-break:keep-all}
+  .kit-sum-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+  .kit-sum-list li{display:flex; flex-direction:column; gap:1px; padding-left:13px; position:relative}
+  .kit-sum-list li::before{
+    content:""; position:absolute; left:0; top:7px; width:6px; height:6px; border-radius:50%;
+    background:var(--orange);
+  }
+  .kit-sum-en{font-size:12.5px; font-weight:800; line-height:1.5; color:var(--ink2); word-break:keep-all}
+  .kit-sum-ko{font-size:11.5px; line-height:1.5; color:var(--muted); word-break:keep-all}
+  .kit-warm{background:linear-gradient(180deg,#FFFBF6,#fff); border-color:#FFE2CC}
+  .kit-item{padding:10px 0 0; margin-top:10px; border-top:1px dashed var(--line)}
+  .kit-item:first-of-type{margin-top:0; border-top:0; padding-top:0}
+  .kit-tip{
+    margin:7px 0 0 27px; font-size:11.5px; line-height:1.55; color:#8A5B0A;
+    background:var(--amber-soft); border-radius:10px; padding:7px 9px; word-break:keep-all;
+  }
+  .kit-tip b{font-weight:900; margin-right:5px}
+  .kit-phrase-row{display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin:6px 0 0 27px}
+  .kit-phrase-row b{font-size:10.5px; font-weight:900; color:var(--mint2); flex:none}
+  .kit-phrases{display:flex; flex-wrap:wrap; gap:4px}
+  .kit-phrase{
+    font-size:10.5px; font-weight:800; color:var(--mint2); background:var(--mint-soft);
+    border-radius:99px; padding:3px 8px; line-height:1.4;
+  }
+  .kit-up-row{
+    display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding:8px 0 0; margin-top:8px;
+    border-top:1px dashed var(--line);
+  }
+  .kit-up-row:first-of-type{margin-top:0; border-top:0; padding-top:0}
+  .kit-basic{font-size:12px; font-weight:700; color:var(--muted); text-decoration:line-through; text-decoration-color:#C4CEDC}
+  .kit-arrow{font-size:12px; font-weight:900; color:#B7C2D2}
+  .kit-natural{font-size:13px; font-weight:900; color:var(--orange2)}
+  .kit-up-note{flex:1 0 100%; font-size:11px; line-height:1.5; color:var(--muted); word-break:keep-all}
+
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important}
   }
@@ -695,6 +749,7 @@
           <p class="speech-note" id="speechNote" hidden></p>
 
           <div class="cards" id="cardList"></div>
+          <section class="kit" id="lessonKit" hidden aria-label="기사 수업 키트"></section>
         </div>
       </div>
     </section>
@@ -6970,10 +7025,10 @@
       ]
     },
     {
-      "id": "climate-change-accelerating",
+      "id": "is-climate-change-accelerating",
       "createdAt": "2026-12-21",
       "article": true,
-      "alias": ["climate-change-accelerating", "climate_change_accelerating", "climate-accelerating", "climate-acceleration", "기후변화", "기후-변화", "기후변화-가속"],
+      "alias": ["is-climate-change-accelerating", "is_climate_change_accelerating", "climate-change-accelerating", "climate_change_accelerating", "climate-accelerating", "climate-acceleration", "기후변화", "기후-변화", "기후변화-가속"],
       "icon": "📰",
       "soft": "var(--orange-soft)",
       "cat": "news",
@@ -6990,6 +7045,97 @@
         "date": "2026-12-17",
         "url": "https://www.nationalgeographic.com/environment/article/is-climate-change-accelerating"
       },
+      "summary": [
+        {
+          "en": "Scientists have long warned that global warming would speed up, and recent records suggest it may now be accelerating faster than expected.",
+          "ko": "과학자들은 오래전부터 지구온난화가 빨라질 것이라고 경고해 왔고, 최근 기록은 온난화가 예상보다 빠르게 가속하고 있을 수 있음을 보여 줍니다."
+        },
+        {
+          "en": "Some researchers say the rate of warming has jumped about 40 percent, while others argue there is not yet enough data to be sure.",
+          "ko": "일부 연구자는 온난화 속도가 약 40퍼센트 높아졌다고 보고, 다른 연구자는 아직 확실히 말하기에는 자료가 부족하다고 봅니다."
+        },
+        {
+          "en": "Either way, emissions keep rising and the damage is escalating, so scientists say faster action is urgent.",
+          "ko": "어느 쪽이든 배출은 계속 늘고 피해도 커지고 있어, 과학자들은 더 빠른 행동이 시급하다고 말합니다."
+        }
+      ],
+      "warmup": {
+        "en": "When you hear the word \"climate change,\" what is the first thing that comes to mind?",
+        "ko": "‘기후변화’라는 말을 들으면 가장 먼저 떠오르는 것이 무엇인가요?"
+      },
+      "checks": [
+        {
+          "q": "What did a Shell researcher predict in 1959?",
+          "qKo": "1959년에 셸 연구자는 무엇을 예측했나요?"
+        },
+        {
+          "q": "Why do some scientists think warming is speeding up?",
+          "qKo": "일부 과학자들은 왜 온난화가 빨라지고 있다고 생각할까요?"
+        },
+        {
+          "q": "What did satellite data show about Earth's energy imbalance?",
+          "qKo": "위성 자료는 지구의 에너지 불균형에 대해 무엇을 보여 주었나요?"
+        }
+      ],
+      "discussions": [
+        {
+          "en": "Some scientists say climate change is accelerating faster than expected. Others say there is not enough data yet. Which view do you find more convincing, and why?",
+          "ko": "일부 과학자는 기후변화가 예상보다 빠르게 가속하고 있다고 보고, 다른 이들은 아직 자료가 충분하지 않다고 합니다. 어느 쪽이 더 설득력 있다고 생각하나요? 그 이유는요?",
+          "tip": "상대 의견을 먼저 인정한 뒤(on the other hand) 내 생각을 말하면 토론이 자연스러워져요.",
+          "phrases": [
+            "I lean toward ... because ...",
+            "On the other hand, ...",
+            "There is not enough evidence to ..."
+          ]
+        },
+        {
+          "en": "Who should take action first to slow climate change: governments, companies, or individuals? Explain your choice.",
+          "ko": "기후변화를 늦추기 위해 정부, 기업, 개인 중 누가 먼저 행동해야 할까요? 선택한 이유를 설명해 보세요.",
+          "tip": "take action(행동하다), be responsible for(~에 책임이 있다) 같은 표현으로 근거를 붙여 보세요.",
+          "phrases": [
+            "Governments should take the lead because ...",
+            "Companies are responsible for ...",
+            "Individuals can also ..."
+          ]
+        },
+        {
+          "en": "The article says the damage is escalating. Which recent climate effect worries you most, and why?",
+          "ko": "기사에서는 기후변화 피해가 계속 커지고 있다고 합니다. 최근의 기후 영향 중 가장 걱정되는 것은 무엇이고, 왜인가요?",
+          "tip": "wildfires, sea-level rise처럼 피해를 구체적으로 말하면 대답이 훨씬 풍부해져요.",
+          "phrases": [
+            "What worries me most is ...",
+            "It could lead to ...",
+            "For example, ..."
+          ]
+        },
+        {
+          "en": "The article ends with the line, \"The planet, meanwhile, isn't waiting.\" What message do you think the writer wants readers to take away?",
+          "ko": "기사는 ‘그 사이 지구는 기다려 주지 않는다’는 문장으로 끝납니다. 기자가 독자에게 어떤 메시지를 전하고 싶다고 생각하나요?",
+          "tip": "take away(핵심을 기억하다)와 in other words(다시 말해)를 써서 요약해 보세요.",
+          "phrases": [
+            "The message seems to be that ...",
+            "In other words, ...",
+            "It reminds us to ..."
+          ]
+        }
+      ],
+      "upgrades": [
+        {
+          "basic": "getting faster",
+          "natural": "accelerating",
+          "note": "'점점 빨라지다'는 accelerate(가속하다) 하나로 간결하게 말할 수 있어요."
+        },
+        {
+          "basic": "the damage is getting worse",
+          "natural": "the damage is escalating",
+          "note": "escalate는 피해·갈등이 점점 심해질 때 쓰는 격식 있는 표현이에요."
+        },
+        {
+          "basic": "very serious",
+          "natural": "dire",
+          "note": "기사에서 'Hansen now sees the situation as dire'처럼 쓰였어요. '극도로 심각한'이라는 뜻이에요."
+        }
+      ],
       "days": [
         {
           "label": "영문 기사",
@@ -7453,6 +7599,63 @@
       return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
     });
   }
+  /* ============================================================
+     기사 수업 키트 — 기사 세트에 summary·warmup·checks·discussions·upgrades 가 있을 때만
+     핵심 표현 카드 아래에 표시합니다. (다른 기사·교재에는 영향 없음)
+     공개 화면이라 정답·꼬리 질문은 넣지 않습니다 — LMS Teacher Guide 전용.
+     ============================================================ */
+  function renderLessonKit(set) {
+    var box = $("#lessonKit");
+    if (!box) return;
+    var hasKit = !!(set && set.article && (set.summary || set.warmup || set.checks || set.discussions || set.upgrades));
+    if (!hasKit) { box.hidden = true; box.innerHTML = ""; return; }
+    var html = "";
+    if (Array.isArray(set.summary) && set.summary.length) {
+      html += '<section class="kit-sec kit-summary"><h3 class="kit-h">📝 3줄 요약 <small>Quick Summary</small></h3><ol class="kit-sum-list">' +
+        set.summary.map(function (row) {
+          if (typeof row === "string") return '<li><span class="kit-sum-en">' + esc(row) + '</span></li>';
+          return '<li><span class="kit-sum-en">' + esc(row.en || "") + '</span>' +
+            (row.ko ? '<span class="kit-sum-ko">' + esc(row.ko) + '</span>' : "") + '</li>';
+        }).join("") + '</ol></section>';
+    }
+    if (set.warmup && set.warmup.en) {
+      html += '<section class="kit-sec kit-warm"><h3 class="kit-h">🔥 Warm-up <small>워밍업 질문</small></h3>' +
+        '<p class="kit-q-en"><i>Q</i>' + esc(set.warmup.en) + '</p>' +
+        (set.warmup.ko ? '<p class="kit-q-ko">' + esc(set.warmup.ko) + '</p>' : "") + '</section>';
+    }
+    if (Array.isArray(set.checks) && set.checks.length) {
+      html += '<section class="kit-sec kit-checks"><h3 class="kit-h">✅ Check Understanding <small>이해 체크</small></h3>' +
+        set.checks.map(function (c, i) {
+          return '<div class="kit-item"><p class="kit-q-en"><i>' + (i + 1) + '</i>' + esc(c.q || "") + '</p>' +
+            (c.qKo ? '<p class="kit-q-ko">' + esc(c.qKo) + '</p>' : "") + '</div>';
+        }).join("") + '</section>';
+    }
+    if (Array.isArray(set.discussions) && set.discussions.length) {
+      html += '<section class="kit-sec kit-disc"><h3 class="kit-h">💬 Discussion Questions <small>생각해 볼 토론 주제</small></h3>' +
+        set.discussions.map(function (d, i) {
+          var tip = d.tip ? '<p class="kit-tip"><b>💡 답변 팁</b>' + esc(d.tip) + '</p>' : "";
+          var phrases = Array.isArray(d.phrases) && d.phrases.length
+            ? '<div class="kit-phrase-row"><b>🔑 useful phrases</b><span class="kit-phrases">' +
+              d.phrases.map(function (p) { return '<span class="kit-phrase">' + esc(p) + '</span>'; }).join("") +
+              '</span></div>'
+            : "";
+          return '<div class="kit-item"><p class="kit-q-en"><i>' + (i + 1) + '</i>' + esc(d.en || "") + '</p>' +
+            (d.ko ? '<p class="kit-q-ko">' + esc(d.ko) + '</p>' : "") + tip + phrases + '</div>';
+        }).join("") + '</section>';
+    }
+    if (Array.isArray(set.upgrades) && set.upgrades.length) {
+      html += '<section class="kit-sec kit-up"><h3 class="kit-h">⬆️ Upgrade Your English <small>표현 업그레이드</small></h3>' +
+        set.upgrades.map(function (u) {
+          return '<div class="kit-up-row"><span class="kit-basic">' + esc(u.basic || "") + '</span>' +
+            '<span class="kit-arrow" aria-hidden="true">→</span>' +
+            '<span class="kit-natural">' + esc(u.natural || "") + '</span>' +
+            (u.note ? '<p class="kit-up-note">' + esc(u.note) + '</p>' : "") + '</div>';
+        }).join("") + '</section>';
+    }
+    box.innerHTML = html;
+    box.hidden = false;
+  }
+
   function shuffle(arr) {
     var a = arr.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -7831,6 +8034,7 @@
     /* 단독 모드(?set= · ?article=) — ←를 숨겨 다른 교재 전체 목록으로 나가지 못하게 한다 */
     $("#learnBack").hidden = state.solo;
 
+    renderLessonKit(set);
     renderCards();
     updateBar();
   }
