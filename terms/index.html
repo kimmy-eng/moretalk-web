@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이용약관 | moretalk</title>
+<meta name="description" content="모어톡(More Talk) 서비스 이용약관입니다. 수업 운영(4주 횟수제·변경·보강), 환불 및 결제, 이용자와 회사의 권리·의무를 안내합니다.">
+<link rel="canonical" href="https://www.moretalk.co.kr/terms/">
+<meta name="theme-color" content="#10233C">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --ink:#10233C;--ink-soft:#24395A;--navy:#0C1B31;--cobalt:#2557F5;--cobalt-deep:#1740C8;--cobalt-soft:#EBF0FF;
+    --mint:#14BE9C;--mint-deep:#0E9C80;--mint-soft:#E4FBF4;--amber-soft:#FFF3DD;--ivory:#FAF7F1;
+    --line:#E9E3D8;--line-cool:#E3E9F2;--muted:#5B6879;--shadow-sm:0 2px 8px rgba(16,35,60,.05);
+    --font:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+  body{margin:0;font-family:var(--font);background:var(--ivory);color:var(--ink);font-size:18px;line-height:1.78;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;}
+  img{display:block;max-width:100%;}
+  .skip{position:absolute;left:16px;top:-60px;z-index:200;background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;transition:top .2s ease;}
+  .skip:focus{top:14px;}
+  :focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:6px;}
+  .legal-header{position:sticky;top:0;z-index:20;background:rgba(250,247,241,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+  .legal-header-in{max-width:1000px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+  .legal-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;color:var(--ink);}
+  .legal-brand img{height:44px;width:auto;}
+  .legal-brand .wordmark{display:inline-flex;align-items:baseline;gap:7px;}
+  .legal-brand .wordmark b{font-size:1.22rem;font-weight:900;letter-spacing:-.02em;}
+  .legal-brand .wordmark span{font-size:.88rem;font-weight:700;color:var(--muted);}
+  .legal-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+  .legal-nav a{text-decoration:none;color:var(--ink-soft);font-size:.95rem;font-weight:700;padding:9px 16px;border-radius:999px;border:1px solid transparent;white-space:nowrap;transition:background-color .2s ease,border-color .2s ease;}
+  .legal-nav a:hover{background:#fff;border-color:var(--line);}
+  .legal-nav a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .legal-main{max-width:1000px;margin:0 auto;padding:clamp(26px,4.6vw,52px) 24px 68px;}
+  .eyebrow{display:inline-flex;align-items:center;font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt);background:var(--cobalt-soft);padding:7px 14px;border-radius:999px;}
+  h1{margin:14px 0 10px;font-size:clamp(1.62rem,4vw,2.15rem);font-weight:900;letter-spacing:-.03em;line-height:1.3;word-break:keep-all;}
+  .legal-meta{margin:0 0 26px;font-size:.95rem;color:var(--muted);line-height:1.7;word-break:keep-all;}
+  .legal-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3.6vw,36px);box-shadow:var(--shadow-sm);}
+  .legal-card section + section{margin-top:30px;padding-top:26px;border-top:1px solid var(--line-cool);}
+  .legal-card h2{margin:0 0 12px;font-size:1.16rem;font-weight:900;letter-spacing:-.02em;line-height:1.45;word-break:keep-all;}
+  .legal-card h3{margin:16px 0 6px;font-size:1.02rem;font-weight:800;letter-spacing:-.01em;}
+  .legal-card p{margin:0 0 10px;color:#3E4D63;word-break:keep-all;}
+  .legal-card p:last-child{margin-bottom:0;}
+  .legal-card ol,.legal-card ul{margin:0 0 10px;padding-left:1.35em;}
+  .legal-card ol{list-style:decimal;}
+  .legal-card ul{list-style:disc;}
+  .legal-card li{margin:5px 0;color:#3E4D63;word-break:keep-all;}
+  .legal-card li > ul{margin:4px 0 4px;}
+  .legal-card strong{color:var(--ink);font-weight:800;}
+  .legal-card a{color:var(--cobalt-deep);text-decoration:underline;text-underline-offset:3px;word-break:break-all;}
+  .legal-card table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:.96rem;background:#fff;}
+  .legal-card th,.legal-card td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+  .legal-card thead th{background:var(--ivory);font-weight:800;color:var(--ink);}
+  .legal-card tbody th{font-weight:800;color:var(--ink);white-space:nowrap;}
+  .legal-card td{color:#3E4D63;}
+  .legal-note{background:var(--amber-soft);border:1px solid #F1DFC0;border-radius:14px;padding:14px 16px;font-size:.95rem;line-height:1.75;color:#5C4A26;word-break:keep-all;}
+  .legal-back{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;}
+  .legal-back a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:.98rem;padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);}
+  .legal-back a:hover{border-color:#CDD8E8;}
+  .legal-back a.primary{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .site-footer{background:#07121F;color:#8FA2B8;padding:36px 0 30px;font-size:.88rem;line-height:1.8;}
+  .footer-in{max-width:1000px;margin:0 auto;padding:0 24px;}
+  .footer-brand{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px;}
+  .footer-logo{display:inline-block;background:#fff;padding:8px 14px;border-radius:12px;}
+  .footer-logo img{height:36px;width:auto;}
+  .footer-brand p{margin:0;color:#8FA2B8;}
+  .footer-info{display:flex;flex-wrap:wrap;gap:4px 20px;}
+  .footer-info strong{color:#B6C6D8;}
+  .footer-info a{color:#B6C6D8;text-decoration:underline;text-underline-offset:3px;}
+  .footer-legal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.09);}
+  .footer-legal a{color:#DCE7F3;font-weight:800;font-size:.95rem;text-decoration:underline;text-underline-offset:3px;}
+  .footer-legal a:hover{color:#fff;}
+  .footer-legal a[aria-current="page"]{color:#fff;}
+  .footer-bottom{margin-top:12px;font-size:.8rem;color:#66798F;}
+  @media (max-width:640px){
+    body{font-size:17px;}
+    .legal-header-in{padding:10px 16px;}
+    .legal-brand img{height:36px;}
+    .legal-nav a{font-size:.88rem;padding:7px 12px;}
+    .legal-main{padding:22px 16px 52px;}
+    .legal-card{border-radius:18px;padding:18px 16px;}
+    .legal-card table{font-size:.9rem;}
+    .legal-card th,.legal-card td{padding:8px;}
+    .footer-in{padding:0 16px;}
+  }
+
+  /* 모어톡 — 브랜드 포인트 */
+  .eyebrow{color:var(--mint-deep);background:var(--mint-soft);}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="legal-header">
+  <div class="legal-header-in">
+    <a class="legal-brand" href="/" aria-label="모어톡 홈으로"><span class="wordmark"><b>More Talk</b><span>모어톡</span></span></a>
+    <nav class="legal-nav" aria-label="메뉴">
+      <a href="/">홈</a>
+      <a href="/privacy/">개인정보처리방침</a>
+      <a href="/terms/" aria-current="page">이용약관</a>
+    </nav>
+  </div>
+</header>
+<main class="legal-main" id="main">
+
+  <span class="eyebrow">Legal · Terms of Service</span>
+  <h1>이용약관</h1>
+  <p class="legal-meta">More talk 모어톡 · 시행일 2026. 12. 21.</p>
+  <div class="legal-card">
+    <section>
+      <h2>제1조 (목적)</h2>
+      <p>본 약관은 More talk 모어톡(이하 “회사”)이 제공하는 화상영어 및 온라인 영어 교육 서비스(이하 “서비스”)의 이용과 관련하여 회사와 이용자 간의 권리, 의무 및 책임사항을 규정함을 목적으로 합니다.</p>
+    </section>
+
+    <section>
+      <h2>제2조 (정의)</h2>
+      <ul>
+        <li>“이용자”란 본 약관에 따라 회사가 제공하는 서비스를 이용하는 자를 말합니다.</li>
+        <li>“회원”이란 회사와 서비스 이용계약을 체결한 자를 말합니다.</li>
+        <li>“강사”란 회사와 계약을 체결하고 화상영어 수업을 제공하는 자를 말합니다.</li>
+        <li>“수업”이란 온라인 화상 플랫폼을 통해 제공되는 1:1 또는 2:1 그룹 영어 교육을 말합니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>제3조 (약관의 효력 및 변경)</h2>
+      <ul>
+        <li>본 약관은 홈페이지에 게시함으로써 효력이 발생합니다.</li>
+        <li>회사는 관련 법령을 위반하지 않는 범위에서 약관을 변경할 수 있으며, 변경 시 사전 공지합니다.</li>
+        <li>이용자가 변경된 약관에 동의하지 않을 경우 서비스 이용을 중단할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>제4조 (회원가입 및 이용계약)</h2>
+      <p>서비스 이용계약은 이용자(미성년자의 경우 법정대리인)가 본 약관에 동의하고 상담·신청 절차에서 필요한 정보를 입력하여 신청함으로써 성립합니다.</p>
+      <p>회사는 다음 각 호에 해당하는 경우 가입을 제한하거나 취소할 수 있습니다.</p>
+      <ol>
+        <li>허위 정보를 기재한 경우</li>
+        <li>타인의 명의를 도용한 경우</li>
+        <li>기타 서비스 운영에 지장이 있다고 판단되는 경우</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>제5조 (서비스 제공)</h2>
+      <ul>
+        <li>회사는 온라인 화상 플랫폼을 통해 영어 수업을 제공합니다.</li>
+        <li>수업 일정, 강사 배정, 수업 방식은 회사의 운영 정책에 따라 결정됩니다.</li>
+        <li>기술적 문제(인터넷 환경, 기기 문제 등)로 발생하는 수업 장애에 대해 회사는 고의 또는 중과실이 없는 한 책임을 지지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>제6조 (수업 운영·예약 및 변경)</h2>
+      <ol>
+        <li>수업은 <strong>4주 횟수제</strong>로 운영되며, 4주 기준 수업 횟수와 변경·보강 가능 횟수는 다음 각 호와 같습니다.
+          <table>
+            <thead>
+              <tr><th scope="col">수업 횟수</th><th scope="col">4주 총 횟수</th><th scope="col">변경·보강</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">주 1회</th><td>4회</td><td>1회</td></tr>
+              <tr><th scope="row">주 2회</th><td>8회</td><td>2회</td></tr>
+              <tr><th scope="row">주 3회</th><td>12회</td><td>3회</td></tr>
+              <tr><th scope="row">주 5회</th><td>20회</td><td>4회</td></tr>
+            </tbody>
+          </table>
+        </li>
+        <li>공휴일에 수업을 진행하지 않더라도 등록한 수업 횟수는 줄지 않고 그대로 유지됩니다.</li>
+        <li>수업 시간 변경 또는 보강은 <strong>수업 시작 1시간 전까지</strong> 회사(카카오톡 채널 등)에 미리 알려야 적용됩니다. 무단 결석이나 수업 시작 1시간 이내의 연락은 해당 회차가 차감됩니다.</li>
+        <li>2주 이상 연속 수업이 어려운 경우(여행·출장 등)에는 사전 신청으로 <strong>날짜 연기(수업 정지 후 재개)</strong>가 가능하며, 재개 시 기존 선생님 일정에 따라 담당 선생님이 조율될 수 있습니다.</li>
+        <li>수업 예약은 회사가 정한 방법에 따라 진행되며, 수업 변경 또는 취소는 회사가 정한 기한 내에 요청해야 합니다.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>제7조 (이용자의 의무)</h2>
+      <p>이용자는 다음 각 호의 행위를 하여서는 안 됩니다.</p>
+      <ol>
+        <li>서비스 이용 시 타인의 권리 침해 또는 불법 행위</li>
+        <li>수업 내용의 무단 녹화, 복제, 배포</li>
+        <li>강사 또는 타 이용자에게 부적절한 언행</li>
+        <li>서비스 운영을 방해하는 행위</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>제8조 (회사의 의무)</h2>
+      <ul>
+        <li>회사는 안정적인 서비스 제공을 위해 노력합니다.</li>
+        <li>회사는 관련 법령에 따라 이용자의 개인정보를 보호합니다.</li>
+        <li>회사는 이용자의 정당한 불만이나 의견을 성실히 처리합니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>제9조 (환불 및 결제)</h2>
+      <ol>
+        <li>수강료와 결제 방식은 홈페이지의 수강료 안내에 따르며, 4주 단위 선불 결제를 원칙으로 합니다.</li>
+        <li>환불 요청은 회사가 정한 절차(카카오톡 채널, 전화 등)에 따라 접수됩니다.</li>
+        <li>환불 금액은 「전자상거래 등에서의 소비자보호에 관한 법률」 및 공정거래위원회 「소비자분쟁해결기준」 등 관계 법령에 따라 산정하며, 이미 진행된 수업은 해당 회차를 공제한 후 잔여 수업을 기준으로 환급합니다.</li>
+        <li>이미 진행된 수업에 대해서는 환불이 제한될 수 있습니다.</li>
+      </ol>
+      <p class="legal-note">환불 산정 기준의 세부 사항은 관계 법령 및 회사의 별도 안내에 따릅니다. 환불 문의는 카카오톡 채널 또는 전화로 접수해 주세요.</p>
+    </section>
+
+    <section>
+      <h2>제10조 (개인정보 보호)</h2>
+      <p>회사는 이용자의 개인정보를 관련 법령 및 <a href="/privacy/">개인정보처리방침</a>에 따라 보호합니다.</p>
+    </section>
+
+    <section>
+      <h2>제11조 (면책조항)</h2>
+      <ul>
+        <li>회사는 천재지변, 시스템 장애 등 불가항력적인 사유로 인한 서비스 중단에 대해 책임을 지지 않습니다.</li>
+        <li>이용자의 귀책사유로 발생한 손해에 대해 회사는 책임을 지지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>제12조 (분쟁 해결 및 관할법원)</h2>
+      <ul>
+        <li>본 약관과 관련된 분쟁은 대한민국 법을 따릅니다.</li>
+        <li>분쟁 발생 시 회사의 본점 소재지를 관할하는 법원을 전속 관할로 합니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>부칙</h2>
+      <p>본 약관은 2026년 12월 21일부터 시행합니다.</p>
+    </section>
+
+    <section>
+      <h2>사업자 정보</h2>
+      <table>
+        <tbody>
+          <tr><th>상호</th><td>More talk 모어톡</td></tr>
+          <tr><th>대표</th><td>김세진</td></tr>
+          <tr><th>사업자등록번호</th><td>678-06-03684</td></tr>
+          <tr><th>주소</th><td>충청남도 천안시 서북구 성정공원2길 14, 401 디043호</td></tr>
+          <tr><th>전화</th><td><a href="tel:+821065535090">010-6553-5090</a></td></tr>
+          <tr><th>카카오톡 채널</th><td><a href="https://pf.kakao.com/_XvMDX" target="_blank" rel="noopener noreferrer">https://pf.kakao.com/_XvMDX</a></td></tr>
+          <tr><th>통신판매업 신고</th><td>신고 예정 (2027-01-02)</td></tr>
+        </tbody>
+      </table>
+      <p class="legal-note">통신판매업 신고는 2027년 1월 2일 신고 예정이며, 신고가 완료되면 이 페이지에 신고번호를 반영합니다.</p>
+    </section>
+  </div>
+
+  <div class="legal-back">
+    <a class="primary" href="/">모어톡 홈으로</a>
+    <a href="/privacy/">개인정보처리방침 보기</a>
+  </div>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="footer-logo" style="background:#0C1B31;color:#fff;font-weight:900;font-size:1.05rem;letter-spacing:-.02em;padding:10px 16px;">More Talk <span style="color:#6FA0FF;">모어톡</span></span>
+      <p>영어로 말하는 시간이 쌓이는 곳, 모어톡.</p>
+    </div>
+    <div class="footer-info">
+      <span><strong>More talk 모어톡</strong></span>
+      <span>대표 : 김세진</span>
+      <span>사업자등록번호 : 678-06-03684</span>
+      <span>주소 : 충청남도 천안시 서북구 성정공원2길 14, 401 디043호</span>
+      <span>전화 : <a href="tel:+821065535090">010-6553-5090</a></span>
+      <span>카카오톡 채널 : <a href="https://pf.kakao.com/_XvMDX" target="_blank" rel="noopener noreferrer">모어톡 상담 채널</a></span>
+      <span>통신판매업 신고 : 신고 예정(2027-01-02)</span>
+    </div>
+    <div class="footer-legal">
+      <a href="/privacy/">개인정보처리방침</a>
+      <a href="/terms/" aria-current="page">이용약관</a>
+    </div>
+    <p class="footer-bottom">Copyright ⓒ More Talk, All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

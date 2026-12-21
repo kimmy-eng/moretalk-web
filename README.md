@@ -8,6 +8,8 @@
 |------|------|
 | `/` | 모어톡 공식 홈페이지 (브랜드·커리큘럼·수강료·무료 학습 프로그램 안내) |
 | `/study` | 학생용 **모어톡 미니노트** — 5분 예습·복습 단어장 (주제 17세트 + 영문 기사) |
+| `/privacy/` | 개인정보처리방침 (정적 HTML, `privacy/index.html`) |
+| `/terms/` | 이용약관 — 4주 횟수제·변경·보강 규정 포함 (정적 HTML, `terms/index.html`) |
 | `/study/sets/<id>.json` | 교재 단어 세트 91권 — `?set=<id>&unit=<n>` 로 그 한 권만 내려받아 열립니다 (홈 목록에는 나오지 않음) |
 
 - 홈페이지의 **무료 학습 프로그램** 섹션에서 `📱 모어톡 미니노트 열기` 버튼(`href="/study/"`)으로 연결됩니다.
@@ -28,13 +30,18 @@
 
 ### 커리큘럼 · 통합 교재 미리보기 · 수강료 표 (`index.html`)
 
-- 2026-12-20에 `dajeong-web`과 같은 구조로 정리했습니다: `#curriculum` 의 3×2 코스 카드 + 모어톡만의 **파닉스 1장** = 7장, `curriculum-sub` 안내 문구, 겹치던 `#signature`(Curated & Original) 섹션은 제거.
-- `더 보기`(`#textbookMoreBtn`) → 통합 `#textbookSampler` 한 곳: 탭 **전체 / 스토리북 / 코믹북 / 생활·비즈니스·시험**(`.tb-tab[data-filter]`, 카드 `data-group`), `#textbookCount`("교재 16종") 와 `#textbookGrid` 하나. 목적별 카드 6장은 고정, 레벨 카드(`.lv-card`)는 `lvBuild()` 가 뒤에 붙입니다.
-- `LEVEL_BOOKS` 상수표 한 곳에서 관리합니다. 화면에는 **Level 1 ~ Level 7** 만 보여 주고 내부 단계 숫자·타사 교재명은 쓰지 않습니다. 지금 열린 카드는 스토리북 5권 + 코믹북 5권(Level 3~7, `comic-lv3`~`comic-lv7`)입니다. (2026-12-20 정식 코믹북 L3~L7 오픈, 기존 Level 4 시범본(`comic-vol1`) 카드는 정식 L4 맥베스로 교체·삭제했습니다.)
+- 2026-12-20에 `dajeong-web`과 같은 구조로 정리했습니다: `#curriculum` 의 3×2 코스 카드(2026-12-21 생활영어 Lv.1·Lv.2를 한 장으로 통합 + 모어톡만의 **파닉스 1장** = 6장), `curriculum-sub` 안내 문구, 겹치던 `#signature`(Curated & Original) 섹션은 제거.
+- `더 보기`(`#textbookMoreBtn`) → 통합 `#textbookSampler` 한 곳: 탭 **전체 / 스토리북 / 코믹북 / 생활·비즈니스·시험**(`.tb-tab[data-filter]`, 카드 `data-group`), `#textbookCount`("교재 15종") 와 `#textbookGrid` 하나. 목적별 카드 5장(성인 생활영어 Lv.1~Lv.2 통합 1장 + 비즈니스 3장 + 어학시험)은 고정, 레벨 카드(`.lv-card`)는 `lvBuild()` 가 뒤에 붙입니다.
+- `LEVEL_BOOKS` 상수표 한 곳에서 관리합니다. 화면에는 **Level 1 ~ Level 7** 만 보여 주고 내부 단계 숫자·타사 교재명은 쓰지 않습니다. 지금 열린 카드는 스토리북 5권 + 코믹북 5권(Level 3~7, `comic-lv3`~`comic-lv7`)이고, 목적별 카드 5종(성인 생활영어 Lv.1~Lv.2 통합 1종, 비즈니스 Lv.1~3, 어학시험)과 함께 한 그리드에 표시됩니다. (2026-12-20 정식 코믹북 L3~L7 오픈, 기존 Level 4 시범본(`comic-vol1`) 카드는 정식 L4 맥베스로 교체·삭제했습니다.)
 - "준비 중" 카드는 만들지 않고 그리드 아래 한 줄 안내 바(`.lv-more`)로만 알립니다. 새 레벨 이미지가 들어오면 `LV_AUTO` 가 `lvBuild()` 를 다시 불러 카드가 자동으로 추가됩니다(스토리북 → 코믹북 순, 레벨 순).
-- 카드에 쓰는 이미지: `assets/textbooks/{slug}-1..3.webp`(1280×720) 와 카드용 `{slug}-1-sm.webp` / `{slug}-2-sm.webp`(560×315).
+- 카드에 쓰는 이미지: `assets/textbooks/{slug}-1..3.webp`(1280×720) 와 카드용 `{slug}-1-sm.webp` / `{slug}-2-sm.webp`(560×315). 성인 생활영어 통합 카드(`data-tb="every"`)는 `data-pages`·`data-srcs`로 Lv.1 3장 + Lv.2 3장(총 6장)을 직접 지정합니다.
 - 빈 레벨에 새 자료를 넣을 때: `assets/textbooks/lv-story-{level}-1..3.webp`, `lv-story-{level}-1..2-sm.webp`(코믹북은 `lv-comic-...`) 이름으로 이미지만 바꿔 넣으면 새로고침하는 순간 카드가 열립니다. 빈 레벨 자리에는 1×1 자리표시용 `lv-{kind}-{level}-1-sm.webp` 가 들어 있습니다(404 방지).
-- 수강료 상단(`#pricing .section-head`): 1줄 안내 + 3열 표(`.tuition-table` — 수업 횟수 | 4주 총 횟수 | 변경·보강) + 1줄 안내(`.tuition-note`). 값: 주1회→4회→`—`(규정 미지정), 주2회→8회→2회, 주3회→12회→3회, 주5회→20회→4회. (dajeong-web `src/styles-overrides.css` 도 같은 표 스타일)
+- 수강료 상단(`#pricing .section-head`): 1줄 안내 + 3열 표(`.tuition-table` — 수업 횟수 | 4주 총 횟수 | 변경·보강) + 1줄 안내(`.tuition-note`). 값: 주1회→4회→1회, 주2회→8회→2회, 주3회→12회→3회, 주5회→20회→4회. (dajeong-web `src/styles-overrides.css` 도 같은 표 스타일)
+
+### 법적 고지 페이지
+
+- `/privacy/`(개인정보처리방침)와 `/terms/`(이용약관)는 `dajeongedu.kr/GDx55` 문안을 바탕으로 모어톡 사업자 정보(상호 More talk 모어톡 · 대표 김세진 · 사업자등록번호 678-06-03684 · 충청남도 천안시 서북구 성정공원2길 14, 401 디043호 · 010-6553-5090 · 카카오톡 채널)와 4주 횟수제 규정(주 1회 1회 · 주 2회 2회 · 주 3회 3회 · 주 5회 4회)에 맞춰 정리했습니다. 통신판매업 신고는 2027-01-02 예정으로 표기했고 신고번호는 넣지 않았습니다.
+- 메인 페이지 푸터에 `개인정보처리방침 · 이용약관` 링크가 있습니다.
 
 ## 배포
 
