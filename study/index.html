@@ -220,6 +220,24 @@
     border:1px solid #F4DCA9; border-radius:12px; padding:10px 12px; margin-bottom:12px;
   }
 
+  /* 카카오톡 인앱 브라우저·음성 미지원 시 상단 한 줄 안내 바 */
+  .speech-bar{
+    flex:none; display:flex; align-items:center; gap:8px; width:100%;
+    padding:7px 12px; padding-top:calc(7px + env(safe-area-inset-top));
+    background:var(--amber-soft); border-bottom:1px solid #F4DCA9;
+    font-size:11px; font-weight:800; color:#7A5206; line-height:1.35;
+    position:relative; z-index:20;
+  }
+  .speech-bar .sb-txt{flex:1 1 auto; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .speech-bar .sb-btn{
+    flex:none; display:inline-flex; align-items:center; justify-content:center;
+    min-height:34px; padding:0 11px; border-radius:99px;
+    background:var(--ink); color:#fff; font-size:11px; font-weight:900; white-space:nowrap;
+  }
+  .speech-bar .sb-btn:active{opacity:.85}
+  .speech-bar.flash{animation:sbFlash .5s ease 0s 3}
+  @keyframes sbFlash{0%,100%{background:var(--amber-soft)}50%{background:#FFDDA0}}
+
   .cards{display:flex; flex-direction:column; gap:10px}
   .card{
     background:#fff; border:1px solid var(--line); border-radius:20px; padding:14px 14px 12px;
@@ -422,7 +440,9 @@
   .toast{
     position:absolute; left:50%; bottom:96px; transform:translate(-50%,14px);
     background:rgba(16,35,60,.94); color:#fff; font-size:12.5px; font-weight:700;
-    padding:11px 16px; border-radius:12px; white-space:nowrap; opacity:0; pointer-events:none;
+    padding:11px 16px; border-radius:12px; width:max-content; max-width:calc(100% - 32px);
+    white-space:normal; text-align:center; line-height:1.45; word-break:keep-all;
+    opacity:0; pointer-events:none;
     transition:opacity .22s, transform .22s; z-index:60; box-shadow:0 10px 30px -12px rgba(0,0,0,.6);
   }
   .toast.show{opacity:1; transform:translate(-50%,0)}
@@ -492,17 +512,20 @@
 
 
   /* ---------- Day 회차 선택 알약 ---------- */
-  .day-row{display:flex; gap:8px; margin:0 0 12px; overflow-x:auto; padding:2px 0 4px;
-    -webkit-overflow-scrolling:touch; scrollbar-width:none}
+  .day-row{display:flex; flex-wrap:nowrap; gap:8px; margin:0 0 12px; overflow-x:auto; overflow-y:hidden;
+    padding:2px 0 4px; -webkit-overflow-scrolling:touch; scrollbar-width:none; overscroll-behavior-x:contain}
   .day-row::-webkit-scrollbar{display:none}
+  /* 모바일(360~390px 카톡 인앱 포함)에서 Unit 1~12 알약이 한 줄에 찌그러지지 않도록
+     알약은 절대 줄어들지 않게(flex:0 0 auto) 두고 가로로 스크롤합니다 */
   .day-pill{
-    flex:1 1 0; min-width:98px; min-height:58px; padding:8px 10px 7px; border-radius:16px;
+    flex:0 0 auto; min-width:98px; max-width:80vw; min-height:58px; padding:8px 13px 7px; border-radius:16px;
+    white-space:nowrap;
     background:#fff; border:1.5px solid var(--line); display:flex; flex-direction:column;
     align-items:center; justify-content:center; gap:1px; position:relative;
     transition:background .15s, border-color .15s, color .15s;
   }
-  .day-pill b{font-size:13.5px; font-weight:900; letter-spacing:-.02em; color:var(--ink2)}
-  .day-pill span{font-size:11px; font-weight:800; color:var(--muted)}
+  .day-pill b{font-size:13.5px; font-weight:900; letter-spacing:-.02em; color:var(--ink2); white-space:nowrap}
+  .day-pill span{font-size:11px; font-weight:800; color:var(--muted); white-space:nowrap}
   .day-pill em{position:absolute; top:5px; right:7px; font-style:normal; font-size:10px;
     font-weight:900; color:var(--mint2)}
   .day-pill.on{background:var(--ink); border-color:var(--ink)}
@@ -566,7 +589,7 @@
   .at-badge.listen{color:var(--blue2); background:var(--blue-soft)}
 
   @media (max-width:359px){
-    .day-pill{min-width:0; padding:7px 6px}
+    .day-pill{padding:7px 11px 6px}
     .day-pill b{font-size:12.5px}
     .day-pill span{font-size:10.5px}
     .set-summary{font-size:12px}
@@ -643,6 +666,12 @@
 </head>
 <body>
 <div class="phone">
+
+  <!-- 카카오톡 인앱 등 음성 미지원 시 상단 안내 바 (JS가 표시) -->
+  <div class="speech-bar" id="speechBar" hidden role="region" aria-label="원어민 발음 안내">
+    <span class="sb-txt" id="speechBarTxt">🔊 원어민 발음은 기본 브라우저에서 들려요</span>
+    <a class="sb-btn" id="speechBarBtn" href="#" rel="noopener">브라우저로 열기 ↗</a>
+  </div>
 
   <div class="app">
 
@@ -7696,8 +7725,41 @@
      ============================================================ */
   var synth = window.speechSynthesis || null;
   var SPEECH_OK = !!(synth && window.SpeechSynthesisUtterance);
+  /* 카카오톡 인앱 브라우저(Android)는 speechSynthesis 가 없어 원어민 듣기가 막힙니다.
+     공식 외부 브라우저 열기 스킴(kakaotalk://web/openExternal?url=...)으로 기본 브라우저에서 재생하도록 안내합니다. */
+  var IS_KAKAO = /KAKAOTALK/i.test(navigator.userAgent || "");
   var voicesReady = false;
   var speechWarned = false;
+
+  function externalBrowserUrl() {
+    return "kakaotalk://web/openExternal?url=" + encodeURIComponent(window.location.href);
+  }
+
+  function highlightSpeechBar() {
+    var bar = $("#speechBar");
+    if (!bar || bar.hidden) return;
+    bar.classList.remove("flash");
+    void bar.offsetWidth;
+    bar.classList.add("flash");
+    try { bar.scrollIntoView({ block: "nearest", inline: "nearest" }); } catch (e) {}
+    clearTimeout(highlightSpeechBar._t);
+    highlightSpeechBar._t = setTimeout(function () { bar.classList.remove("flash"); }, 1800);
+  }
+
+  function initSpeechBar() {
+    var bar = $("#speechBar"), btn = $("#speechBarBtn"), txt = $("#speechBarTxt");
+    if (!bar) return;
+    if (!IS_KAKAO && SPEECH_OK) { bar.hidden = true; return; }
+    bar.hidden = false;
+    if (IS_KAKAO) {
+      txt.textContent = "🔊 원어민 발음은 기본 브라우저에서 들려요";
+      btn.hidden = false;
+      btn.setAttribute("href", externalBrowserUrl());
+    } else {
+      txt.textContent = "🔊 이 브라우저에서는 원어민 발음이 안 들려요 (Chrome·Safari 권장)";
+      btn.hidden = true;
+    }
+  }
 
   function refreshVoices() {
     if (!SPEECH_OK) return;
@@ -7729,16 +7791,28 @@
   }
 
   function showSpeechNote() {
-    if (speechWarned) return;
     speechWarned = true;
     var n = $("#speechNote");
+    if (!n) return;
     n.hidden = false;
-    n.textContent = "이 브라우저에서는 영어 음성을 재생할 수 없어요. 소리는 나지 않지만 발음기호와 예문으로 학습은 그대로 진행할 수 있고, 테스트도 정상 작동합니다. (Chrome·Safari 최신 버전에서 가장 잘 들려요)";
-    toast("이 브라우저는 영어 음성을 지원하지 않아요");
+    n.textContent = IS_KAKAO
+      ? "카카오톡 창에서는 영어 음성이 재생되지 않아요. 위 [브라우저로 열기 ↗]를 누르면 크롬·기본 브라우저에서 원어민 발음을 들을 수 있어요. 소리 없이도 발음기호와 예문으로 학습할 수 있고, 테스트·스탬프는 정상 작동합니다."
+      : "이 브라우저에서는 영어 음성을 재생할 수 없어요. 소리는 나지 않지만 발음기호와 예문으로 학습은 그대로 진행할 수 있고, 테스트도 정상 작동합니다. (Chrome·Safari 최신 버전에서 가장 잘 들려요)";
+  }
+
+  /* 원어민 듣기 등 음성 버튼을 눌렀는데 지원하지 않을 때: 친절한 안내 + 상단 바 강조 */
+  function speechBlockedNotice() {
+    showSpeechNote();
+    if (IS_KAKAO) {
+      toast("카톡 창에서는 음성이 막혀 있어요. 위 [브라우저로 열기]를 눌러 주세요!");
+    } else {
+      toast("이 브라우저에서는 음성 재생을 지원하지 않아요. Chrome·Safari에서 열면 들려요");
+    }
+    highlightSpeechBar();
   }
 
   function speak(text, btn) {
-    if (!SPEECH_OK) { showSpeechNote(); return; }
+    if (!SPEECH_OK) { speechBlockedNotice(); return; }
     try {
       var u = new SpeechSynthesisUtterance(String(text));
       u.lang = "en-US";
@@ -7752,18 +7826,18 @@
       u.onerror = function (ev) {
         if (btn) btn.classList.remove("speaking");
         if (ev && (ev.error === "not-allowed" || ev.error === "synthesis-failed" || ev.error === "voice-unavailable")) {
-          showSpeechNote();
+          speechBlockedNotice();
         }
       };
       /* 첫 탭은 제스처 안에서 바로 재생(iOS 정책). 재생 중이던 음성을 끊은 경우에만 살짝 지연 */
       var interrupted = false;
       try { if (synth.speaking || synth.pending) { synth.cancel(); interrupted = true; } } catch (e2) {}
       var go = function () {
-        try { synth.speak(u); } catch (e3) { showSpeechNote(); }
+        try { synth.speak(u); } catch (e3) { speechBlockedNotice(); }
       };
       if (interrupted) { setTimeout(go, 90); } else { go(); }
     } catch (e) {
-      showSpeechNote();
+      speechBlockedNotice();
     }
   }
 
@@ -7960,6 +8034,21 @@
       : BASE_TITLE;
   }
 
+  /* 선택된 회차(유닛) 알약이 가로 스크롤 안 가운데에 오도록 맞춥니다 */
+  function centerActiveDay(smooth) {
+    var row = $("#dayRow");
+    if (!row || row.hidden) return;
+    var activeDay = row.querySelector(".day-pill.on");
+    if (!activeDay) return;
+    try {
+      activeDay.scrollIntoView({ behavior: smooth ? "smooth" : "auto", inline: "center", block: "nearest" });
+    } catch (e) {
+      var r = activeDay.getBoundingClientRect(), rr = row.getBoundingClientRect();
+      var target = row.scrollLeft + (r.left - rr.left) - Math.max(0, (row.clientWidth - r.width) / 2);
+      row.scrollLeft = Math.max(0, Math.min(target, row.scrollWidth - row.clientWidth));
+    }
+  }
+
   function renderDays() {
     var set = state.set;
     var row = $("#dayRow");
@@ -8128,12 +8217,8 @@
     renderDays();
     applyDay();
     show("scrLearn");
-    /* 고른 회차(유닛)가 많을 때 지금 회차 알약이 화면 안에 보이게 가로로 맞춥니다 */
-    var activeDay = $("#dayRow .day-pill.on");
-    if (activeDay && !$("#dayRow").hidden) {
-      var dayRow = $("#dayRow");
-      dayRow.scrollLeft += activeDay.getBoundingClientRect().left - dayRow.getBoundingClientRect().left - 8;
-    }
+    /* 고른 회차(유닛)가 많을 때 지금 회차 알약이 가로 스크롤 가운데에 오도록 맞춥니다 */
+    centerActiveDay();
     $("#bottomBar").hidden = false;
     setDocTitle(set);
   }
@@ -8367,12 +8452,12 @@
     var act = btn.getAttribute("data-act");
 
     if (act === "speak") {
-      if (!SPEECH_OK) { showSpeechNote(); toast("이 브라우저는 음성 재생을 지원하지 않아요"); return; }
+      if (!SPEECH_OK) { speechBlockedNotice(); return; }
       speak(item.say || item.en, btn);
       return;
     }
     if (act === "speak-ex") {
-      if (!SPEECH_OK) { showSpeechNote(); toast("이 브라우저는 음성 재생을 지원하지 않아요"); return; }
+      if (!SPEECH_OK) { speechBlockedNotice(); return; }
       speak(item.ex, btn);
       return;
     }
@@ -8817,6 +8902,7 @@
     renderDays();
     applyDay();
     show("scrLearn");
+    centerActiveDay(true);
   });
 
   $("#setList").addEventListener("click", function (e) {
@@ -8956,11 +9042,10 @@
     b.setAttribute("aria-pressed", on ? "true" : "false");
   });
 
+  initSpeechBar();
   if (!SPEECH_OK) {
     /* 음성 미지원 브라우저: 첫 화면부터 안내 */
-    var note = $("#speechNote");
-    note.hidden = false;
-    note.textContent = "이 브라우저에서는 영어 음성을 재생할 수 없어요. 소리 없이도 발음기호와 예문으로 학습할 수 있고, 테스트·스탬프는 정상 작동합니다.";
+    showSpeechNote();
   }
 
   /* 묶음 화면 헤더도 홈과 같은 워드마크 로고를 쓴다 (base64 중복 없이 복사) */
