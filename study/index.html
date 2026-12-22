@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="모어톡 미니노트">
-<meta name="description" content="모어톡 미니노트 — 모어톡 수강생 무료 학습 프로그램. 35개 세트 · 167개 회차 · 표현 1747개. 뉴스·일상 주제 8개와 모어톡 자체 교재 27종을 원어민 발음으로 듣고 따라 말하고, 1분 테스트로 오늘의 스탬프를 받아요.">
+<meta name="description" content="모어톡 미니노트 — 모어톡 수강생 무료 학습 프로그램. 40개 세트 · 184개 회차 · 표현 1867개. 뉴스·일상 주제 8개와 모어톡 자체 교재 32종을 원어민 발음으로 듣고 따라 말하고, 1분 테스트로 오늘의 스탬프를 받아요.">
 <title>모어톡 미니노트 — 5분 예습·복습 단어장 | More Talk</title>
 <style>
   *{box-sizing:border-box}
@@ -723,7 +723,7 @@
           <h1>어떤 표현을<br>입에 붙여볼까요?</h1>
           <p class="home-note">수업 전에 미리 듣고, 수업 뒤에 다시 들으며 <b class="pp">예습·복습</b>하는 단어장이에요. 주제와 교재마다 회차로 나눴어요. 듣고 → 따라 말하고 → <b>1분 테스트</b>. 한 회차 <b>5~10분</b>이면 오늘의 스탬프 완성!</p>
 
-          <p class="set-summary" id="setSummary">세트 <b>35개</b> · 표현 <b>1747개</b></p>
+          <p class="set-summary" id="setSummary">세트 <b>40개</b> · 표현 <b>1867개</b></p>
           <div class="set-filters" id="setGroups" role="group" aria-label="교재 구분 선택"></div>
           <div class="set-filters" id="setFilters" role="group" aria-label="세트 분류 선택"></div>
           <div class="set-grid" id="setList"></div>
@@ -4685,7 +4685,7 @@
   ];
 
   /* ============================================================
-     DATA 2 — 모어톡 자체 교재 세트 (교재 27종 · 1401개 표현)
+     DATA 2 — 모어톡 자체 교재 세트 (교재 32종 · 1521개 표현)
      소스: work/study_sets/extract.py (교재 원본 content.py·build.py·deck.html·exam.html)
      ============================================================ */
   var BOOK_SETS = [
@@ -6739,6 +6739,230 @@
           {"en": "visible", "ipa": "/ˈvɪzəbəl/", "pos": "형용사", "ko": "보이는", "ex": "Slowly, the invisible man became visible again on the snowy street.", "exKo": "천천히, 투명 인간이 눈 덮인 거리에서 다시 보이기 시작했어요.", "tip": "비슷한 말: able to be seen · 반대말은 invisible."}
         ]}
       ]
+    },
+    {
+      "id": "bk-story-l1-goldilocks",
+      "grp": "book",
+      "cat": "story",
+      "icon": "🐻",
+      "soft": "var(--mint-soft)",
+      "tag": "스토리북 Level 1 · 골디락스와 곰 세 마리",
+      "title": "스토리북 Level 1 · 골디락스와 곰 세 마리",
+      "short": "스토리북 Level 1 · 골디락스와 곰 세 마리",
+      "sub": "Goldilocks and the Three Bears · 연재 3파트",
+      "time": "5분",
+      "days": [
+        {"label": "Part 1", "name": "숲속의 작은 오두막", "note": "The Cottage in the Woods · Key Words 8", "items": [
+          {"en": "forest", "ipa": "/ˈfɔːr.ɪst/", "pos": "명사", "ko": "숲", "ex": "Goldilocks lives close to a big green forest.", "exKo": "골디락스는 크고 푸른 숲 가까이에 살아요.", "tip": "비슷한 말: woods, trees · 강세는 앞 — /ˈfɔːr.ɪst/."},
+          {"en": "walk", "ipa": "/wɔːk/", "pos": "동사", "ko": "걷다", "ex": "She walks into the woods.", "exKo": "그녀는 숲속으로 걸어 들어가요.", "tip": "비슷한 말: stroll, go on foot · walk into ~ = ~로 걸어 들어가다."},
+          {"en": "cottage", "ipa": "/ˈkɑː.tɪdʒ/", "pos": "명사", "ko": "오두막", "ex": "She finds a small cottage with a red roof.", "exKo": "그녀는 빨간 지붕이 있는 작은 오두막을 발견해요.", "tip": "비슷한 말: small house, cabin · tt는 /t/ 소리 — '카티지'."},
+          {"en": "porridge", "ipa": "/ˈpɔːr.ɪdʒ/", "pos": "명사", "ko": "죽, 오트밀죽", "ex": "Three bowls of warm porridge are on the table.", "exKo": "식탁 위에 따뜻한 죽 세 그릇이 있어요.", "tip": "비슷한 말: warm oatmeal, grain soup · oa는 /ɔː/ — '포리지'."},
+          {"en": "taste", "ipa": "/teɪst/", "pos": "동사", "ko": "맛보다", "ex": "Goldilocks tastes the porridge in the big bowl.", "exKo": "골디락스는 큰 그릇의 죽을 맛봐요.", "tip": "비슷한 말: try, sample · taste + 목적어 = ~를 맛보다."},
+          {"en": "hot", "ipa": "/hɑːt/", "pos": "형용사", "ko": "뜨거운", "ex": "“Ouch! It is too hot!”", "exKo": "“으악! 너무 뜨거워!”", "tip": "비슷한 말: very warm, steaming · 입을 크게 벌려 /hɑːt/."},
+          {"en": "cold", "ipa": "/koʊld/", "pos": "형용사", "ko": "차가운", "ex": "“Oh! It is too cold!”", "exKo": "“오! 너무 차가워!”", "tip": "비슷한 말: cool, chilled · o를 길게 — /koʊld/."},
+          {"en": "just right", "ipa": "/ˌdʒʌst ˈraɪt/", "pos": "표현", "ko": "딱 좋은", "ex": "“This porridge is just right!”", "exKo": "“이 죽은 딱 좋아!”", "tip": "비슷한 말: perfect, not too hot or cold · 한 덩어리처럼 이어서 /ˌdʒʌst ˈraɪt/."}
+        ]},
+        {"label": "Part 2", "name": "의자 셋과 침대 셋", "note": "Three Chairs and Three Beds · Key Words 8", "items": [
+          {"en": "chair", "ipa": "/tʃer/", "pos": "명사", "ko": "의자", "ex": "Three chairs are in the room: big, medium, and tiny.", "exKo": "방에는 의자가 세 개 있어요: 큰 것, 중간 것, 아주 작은 것.", "tip": "비슷한 말: seat · ch는 /tʃ/ — '체어'."},
+          {"en": "hard", "ipa": "/hɑːrd/", "pos": "형용사", "ko": "단단한", "ex": "She sits in the big chair, but it is too hard.", "exKo": "그녀는 큰 의자에 앉아요, 하지만 너무 단단해요.", "tip": "비슷한 말: firm, not soft · 반대말은 soft."},
+          {"en": "soft", "ipa": "/sɔːft/", "pos": "형용사", "ko": "부드러운", "ex": "She sits in the medium chair, but it is too soft.", "exKo": "그녀는 중간 의자에 앉아요, 하지만 너무 부드러워요.", "tip": "비슷한 말: fluffy, gentle · oft는 /ɔːft/ — '소프트'."},
+          {"en": "break", "ipa": "/breɪk/", "pos": "동사", "ko": "부수다, 부서지다", "ex": "The tiny chair breaks into two!", "exKo": "작은 의자가 두 동강 나요!", "tip": "비슷한 말: snap, crack · break → broke → broken."},
+          {"en": "bed", "ipa": "/bed/", "pos": "명사", "ko": "침대", "ex": "She lies on the tiny bed.", "exKo": "그녀는 작은 침대 위에 누워요.", "tip": "비슷한 말: cot, sleeping place · on the bed = 침대 위에."},
+          {"en": "tired", "ipa": "/ˈtaɪ.ərd/", "pos": "형용사", "ko": "피곤한", "ex": "Goldilocks yawns. She is very tired now.", "exKo": "골디락스는 하품을 해요. 그녀는 이제 매우 피곤해요.", "tip": "비슷한 말: sleepy, weary · tire + d — /ˈtaɪ.ərd/."},
+          {"en": "quilt", "ipa": "/kwɪlt/", "pos": "명사", "ko": "누비이불", "ex": "She pulls up the warm quilt.", "exKo": "그녀는 따뜻한 누비이불을 끌어올려요.", "tip": "비슷한 말: blanket, bedcover · qu는 /kw/ — '퀼트'."},
+          {"en": "fall asleep", "ipa": "/ˌfɔːl əˈsliːp/", "pos": "표현", "ko": "잠들다", "ex": "Soon she falls asleep.", "exKo": "곧 그녀는 잠들어요.", "tip": "비슷한 말: go to sleep, doze off · fall → fell → fallen · 반대말은 wake up."}
+        ]},
+        {"label": "Part 3", "name": "돌아온 곰 세 마리", "note": "The Bears Come Home · Key Words 8", "items": [
+          {"en": "bear", "ipa": "/ber/", "pos": "명사", "ko": "곰", "ex": "The three bears come home from the forest.", "exKo": "곰 세 마리가 숲에서 집으로 돌아와요.", "tip": "비슷한 말: large furry animal · bear /ber/는 bare와 소리가 같아요."},
+          {"en": "shout", "ipa": "/ʃaʊt/", "pos": "동사", "ko": "소리치다", "ex": "Papa Bear opens the door and shouts.", "exKo": "아빠 곰이 문을 열고 소리쳐요.", "tip": "비슷한 말: yell, cry out · shout at ~ = ~에게 소리치다."},
+          {"en": "piece", "ipa": "/piːs/", "pos": "명사", "ko": "조각", "ex": "The bears see the little chair in pieces.", "exKo": "곰들은 조각이 난 작은 의자를 봐요.", "tip": "비슷한 말: bit, part · in pieces = 조각조각 나서."},
+          {"en": "whisper", "ipa": "/ˈwɪs.pər/", "pos": "동사", "ko": "속삭이다", "ex": "“She is still asleep,” whispers Mama Bear.", "exKo": "“아직 자고 있네,” 하고 엄마 곰이 속삭여요.", "tip": "비슷한 말: speak softly, murmur · w는 소리 없이 — /ˈwɪs.pər/."},
+          {"en": "scream", "ipa": "/skriːm/", "pos": "동사", "ko": "비명을 지르다", "ex": "“Help!” Goldilocks screams.", "exKo": "“살려 주세요!” 하고 골디락스가 비명을 질러요.", "tip": "비슷한 말: cry out loudly, shriek · scream은 whisper의 반대 — 크게 소리쳐요."},
+          {"en": "fear", "ipa": "/fɪr/", "pos": "명사", "ko": "두려움, 공포", "ex": "Her face turns white with fear.", "exKo": "그녀의 얼굴이 두려움에 하얗게 변해요.", "tip": "비슷한 말: fright, great worry · with fear = 두려움에 · afraid(형용사)와 비교."},
+          {"en": "jump", "ipa": "/dʒʌmp/", "pos": "동사", "ko": "뛰어내리다, 뛰어오르다", "ex": "She jumps off the bed.", "exKo": "그녀는 침대에서 뛰어내려요.", "tip": "비슷한 말: leap, hop · jump off ~ = ~에서 뛰어내리다."},
+          {"en": "run away", "ipa": "/ˌrʌn əˈweɪ/", "pos": "표현", "ko": "도망치다", "ex": "She runs away into the forest.", "exKo": "그녀는 숲속으로 도망쳐요.", "tip": "비슷한 말: flee, escape · run → ran → run · run away from ~ = ~로부터 도망치다."}
+        ]}
+      ]
+    },
+    {
+      "id": "bk-story-l2-lionmouse",
+      "grp": "book",
+      "cat": "story",
+      "icon": "🦁",
+      "soft": "var(--blue-soft)",
+      "tag": "스토리북 Level 2 · 사자와 생쥐",
+      "title": "스토리북 Level 2 · 사자와 생쥐",
+      "short": "스토리북 Level 2 · 사자와 생쥐",
+      "sub": "The Lion and the Mouse · 연재 3파트",
+      "time": "5분",
+      "days": [
+        {"label": "Part 1", "name": "사자의 낮잠", "note": "The Lion’s Nap · Key Words 8", "items": [
+          {"en": "mane", "ipa": "/meɪn/", "pos": "명사", "ko": "갈기", "ex": "The lion has a thick golden mane.", "exKo": "사자는 두껍고 황금빛인 갈기를 가지고 있어요.", "tip": "비슷한 말: long neck hair, fur around the head · a는 /eɪ/ — '메인'."},
+          {"en": "live", "ipa": "/lɪv/", "pos": "동사", "ko": "살다, 살고 있다", "ex": "The lion lives near the river.", "exKo": "사자는 강 가까이에 살아요.", "tip": "비슷한 말: have a home; live /laɪv/ = happening now · live /lɪv/는 'give'처럼 — live /laɪv/(라이브)와 구별해요."},
+          {"en": "nap", "ipa": "/næp/", "pos": "명사", "ko": "낮잠", "ex": "He takes a long nap under the tree.", "exKo": "그는 나무 아래에서 긴 낮잠을 자요.", "tip": "비슷한 말: short sleep, doze · take a nap = 낮잠을 자다."},
+          {"en": "close", "ipa": "/kloʊz/", "pos": "동사", "ko": "닫다", "ex": "The lion closes his eyes.", "exKo": "사자는 눈을 감아요.", "tip": "비슷한 말: shut; close /kloʊs/ = near · 닫다의 close는 /kloʊz/, '가까운' close는 /kloʊs/."},
+          {"en": "paw", "ipa": "/pɔː/", "pos": "명사", "ko": "앞발", "ex": "A huge paw comes down on the mouse.", "exKo": "큰 앞발이 생쥐 위로 내려와요.", "tip": "비슷한 말: animal foot, lion’s hand · w는 소리 없이 — /pɔː/ ('포')."},
+          {"en": "squeak", "ipa": "/skwiːk/", "pos": "동사", "ko": "찍찍 울다", "ex": "“Please let me go!” she squeaks.", "exKo": "“제발 보내 주세요!” 하고 그녀가 찍찍 울어요.", "tip": "비슷한 말: make a high, tiny sound · 작고 높은 소리 — /skwiːk/."},
+          {"en": "freeze", "ipa": "/friːz/", "pos": "동사", "ko": "얼어붙다, 꼼짝 못 하다", "ex": "The mouse freezes in fear.", "exKo": "생쥐는 두려움에 얼어붙어요.", "tip": "비슷한 말: stop still, do not move · freeze → froze → frozen."},
+          {"en": "laugh", "ipa": "/læf/", "pos": "동사", "ko": "웃다", "ex": "The lion laughs at the tiny mouse.", "exKo": "사자가 작은 생쥐를 보고 웃어요.", "tip": "비슷한 말: chuckle, giggle · gh는 /f/ — /læf/ · laugh at ~ = ~를 비웃다."}
+        ]},
+        {"label": "Part 2", "name": "그물에 걸린 사자", "note": "Caught in the Net · Key Words 8", "items": [
+          {"en": "hunt", "ipa": "/hʌnt/", "pos": "동사", "ko": "사냥하다", "ex": "The lion is hunting near the river.", "exKo": "사자는 강 가까이에서 사냥하고 있어요.", "tip": "비슷한 말: look for food, chase animals · hunt for ~ = ~를 찾아 사냥하다."},
+          {"en": "net", "ipa": "/net/", "pos": "명사", "ko": "그물", "ex": "The hunter throws a strong net.", "exKo": "사냥꾼이 튼튼한 그물을 던져요.", "tip": "비슷한 말: rope trap, mesh · throw a net = 그물을 던지다."},
+          {"en": "wrap", "ipa": "/ræp/", "pos": "동사", "ko": "감다, 둘러싸다", "ex": "The ropes wrap around his legs.", "exKo": "밧줄이 그의 다리를 감아요.", "tip": "비슷한 말: wind around, cover · w는 소리 없이 /ræp/ — '랩'."},
+          {"en": "roar", "ipa": "/rɔːr/", "pos": "동사", "ko": "포효하다", "ex": "The lion roars for help.", "exKo": "사자가 도와 달라고 포효해요.", "tip": "비슷한 말: loud cry, thunder · oa는 /ɔː/ — /rɔːr/ ('로어')."},
+          {"en": "gather", "ipa": "/ˈɡæð.ər/", "pos": "동사", "ko": "모으다", "ex": "The mouse is gathering seeds.", "exKo": "생쥐는 씨앗을 모으고 있어요.", "tip": "비슷한 말: collect, pick up · th는 부드러운 /ð/ — /ˈɡæð.ər/."},
+          {"en": "danger", "ipa": "/ˈdeɪn.dʒər/", "pos": "명사", "ko": "위험", "ex": "Her friend is in danger!", "exKo": "그녀의 친구가 위험에 빠졌어요!", "tip": "비슷한 말: trouble, a risky spot · in danger = 위험한 상태에."},
+          {"en": "follow", "ipa": "/ˈfɑː.loʊ/", "pos": "동사", "ko": "따라가다", "ex": "She follows the sound through the grass.", "exKo": "그녀는 풀숲 사이로 들리는 소리를 따라가요.", "tip": "비슷한 말: go after, track · follow + 목적어 = ~를 따라가다."},
+          {"en": "trap", "ipa": "/træp/", "pos": "동사", "ko": "가두다, 덫에 걸리게 하다", "ex": "The lion is trapped under the net.", "exKo": "사자가 그물 아래에 갇혀 있어요.", "tip": "비슷한 말: catch, hold tight · be trapped = 갇히다 · 명사로는 '덫'."}
+        ]},
+        {"label": "Part 3", "name": "작은 이빨, 큰 도움", "note": "Small Teeth, Big Help · Key Words 8", "items": [
+          {"en": "thick", "ipa": "/θɪk/", "pos": "형용사", "ko": "굵은, 두꺼운", "ex": "The mouse bites the thick ropes.", "exKo": "생쥐가 굵은 밧줄을 물어요.", "tip": "비슷한 말: heavy, wide; opposite of thin · th는 /θ/ — 혀끝을 살짝 내밀어요."},
+          {"en": "gnaw", "ipa": "/nɔː/", "pos": "동사", "ko": "갉다", "ex": "She gnaws the rope with her sharp teeth.", "exKo": "그녀는 날카로운 이로 밧줄을 갉아요.", "tip": "비슷한 말: bite again and again, nibble · g는 소리 없이 /nɔː/ — '노'."},
+          {"en": "tear", "ipa": "/ter/", "pos": "동사", "ko": "찢다, 끊다", "ex": "The rope tears thread by thread.", "exKo": "밧줄이 한 가닥씩 찢어져요.", "tip": "비슷한 말: rip; tear /tɪr/ = a drop from the eye · 찢다의 tear는 /ter/, 눈물의 tear는 /tɪr/."},
+          {"en": "snap", "ipa": "/snæp/", "pos": "동사", "ko": "뚝 끊어지다", "ex": "One rope snaps, and then another.", "exKo": "밧줄 하나가 뚝 끊어지고, 또 하나가 끊어져요.", "tip": "비슷한 말: break with a sharp sound · snap → snapped — 짧고 날카롭게."},
+          {"en": "mighty", "ipa": "/ˈmaɪ.ti/", "pos": "형용사", "ko": "힘센, 강력한", "ex": "You are small, but you are mighty.", "exKo": "너는 작지만 아주 힘이 세구나.", "tip": "비슷한 말: very strong, powerful · might(힘) + y — /ˈmaɪ.ti/."},
+          {"en": "welcome", "ipa": "/ˈwel.kəm/", "pos": "형용사", "ko": "천만에요, 환영받는", "ex": "“You are welcome,” she says.", "exKo": "“천만에요,” 하고 그녀가 말해요.", "tip": "비슷한 말: no need to thank me, gladly received · You're welcome = 천만에요."},
+          {"en": "share", "ipa": "/ʃer/", "pos": "동사", "ko": "나누다", "ex": "They share their food every day.", "exKo": "그들은 매일 음식을 함께 나눠요.", "tip": "비슷한 말: give a part, use together · share ~ with … = ~을 …와 나누다."},
+          {"en": "kindness", "ipa": "/ˈkaɪnd.nəs/", "pos": "명사", "ko": "친절", "ex": "Kindness always comes back to you.", "exKo": "친절은 언제나 너에게 돌아와.", "tip": "비슷한 말: being kind, a warm heart · kind(친절한) + ness(명사형)."}
+        ]}
+      ]
+    },
+    {
+      "id": "bk-story-l3-emperor",
+      "grp": "book",
+      "cat": "story",
+      "icon": "👑",
+      "soft": "var(--mint-soft)",
+      "tag": "스토리북 Level 3 · 벌거벗은 임금님",
+      "title": "스토리북 Level 3 · 벌거벗은 임금님",
+      "short": "스토리북 Level 3 · 벌거벗은 임금님",
+      "sub": "The Emperor’s New Clothes · 연재 3파트",
+      "time": "5분",
+      "days": [
+        {"label": "Part 1", "name": "마법의 천", "note": "The Magic Cloth · Key Words 8", "items": [
+          {"en": "emperor", "ipa": "/ˈem.pər.ər/", "pos": "명사", "ko": "황제", "ex": "A proud emperor lived in a big palace.", "exKo": "자랑스러운 황제가 큰 궁전에 살았어요.", "tip": "비슷한 말: the king of an empire, a ruler · em-pire(제국) + or — /ˈem.pər.ər/."},
+          {"en": "robe", "ipa": "/roʊb/", "pos": "명사", "ko": "긴 겉옷, 가운", "ex": "He had a hundred robes in every color.", "exKo": "그는 모든 색의 긴 겉옷을 백 벌이나 가지고 있었어요.", "tip": "비슷한 말: a long loose gown, a royal coat · o는 /oʊ/ — /roʊb/ ('로브')."},
+          {"en": "velvet", "ipa": "/ˈvel.vət/", "pos": "명사", "ko": "벨벳", "ex": "A red velvet robe was his favorite.", "exKo": "빨간 벨벳 긴 겉옷이 그의 가장 좋아하는 옷이었어요.", "tip": "비슷한 말: a soft, thick cloth with a smooth top · 부드럽고 두꺼운 천."},
+          {"en": "mirror", "ipa": "/ˈmɪr.ər/", "pos": "명사", "ko": "거울", "ex": "He stood close to the tall mirror.", "exKo": "그는 키 큰 거울 가까이 서 있었어요.", "tip": "비슷한 말: glass that shows your face · mir-ror — 강세는 앞 /ˈmɪr.ər/."},
+          {"en": "tailor", "ipa": "/ˈteɪ.lər/", "pos": "명사", "ko": "재단사", "ex": "“We are the best tailors in the land.”", "exKo": "“우리가 이 나라 최고의 재단사입니다.”", "tip": "비슷한 말: a person who makes clothes · tail(바느질하다) + or(사람)."},
+          {"en": "magic", "ipa": "/ˈmædʒ.ɪk/", "pos": "형용사", "ko": "마법의", "ex": "“We can weave the most beautiful magic cloth!”", "exKo": "“우리는 가장 아름다운 마법의 천을 짤 수 있습니다!”", "tip": "비슷한 말: like in a fairy tale, full of wonder · g는 /dʒ/ — /ˈmædʒ.ɪk/."},
+          {"en": "foolish", "ipa": "/ˈfuː.lɪʃ/", "pos": "형용사", "ko": "어리석은", "ex": "“Only foolish people cannot see it.”", "exKo": "“어리석은 사람만 그것을 볼 수 없지요.”", "tip": "비슷한 말: silly, not wise; foolish ← fool · fool(바보) + ish(…같은)."},
+          {"en": "weave", "ipa": "/wiːv/", "pos": "동사", "ko": "짜다", "ex": "“We can weave the most beautiful cloth!”", "exKo": "“우리는 가장 아름다운 천을 짤 수 있습니다!”", "tip": "비슷한 말: make cloth from threads; past wove · weave → wove → woven."}
+        ]},
+        {"label": "Part 2", "name": "텅 빈 베틀", "note": "The Empty Loom · Key Words 8", "items": [
+          {"en": "loom", "ipa": "/luːm/", "pos": "명사", "ko": "베틀", "ex": "The tailors led him to a big empty loom.", "exKo": "재단사들이 그를 크고 텅 빈 베틀로 이끌었어요.", "tip": "비슷한 말: a machine for weaving cloth · oo는 /uː/ — /luːm/ ('룸')."},
+          {"en": "empty", "ipa": "/ˈemp.ti/", "pos": "형용사", "ko": "비어 있는, 텅 빈", "ex": "The loom was empty.", "exKo": "베틀은 텅 비어 있었어요.", "tip": "비슷한 말: with nothing inside; opposite of full · 반대말은 full."},
+          {"en": "cloth", "ipa": "/klɔːθ/", "pos": "명사", "ko": "천, 옷감", "ex": "Isn’t this the most beautiful cloth?", "exKo": "“이것이 가장 아름다운 천이 아니라고요?”", "tip": "비슷한 말: fabric, material for clothes · 천은 /klɔːθ/, 복수형 clothes는 /kloʊðz/."},
+          {"en": "pretend", "ipa": "/prɪˈtend/", "pos": "동사", "ko": "~인 척하다", "ex": "The tailors pretended to work.", "exKo": "재단사들은 일하는 척했어요.", "tip": "비슷한 말: act as if something is true · pretend to do = ~하는 척하다."},
+          {"en": "suit", "ipa": "/suːt/", "pos": "명사", "ko": "한 벌, 정장", "ex": "“What a wonderful suit!” the officers cheered.", "exKo": "“멋진 한 벌이군!” 하고 관리들이 환호했어요.", "tip": "비슷한 말: a set of clothes worn together · a suit of clothes = 한 벌의 옷."},
+          {"en": "parade", "ipa": "/pəˈreɪd/", "pos": "명사", "ko": "행진, 퍼레이드", "ex": "I will walk in the great parade.", "exKo": "나는 큰 행진에 나갈 거예요.", "tip": "비슷한 말: a big public march or show · 퍼레이드 — /pəˈreɪd/."},
+          {"en": "cheer", "ipa": "/tʃɪr/", "pos": "동사", "ko": "환호하다", "ex": "“What a wonderful suit!” the officers cheered.", "exKo": "“멋진 한 벌이군!” 하고 관리들이 환호했어요.", "tip": "비슷한 말: shout with joy; a happy cry · cheer for ~ = ~를 응원하다."},
+          {"en": "proud", "ipa": "/praʊd/", "pos": "형용사", "ko": "자랑스러운", "ex": "I will walk in the great parade and be proud.", "exKo": "나는 큰 행진에 나가서 자랑스러워할 거예요.", "tip": "비슷한 말: feeling very good about yourself · be proud of ~ = ~를 자랑스러워하다."}
+        ]},
+        {"label": "Part 3", "name": "아이의 외침", "note": "The Child’s Shout · Key Words 8", "items": [
+          {"en": "crowd", "ipa": "/kraʊd/", "pos": "명사", "ko": "군중, 사람들", "ex": "A big crowd stood on both sides.", "exKo": "큰 군중이 양쪽에 서 있었어요.", "tip": "비슷한 말: a large group of people · ow는 /aʊ/ — /kraʊd/ ('크라우드')."},
+          {"en": "nothing", "ipa": "/ˈnʌθ.ɪŋ/", "pos": "대명사", "ko": "아무것도(~않다)", "ex": "“But the Emperor has nothing on!”", "exKo": "“하지만 황제는 아무것도 입지 않았어요!”", "tip": "비슷한 말: not anything; zero things · have nothing on = 아무것도 입지 않다."},
+          {"en": "shout", "ipa": "/ʃaʊt/", "pos": "동사", "ko": "외치다, 소리치다", "ex": "“What a wonderful suit!” everyone shouted.", "exKo": "“멋진 한 벌이군!” 하고 모두가 외쳤어요.", "tip": "비슷한 말: call out loudly · shout은 큰 소리로, whisper는 작은 소리로."},
+          {"en": "whisper", "ipa": "/ˈwɪs.pər/", "pos": "동사", "ko": "속삭이다", "ex": "People began to whisper.", "exKo": "사람들이 속삭이기 시작했어요.", "tip": "비슷한 말: speak very quietly · 속삭이다 — /ˈwɪs.pər/."},
+          {"en": "honest", "ipa": "/ˈɑː.nɪst/", "pos": "형용사", "ko": "정직한, 솔직한", "ex": "The child was small and honest.", "exKo": "그 아이는 작고 정직했어요.", "tip": "비슷한 말: truthful; the “h” is silent · h는 소리 나지 않아요 — /ˈɑː.nɪst/ ('어니스트')."},
+          {"en": "truth", "ipa": "/truːθ/", "pos": "명사", "ko": "진실", "ex": "“You told the truth,” he said.", "exKo": "“너는 진실을 말했구나,” 하고 그가 말했어요.", "tip": "비슷한 말: what is real and right; opposite of a lie · true(진실한) → truth(진실)."},
+          {"en": "real", "ipa": "/ˈriː.əl/", "pos": "형용사", "ko": "진짜의, 실제의", "ex": "The magic cloth is not real.", "exKo": "마법의 천은 진짜가 아니에요.", "tip": "비슷한 말: true, not a trick · re-al 두 음절 — /ˈriː.əl/."},
+          {"en": "lesson", "ipa": "/ˈles.ən/", "pos": "명사", "ko": "교훈", "ex": "He learned a big lesson about truth.", "exKo": "그는 진실에 관한 큰 교훈을 배웠어요.", "tip": "비슷한 말: something you learn from a mistake · learn a lesson = 교훈을 배우다."}
+        ]}
+      ]
+    },
+    {
+      "id": "bk-story-l4-secretgarden",
+      "grp": "book",
+      "cat": "story",
+      "icon": "🌹",
+      "soft": "var(--blue-soft)",
+      "tag": "스토리북 Level 4 · 비밀의 화원",
+      "title": "스토리북 Level 4 · 비밀의 화원",
+      "short": "스토리북 Level 4 · 비밀의 화원",
+      "sub": "The Secret Garden · 연재 4파트",
+      "time": "5분",
+      "days": [
+        {"label": "Part 1", "name": "미셀스웨이트 저택", "note": "Misselthwaite Manor · Key Words 8", "items": [
+          {"en": "lonely", "ipa": "/ˈloʊn.li/", "pos": "형용사", "ko": "외로운", "ex": "Mary was a thin, lonely girl of ten.", "exKo": "메리는 열 살의 마르고 외로운 소녀였어요.", "tip": "비슷한 말: sad and alone, without friends · lone(혼자인) + ly — /ˈloʊn.li/."},
+          {"en": "manor", "ipa": "/ˈmæn.ər/", "pos": "명사", "ko": "대저택", "ex": "Misselthwaite Manor was a huge, cold house.", "exKo": "미셀스웨이트 저택은 크고 추운 집이었어요.", "tip": "비슷한 말: big country house, mansion · big house — '매너'와 발음이 같아요."},
+          {"en": "wind", "ipa": "/wɪnd/", "pos": "명사", "ko": "바람", "ex": "A cold wind blew across the gardens.", "exKo": "찬바람이 정원 위로 불었어요.", "tip": "비슷한 말: breeze, moving air (not /waɪnd/) · 바람 /wɪnd/ vs 감다 /waɪnd/."},
+          {"en": "housemaid", "ipa": "/ˈhaʊs.meɪd/", "pos": "명사", "ko": "하녀, 가정부", "ex": "A young housemaid named Martha came in.", "exKo": "마사라는 젊은 하녀가 들어왔어요.", "tip": "비슷한 말: maid, house helper · house + maid — '하우스메이드'."},
+          {"en": "cheerful", "ipa": "/ˈtʃɪr.fəl/", "pos": "형용사", "ko": "명랑한, 쾌활한", "ex": "Martha was a cheerful girl with rosy cheeks.", "exKo": "마사는 볼이 빨간 명랑한 소녀였어요.", "tip": "비슷한 말: happy, bright and smiling · cheer(기운) + ful — /ˈtʃɪr.fəl/."},
+          {"en": "moors", "ipa": "/mʊrz/", "pos": "명사", "ko": "황무지, 들판", "ex": "She talked about the wide, windy moors.", "exKo": "그녀는 넓고 바람 부는 황무지에 대해 이야기했어요.", "tip": "비슷한 말: open hills, wild land · 넓게 열린 황무지 들판 — /mʊrz/ ('무어즈')."},
+          {"en": "robin", "ipa": "/ˈrɑː.bɪn/", "pos": "명사", "ko": "울새, 로빈", "ex": "A small robin with a red breast landed on the path.", "exKo": "가슴이 빨간 작은 울새가 길에 내려앉았어요.", "tip": "비슷한 말: redbreast, little garden bird · robin redbreast — '로빈'."},
+          {"en": "led", "ipa": "/led/", "pos": "동사", "ko": "이끌었다 (lead의 과거형)", "ex": "The bird led her past a door covered in ivy.", "exKo": "새가 담쟁이덩굴로 덮인 문 너머로 그녀를 이끌었어요.", "tip": "비슷한 말: lead /liːd/ → led /led/ (past) · lead /liːd/의 과거형은 led /led/ ('레드')."}
+        ]},
+        {"label": "Part 2", "name": "잠긴 화원", "note": "The Locked Garden · Key Words 8", "items": [
+          {"en": "ivy", "ipa": "/ˈaɪ.vi/", "pos": "명사", "ko": "담쟁이덩굴", "ex": "The bird hopped behind a curtain of ivy.", "exKo": "새는 담쟁이덩굴 커튼 뒤로 폴짝 뛰었어요.", "tip": "비슷한 말: climbing green vine · i는 /aɪ/ — /ˈaɪ.vi/ ('아이비')."},
+          {"en": "key", "ipa": "/kiː/", "pos": "명사", "ko": "열쇠", "ex": "It was an old key, covered in mud.", "exKo": "그것은 진흙으로 덮인 오래된 열쇠였어요.", "tip": "비슷한 말: metal opener, pass key · k는 소리 나요 — /kiː/ ('키')."},
+          {"en": "hidden", "ipa": "/ˈhɪd.ən/", "pos": "형용사", "ko": "숨겨진", "ex": "She found a small door hidden behind the leaves.", "exKo": "그녀는 잎사귀 뒤에 숨겨진 작은 문을 발견했어요.", "tip": "비슷한 말: covered, out of sight · hide → hid → hidden."},
+          {"en": "locked", "ipa": "/lɑːkt/", "pos": "형용사", "ko": "잠긴, 잠겨 있는", "ex": "The door was old and locked.", "exKo": "그 문은 오래되었고 잠겨 있었어요.", "tip": "비슷한 말: shut with a key, closed tight · lock(잠그다) + ed — /lɑːkt/."},
+          {"en": "secret", "ipa": "/ˈsiː.krət/", "pos": "명사", "ko": "비밀, 비밀의", "ex": "She stood inside a secret garden.", "exKo": "그녀는 비밀의 정원 안에 서 있었어요.", "tip": "비슷한 말: hidden, known to very few · 비밀의(형용사)로도 써요 — a secret garden."},
+          {"en": "rose", "ipa": "/roʊz/", "pos": "명사", "ko": "장미", "ex": "High walls were covered in climbing roses.", "exKo": "높은 담은 올라가는 장미로 덮여 있었어요.", "tip": "비슷한 말: climbing flower, garden bloom · 장미(명사) /roʊz/ vs rise의 과거형 rose도 같은 소리."},
+          {"en": "alive", "ipa": "/əˈlaɪv/", "pos": "형용사", "ko": "살아 있는", "ex": "“Is it really still alive?” Mary whispered.", "exKo": "“정말 아직 살아 있는 건가요?” 하고 메리가 속삭였어요.", "tip": "비슷한 말: living, not dead · a(…한 상태) + live(살다) — /əˈlaɪv/."},
+          {"en": "promise", "ipa": "/ˈprɑː.mɪs/", "pos": "명사", "ko": "약속", "ex": "Mary made a promise to the robin.", "exKo": "메리는 울새에게 약속을 했어요.", "tip": "비슷한 말: a word you keep, vow · make a promise = 약속하다."}
+        ]},
+        {"label": "Part 3", "name": "다시 피어나는 정원", "note": "Making It Live Again · Key Words 8", "items": [
+          {"en": "dig", "ipa": "/dɪɡ/", "pos": "동사", "ko": "파다, 캐다", "ex": "He showed Mary how to dig in the earth.", "exKo": "그는 메리에게 흙을 파는 방법을 보여 주었어요.", "tip": "비슷한 말: turn the soil, make a hole · dig → dug — 땅을 파다."},
+          {"en": "seed", "ipa": "/siːd/", "pos": "명사", "ko": "씨앗", "ex": "He showed Mary how to plant seeds.", "exKo": "그는 메리에게 씨앗을 심는 방법을 보여 주었어요.", "tip": "비슷한 말: small grain that grows into a plant · ea는 /iː/ — /siːd/ ('시드')."},
+          {"en": "soil", "ipa": "/sɔɪl/", "pos": "명사", "ko": "흙, 토양", "ex": "Dickon brought fresh soil from the moor.", "exKo": "디콘은 황무지에서 신선한 흙을 가져왔어요.", "tip": "비슷한 말: earth, ground · oi는 /ɔɪ/ — /sɔɪl/ ('소일')."},
+          {"en": "spring", "ipa": "/sprɪŋ/", "pos": "명사", "ko": "봄", "ex": "The garden began to smell of spring.", "exKo": "정원에 봄 냄새가 나기 시작했어요.", "tip": "비슷한 말: the season after winter · 봄 /sprɪŋ/ vs 용수철도 같은 단어."},
+          {"en": "cousin", "ipa": "/ˈkʌz.ən/", "pos": "명사", "ko": "사촌", "ex": "“I am your cousin, Colin,” she said.", "exKo": "“나는 네 사촌 콜린이야,” 하고 그녀가 말했어요.", "tip": "비슷한 말: aunt’s or uncle’s child · ou는 /ʌ/ — /ˈkʌz.ən/ ('커즌')."},
+          {"en": "weak", "ipa": "/wiːk/", "pos": "형용사", "ko": "약한", "ex": "His legs were too weak to carry him.", "exKo": "그의 다리는 그를 일으켜 세우기에 너무 약했어요.", "tip": "비슷한 말: not strong, without power · week(주)와 발음이 같아요 — /wiːk/."},
+          {"en": "spoiled", "ipa": "/spɔɪld/", "pos": "형용사", "ko": "버릇없는, 응석받이인", "ex": "At first he was cross and spoiled.", "exKo": "처음에 그는 짜증을 내고 버릇없이 굴었어요.", "tip": "비슷한 말: given everything, badly behaved · spoil → spoiled — 응석받이인."},
+          {"en": "medicine", "ipa": "/ˈmed.ə.sɪn/", "pos": "명사", "ko": "약", "ex": "Fresh air is better than any medicine.", "exKo": "신선한 공기가 어떤 약보다 낫단다.", "tip": "비슷한 말: a drug that treats illness · med-i-cine 세 음절 — /ˈmed.ə.sɪn/."}
+        ]},
+        {"label": "Part 4", "name": "걸음마를 떼는 콜린", "note": "Colin Walks · Key Words 8", "items": [
+          {"en": "wheelchair", "ipa": "/ˈwiːl.tʃer/", "pos": "명사", "ko": "휠체어", "ex": "They carried Colin out in a wheelchair.", "exKo": "그들은 콜린을 휠체어에 태워 밖으로 데려갔어요.", "tip": "비슷한 말: chair with wheels for moving · wheel + chair — '휠체어'."},
+          {"en": "wonder", "ipa": "/ˈwʌn.dər/", "pos": "명사", "ko": "경이, 놀라움", "ex": "Colin looked at the flowers in wonder.", "exKo": "콜린은 꽃들을 경이롭게 바라보았어요.", "tip": "비슷한 말: amazement, great surprise · in wonder = 놀라움에 · wonder(동사) = 궁금해하다."},
+          {"en": "nest", "ipa": "/nest/", "pos": "명사", "ko": "둥지", "ex": "Dickon showed him a nest with four tiny eggs.", "exKo": "디콘은 그에게 작은 알 네 개가 든 둥지를 보여 주었어요.", "tip": "비슷한 말: a bird’s home · a bird's nest = 새 둥지."},
+          {"en": "grow", "ipa": "/ɡroʊ/", "pos": "동사", "ko": "자라다, 성장하다", "ex": "“I am going to grow strong,” Colin said.", "exKo": "“나는 강하게 자랄 거야,” 하고 콜린이 말했어요.", "tip": "비슷한 말: become bigger, get stronger · grow → grew → grown."},
+          {"en": "cheer", "ipa": "/tʃɪr/", "pos": "동사", "ko": "응원하다, 환호하다", "ex": "Dickon and Mary cheered for him.", "exKo": "디콘과 메리가 그를 응원했어요.", "tip": "비슷한 말: shout with joy, call out for someone · cheer for ~ = ~를 응원하다."},
+          {"en": "tears", "ipa": "/tɪrz/", "pos": "명사", "ko": "눈물", "ex": "He was laughing with tears of joy.", "exKo": "그는 기쁨의 눈물을 흘리며 웃고 있었어요.", "tip": "비슷한 말: drops from the eyes (tear /ter/ = to rip) · 눈물의 tear는 /tɪr/ ('티어'), 찢다의 tear는 /ter/ ('테어')."},
+          {"en": "forever", "ipa": "/fərˈev.ər/", "pos": "부사", "ko": "영원히", "ex": "“I shall live forever!” he shouted.", "exKo": "“나는 영원히 살 거야!” 하고 그가 외쳤어요.", "tip": "비슷한 말: for all time, always · for + ever — '포에버'."},
+          {"en": "bloom", "ipa": "/bluːm/", "pos": "동사", "ko": "꽃피다, 꽃", "ex": "The roses bloomed as if they had never stopped.", "exKo": "장미들은 한 번도 멈춘 적이 없는 것처럼 꽃피었어요.", "tip": "비슷한 말: flower, open into flowers · 꽃피다(동사), 꽃(명사)."}
+        ]}
+      ]
+    },
+    {
+      "id": "bk-comic-l7-20000leagues",
+      "grp": "book",
+      "cat": "comic",
+      "icon": "🌊",
+      "soft": "var(--blue-soft)",
+      "tag": "코믹북 Level 7 · 해저 2만리",
+      "title": "코믹북 Level 7 · 해저 2만리",
+      "short": "코믹북 Level 7 · 해저 2만리",
+      "sub": "20,000 Leagues Under the Sea · 21쪽",
+      "time": "5분",
+      "days": [
+        {"label": "Part 1", "name": "철갑선과의 첫 만남", "note": "Scenes 1–4 · Key Words 4", "items": [
+          {"en": "frigate", "ipa": "/ˈfrɪɡət/", "pos": "명사", "ko": "군함", "ex": "Aronnax joined the hunt aboard the frigate Abraham Lincoln.", "exKo": "아로낙스는 프리깃함 에이브러햄 링컨호를 타고 사냥에 합류했어요.", "tip": "비슷한 말: warship · 강세는 앞 — /ˈfrɪɡət/."},
+          {"en": "hull", "ipa": "/hʌl/", "pos": "명사", "ko": "선체", "ex": "The three men clung to the steel hull of the mysterious vessel.", "exKo": "세 사람은 신비한 배의 강철 선체에 매달렸어요.", "tip": "비슷한 말: body of a ship · u는 /ʌ/ — '헐'."},
+          {"en": "piercing", "ipa": "/ˈpɪrsɪŋ/", "pos": "형용사", "ko": "날카로운", "ex": "Captain Nemo fixed them with a piercing gaze.", "exKo": "니모 선장은 날카로운 눈빛으로 그들을 응시했어요.", "tip": "비슷한 말: sharp, intense · pierce(찌르다) + ing."},
+          {"en": "voyage", "ipa": "/ˈvɔɪɪdʒ/", "pos": "명사", "ko": "항해", "ex": "Nemo planned a voyage across every ocean on Earth.", "exKo": "니모는 지구의 모든 바다를 가로지르는 항해를 계획했어요.", "tip": "비슷한 말: long journey by sea · /ˈvɔɪɪdʒ/ — '보이지'."}
+        ]},
+        {"label": "Part 2", "name": "유리창 너머 해저 세계", "note": "Scenes 5–10 · Key Words 4", "items": [
+          {"en": "coral", "ipa": "/ˈkɔːrəl/", "pos": "명사", "ko": "산호", "ex": "Outside the great window, a forest of coral glowed in the sunlight.", "exKo": "큰 창 밖으로 산호 숲이 햇살에 빛났어요.", "tip": "비슷한 말: sea reef · 강세는 앞 — /ˈkɔːrəl/."},
+          {"en": "compressed", "ipa": "/kəmˈprest/", "pos": "형용사", "ko": "압축된", "ex": "Each diving suit carried two tanks of compressed air.", "exKo": "잠수복마다 압축 공기 탱크가 두 개씩 있었어요.", "tip": "비슷한 말: squeezed, pressed together · compress(압축하다) + ed."},
+          {"en": "oyster", "ipa": "/ˈɔɪstər/", "pos": "명사", "ko": "굴", "ex": "On the seabed, they found an oyster as wide as a table.", "exKo": "해저에서 그들은 식탁만큼 넓은 굴을 발견했어요.", "tip": "비슷한 말: shellfish · oy는 /ɔɪ/ — '오이스터'."},
+          {"en": "pearl", "ipa": "/pɜːrl/", "pos": "명사", "ko": "진주", "ex": "Inside the oyster lay a pearl as big as a coconut.", "exKo": "굴 안에는 코코넛만큼 큰 진주가 들어 있었어요.", "tip": "비슷한 말: precious gem · ea가 소리 나지 않아 '펄'."}
+        ]},
+        {"label": "Part 3", "name": "대서양과 남극의 위기", "note": "Scenes 11–16 · Key Words 4", "items": [
+          {"en": "ruin", "ipa": "/ˈruːɪn/", "pos": "명사", "ko": "폐허", "ex": "On the seabed lay the ruins of a great lost city.", "exKo": "해저에는 잃어버린 위대한 도시의 폐허가 누워 있었어요.", "tip": "비슷한 말: remains, broken buildings · 보통 복수형 ruins."},
+          {"en": "iceberg", "ipa": "/ˈaɪsbɜːrɡ/", "pos": "명사", "ko": "빙산", "ex": "A huge iceberg turned over and trapped the Nautilus in the ice.", "exKo": "거대한 빙산이 뒤집히며 노틸러스를 얼음 속에 가뒀어요.", "tip": "비슷한 말: floating ice mountain · ice + berg(산)."},
+          {"en": "burst", "ipa": "/bɜːrst/", "pos": "동사", "ko": "터뜨리다", "ex": "With one last push, the Nautilus burst through the ice into the open air.", "exKo": "마지막으로 한 번 밀어붙여, 노틸러스는 얼음을 뚫고 바깥 공기로 튀어나왔어요.", "tip": "비슷한 말: break open · burst → burst → burst (3단 변화 같음)."},
+          {"en": "tentacle", "ipa": "/ˈtentəkəl/", "pos": "명사", "ko": "촉수", "ex": "Giant squids wrapped their tentacles around the ship.", "exKo": "거대한 오징어들이 촉수를 배에 감았어요.", "tip": "비슷한 말: arm of a squid · 강세는 앞 — /ˈtentəkəl/."}
+        ]},
+        {"label": "Part 4", "name": "노르웨이 소용돌이와 탈출", "note": "Scenes 17–20 · Review Key Words 4", "items": [
+          {"en": "whirlpool", "ipa": "/ˈwɜːrlpuːl/", "pos": "명사", "ko": "소용돌이", "ex": "A huge whirlpool pulled the Nautilus toward its spinning heart.", "exKo": "거대한 소용돌이가 노틸러스를 빙글빙글 도는 중심으로 끌어당겼어요.", "tip": "비슷한 말: maelstrom, vortex · whirl(빙글빙글 돌다) + pool."},
+          {"en": "escape", "ipa": "/ɪˈskeɪp/", "pos": "동사", "ko": "탈출하다", "ex": "Ned Land planned their escape in the small boat that very night.", "exKo": "네드 랜드는 바로 그날 밤 작은 배로 탈출할 계획을 세웠어요.", "tip": "비슷한 말: get away, flee · 명사로도 '탈출'."},
+          {"en": "manuscript", "ipa": "/ˈmænjuskrɪpt/", "pos": "명사", "ko": "원고", "ex": "Back in Paris, Aronnax turned his manuscript into a small book.", "exKo": "파리로 돌아온 아로낙스는 원고를 작은 책으로 만들었어요.", "tip": "비슷한 말: written draft · manu(손) + script(쓴 것)."},
+          {"en": "freedom", "ipa": "/ˈfriːdəm/", "pos": "명사", "ko": "자유", "ex": "To Nemo, the sea was the only true freedom.", "exKo": "니모에게 바다는 유일한 진정한 자유였어요.", "tip": "비슷한 말: liberty · free(자유로운) + dom(상태)."}
+        ]}
+      ]
     }
   ];
   Array.prototype.push.apply(SETS, BOOK_SETS);
@@ -8715,7 +8939,7 @@
     filter: "all",
     grp: "all",
     bundle: null,        /* ?articles= 묶음 모드일 때 기사 목록 (아니면 null) */
-    solo: false,         /* ?set= 단독 교재 모드 — 이 교재 밖(35개 전체 목록)으로 나가지 않는다 */
+    solo: false,         /* ?set= 단독 교재 모드 — 이 교재 밖(40개 전체 목록)으로 나가지 않는다 */
     listen: {},          /* 이번 방문에서 기사별로 '따라 말했어요' 누른 개수 */
     rate: prefs.rate === 0.8 ? 0.8 : 1,
     sound: prefs.sound === false ? false : true
