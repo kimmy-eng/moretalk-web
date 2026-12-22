@@ -602,7 +602,6 @@
 
   /* ---------- 기사 수업 키트 (요약·워밍업·이해 체크·토론·업그레이드) ---------- */
   .kit{display:flex; flex-direction:column; gap:12px; margin-top:18px}
-  .kit.kit-top{margin:0 0 12px}   /* 3줄 요약 — 기사 출처 헤더 바로 아래 · 단어 카드 위 */
   .kit-sec{
     background:#fff; border:1px solid var(--line); border-radius:20px; padding:14px 14px 13px;
     box-shadow:0 2px 6px rgba(16,35,60,.045);
@@ -629,7 +628,34 @@
     background:var(--orange);
   }
   .kit-sum-en{font-size:12.5px; font-weight:800; line-height:1.5; color:var(--ink2); word-break:keep-all}
-  .kit-sum-ko{font-size:11.5px; line-height:1.5; color:var(--muted); word-break:keep-all}
+  /* 3줄 요약 한국어 해석 — 기본 접힘 · '해석 보기' 토글 */
+  .kit-ko-toggle{margin-top:10px; border-top:1px dashed var(--line); padding-top:10px}
+  .kit-ko-toggle>summary{
+    list-style:none; display:inline-flex; align-items:center; justify-content:center; gap:6px;
+    min-height:44px; padding:0 16px; border-radius:99px;
+    background:var(--orange-soft); border:1px solid #FFD9C2; color:var(--orange2);
+    font-size:13px; font-weight:900; letter-spacing:-.01em; cursor:pointer;
+    -webkit-tap-highlight-color:transparent; user-select:none;
+  }
+  .kit-ko-toggle>summary::-webkit-details-marker{display:none}
+  .kit-ko-toggle>summary::after{
+    content:""; width:7px; height:7px; border-right:2px solid currentColor; border-bottom:2px solid currentColor;
+    transform:translateY(-2px) rotate(45deg); transition:transform .15s ease;
+  }
+  .kit-ko-toggle[open]>summary{background:#fff}
+  .kit-ko-toggle[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
+  .kit-ko-toggle>summary:active{background:#FFE4D4}
+  .kit-ko-show{display:inline}
+  .kit-ko-hide{display:none}
+  .kit-ko-toggle[open] .kit-ko-show{display:none}
+  .kit-ko-toggle[open] .kit-ko-hide{display:inline}
+  .kit-sum-ko-list{
+    margin:10px 0 0; padding:0 0 0 20px; list-style:decimal;
+    display:flex; flex-direction:column; gap:6px;
+    font-size:12.5px; line-height:1.6; color:var(--muted); word-break:keep-all;
+  }
+  .kit-sum-ko-list li{padding-left:2px}
+  .kit-sum-ko-list li::marker{font-size:11.5px; font-weight:900; color:var(--orange)}
   .kit-warm{background:linear-gradient(180deg,#FFFBF6,#fff); border-color:#FFE2CC}
   .kit-item{padding:10px 0 0; margin-top:10px; border-top:1px dashed var(--line)}
   .kit-item:first-of-type{margin-top:0; border-top:0; padding-top:0}
@@ -747,7 +773,6 @@
             </span>
             <span class="src-go" aria-hidden="true">↗</span>
           </a>
-          <section class="kit kit-top" id="lessonSummary" hidden aria-label="기사 3줄 요약"></section>
           <div class="day-row" id="dayRow" role="group" aria-label="학습 회차 선택"></div>
           <div class="steps">
             <span class="step on" id="step1"><i>1</i>듣고 따라하기</span>
@@ -8363,32 +8388,19 @@
   }
   /* ============================================================
      기사 수업 키트 — 기사 세트에 summary·warmup·checks·discussions·upgrades 가 있을 때만
-     · 📝 3줄 요약(summary)은 기사 출처 헤더 바로 아래(#lessonSummary) · 단어 카드 위에,
-     · 나머지(워밍업·이해 체크·토론·표현 업그레이드)는 핵심 표현 카드 아래(#lessonKit)에 표시합니다.
-     · summary 가 없는 기사(엔구 등)는 빈 자리가 생기지 않게 hidden 처리합니다.
+     핵심 표현 카드 아래(#lessonKit)에 표시합니다. (다른 기사·교재에는 영향 없음)
+     · 📝 3줄 요약(summary)이 #lessonKit 맨 위(단어 카드 바로 아래),
+       한국어 해석(row.ko)은 기본 접힘 <details class="kit-ko-toggle"> — '해석 보기'를 눌렀을 때만 펼침.
+     · row.ko 가 없는 문장은 토글 없이 영문만 표시합니다.
      공개 화면이라 정답·꼬리 질문은 넣지 않습니다 — LMS Teacher Guide 전용.
      ============================================================ */
   function renderLessonKit(set) {
     var box = $("#lessonKit");
-    var sumBox = $("#lessonSummary");
     if (!box) return;
     var isArticle = !!(set && set.article);
     var hasSummary = isArticle && Array.isArray(set.summary) && set.summary.length > 0;
-    if (sumBox) {
-      if (hasSummary) {
-        sumBox.innerHTML = '<section class="kit-sec kit-summary"><h3 class="kit-h">📝 3줄 요약 <small>Quick Summary</small></h3><ol class="kit-sum-list">' +
-          set.summary.map(function (row) {
-            if (typeof row === "string") return '<li><span class="kit-sum-en">' + esc(row) + '</span></li>';
-            return '<li><span class="kit-sum-en">' + esc(row.en || "") + '</span>' +
-              (row.ko ? '<span class="kit-sum-ko">' + esc(row.ko) + '</span>' : "") + '</li>';
-          }).join("") + '</ol></section>';
-        sumBox.hidden = false;
-      } else {
-        sumBox.hidden = true;
-        sumBox.innerHTML = "";
-      }
-    }
     var hasKit = isArticle && (
+      hasSummary ||
       (set.warmup && set.warmup.en) ||
       (Array.isArray(set.checks) && set.checks.length) ||
       (Array.isArray(set.discussions) && set.discussions.length) ||
@@ -8396,6 +8408,24 @@
     );
     if (!hasKit) { box.hidden = true; box.innerHTML = ""; return; }
     var html = "";
+    if (hasSummary) {
+      var koRows = [];
+      var sumList = set.summary.map(function (row, idx) {
+        if (typeof row === "string") return '<li><span class="kit-sum-en">' + esc(row) + '</span></li>';
+        if (row.ko && String(row.ko).trim()) koRows.push({ n: idx + 1, ko: row.ko });
+        return '<li><span class="kit-sum-en">' + esc(row.en || "") + '</span></li>';
+      }).join("");
+      html += '<section class="kit-sec kit-summary"><h3 class="kit-h">📝 3줄 요약 <small>Quick Summary</small></h3>' +
+        '<ol class="kit-sum-list">' + sumList + '</ol>';
+      if (koRows.length) {
+        html += '<details class="kit-ko-toggle"><summary><span class="kit-ko-show">해석 보기</span><span class="kit-ko-hide">해석 닫기</span></summary>' +
+          '<ol class="kit-sum-ko-list">' +
+          koRows.map(function (r) {
+            return '<li value="' + r.n + '">' + esc(r.ko) + '</li>';
+          }).join("") + '</ol></details>';
+      }
+      html += '</section>';
+    }
     if (set.warmup && set.warmup.en) {
       html += '<section class="kit-sec kit-warm"><h3 class="kit-h">🔥 Warm-up <small>워밍업 질문</small></h3>' +
         '<p class="kit-q-en"><i>Q</i>' + esc(set.warmup.en) + '</p>' +
