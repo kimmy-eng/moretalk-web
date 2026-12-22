@@ -1,10 +1,10 @@
 {
   "schema": "moretalk.daily-topics.v1",
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
   "note": "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01~08) 공용 원본. 수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. 성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다.",
   "dailyLatest": {
-    "setId": "junior",
+    "setId": "hospital",
     "day": 4
   },
   "sets": [
@@ -3800,10 +3800,137 @@
               "tip": "도난은 steal(현재) / stolen(과거분사)이에요."
             }
           ]
+        },
+        {
+          "label": "Day 4",
+          "name": "실전",
+          "note": "응급실·보험·복용 확인",
+          "items": [
+            {
+              "en": "Where is the emergency room?",
+              "say": "Where is the emergency room?",
+              "ipa": "/wer ɪz ði ɪˈmɜːrdʒənsi ruːm/",
+              "pos": "표현",
+              "ko": "응급실이 어디예요?",
+              "ex": "Where is the emergency room? My husband is having chest pain.",
+              "tip": "emergency room은 '이머전시 룸'. 병원에 따라 ER이라고도 해요.",
+              "exKo": "응급실이 어디예요? 남편이 가슴 통증이 있어요."
+            },
+            {
+              "en": "I'm having trouble breathing.",
+              "say": "I'm having trouble breathing.",
+              "ipa": "/aɪm ˈhævɪŋ ˈtrʌbəl ˈbriːðɪŋ/",
+              "pos": "표현",
+              "ko": "숨쉬기가 힘들어요",
+              "ex": "I'm having trouble breathing. Please help me.",
+              "tip": "have trouble + -ing: '~하는 데 어려움이 있다'. breathing의 th는 /ð/ 소리예요.",
+              "exKo": "숨쉬기가 힘들어요. 도와주세요."
+            },
+            {
+              "en": "My pain is getting worse.",
+              "say": "My pain is getting worse.",
+              "ipa": "/maɪ peɪn ɪz ˈɡetɪŋ wɜːrs/",
+              "pos": "표현",
+              "ko": "통증이 점점 심해져요",
+              "ex": "My pain is getting worse when I walk.",
+              "tip": "get worse는 '더 나빠지다'. '아파요'보다 심하다는 worse로 전달해요.",
+              "exKo": "걸을 때 통증이 점점 심해져요."
+            },
+            {
+              "en": "I have a high fever and chills.",
+              "say": "I have a high fever and chills.",
+              "ipa": "/aɪ hæv ə haɪ ˈfiːvər ænd tʃɪlz/",
+              "pos": "표현",
+              "ko": "고열이 나고 오한이 있어요",
+              "ex": "I have a high fever and chills. I think it's the flu.",
+              "tip": "chills는 '오한'으로 보통 복수형으로 써요. have a fever = '열이 나다'.",
+              "exKo": "고열이 나고 오한이 있어요. 독감인 것 같아요."
+            },
+            {
+              "en": "I can't stop vomiting.",
+              "say": "I can't stop vomiting.",
+              "ipa": "/aɪ kænt stɑːp ˈvɑːmɪtɪŋ/",
+              "pos": "표현",
+              "ko": "구토가 멈추지 않아요",
+              "ex": "I can't stop vomiting. Nothing stays down.",
+              "tip": "vomit은 '토하다'. can't stop + -ing로 '멈추지 않는다'를 말해요.",
+              "exKo": "구토가 멈추지 않아요. 아무것도 삼키지 못해요."
+            },
+            {
+              "en": "When will the test results be ready?",
+              "say": "When will the test results be ready?",
+              "ipa": "/wen wɪl ðə test rɪˈzʌlts bi ˈredi/",
+              "pos": "표현",
+              "ko": "검사 결과는 언제 나오나요?",
+              "ex": "When will the test results be ready? Do I need to come back?",
+              "tip": "test results는 '검사 결과'. ready는 여기서 '나올 준비가 된'이라는 뜻이에요.",
+              "exKo": "검사 결과는 언제 나오나요? 다시 와야 하나요?"
+            },
+            {
+              "en": "Do I need to pay now or later?",
+              "say": "Do I need to pay now or later?",
+              "ipa": "/duː aɪ niːd tə peɪ naʊ ɔːr ˈleɪtər/",
+              "pos": "표현",
+              "ko": "지금 내야 하나요, 나중에 내나요?",
+              "ex": "Do I need to pay now or later? I can pay by card.",
+              "tip": "now or later를 붙이면 '지금 아니면 나중'을 묻는 한 문장이 돼요.",
+              "exKo": "지금 내야 하나요, 나중에 내나요? 카드로 낼 수 있어요."
+            },
+            {
+              "en": "Is she covered by my insurance?",
+              "say": "Is she covered by my insurance?",
+              "ipa": "/ɪz ʃiː ˈkʌvərd baɪ maɪ ɪnˈʃʊrəns/",
+              "pos": "표현",
+              "ko": "이 아이도 제 보험으로 진료되나요?",
+              "ex": "Is she covered by my insurance? She is my daughter.",
+              "tip": "be covered by insurance = '보험 적용을 받다'.",
+              "exKo": "이 아이도 제 보험으로 진료되나요? 제 딸이에요."
+            },
+            {
+              "en": "Can I take this medicine with food?",
+              "say": "Can I take this medicine with food?",
+              "ipa": "/kæn aɪ teɪk ðɪs ˈmedɪsɪn wɪð fuːd/",
+              "pos": "표현",
+              "ko": "이 약은 음식과 같이 먹어도 되나요?",
+              "ex": "Can I take this medicine with food? I have a weak stomach.",
+              "tip": "medicine은 '메디슨'에 가깝게. with food = '음식과 함께'.",
+              "exKo": "이 약은 음식과 같이 먹어도 되나요? 저는 속이 약해서요."
+            },
+            {
+              "en": "How many times a day should I take this?",
+              "say": "How many times a day should I take this?",
+              "ipa": "/haʊ ˈmeni taɪmz ə deɪ ʃʊd aɪ teɪk ðɪs/",
+              "pos": "표현",
+              "ko": "이 약은 하루에 몇 번 먹어야 하나요?",
+              "ex": "How many times a day should I take this? The label is hard to read.",
+              "tip": "times a day = '하루에 ~번'. 하루 세 번은 three times a day.",
+              "exKo": "이 약은 하루에 몇 번 먹어야 하나요? 설명서를 읽기 어려워요."
+            },
+            {
+              "en": "Is it contagious?",
+              "say": "Is it contagious?",
+              "ipa": "/ɪz ɪt kənˈteɪdʒəs/",
+              "pos": "표현",
+              "ko": "이거 전염되나요?",
+              "ex": "Is it contagious? Should my son stay home from school?",
+              "tip": "contagious는 '컨테이저스'. 전염성이 있다는 뜻이에요.",
+              "exKo": "이거 전염되나요? 아들이 학교를 쉬어야 할까요?"
+            },
+            {
+              "en": "Please let my family know.",
+              "say": "Please let my family know.",
+              "ipa": "/pliːz let maɪ ˈfæməli noʊ/",
+              "pos": "표현",
+              "ko": "가족에게 알려 주세요",
+              "ex": "Please let my family know. My wife's number is on my phone.",
+              "tip": "let someone know = '~에게 알리다'. Please를 앞에 두면 급할 때 빨라요.",
+              "exKo": "가족에게 알려 주세요. 아내 번호는 제 휴대폰에 있어요."
+            }
+          ]
         }
       ],
-      "dayCount": 3,
-      "itemCount": 33
+      "dayCount": 4,
+      "itemCount": 45
     }
   ]
 }
