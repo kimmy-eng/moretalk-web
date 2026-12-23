@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""매일 아침 갱신되는 모어톡 미니노트 주제 세트(01~08)를 공용 JSON으로 내보낸다.
+"""매일 아침 갱신되는 모어톡 미니노트 주제 세트(01·02·03·04·05·08 6개)를 공용 JSON으로 내보낸다.
 
 - 원본:  study/index.html 안의 SETS 배열 + DAILY_LATEST
          (매일 08:30 예약 작업이 이 두 곳에 새 회차(Day)를 누적한다)
@@ -64,7 +64,7 @@ def main() -> None:
         "generatedAt": datetime.now(KST).strftime("%Y-%m-%d"),
         "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
         "note": (
-            "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01~08) 공용 원본. "
+            "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01·02·03·04·05·08 6개) 공용 원본. "
             "수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. "
             "성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다."
         ),
