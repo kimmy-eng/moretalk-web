@@ -1,11 +1,11 @@
 {
   "schema": "moretalk.daily-topics.v1",
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
   "note": "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01·02·03·04·05·08 6개) 공용 원본. 수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. 성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다.",
   "dailyLatest": {
-    "setId": "hospital",
-    "day": 4
+    "setId": "news-kr",
+    "day": 5
   },
   "sets": [
     {
@@ -2448,10 +2448,137 @@
               "tip": "intangible(만질 수 없는)의 반대는 tangible. heritage는 '유산'."
             }
           ]
+        },
+        {
+          "label": "Day 5",
+          "name": "실전",
+          "note": "경제·금융 헤드라인",
+          "items": [
+            {
+              "en": "central bank",
+              "say": "central bank",
+              "ipa": "/ˈsentrəl bæŋk/",
+              "pos": "명사",
+              "ko": "중앙은행",
+              "ex": "The union warned that moving the central bank to Sejong could hurt its independence.",
+              "exKo": "노조는 중앙은행을 세종으로 옮기면 독립성이 훼손될 수 있다고 경고했어요.",
+              "tip": "한국의 중앙은행은 the Bank of Korea(BOK). central bank independence는 '중앙은행 독립성'이에요."
+            },
+            {
+              "en": "relocation",
+              "say": "relocation",
+              "ipa": "/ˌriːloʊˈkeɪʃn/",
+              "pos": "명사",
+              "ko": "이전, 이주",
+              "ex": "The government unveiled a relocation plan for 174 public institutions.",
+              "exKo": "정부는 174개 공공기관 이전 계획을 발표했어요.",
+              "tip": "동사는 relocate(옮기다, 이전하다). 강세는 -ca-에 둬요."
+            },
+            {
+              "en": "general strike",
+              "say": "general strike",
+              "ipa": "/ˈdʒenrəl straɪk/",
+              "pos": "명사",
+              "ko": "총파업",
+              "ex": "The Bank of Korea union said it would begin procedures for a general strike.",
+              "exKo": "한국은행 노조는 총파업 절차에 들어가겠다고 밝혔어요.",
+              "tip": "전체 노동자가 함께하는 파업. 파업 중은 on strike, 개별 파업은 a walkout이에요."
+            },
+            {
+              "en": "rate hike",
+              "say": "rate hike",
+              "ipa": "/ˈreɪt haɪk/",
+              "pos": "명사",
+              "ko": "금리 인상",
+              "ex": "The Fed delivered a quarter-point rate hike and warned that more are coming.",
+              "exKo": "미국 연준은 0.25%포인트 금리 인상을 단행하고 추가 인상을 예고했어요.",
+              "tip": "반대로 금리를 내리는 건 a rate cut. hike는 '인상, 올리기'예요."
+            },
+            {
+              "en": "fiscal deficit",
+              "say": "fiscal deficit",
+              "ipa": "/ˈfɪskl ˈdefɪsɪt/",
+              "pos": "명사",
+              "ko": "재정적자",
+              "ex": "Korea's fiscal deficit shrank to an eight-year low in the January-October period.",
+              "exKo": "우리나라 재정적자는 1~10월 기간에 8년 만에 가장 작아졌어요.",
+              "tip": "fiscal은 '재정의'. 반대말은 a fiscal surplus(재정흑자). 강세는 fis-에 둬요."
+            },
+            {
+              "en": "current account surplus",
+              "say": "current account surplus",
+              "ipa": "/ˈkɜːrənt əˈkaʊnt ˈsɜːrpləs/",
+              "pos": "명사",
+              "ko": "경상수지 흑자",
+              "ex": "Korea's current account surplus could reach a record $500 billion this year.",
+              "exKo": "올해 우리나라 경상수지 흑자가 사상 최대인 5,000억 달러에 이를 수 있어요.",
+              "tip": "상품·서비스 수지와 배당을 모두 합친 결산. 반대는 a current account deficit이에요."
+            },
+            {
+              "en": "job creation",
+              "say": "job creation",
+              "ipa": "/ˈdʒɑːb kriˈeɪʃn/",
+              "pos": "명사",
+              "ko": "일자리 창출",
+              "ex": "Job creation is at the heart of the government's $38 billion livelihood policy.",
+              "exKo": "일자리 창출이 정부의 380억 달러 생활 안정 대책의 핵심이에요.",
+              "tip": "create jobs라고도 해요. '~의 핵심이다'는 be at the heart of ~예요."
+            },
+            {
+              "en": "tax evasion",
+              "say": "tax evasion",
+              "ipa": "/ˈtæks ɪˈveɪʒn/",
+              "pos": "명사",
+              "ko": "탈세",
+              "ex": "The tax agency launched an investigation into 35 companies suspected of offshore tax evasion.",
+              "exKo": "국세청은 해외 탈세 혐의가 있는 35개 기업에 대한 조사에 착수했어요.",
+              "tip": "evade(피하다)에서 온 말. 탈세자는 a tax evader, 조사 착수는 launch a probe예요."
+            },
+            {
+              "en": "unveil",
+              "say": "unveil",
+              "ipa": "/ʌnˈveɪl/",
+              "pos": "동사",
+              "ko": "발표하다, 공개하다",
+              "ex": "The government unveiled a plan to move 174 public institutions outside the capital region.",
+              "exKo": "정부는 174개 공공기관을 수도권 밖으로 옮기는 계획을 발표했어요.",
+              "tip": "원래 '베일을 벗기다'. 새 정책·계획을 처음 내놓을 때 뉴스에서 가장 많이 쓰는 동사예요."
+            },
+            {
+              "en": "tumble",
+              "say": "tumble",
+              "ipa": "/ˈtʌmbl/",
+              "pos": "동사",
+              "ko": "급락하다, 폭락하다",
+              "ex": "The Dow tumbled 1.6 percent, wiping out all of its gains for 2026.",
+              "exKo": "다우지수가 1.6% 급락하며 올해 상승분을 모두 반납했어요.",
+              "tip": "원래 '넘어지다'. 주가·환율이 크게 떨어질 때 쓰고, 반대는 surge(급등하다)예요."
+            },
+            {
+              "en": "slated",
+              "say": "slated",
+              "ipa": "/ˈsleɪtɪd/",
+              "pos": "형용사",
+              "ko": "예정된",
+              "ex": "The Bank of Korea is slated to move to Sejong in the second half of 2027.",
+              "exKo": "한국은행은 2027년 하반기 세종으로 이전할 예정이에요.",
+              "tip": "be slated to + 동사 = ~할 예정이다. be scheduled to와 바꿔 쓸 수 있어요."
+            },
+            {
+              "en": "gross domestic product",
+              "say": "gross domestic product",
+              "ipa": "/ɡroʊs dəˈmestɪk ˈprɑːdʌkt/",
+              "pos": "명사",
+              "ko": "국내총생산(GDP)",
+              "ex": "Korea's nominal gross domestic product grew 29.7 percent in the third quarter.",
+              "exKo": "우리나라 3분기 명목 국내총생산은 29.7% 늘었어요.",
+              "tip": "줄임말은 GDP. 물가 변동을 반영한 것이 nominal GDP(명목), 뺀 것이 real GDP(실질)예요."
+            }
+          ]
         }
       ],
-      "dayCount": 4,
-      "itemCount": 44
+      "dayCount": 5,
+      "itemCount": 56
     },
     {
       "id": "hospital",
