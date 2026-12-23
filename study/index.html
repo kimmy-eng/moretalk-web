@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="모어톡 미니노트">
-<meta name="description" content="모어톡 미니노트 — 모어톡 수강생 무료 학습 프로그램. 55개 세트 · 241개 회차 · 표현 2303개. 뉴스·일상 주제 8개와 모어톡 자체 교재 47종을 원어민 발음으로 듣고 따라 말하고, 1분 테스트로 오늘의 스탬프를 받아요.">
+<meta name="description" content="모어톡 미니노트 — 모어톡 수강생 무료 학습 프로그램. 주제 6개 · 표현 268개. 여행·긴급, 비즈니스·뉴스, 일상·회화 6개 주제를 원어민 발음으로 듣고 따라 말하고, 1분 테스트로 오늘의 스탬프를 받아요.">
 <title>모어톡 미니노트 — 5분 예습·복습 단어장 | More Talk</title>
 <style>
   *{box-sizing:border-box}
@@ -452,9 +452,9 @@
   .set-summary{font-size:12.5px; font-weight:800; color:var(--muted); margin:-2px 0 11px}
   .set-summary b{color:var(--orange); font-weight:900; font-size:13px}
   .set-filters{display:flex; flex-wrap:wrap; gap:7px; padding:2px 0 12px}
-  #setGroups{padding-bottom:8px}
-  #setFilters{padding-top:0}
-  #setFilters .f-chip{font-size:12px; background:var(--bg)}
+  #setFilters{padding-top:0; flex-wrap:nowrap; overflow-x:auto; gap:6px; scrollbar-width:none}
+  #setFilters::-webkit-scrollbar{display:none}
+  #setFilters .f-chip{font-size:12px; padding:0 11px; gap:5px}
   #setFilters .f-chip.on{background:var(--ink); border-color:var(--ink); color:#fff}
   #setFilters .f-chip.on .fn{color:#FFC49A}
   .f-chip{
@@ -723,7 +723,7 @@
           <h1>어떤 표현을<br>입에 붙여볼까요?</h1>
           <p class="home-note">수업 전에 미리 듣고, 수업 뒤에 다시 들으며 <b class="pp">예습·복습</b>하는 단어장이에요. 주제와 교재마다 회차로 나눴어요. 듣고 → 따라 말하고 → <b>1분 테스트</b>. 한 회차 <b>5~10분</b>이면 오늘의 스탬프 완성!</p>
 
-          <p class="set-summary" id="setSummary">세트 <b>55개</b> · 표현 <b>2303개</b></p>
+          <p class="set-summary" id="setSummary">주제 <b>6개</b> · 표현 <b>268개</b></p>
           <div class="set-filters" id="setGroups" role="group" aria-label="교재 구분 선택"></div>
           <div class="set-filters" id="setFilters" role="group" aria-label="세트 분류 선택"></div>
           <div class="set-grid" id="setList"></div>
@@ -9742,20 +9742,18 @@
     s.items = s.days.reduce(function (acc, d) { return acc.concat(d.items); }, []);
   });
 
-  /* 홈 필터 — 1단 구분(전체·뉴스·일상·자체 교재) + 2단 분류 */
-  var GROUPS = [
-    { "id": "all", "label": "전체" },
-    { "id": "news", "label": "뉴스 · 일상" },
-    { "id": "book", "label": "자체 교재" }
+  /* 홈 필터 — 공개 홈에는 6개 주제만 보여준다 (여행·긴급 2 · 비즈니스·뉴스 2 · 일상·회화 2)
+       · SETS 배열에는 자체 교재 47종(bk-*)과 06 동사·07 주니어(basic)까지 그대로 남아 있고
+         ?set=·?article= 딥링크로 언제든 열린다. 홈 타일과 필터에서만 뺀다. */
+  var HOME_SET_IDS = ["travel", "business", "smalltalk", "phrasal", "news-kr", "hospital"];
+  var HOME_CATS = [
+    { id: "travel", label: "여행·긴급" },
+    { id: "work", label: "비즈니스·뉴스" },
+    { id: "daily", label: "일상·회화" }
   ];
-  var CAT_NAMES = {
-    travel: "여행·긴급", work: "비즈니스·뉴스", daily: "일상·회화", basic: "문법·기초",
-    story: "스토리북", comic: "코믹북", adult: "성인 스토리", life: "생활영어", biz: "비즈니스·시험"
-  };
-  var CAT_ORDER = {
-    news: ["travel", "work", "daily", "basic"],
-    book: ["story", "comic", "adult", "life", "biz"]
-  };
+  function homeSets() {
+    return SETS.filter(function (s) { return HOME_SET_IDS.indexOf(s.id) !== -1; });
+  }
 
   /* ============================================================
      STORE — localStorage (서버 연동 시 이 블록만 교체)
@@ -10144,48 +10142,36 @@
      Home
      ============================================================ */
   function renderFilters() {
-    /* 1단 — 구분 알약 (전체 · 뉴스 · 일상 · 자체 교재) */
-    var gcount = { all: SETS.length };
-    SETS.forEach(function (s) { gcount[s.grp] = (gcount[s.grp] || 0) + 1; });
-    $("#setGroups").innerHTML = GROUPS.map(function (g) {
-      var on = state.grp === g.id;
-      return '<button class="f-chip g' + (on ? " on" : "") + '" data-grp="' + g.id +
-        '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + esc(g.label + " 세트만 보기") + '">' +
-        esc(g.label) + '<span class="fn">' + (gcount[g.id] || 0) + "</span></button>";
-    }).join("");
-
-    /* 2단 — 고른 구분 안의 분류. '전체'에서는 숨긴다 */
-    var box = $("#setFilters");
-    if (state.grp === "all") { box.innerHTML = ""; box.hidden = true; return; }
-    box.hidden = false;
-    var pool = SETS.filter(inGroup);
+    /* 홈 필터 — 한 줄: 전체 6 | 여행·긴급 2 | 비즈니스·뉴스 2 | 일상·회화 2 */
+    var pool = homeSets();
     var counts = {};
     pool.forEach(function (s) { counts[s.cat] = (counts[s.cat] || 0) + 1; });
     var cats = [{ id: "all", label: "전체", n: pool.length }];
-    (CAT_ORDER[state.grp] || Object.keys(counts)).forEach(function (id) {
-      if (counts[id]) cats.push({ id: id, label: CAT_NAMES[id] || id, n: counts[id] });
+    HOME_CATS.forEach(function (c) {
+      if (counts[c.id]) cats.push({ id: c.id, label: c.label, n: counts[c.id] });
     });
+    $("#setGroups").innerHTML = "";
+    $("#setGroups").hidden = true;
+    var box = $("#setFilters");
+    box.hidden = false;
     box.innerHTML = cats.map(function (c) {
       var on = state.filter === c.id;
       return '<button class="f-chip' + (on ? " on" : "") + '" data-cat="' + c.id +
-        '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + esc(c.label + " 세트만 보기") + '">' +
+        '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + esc(c.label + " 주제만 보기") + '">' +
         esc(c.label) + '<span class="fn">' + c.n + "</span></button>";
     }).join("");
   }
 
-  function inGroup(s) { return state.grp === "all" || s.grp === state.grp; }
   function visibleSets() {
-    return SETS.filter(function (s) {
-      return inGroup(s) && (state.filter === "all" || s.cat === state.filter);
+    return homeSets().filter(function (s) {
+      return state.filter === "all" || s.cat === state.filter;
     });
   }
 
   function updateHomeSummary() {
     var shown = visibleSets();
     var items = shown.reduce(function (n, s) { return n + s.items.length; }, 0);
-    var isBook = state.grp === "book";
-    $("#setSummary").innerHTML = (isBook ? "교재" : "주제") + " <b>" + shown.length +
-      (isBook ? "종" : "개") + "</b> · 표현 <b>" + items + "개</b>";
+    $("#setSummary").innerHTML = "주제 <b>" + shown.length + "개</b> · 표현 <b>" + items + "개</b>";
   }
 
   function renderHome() {
