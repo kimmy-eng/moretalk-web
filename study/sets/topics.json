@@ -1,10 +1,10 @@
 {
   "schema": "moretalk.daily-topics.v1",
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
   "note": "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01·02·03·04·05·08 6개) 공용 원본. 수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. 성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다.",
   "dailyLatest": {
-    "setId": "business",
+    "setId": "phrasal",
     "day": 5
   },
   "sets": [
@@ -2092,10 +2092,137 @@
               "tip": "move on from + 대상: 그 일을 정리하고 다음 단계로 간다는 뜻이에요."
             }
           ]
+        },
+        {
+          "label": "Day 5",
+          "name": "실전",
+          "note": "뉴스 속 필수 구동사 12",
+          "items": [
+            {
+              "en": "crack down on",
+              "say": "crack down on",
+              "ipa": "/kræk daʊn ɑːn/",
+              "pos": "구동사",
+              "ko": "단속하다, 강력히 규제하다",
+              "ex": "The city unveiled a new plan to crack down on antisocial behavior.",
+              "exKo": "시가 반사회적 행동을 단속하는 새 계획을 발표했어요.",
+              "tip": "crack + down + on 이어서 읽고, 단속 대상 앞에 꼭 on을 붙여요."
+            },
+            {
+              "en": "roll out",
+              "say": "roll out",
+              "ipa": "/roʊl aʊt/",
+              "pos": "구동사",
+              "ko": "(제도·서비스를) 단계적으로 도입·출시하다",
+              "ex": "New facial recognition cameras will be rolled out across public transit.",
+              "exKo": "새 안면인식 카메라가 대중교통 전반에 단계적으로 도입될 예정이에요.",
+              "tip": "신제품·정책 출시 뉴스에서 정말 자주 쓰는 표현이에요."
+            },
+            {
+              "en": "clamp down on",
+              "say": "clamp down on",
+              "ipa": "/klæmp daʊn ɑːn/",
+              "pos": "구동사",
+              "ko": "엄단하다, 단속을 강화하다",
+              "ex": "Police plan to clamp down on illegal beach parties this holiday.",
+              "exKo": "경찰이 이번 연휴 불법 해변 파티 단속을 강화할 계획이에요.",
+              "tip": "crack down on보다 조이는 느낌이 조금 더 강한 표현이에요."
+            },
+            {
+              "en": "ramp up",
+              "say": "ramp up",
+              "ipa": "/ræmp ʌp/",
+              "pos": "구동사",
+              "ko": "(순찰·생산 등을) 크게 늘리다, 강화하다",
+              "ex": "Officers are ramping up patrols during the busy holiday weekend.",
+              "exKo": "경찰들이 붐비는 연휴 주말 동안 순찰을 크게 늘리고 있어요.",
+              "tip": "속도나 규모를 끌어올릴 때 ramp up + 명사 형태로 써요."
+            },
+            {
+              "en": "clean up",
+              "say": "clean up",
+              "ipa": "/kliːn ʌp/",
+              "pos": "구동사",
+              "ko": "치우다, 정리하다, 정화하다",
+              "ex": "Volunteers gathered early in the morning to clean up the park.",
+              "exKo": "자원봉사자들이 공원을 치우려고 아침 일찍 모였어요.",
+              "tip": "동네 쓰레기 정리부터 분위기 쇄신까지 두루 쓰여요."
+            },
+            {
+              "en": "back down",
+              "say": "back down",
+              "ipa": "/bæk daʊn/",
+              "pos": "구동사",
+              "ko": "물러서다, 입장을 철회하다",
+              "ex": "Ministers were accused of backing down on the promised reform.",
+              "exKo": "장관들이 약속했던 개혁에서 물러섰다는 비판을 받았어요.",
+              "tip": "논쟁·압박 속에서 한 발 빼고 포기하는 뉘앙스예요."
+            },
+            {
+              "en": "look into",
+              "say": "look into",
+              "ipa": "/lʊk ˈɪntuː/",
+              "pos": "구동사",
+              "ko": "조사하다, 검토하다",
+              "ex": "The ministry said it will look into new policy support measures.",
+              "exKo": "부처는 새로운 정책 지원 방안을 검토하겠다고 밝혔어요.",
+              "tip": "check보다 진지하게 내용을 들여다보며 조사한다는 뜻이에요."
+            },
+            {
+              "en": "carry out",
+              "say": "carry out",
+              "ipa": "/ˈkæri aʊt/",
+              "pos": "구동사",
+              "ko": "실행하다, 수행하다",
+              "ex": "Two companies were chosen to carry out the recycling project.",
+              "exKo": "두 기업이 재활용 프로젝트를 수행하도록 선정됐어요.",
+              "tip": "carry out a plan / project / survey 조합이 뉴스 단골이에요."
+            },
+            {
+              "en": "cut down on",
+              "say": "cut down on",
+              "ipa": "/kʌt daʊn ɑːn/",
+              "pos": "구동사",
+              "ko": "(~을) 줄이다",
+              "ex": "Several global firms are looking to cut down on AI token spending.",
+              "exKo": "여러 글로벌 기업이 AI 토큰 지출을 줄이려 하고 있어요.",
+              "tip": "커피·지출·실수처럼 양을 줄일 때 바로 쓸 수 있어요."
+            },
+            {
+              "en": "fork out",
+              "say": "fork out",
+              "ipa": "/fɔːrk aʊt/",
+              "pos": "구동사",
+              "ko": "(큰돈을) 어쩔 수 없이·선뜻 내다",
+              "ex": "The local council had to fork out extra funds for holiday cleanup.",
+              "exKo": "지역 의회는 연휴 청소 비용으로 추가 예산을 내야 했어요.",
+              "tip": "아깝거나 부담스러운 비용을 지출할 때 쓰는 구어·뉴스 표현이에요."
+            },
+            {
+              "en": "stay away",
+              "say": "stay away",
+              "ipa": "/steɪ əˈweɪ/",
+              "pos": "구동사",
+              "ko": "가까이 가지 않다, 피하다",
+              "ex": "Local officials warned partygoers to stay away from the beach.",
+              "exKo": "지역 관계자들은 파티객들에게 해변을 피하라고 경고했어요.",
+              "tip": "stay away from + 장소·사람으로 '멀리하다'를 말해요."
+            },
+            {
+              "en": "drag down",
+              "say": "drag down",
+              "ipa": "/dræɡ daʊn/",
+              "pos": "구동사",
+              "ko": "(~을) 끌어내리다, 악화시키다",
+              "ex": "Weak sales continue to drag down the company's overall profit.",
+              "exKo": "부진한 매출이 회사 전체 이익을 계속 끌어내리고 있어요.",
+              "tip": "성과·점수·분위기를 아래로 처지게 만들 때 써요."
+            }
+          ]
         }
       ],
-      "dayCount": 4,
-      "itemCount": 45
+      "dayCount": 5,
+      "itemCount": 57
     },
     {
       "id": "news-kr",
