@@ -305,6 +305,49 @@
   .speaking{animation:pulseSpeak .9s ease-in-out infinite}
   @keyframes pulseSpeak{0%,100%{box-shadow:0 0 0 0 rgba(24,143,240,.35)}50%{box-shadow:0 0 0 7px rgba(24,143,240,0)}}
 
+  /* ---------- 💬 Short Dialogue (6줄 대화 · day.dialogue) ---------- */
+  .dlg-card{
+    margin-top:14px; background:#fff; border:1px solid var(--line); border-radius:20px;
+    padding:14px 14px 10px; box-shadow:0 2px 6px rgba(16,35,60,.045);
+  }
+  .dlg-hd{display:flex; align-items:center; gap:9px; margin-bottom:10px}
+  .dlg-hd .dlg-ic{
+    flex:none; width:32px; height:32px; border-radius:10px; display:grid; place-items:center;
+    background:var(--blue-soft); font-size:16px;
+  }
+  .dlg-hd b{display:block; font-size:15.5px; font-weight:900; letter-spacing:-.01em; color:var(--ink)}
+  .dlg-hd small{display:block; font-size:11px; font-weight:700; color:var(--muted); margin-top:1px; line-height:1.35}
+  .dlg-hd .dlg-all{
+    margin-left:auto; flex:none; min-height:40px; padding:0 11px; border-radius:12px;
+    background:var(--blue-soft); color:var(--blue2); border:1px solid #CDE5FF;
+    font-size:11.5px; font-weight:800; white-space:nowrap;
+  }
+  .dlg-hd .dlg-all:active{background:#DCEBFF}
+  .dlg-lines{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px}
+  .dlg-ln{display:flex; align-items:flex-start; gap:8px; padding:8px 4px 8px 8px; border-radius:14px; background:#F8FAFD}
+  .dlg-ln.b{background:#F3F9F6}
+  .dlg-ln .who{
+    flex:none; width:24px; height:24px; border-radius:8px; display:grid; place-items:center;
+    font-size:11.5px; font-weight:900; color:#fff; background:var(--blue2); margin-top:1px;
+  }
+  .dlg-ln.b .who{background:var(--mint2)}
+  .dlg-tx{flex:1 1 auto; min-width:0}
+  .dlg-en{
+    font-size:15px; font-weight:800; color:var(--ink); line-height:1.4; letter-spacing:-.01em;
+    overflow-wrap:anywhere; transition:filter .2s, opacity .2s;
+  }
+  .dlg-ko{
+    font-size:12.5px; font-weight:700; color:#4B5B73; line-height:1.5; margin-top:2px;
+    transition:filter .2s, opacity .2s;
+  }
+  .dlg-ln.masked .dlg-ko{filter:blur(6px); opacity:.5; user-select:none}
+  .dlg-ln.enmasked .dlg-en{filter:blur(6px); opacity:.45; user-select:none}
+  .dlg-spk{
+    flex:none; width:40px; height:40px; margin:-3px -2px 0 0; border-radius:10px;
+    display:grid; place-items:center; font-size:14px; color:var(--blue2); background:transparent;
+  }
+  .dlg-spk:active{background:#E9F0FA}
+
   /* ---------- Bottom bar ---------- */
   .bottombar{
     flex:none; background:rgba(255,255,255,.97); backdrop-filter:blur(12px);
@@ -805,6 +848,7 @@
           <p class="speech-note" id="speechNote" hidden></p>
 
           <div class="cards" id="cardList"></div>
+          <div class="dlg-card" id="dialogueCard" hidden aria-label="Short Dialogue 6줄 대화"></div>
           <section class="kit" id="lessonKit" hidden aria-label="기사 수업 키트"></section>
         </div>
       </div>
@@ -4211,7 +4255,7 @@
   ];
 
   /* ============================================================
-     DATA 2 — 모어톡 자체 교재 세트 (교재 66종 · 3295개 표현)
+     DATA 2 — 모어톡 자체 교재 세트 (교재 66종 · 3395개 표현)
      소스: work/study_sets/extract.py (교재 원본 content.py·build.py·deck.html·exam.html)
      ============================================================ */
   var BOOK_SETS = [
@@ -5344,171 +5388,591 @@
         ]}
       ]
     },
-    {
+        {
       "id": "bk-life1",
       "grp": "book",
       "cat": "life",
       "icon": "🌱",
       "soft": "var(--mint-soft)",
-      "tag": "생활영어 Lv.1 — 왕초보 10유닛",
-      "title": "생활영어 Lv.1 — 왕초보 10유닛",
+      "tag": "생활영어 Lv.1 — 왕초보 20유닛",
+      "title": "생활영어 Lv.1 — 왕초보 20유닛",
       "short": "생활영어 Lv.1",
-      "sub": "왕초보 10유닛 · 유닛별 핵심 표현",
+      "sub": "왕초보 20유닛 · 유닛별 핵심 표현 5 + 6줄 대화",
       "time": "5분",
       "days": [
-        {"label": "Unit 1", "name": "인사 & 안부 묻기", "note": "핵심 표현", "items": [
+        {"label": "Unit 1", "name": "인사 & 안부 묻기", "note": "Greetings & Catching Up · 핵심 표현 5", "items": [
           {"en": "How’s it going?", "ipa": "", "pos": "표현", "ko": "어떻게 지내요? (가벼운 인사)", "ex": "Hey, Jenny. How’s it going?", "tip": "비슷한 말: How are you? · How have you been?"},
           {"en": "long time no see", "ipa": "", "pos": "표현", "ko": "오랜만이에요 (만났을 때)", "ex": "Long time no see! How have you been?", "tip": "비슷한 말: It’s been a while."},
           {"en": "I’m good, thanks.", "say": "I’m good, thanks", "ipa": "", "pos": "표현", "ko": "잘 지내요, 고마워요", "ex": "“How are you?” “I’m good, thanks. And you?”", "tip": ""},
           {"en": "run into + someone", "say": "run into Jenny", "ipa": "", "pos": "표현", "ko": "우연히 만나다", "ex": "I ran into my old teacher at the market.", "tip": "비슷한 말: bump into · come across"},
           {"en": "catch up with + someone", "say": "catch up with Jenny", "ipa": "", "pos": "표현", "ko": "밀린 이야기를 나누다", "ex": "Let’s catch up with Jenny over coffee.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, Jenny! Long time no see.", "ko": "안녕하세요, 제니! 오랜만이에요."},
+          {"speaker": "B", "en": "Oh, hi! How’s it going?", "ko": "어머, 안녕하세요! 잘 지내요?"},
+          {"speaker": "A", "en": "I’m good, thanks. I ran into your brother last week.", "ko": "잘 지내요, 고마워요. 지난주에 남동생분을 우연히 만났어요."},
+          {"speaker": "B", "en": "Really? He didn’t tell me. Let’s catch up over coffee.", "ko": "정말요? 남동생이 제게 말하지 않았어요. 커피 마시면서 밀린 이야기를 나눠요."},
+          {"speaker": "A", "en": "Sounds good. How about Saturday morning?", "ko": "좋아요. 토요일 아침은 어때요?"},
+          {"speaker": "B", "en": "Perfect. See you then.", "ko": "완벽해요. 그때 뵐게요."}
         ]},
-        {"label": "Unit 2", "name": "자기소개 & 일상 루틴", "note": "핵심 표현", "items": [
+        {"label": "Unit 2", "name": "자기소개 & 일상 루틴", "note": "Talking About Myself & Daily Routine · 핵심 표현 5", "items": [
           {"en": "I’m a + job", "say": "I’m a nurse", "ipa": "", "pos": "표현", "ko": "저는 ~예요 (직업 말하기)", "ex": "I’m a nurse. I work at a small hospital.", "tip": "비슷한 말: I work as + job"},
           {"en": "wake up at + time", "say": "wake up at six", "ipa": "", "pos": "표현", "ko": "잠에서 깨다", "ex": "I wake up at six every morning.", "tip": "비슷한 말: get up at + time"},
           {"en": "get dressed", "ipa": "", "pos": "표현", "ko": "옷을 입다", "ex": "I get dressed after breakfast.", "tip": ""},
           {"en": "have breakfast", "ipa": "", "pos": "표현", "ko": "아침을 먹다", "ex": "I have breakfast with my family.", "tip": "비슷한 말: eat breakfast"},
           {"en": "on weekends", "ipa": "", "pos": "표현", "ko": "주말에는", "ex": "On weekends, I sleep until nine.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, I’m Mina. Nice to meet you.", "ko": "안녕하세요, 저는 미나예요. 만나서 반가워요."},
+          {"speaker": "B", "en": "Nice to meet you too. What do you do?", "ko": "저도 만나서 반가워요. 무슨 일을 하세요?"},
+          {"speaker": "A", "en": "I’m a nurse. I work at a small hospital.", "ko": "저는 간호사예요. 작은 병원에서 일해요."},
+          {"speaker": "B", "en": "That’s a busy job. What time do you wake up?", "ko": "바쁜 일이네요. 몇 시에 일어나세요?"},
+          {"speaker": "A", "en": "Around six. Then I get dressed, have breakfast, and go to work.", "ko": "6시쯤 일어나요. 그리고 옷을 입고 아침을 먹고 출근해요."},
+          {"speaker": "B", "en": "Do you sleep in on weekends?", "ko": "주말에는 늦잠을 주무세요?"}
         ]},
-        {"label": "Unit 3", "name": "날씨 묻고 답하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 3", "name": "날씨 묻고 답하기", "note": "How’s the Weather Today? · 핵심 표현 5", "items": [
           {"en": "How’s the weather in + place?", "say": "How’s the weather in Busan?", "ipa": "", "pos": "표현", "ko": "날씨가 어때요?", "ex": "How’s the weather in Busan today?", "tip": "비슷한 말: What’s the weather like in + place?"},
           {"en": "It’s cold today.", "say": "It’s cold today", "ipa": "", "pos": "표현", "ko": "오늘 추워요", "ex": "It’s cold today. Wear a warm coat.", "tip": "비슷한 말: It’s chilly today."},
           {"en": "It’s raining.", "say": "It’s raining", "ipa": "", "pos": "표현", "ko": "비가 와요 (지금)", "ex": "It’s raining, so I’m staying home.", "tip": "비슷한 말: It’s rainy. · It’s pouring."},
           {"en": "take an umbrella", "ipa": "", "pos": "표현", "ko": "우산을 챙기다", "ex": "Take an umbrella with you.", "tip": ""},
           {"en": "weather forecast", "ipa": "/ˈweðər ˈfɔːrkæst/", "pos": "표현", "ko": "일기예보", "ex": "The weather forecast says rain in the afternoon.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Good morning. How’s the weather today?", "ko": "좋은 아침이에요. 오늘 날씨가 어때요?"},
+          {"speaker": "B", "en": "It’s cold and windy. Wear a warm coat.", "ko": "춥고 바람이 불어요. 따뜻한 코트를 입으세요."},
+          {"speaker": "A", "en": "Thanks. Is it going to rain?", "ko": "고마워요. 비가 올까요?"},
+          {"speaker": "B", "en": "Yes. The forecast says rain in the afternoon.", "ko": "네. 일기예보에서 오후에 비가 온다고 해요."},
+          {"speaker": "A", "en": "Then I’ll take an umbrella.", "ko": "그럼 우산을 챙길게요."},
+          {"speaker": "B", "en": "Good idea. See you later.", "ko": "좋은 생각이에요. 이따 봐요."}
         ]},
-        {"label": "Unit 4", "name": "시간 · 날짜 · 요일 묻기", "note": "핵심 표현", "items": [
+        {"label": "Unit 4", "name": "시간 · 날짜 · 요일 묻기", "note": "Asking the Time & Schedule · 핵심 표현 5", "items": [
           {"en": "What time is it?", "ipa": "", "pos": "표현", "ko": "지금 몇 시예요?", "ex": "Excuse me, what time is it?", "tip": "비슷한 말: Do you have the time?"},
           {"en": "It’s ten thirty.", "say": "It’s ten thirty", "ipa": "", "pos": "표현", "ko": "10시 30분이에요", "ex": "It’s ten thirty. Let’s go now.", "tip": "비슷한 말: It’s half past ten."},
           {"en": "What day is it today?", "ipa": "", "pos": "표현", "ko": "오늘 무슨 요일이에요?", "ex": "What day is it today? Is it Friday?", "tip": ""},
           {"en": "Are you free on + day?", "say": "Are you free on Friday?", "ipa": "", "pos": "표현", "ko": "~요일에 시간 있어요?", "ex": "Are you free on Friday?", "tip": "비슷한 말: Do you have time on + day?"},
           {"en": "be late", "ipa": "", "pos": "표현", "ko": "늦다", "ex": "Hurry up. We’re late for class.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Excuse me, what time is it?", "ko": "실례합니다, 지금 몇 시예요?"},
+          {"speaker": "B", "en": "It’s ten thirty.", "ko": "10시 30분이에요."},
+          {"speaker": "A", "en": "Thanks. What day is it today?", "ko": "고마워요. 오늘은 무슨 요일이에요?"},
+          {"speaker": "B", "en": "It’s Thursday.", "ko": "목요일이에요."},
+          {"speaker": "A", "en": "Are you free on Saturday?", "ko": "토요일에 시간 있어요?"},
+          {"speaker": "B", "en": "Yes. How about two o’clock? Don’t be late!", "ko": "네. 2시는 어때요? 늦지 마세요!"}
         ]},
-        {"label": "Unit 5", "name": "음식 · 먹기 & 좋아하는 것", "note": "핵심 표현", "items": [
+        {"label": "Unit 5", "name": "음식 · 먹기 & 좋아하는 것", "note": "Food, Meals & Favorites · 핵심 표현 5", "items": [
           {"en": "be into + noun", "say": "be into coffee", "ipa": "", "pos": "표현", "ko": "~에 빠져 있다 · 좋아하다", "ex": "I’m into spicy food these days.", "tip": "비슷한 말: really like · be crazy about"},
           {"en": "eat out", "ipa": "", "pos": "표현", "ko": "외식하다", "ex": "We eat out once a week.", "tip": "비슷한 말: dine out · grab a bite"},
           {"en": "skip breakfast", "ipa": "", "pos": "표현", "ko": "아침을 거르다", "ex": "I skip breakfast when I’m busy.", "tip": ""},
           {"en": "It’s delicious.", "say": "It’s delicious", "ipa": "/dɪˈlɪʃəs/", "pos": "표현", "ko": "맛있어요", "ex": "This soup is really delicious.", "tip": "비슷한 말: It’s tasty. · It’s so good."},
           {"en": "My favorite food is + food", "say": "My favorite food is pasta", "ipa": "/ˈfeɪvərɪt/", "pos": "표현", "ko": "제일 좋아하는 음식은 ~예요", "ex": "My favorite food is kimchi stew.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Are you into cooking?", "ko": "요리 좋아하세요?"},
+          {"speaker": "B", "en": "Not really. We eat out a lot.", "ko": "별로요. 저희는 외식을 자주 해요."},
+          {"speaker": "A", "en": "Me too. What’s your favorite food?", "ko": "저도요. 제일 좋아하는 음식은 뭐예요?"},
+          {"speaker": "B", "en": "My favorite food is kimchi stew. It’s delicious.", "ko": "제일 좋아하는 음식은 김치찌개예요. 정말 맛있어요."},
+          {"speaker": "A", "en": "Do you skip breakfast?", "ko": "아침을 거르시나요?"},
+          {"speaker": "B", "en": "Sometimes. I’m always busy in the morning.", "ko": "가끔요. 아침마다 늘 바빠요."}
         ]},
-        {"label": "Unit 6", "name": "카페 · 식당에서 주문하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 6", "name": "카페 · 식당에서 주문하기", "note": "Ordering at a Cafe & Restaurant · 핵심 표현 5", "items": [
           {"en": "I’d like + noun", "say": "I’d like coffee", "ipa": "", "pos": "표현", "ko": "~로 주세요 (주문할 때)", "ex": "I’d like an iced americano, please.", "tip": "비슷한 말: Could I get + noun?"},
           {"en": "For here / To go", "ipa": "", "pos": "표현", "ko": "매장에서 먹고 / 포장해서", "ex": "“For here or to go?” “To go, please.”", "tip": "비슷한 말: take out · take away (to go) · eat in (for here)"},
           {"en": "Can I have + noun?", "say": "Can I have coffee?", "ipa": "", "pos": "표현", "ko": "~ 주시겠어요?", "ex": "Can I have the menu, please?", "tip": ""},
           {"en": "How much is it?", "ipa": "", "pos": "표현", "ko": "얼마예요?", "ex": "How much is this sandwich?", "tip": ""},
           {"en": "the bill, please", "ipa": "", "pos": "표현", "ko": "계산서 주세요", "ex": "Excuse me, the bill, please.", "tip": "비슷한 말: the check, please (US)"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, what would you like?", "ko": "안녕하세요, 무엇을 드릴까요?"},
+          {"speaker": "B", "en": "I’d like an iced americano, please.", "ko": "아이스 아메리카노 한 잔 주세요."},
+          {"speaker": "A", "en": "For here or to go?", "ko": "매장에서 드세요, 포장해 가세요?"},
+          {"speaker": "B", "en": "To go, please. How much is it?", "ko": "포장해 갈게요. 얼마예요?"},
+          {"speaker": "A", "en": "It’s four thousand won.", "ko": "4천 원이에요."},
+          {"speaker": "B", "en": "Here you are. Thank you.", "ko": "여기 있어요. 감사합니다."}
         ]},
-        {"label": "Unit 7", "name": "사람 생김새 · 옷차림 묘사하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 7", "name": "사람 생김새 · 옷차림 묘사하기", "note": "Describing People & Looks · 핵심 표현 5", "items": [
           {"en": "look like + someone", "say": "look like Jenny", "ipa": "", "pos": "표현", "ko": "~처럼 생기다", "ex": "He looks like his father.", "tip": "비슷한 말: take after + someone"},
           {"en": "tall and thin", "ipa": "", "pos": "표현", "ko": "키가 크고 마른", "ex": "My sister is tall and thin.", "tip": ""},
           {"en": "have long hair", "ipa": "", "pos": "표현", "ko": "긴 머리를 하고 있다", "ex": "She has long black hair.", "tip": ""},
           {"en": "be wearing + clothes", "say": "be wearing a coat", "ipa": "/kloʊðz/", "pos": "표현", "ko": "입고 있다 (지금)", "ex": "He’s wearing a blue jacket.", "tip": "비슷한 말: have on + clothes"},
           {"en": "wear glasses", "ipa": "", "pos": "표현", "ko": "안경을 쓰다", "ex": "The man who wears glasses is my boss.", "tip": "비슷한 말: have glasses on"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Is that your brother?", "ko": "저분이 남동생분이세요?"},
+          {"speaker": "B", "en": "Yes. He’s the tall man in the blue jacket.", "ko": "네. 파란 재킷을 입은 키 큰 분이에요."},
+          {"speaker": "A", "en": "Oh, he looks like you.", "ko": "아, 정말 닮았네요."},
+          {"speaker": "B", "en": "Everyone says that. He wears glasses, but I don’t.", "ko": "다들 그래요. 남동생은 안경을 쓰지만 저는 안 써요."},
+          {"speaker": "A", "en": "And who is the woman next to him?", "ko": "그 옆의 여성분은 누구세요?"},
+          {"speaker": "B", "en": "My sister. She has long hair like our mother.", "ko": "여동생이에요. 어머니를 닮아 긴 머리를 하고 있어요."}
         ]},
-        {"label": "Unit 8", "name": "길 묻기 & 위치 말하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 8", "name": "길 묻기 & 위치 말하기", "note": "Asking Directions & Places · 핵심 표현 5", "items": [
           {"en": "Where is + place?", "say": "Where is Busan?", "ipa": "", "pos": "표현", "ko": "~이 어디예요?", "ex": "Excuse me, where is the bank?", "tip": "비슷한 말: How do I get to + place?"},
           {"en": "turn left", "ipa": "", "pos": "표현", "ko": "왼쪽으로 도세요", "ex": "Turn left at the corner.", "tip": "비슷한 말: make a left"},
           {"en": "go straight", "ipa": "/streɪt/", "pos": "표현", "ko": "쭉 가세요", "ex": "Go straight for two blocks.", "tip": "비슷한 말: keep going straight"},
           {"en": "on the corner", "ipa": "", "pos": "표현", "ko": "모퉁이에", "ex": "The cafe is on the corner.", "tip": ""},
           {"en": "next to + place", "say": "next to Busan", "ipa": "", "pos": "표현", "ko": "~옆에", "ex": "It’s next to the post office.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Excuse me, where is the bank?", "ko": "실례합니다, 은행이 어디예요?"},
+          {"speaker": "B", "en": "Go straight for two blocks, then turn left.", "ko": "두 블록 쭉 가셔서 왼쪽으로 도세요."},
+          {"speaker": "A", "en": "Turn left at the corner?", "ko": "모퉁이에서 왼쪽으로 도는 건가요?"},
+          {"speaker": "B", "en": "Yes. It’s next to the post office.", "ko": "네. 우체국 옆에 있어요."},
+          {"speaker": "A", "en": "Is it far from here?", "ko": "여기서 먼가요?"},
+          {"speaker": "B", "en": "No, about five minutes on foot.", "ko": "아니요, 걸어서 5분쯤 걸려요."}
         ]},
-        {"label": "Unit 9", "name": "기분 · 컨디션 · 아플 때", "note": "핵심 표현", "items": [
+        {"label": "Unit 9", "name": "기분 · 컨디션 · 아플 때", "note": "Feelings & Not Feeling Well · 핵심 표현 5", "items": [
           {"en": "catch a cold", "ipa": "", "pos": "표현", "ko": "감기에 걸리다", "ex": "I caught a cold last week.", "tip": "비슷한 말: get a cold"},
           {"en": "have a headache", "ipa": "/ˈhedeɪk/", "pos": "표현", "ko": "머리가 아프다", "ex": "I have a headache today.", "tip": ""},
           {"en": "feel tired", "ipa": "", "pos": "표현", "ko": "피곤하다", "ex": "I feel tired after work.", "tip": "비슷한 말: be worn out · be exhausted"},
           {"en": "take medicine", "ipa": "/ˈmedɪsn/", "pos": "표현", "ko": "약을 먹다", "ex": "Take this medicine after a meal.", "tip": ""},
           {"en": "feel better", "ipa": "", "pos": "표현", "ko": "나아지다 · 기분이 좋아지다", "ex": "I feel better now, thank you.", "tip": "비슷한 말: get better"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "You look tired today. Are you okay?", "ko": "오늘 피곤해 보여요. 괜찮으세요?"},
+          {"speaker": "B", "en": "Not really. I have a headache.", "ko": "별로요. 머리가 아파요."},
+          {"speaker": "A", "en": "Did you catch a cold?", "ko": "감기에 걸리셨어요?"},
+          {"speaker": "B", "en": "Maybe. I feel cold, too.", "ko": "그런 것 같아요. 춥기도 해요."},
+          {"speaker": "A", "en": "Go home and take some medicine.", "ko": "집에 가서 약을 드세요."},
+          {"speaker": "B", "en": "I will. I hope I feel better tomorrow.", "ko": "그럴게요. 내일은 좀 나아졌으면 좋겠어요."}
         ]},
-        {"label": "Unit 10", "name": "약속 잡기 & 주말 계획", "note": "핵심 표현", "items": [
+        {"label": "Unit 10", "name": "약속 잡기 & 주말 계획", "note": "Making Plans & Free Time · 핵심 표현 5", "items": [
           {"en": "hang out", "ipa": "", "pos": "표현", "ko": "함께 어울려 시간을 보내다", "ex": "Let’s hang out on Saturday.", "tip": "비슷한 말: spend time · chill"},
           {"en": "How about + noun?", "say": "How about coffee?", "ipa": "", "pos": "표현", "ko": "~하는 게 어때요? (제안)", "ex": "How about a movie?", "tip": "비슷한 말: What about + noun?"},
           {"en": "Sounds good.", "say": "Sounds good", "ipa": "", "pos": "표현", "ko": "좋아요 (제안에 답하기)", "ex": "“How about six?” “Sounds good.”", "tip": "비슷한 말: That sounds great. · I’m in."},
           {"en": "be busy", "ipa": "", "pos": "표현", "ko": "바쁘다", "ex": "I’m busy this weekend.", "tip": ""},
           {"en": "have plans on + day", "say": "have plans on Friday", "ipa": "", "pos": "표현", "ko": "약속이 있다", "ex": "I have plans on Sunday.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Do you have plans this weekend?", "ko": "이번 주말에 약속 있어요?"},
+          {"speaker": "B", "en": "Not yet. Why?", "ko": "아직 없어요. 왜요?"},
+          {"speaker": "A", "en": "Let’s hang out on Saturday. How about a movie?", "ko": "토요일에 같이 놀아요. 영화는 어때요?"},
+          {"speaker": "B", "en": "Sounds good. What time?", "ko": "좋아요. 몇 시예요?"},
+          {"speaker": "A", "en": "How about six? We can eat dinner first.", "ko": "6시는 어때요? 먼저 저녁을 먹을 수 있어요."},
+          {"speaker": "B", "en": "Perfect. I’ll book the tickets.", "ko": "좋아요. 제가 표를 예매할게요."}
+        ]},
+        {"label": "Unit 11", "name": "공항 · 체크인", "note": "Airport & Check-in · 핵심 표현 5", "items": [
+          {"en": "check in", "say": "check in", "ipa": "/tʃek ɪn/", "pos": "표현", "ko": "체크인할 때 써요", "ex": "I’d like to check in for my flight to Tokyo.", "exKo": "도쿄행 비행기 체크인을 하고 싶어요.", "tip": "비슷한 말: check in online · drop off my bag · 공항 카운터에서 하는 절차예요."},
+          {"en": "window seat", "say": "window seat", "ipa": "/ˈwɪndoʊ siːt/", "pos": "단어", "ko": "창가 좌석이에요", "ex": "Can I have a window seat, please?", "exKo": "창가 좌석으로 받을 수 있을까요?", "tip": "비슷한 말: aisle seat (통로 좌석) · middle seat (가운데 좌석)"},
+          {"en": "boarding pass", "say": "boarding pass", "ipa": "/ˈbɔːrdɪŋ pæs/", "pos": "단어", "ko": "탑승권이에요", "ex": "Here is my passport and boarding pass.", "exKo": "여권과 탑승권 여기 있습니다.", "tip": "비슷한 말: flight ticket · 공항에서 탑승할 때 꼭 보여 줘야 하는 종이예요."},
+          {"en": "How long is the flight?", "say": "How long is the flight?", "ipa": "/haʊ lɔːŋ ɪz ðə flaɪt/", "pos": "표현", "ko": "비행시간이 얼마나 걸려요?", "ex": "How long is the flight to Sydney?", "exKo": "시드니까지 비행시간이 얼마나 걸려요?", "tip": "비슷한 말: How many hours is the flight?"},
+          {"en": "go through security", "say": "go through security", "ipa": "/ɡoʊ θruː sɪˈkjʊrəti/", "pos": "표현", "ko": "보안 검색대를 통과할 때 써요", "ex": "We need to go through security now.", "exKo": "지금 보안 검색대를 통과해야 해요.", "tip": "비슷한 말: pass security · clear security"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, I’d like to check in for my flight.", "ko": "안녕하세요, 제 비행기 체크인을 하고 싶어요."},
+          {"speaker": "B", "en": "May I see your passport, please?", "ko": "여권 좀 보여 주시겠어요?"},
+          {"speaker": "A", "en": "Here you are. Can I have a window seat?", "ko": "여기 있어요. 창가 좌석으로 받을 수 있을까요?"},
+          {"speaker": "B", "en": "Sure. Here is your boarding pass.", "ko": "물론이죠. 탑승권 여기 있습니다."},
+          {"speaker": "A", "en": "Thanks. How long is the flight?", "ko": "감사합니다. 비행시간이 얼마나 걸려요?"},
+          {"speaker": "B", "en": "About three hours. Have a nice trip!", "ko": "3시간쯤 걸려요. 즐거운 여행 보내세요!"}
+        ]},
+        {"label": "Unit 12", "name": "택시 · 버스 타기", "note": "Taking a Taxi & Bus · 핵심 표현 5", "items": [
+          {"en": "take a taxi", "say": "take a taxi", "ipa": "/teɪk ə ˈtæksi/", "pos": "표현", "ko": "택시를 탈 때 써요", "ex": "Let’s take a taxi to the station.", "exKo": "역까지 택시를 타요.", "tip": "비슷한 말: get a taxi · call a taxi"},
+          {"en": "To + place, please", "say": "To Seoul Station, please", "ipa": "/tuː ... pliːz/", "pos": "표현", "ko": "~로 가 주세요 (택시 기사님께)", "ex": "To Seoul Station, please.", "exKo": "서울역으로 가 주세요.", "tip": "비슷한 말: Can you take me to + place? · 택시 기사님께 목적지를 말할 때 가장 많이 써요."},
+          {"en": "How much is the fare?", "say": "How much is the fare?", "ipa": "/feər/", "pos": "표현", "ko": "요금이 얼마예요?", "ex": "How much is the fare to the city?", "exKo": "시내까지 요금이 얼마예요?", "tip": "비슷한 말: How much is it? · fare는 버스·택시 같은 교통 요금이에요."},
+          {"en": "get off at + stop", "say": "get off at City Hall", "ipa": "/ɡet ɔːf/", "pos": "표현", "ko": "~에서 내리세요", "ex": "Get off at City Hall.", "exKo": "시청에서 내리세요.", "tip": "비슷한 말: get on the bus (버스에 타다) · miss my stop (내릴 곳을 지나치다)"},
+          {"en": "Which bus goes to + place?", "say": "Which bus goes to the museum?", "ipa": "/wɪtʃ bʌs ɡoʊz tuː/", "pos": "표현", "ko": "~에 가는 버스가 뭐예요?", "ex": "Which bus goes to the museum?", "exKo": "박물관에 가는 버스가 뭐예요?", "tip": "비슷한 말: Which bus do I take for + place?"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Excuse me, which bus goes to the museum?", "ko": "실례합니다, 박물관에 가는 버스가 몇 번이에요?"},
+          {"speaker": "B", "en": "Take bus 12 and get off at City Hall.", "ko": "12번 버스를 타고 시청에서 내리세요."},
+          {"speaker": "A", "en": "Great. How much is the fare?", "ko": "좋네요. 요금이 얼마예요?"},
+          {"speaker": "B", "en": "About one thousand five hundred won.", "ko": "1,500원쯤 해요."},
+          {"speaker": "A", "en": "Thank you. How many stops is it?", "ko": "감사합니다. 몇 정거장이에요?"},
+          {"speaker": "B", "en": "Just three stops. Have a seat.", "ko": "세 정거장이면 돼요. 앉으세요."}
+        ]},
+        {"label": "Unit 13", "name": "호텔 체크인 · 부탁하기", "note": "Hotel Check-in & Requests · 핵심 표현 5", "items": [
+          {"en": "have a reservation", "say": "have a reservation", "ipa": "/ˌrezərˈveɪʃn/", "pos": "표현", "ko": "예약이 되어 있어요", "ex": "I have a reservation under Kim.", "exKo": "김이라는 이름으로 예약이 되어 있어요.", "tip": "비슷한 말: book a room · make a reservation · under + 이름은 ~의 이름으로라는 뜻이에요."},
+          {"en": "double room", "say": "double room", "ipa": "/ˈdʌbl ruːm/", "pos": "단어", "ko": "2인실이에요", "ex": "I’d like a double room for two nights.", "exKo": "2박으로 2인실을 원해요.", "tip": "비슷한 말: single room (1인실) · twin room (침대 두 개)"},
+          {"en": "key card", "say": "key card", "ipa": "/ˈkiː kɑːrd/", "pos": "단어", "ko": "객실 카드키예요", "ex": "Here is your key card for room 402.", "exKo": "402호 카드키 여기 있습니다.", "tip": "비슷한 말: room key · 카드로 문을 여는 객실 열쇠예요."},
+          {"en": "check-out time", "say": "check-out time", "ipa": "/ˈtʃek aʊt taɪm/", "pos": "단어", "ko": "체크아웃 시간이에요", "ex": "What time is check-out time?", "exKo": "체크아웃 시간은 몇 시예요?", "tip": "비슷한 말: late check-out (늦은 체크아웃) · check-out at noon"},
+          {"en": "Could I get + noun?", "say": "Could I get an extra towel?", "ipa": "/kʊd aɪ ɡet/", "pos": "표현", "ko": "~을 받을 수 있을까요?", "ex": "Could I get an extra towel?", "exKo": "수건 하나 더 받을 수 있을까요?", "tip": "비슷한 말: Can I have + noun? · Could가 Can보다 더 정중해요."}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, I have a reservation under Kim.", "ko": "안녕하세요, 김이라는 이름으로 예약했어요."},
+          {"speaker": "B", "en": "Welcome. A double room for two nights?", "ko": "어서 오세요. 2박 2인실 맞으실까요?"},
+          {"speaker": "A", "en": "Yes. What time is check-out time?", "ko": "네. 체크아웃 시간은 몇 시예요?"},
+          {"speaker": "B", "en": "Twelve o’clock. Here is your key card.", "ko": "12시예요. 카드키 여기 있습니다."},
+          {"speaker": "A", "en": "Thank you. Could I get an extra towel?", "ko": "고마워요. 수건 하나 더 받을 수 있을까요?"},
+          {"speaker": "B", "en": "Of course. I’ll send it up right away.", "ko": "물론이죠. 바로 올려 보내 드릴게요."}
+        ]},
+        {"label": "Unit 14", "name": "은행 · ATM 이용하기", "note": "At the Bank & ATM · 핵심 표현 5", "items": [
+          {"en": "open an account", "say": "open an account", "ipa": "/ˈoʊpən ən əˈkaʊnt/", "pos": "표현", "ko": "계좌를 만들 때 써요", "ex": "I’d like to open an account.", "exKo": "계좌를 개설하고 싶어요.", "tip": "비슷한 말: close an account · bank account"},
+          {"en": "withdraw money", "say": "withdraw money", "ipa": "/wɪðˈdrɔː ˈmʌni/", "pos": "표현", "ko": "돈을 인출할 때 써요", "ex": "I need to withdraw money from the ATM.", "exKo": "ATM에서 돈을 인출해야 해요.", "tip": "비슷한 말: deposit money (돈을 입금하다) · put money in"},
+          {"en": "insert your card", "say": "insert your card", "ipa": "/ɪnˈsɜːrt jʊr kɑːrd/", "pos": "표현", "ko": "카드를 넣으세요", "ex": "Insert your card here.", "exKo": "카드를 여기에 넣으세요.", "tip": "비슷한 말: put in your card · insert는 기계에 넣다는 뜻이에요."},
+          {"en": "enter your PIN", "say": "enter your PIN", "ipa": "/pɪn/", "pos": "표현", "ko": "비밀번호를 누르세요", "ex": "Then enter your PIN.", "exKo": "그다음에 비밀번호를 누르세요.", "tip": "비슷한 말: type your PIN · PIN은 현금카드 비밀번호예요."},
+          {"en": "exchange money", "say": "exchange money", "ipa": "/ɪksˈtʃeɪndʒ ˈmʌni/", "pos": "표현", "ko": "환전할 때 써요", "ex": "Where can I exchange money?", "exKo": "어디서 환전할 수 있어요?", "tip": "비슷한 말: exchange rate (환율) · change money"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Excuse me, is this ATM working?", "ko": "실례합니다, 이 ATM 작동하나요?"},
+          {"speaker": "B", "en": "Yes. Insert your card first.", "ko": "네. 먼저 카드를 넣으세요."},
+          {"speaker": "A", "en": "Okay. Then I’ll enter my PIN.", "ko": "알겠어요. 그다음에 비밀번호를 누르면 되죠?"},
+          {"speaker": "B", "en": "That’s right. Now choose “Withdraw.”", "ko": "맞아요. 이제 ‘출금’을 선택하세요."},
+          {"speaker": "A", "en": "I need to withdraw some money.", "ko": "돈을 좀 인출해야 해요."},
+          {"speaker": "B", "en": "Don’t forget to take your card.", "ko": "카드 챙기는 것 잊지 마세요."}
+        ]},
+        {"label": "Unit 15", "name": "마트 장 보기 · 계산대", "note": "Grocery Shopping & Checkout · 핵심 표현 5", "items": [
+          {"en": "shopping cart", "say": "shopping cart", "ipa": "/ˈʃɑːpɪŋ kɑːrt/", "pos": "단어", "ko": "쇼핑 카트예요", "ex": "I’ll get a shopping cart for us.", "exKo": "제가 쇼핑 카트를 가져올게요.", "tip": "비슷한 말: shopping basket (바구니) · trolley (영국식)"},
+          {"en": "Where is + item?", "say": "Where is the milk?", "ipa": "/wer ɪz/", "pos": "표현", "ko": "~가 어디에 있어요?", "ex": "Where is the milk?", "exKo": "우유가 어디에 있어요?", "tip": "비슷한 말: Which aisle is + item in? · aisle는 매장 통로예요."},
+          {"en": "on sale", "say": "on sale", "ipa": "/ɑːn seɪl/", "pos": "표현", "ko": "할인 중이에요", "ex": "These apples are on sale today.", "exKo": "오늘 이 사과는 할인 중이에요.", "tip": "비슷한 말: half price · discounted · for sale(~을 팔다)와 헷갈리지 마세요."},
+          {"en": "checkout counter", "say": "checkout counter", "ipa": "/ˈtʃekaʊt ˈkaʊntər/", "pos": "단어", "ko": "계산대예요", "ex": "Please go to the checkout counter.", "exKo": "계산대로 가 주세요.", "tip": "비슷한 말: cash register · till (영국식) · 그냥 checkout이라고도 해요."},
+          {"en": "Cash or card?", "say": "Cash or card?", "ipa": "/kæʃ ɔːr kɑːrd/", "pos": "표현", "ko": "현금이세요, 카드세요?", "ex": "“Cash or card?” “Card, please.”", "exKo": "“현금이세요, 카드세요?” “카드요.”", "tip": "비슷한 말: Do you need a bag? · Can I have a receipt? · 계산할 때 점원이 자주 묻는 질문이에요."}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Excuse me, where is the milk?", "ko": "실례합니다, 우유가 어디에 있어요?"},
+          {"speaker": "B", "en": "Aisle five, next to the eggs.", "ko": "5번 통로, 달걀 옆에 있어요."},
+          {"speaker": "A", "en": "Thanks. Are these apples on sale?", "ko": "감사합니다. 이 사과 할인 중인가요?"},
+          {"speaker": "B", "en": "Yes, half price today. Do you need a cart?", "ko": "네, 오늘 반값이에요. 카트 필요하세요?"},
+          {"speaker": "A", "en": "No, thanks. Where is the checkout counter?", "ko": "아니요, 괜찮아요. 계산대는 어디에 있어요?"},
+          {"speaker": "B", "en": "Over there. Cash or card?", "ko": "저쪽이에요. 현금이세요, 카드세요?"}
+        ]},
+        {"label": "Unit 16", "name": "옷 가게 · 사이즈 · 입어 보기", "note": "Shopping for Clothes & Sizes · 핵심 표현 5", "items": [
+          {"en": "try on + clothes", "say": "try on this jacket", "ipa": "/traɪ ɑːn/", "pos": "표현", "ko": "입어 볼 때 써요", "ex": "Can I try on this jacket?", "exKo": "이 재킷을 입어 봐도 될까요?", "tip": "비슷한 말: try it on · fitting room (시착실)"},
+          {"en": "What size are you?", "say": "What size are you?", "ipa": "/saɪz/", "pos": "표현", "ko": "사이즈가 어떻게 되세요?", "ex": "“What size are you?” “I’m a medium.”", "exKo": "“사이즈가 어떻게 되세요?” “미디엄이에요.”", "tip": "비슷한 말: What’s your size? · small · medium · large로 답해요."},
+          {"en": "It’s too + adjective", "say": "It’s too big", "ipa": "/tuː/", "pos": "표현", "ko": "너무 ~해요", "ex": "It’s too big for me.", "exKo": "저한테는 너무 커요.", "tip": "비슷한 말: a little tight (조금 끼어요) · just right (딱 맞아요)"},
+          {"en": "How does it look?", "say": "How does it look on me?", "ipa": "/haʊ dʌz ɪt lʊk/", "pos": "표현", "ko": "어때 보여요?", "ex": "How does it look on me?", "exKo": "제가 입으면 어때 보여요?", "tip": "비슷한 말: Does it look okay? · 옷을 입어 보고 함께 온 사람에게 물어볼 때 써요."},
+          {"en": "I’ll take it.", "say": "I’ll take it", "ipa": "/aɪl teɪk ɪt/", "pos": "표현", "ko": "이걸로 할게요", "ex": "I love this color. I’ll take it.", "exKo": "이 색이 마음에 들어요. 이걸로 할게요.", "tip": "비슷한 말: I’ll think about it. (생각해 볼게요) · Can I pay by card? (카드로 계산할 수 있나요?)"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, can I try on this jacket?", "ko": "안녕하세요, 이 재킷을 입어 봐도 될까요?"},
+          {"speaker": "B", "en": "Sure. What size are you?", "ko": "그러세요. 사이즈가 어떻게 되세요?"},
+          {"speaker": "A", "en": "Medium. It’s too big. Do you have a small?", "ko": "미디엄이에요. 너무 커요. 스몰 있나요?"},
+          {"speaker": "B", "en": "Yes, here you are. How does it look?", "ko": "네, 여기 있어요. 어떠세요?"},
+          {"speaker": "A", "en": "It looks great. I’ll take it.", "ko": "잘 어울려요. 이걸로 할게요."},
+          {"speaker": "B", "en": "Wonderful. The counter is over there.", "ko": "좋아요. 계산대는 저쪽에 있어요."}
+        ]},
+        {"label": "Unit 17", "name": "우체국 · 편지 · 소포", "note": "At the Post Office · 핵심 표현 5", "items": [
+          {"en": "send a package", "say": "send a package", "ipa": "/ˈpækɪdʒ/", "pos": "표현", "ko": "소포를 보낼 때 써요", "ex": "I’d like to send a package to Canada.", "exKo": "캐나다로 소포를 보내고 싶어요.", "tip": "비슷한 말: mail a letter (편지를 보내다) · send by air (항공편으로 보내다)"},
+          {"en": "How long does it take?", "say": "How long does it take?", "ipa": "/haʊ lɔːŋ dʌz ɪt teɪk/", "pos": "표현", "ko": "얼마나 걸려요?", "ex": "How long does it take to get there?", "exKo": "거기까지 얼마나 걸려요?", "tip": "비슷한 말: How many days does it take?"},
+          {"en": "by air or by sea", "say": "by air or by sea", "ipa": "/baɪ er ɔːr baɪ siː/", "pos": "표현", "ko": "항공편이에요, 배편이에요?", "ex": "Would you like it by air or by sea?", "exKo": "항공편으로 보내실까요, 배편으로 보내실까요?", "tip": "비슷한 말: by plane · by ship · 더 빠르고 비싼 쪽이 by air예요."},
+          {"en": "fill out this form", "say": "fill out this form", "ipa": "/fɪl aʊt ðɪs fɔːrm/", "pos": "표현", "ko": "이 양식을 작성해 주세요", "ex": "Please fill out this form.", "exKo": "이 양식을 작성해 주세요.", "tip": "비슷한 말: write your address here · sign here"},
+          {"en": "stamps", "say": "stamps", "ipa": "/stæmps/", "pos": "단어", "ko": "우표예요", "ex": "I’d like to buy three stamps.", "exKo": "우표 세 장 사고 싶어요.", "tip": "단수는 stamp예요 · 비슷한 말: postage (우편 요금)"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, I’d like to send this package to Canada.", "ko": "안녕하세요, 이 소포를 캐나다로 보내고 싶어요."},
+          {"speaker": "B", "en": "Okay. By air or by sea?", "ko": "알겠습니다. 항공편으로 보내실까요, 배편으로 보내실까요?"},
+          {"speaker": "A", "en": "By air, please. How long does it take?", "ko": "항공편으로요. 얼마나 걸려요?"},
+          {"speaker": "B", "en": "About a week. Please fill out this form.", "ko": "일주일쯤 걸려요. 이 양식을 작성해 주세요."},
+          {"speaker": "A", "en": "Done. Can I get three stamps, too?", "ko": "다 썼어요. 우표 세 장도 살 수 있을까요?"},
+          {"speaker": "B", "en": "Sure. That’s twenty dollars in all.", "ko": "그러세요. 모두 20달러입니다."}
+        ]},
+        {"label": "Unit 18", "name": "전화 걸기 · 메모 남기기", "note": "Making a Phone Call & Leaving a Message · 핵심 표현 5", "items": [
+          {"en": "May I speak to + name?", "say": "May I speak to Mr. Park?", "ipa": "/spiːk/", "pos": "표현", "ko": "~와 통화할 수 있을까요?", "ex": "May I speak to Mr. Park?", "exKo": "박 선생님과 통화할 수 있을까요?", "tip": "비슷한 말: Is + name there? · I’d like to talk to + name"},
+          {"en": "This is + name.", "say": "This is Mina from ABC School.", "ipa": "/ðɪs ɪz/", "pos": "표현", "ko": "저는 ~입니다 (전화에서)", "ex": "Hello, this is Mina from ABC School.", "exKo": "안녕하세요, ABC 스쿨의 미나입니다.", "tip": "전화에서는 I’m 대신 This is를 써요. · 비슷한 말: This is Mina speaking."},
+          {"en": "hold on", "say": "hold on", "ipa": "/hoʊld ɑːn/", "pos": "표현", "ko": "잠시만 기다려 주세요", "ex": "Could you hold on for a moment?", "exKo": "잠시만 기다려 주시겠어요?", "tip": "비슷한 말: Could you wait a moment?"},
+          {"en": "take a message", "say": "take a message", "ipa": "/teɪk ə ˈmesɪdʒ/", "pos": "표현", "ko": "메모를 받아 둘게요", "ex": "Can I take a message?", "exKo": "메모를 받아 둘까요?", "tip": "비슷한 말: leave a message (메모를 남기다) · call back (다시 전화하다)"},
+          {"en": "call back", "say": "call back", "ipa": "/kɔːl bæk/", "pos": "표현", "ko": "다시 전화할게요", "ex": "I’ll call back in an hour.", "exKo": "한 시간 뒤에 다시 전화할게요.", "tip": "비슷한 말: get back to you · hang up (전화를 끊다)"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hello, ABC School. May I help you?", "ko": "안녕하세요, ABC 스쿨입니다. 무엇을 도와드릴까요?"},
+          {"speaker": "B", "en": "Hi, may I speak to Mr. Park?", "ko": "안녕하세요, 박 선생님과 통화할 수 있을까요?"},
+          {"speaker": "A", "en": "He’s not at his desk. Can I take a message?", "ko": "지금 자리에 안 계세요. 메모를 받아 둘까요?"},
+          {"speaker": "B", "en": "Yes, please. This is Mina. I’ll call back later.", "ko": "네, 부탁드려요. 미나라고 합니다. 이따 다시 전화할게요."},
+          {"speaker": "A", "en": "Could you hold on? Let me check.", "ko": "잠시만 기다려 주시겠어요? 확인해 볼게요."},
+          {"speaker": "B", "en": "Sure. Thank you.", "ko": "그러죠. 감사합니다."}
+        ]},
+        {"label": "Unit 19", "name": "도움 요청 · 환불 · 교환", "note": "Asking for Help & Returns · 핵심 표현 5", "items": [
+          {"en": "Could you help me?", "say": "Could you help me?", "ipa": "/kʊd ju help miː/", "pos": "표현", "ko": "도와주실 수 있나요?", "ex": "Excuse me, could you help me?", "exKo": "실례합니다, 도와주실 수 있나요?", "tip": "비슷한 말: Can you help me, please? · I need some help."},
+          {"en": "It doesn’t work.", "say": "It doesn’t work", "ipa": "/ɪt ˈdʌznt wɜːrk/", "pos": "표현", "ko": "작동하지 않아요", "ex": "I bought this here, but it doesn’t work.", "exKo": "이걸 여기서 샀는데 작동하지 않아요.", "tip": "비슷한 말: It’s broken. · There is a problem."},
+          {"en": "return + item", "say": "return this shirt", "ipa": "/rɪˈtɜːrn/", "pos": "표현", "ko": "반품할 때 써요", "ex": "I’d like to return this shirt.", "exKo": "이 셔츠를 반품하고 싶어요.", "tip": "비슷한 말: bring it back · get a refund (환불받다)"},
+          {"en": "exchange + item", "say": "exchange this lamp", "ipa": "/ɪksˈtʃeɪndʒ/", "pos": "표현", "ko": "교환할 때 써요", "ex": "Can I exchange this lamp?", "exKo": "이 램프를 교환할 수 있을까요?", "tip": "비슷한 말: swap it for + item · change it for + item"},
+          {"en": "Do you have the receipt?", "say": "Do you have the receipt?", "ipa": "/rɪˈsiːt/", "pos": "표현", "ko": "영수증 있으세요?", "ex": "“Do you have the receipt?” “Yes, here it is.”", "exKo": "“영수증 있으세요?” “네, 여기 있어요.”", "tip": "receipt는 p가 소리 나지 않아요 · 비슷한 말: proof of purchase"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Excuse me, could you help me?", "ko": "실례합니다, 도와주실 수 있나요?"},
+          {"speaker": "B", "en": "Of course. What’s the problem?", "ko": "물론이죠. 무슨 문제세요?"},
+          {"speaker": "A", "en": "I bought this lamp here, but it doesn’t work.", "ko": "이 램프를 여기서 샀는데 작동하지 않아요."},
+          {"speaker": "B", "en": "Do you have the receipt?", "ko": "영수증 있으세요?"},
+          {"speaker": "A", "en": "Yes, here it is. I’d like to return it.", "ko": "네, 여기 있어요. 반품하고 싶어요."},
+          {"speaker": "B", "en": "Sure. Would you like a refund or an exchange?", "ko": "그러세요. 환불을 원하세요, 교환을 원하세요?"}
+        ]},
+        {"label": "Unit 20", "name": "감사 · 칭찬 · 작별 인사", "note": "Thank You, Compliments & Goodbye · 핵심 표현 5", "items": [
+          {"en": "Thank you so much for + noun.", "say": "Thank you so much for dinner.", "ipa": "/θæŋk ju soʊ mʌtʃ fɔːr/", "pos": "표현", "ko": "~해 주셔서 정말 고마워요", "ex": "Thank you so much for dinner.", "exKo": "저녁 대접해 주셔서 정말 고마워요.", "tip": "비슷한 말: Thanks for having me. · I really appreciate it."},
+          {"en": "That looks great on you.", "say": "That looks great on you", "ipa": "/ðæt lʊks ɡreɪt ɑːn juː/", "pos": "표현", "ko": "정말 잘 어울려요", "ex": "I love that jacket. It looks great on you.", "exKo": "그 재킷 정말 좋아요. 잘 어울려요.", "tip": "비슷한 말: That color suits you. · It fits you well."},
+          {"en": "compliment", "say": "compliment", "ipa": "/ˈkɑːmplɪmənt/", "pos": "단어", "ko": "칭찬이에요", "ex": "That’s a nice compliment. Thank you!", "exKo": "좋게 봐 주셔서 감사해요!", "tip": "동사로도 써요: compliment someone · 칭찬은 compliment, 칭찬을 들으면 Thank you라고 답해요."},
+          {"en": "It was nice seeing you.", "say": "It was nice seeing you", "ipa": "/ɪt wəz naɪs ˈsiːɪŋ juː/", "pos": "표현", "ko": "만나서 반가웠어요", "ex": "It was nice seeing you again.", "exKo": "다시 만나서 반가웠어요.", "tip": "비슷한 말: It was great to see you. · 헤어질 때 쓰는 인사예요."},
+          {"en": "Take care!", "say": "Take care", "ipa": "/teɪk keər/", "pos": "표현", "ko": "잘 지내요! (헤어질 때 써요)", "ex": "Take care! Say hi to your family.", "exKo": "잘 지내요! 가족분들께도 안부 전해 주세요.", "tip": "비슷한 말: Have a safe trip home. · See you soon."}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Thank you so much for dinner tonight.", "ko": "오늘 저녁 대접해 주셔서 정말 고마워요."},
+          {"speaker": "B", "en": "You’re welcome. I’m glad you liked it.", "ko": "천만에요. 좋아하셔서 다행이에요."},
+          {"speaker": "A", "en": "The food was wonderful. You did a great job.", "ko": "음식이 정말 훌륭했어요. 정말 잘하셨어요."},
+          {"speaker": "B", "en": "That’s a nice compliment. Thank you!", "ko": "좋게 봐 주셔서 감사해요!"},
+          {"speaker": "A", "en": "It was nice seeing you again. Take care!", "ko": "다시 만나서 반가웠어요. 잘 지내요!"},
+          {"speaker": "B", "en": "You too. Have a safe trip home.", "ko": "그럼요. 집에 안전하게 돌아가세요."}
         ]}
       ]
     },
-    {
+        {
       "id": "bk-life2",
       "grp": "book",
       "cat": "life",
       "icon": "🌿",
       "soft": "var(--blue-soft)",
-      "tag": "생활영어 Lv.2 — 중급 10유닛",
-      "title": "생활영어 Lv.2 — 중급 10유닛",
+      "tag": "생활영어 Lv.2 — 중급 20유닛",
+      "title": "생활영어 Lv.2 — 중급 20유닛",
       "short": "생활영어 Lv.2",
-      "sub": "중급 10유닛 · 유닛별 핵심 표현",
+      "sub": "중급 20유닛 · 유닛별 핵심 표현 5 + 6줄 대화",
       "time": "5분",
       "days": [
-        {"label": "Unit 1", "name": "직장 · 일상 스트레스 풀기", "note": "핵심 표현", "items": [
+        {"label": "Unit 1", "name": "직장 · 일상 스트레스 풀기", "note": "Unwinding After Work · 핵심 표현 5", "items": [
           {"en": "be exhausted", "ipa": "/ɪɡˈzɔːstɪd/", "pos": "표현", "ko": "몹시 지쳐 있다", "ex": "I’m exhausted after a long shift.", "tip": "비슷한 말: be worn out · be drained"},
           {"en": "unwind", "ipa": "", "pos": "단어", "ko": "긴장을 풀다 · 머리를 식히다", "ex": "I unwind with a hot shower.", "tip": ""},
           {"en": "I tend to + verb", "say": "I tend to share", "ipa": "", "pos": "표현", "ko": "나는 ~하는 편이다", "ex": "I tend to stay in on weeknights.", "tip": "비슷한 말: I usually + verb"},
           {"en": "blow off steam", "ipa": "", "pos": "표현", "ko": "스트레스를 날려 버리다", "ex": "I blow off steam at the gym.", "tip": "비슷한 말: let off steam · vent"},
           {"en": "grab a drink with colleagues", "ipa": "/ˈkɑːliːɡz/", "pos": "표현", "ko": "동료와 한잔하다", "ex": "I grab a drink with colleagues on Fridays.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "You look exhausted. Long day?", "ko": "많이 지쳐 보여요. 오늘 긴 하루였어요?"},
+          {"speaker": "B", "en": "Very. Three meetings and a deadline.", "ko": "정말요. 회의 세 개에 마감까지 있었어요."},
+          {"speaker": "A", "en": "How do you unwind on days like this?", "ko": "이런 날은 어떻게 스트레스를 푸세요?"},
+          {"speaker": "B", "en": "I tend to walk by the river for twenty minutes.", "ko": "저는 보통 강가를 20분쯤 걸어요."},
+          {"speaker": "A", "en": "Nice. I blow off steam at the gym.", "ko": "좋네요. 저는 헬스장에서 스트레스를 날려요."},
+          {"speaker": "B", "en": "Let’s grab dinner first, then walk.", "ko": "먼저 저녁부터 먹고 걸어요."}
         ]},
-        {"label": "Unit 2", "name": "요즘 취미와 관심사 이야기하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 2", "name": "요즘 취미와 관심사 이야기하기", "note": "Hobbies & Being Into Something · 핵심 표현 5", "items": [
           {"en": "be into + noun", "say": "be into coffee", "ipa": "", "pos": "표현", "ko": "~에 빠져 있다", "ex": "I’m into film photography these days.", "tip": "비슷한 말: be hooked on + noun"},
           {"en": "take up + noun", "say": "take up coffee", "ipa": "", "pos": "표현", "ko": "취미로 시작하다", "ex": "I took up pottery last spring.", "tip": "비슷한 말: start · pick up"},
           {"en": "be good at + noun", "say": "be good at coffee", "ipa": "", "pos": "표현", "ko": "~을 잘하다", "ex": "She’s good at baking bread.", "tip": ""},
           {"en": "have a go at + noun", "say": "have a go at coffee", "ipa": "", "pos": "표현", "ko": "한번 해 보다", "ex": "I want to have a go at rock climbing.", "tip": "비슷한 말: give it a try · try my hand at"},
           {"en": "on and off", "ipa": "", "pos": "표현", "ko": "하다 말다 · 띄엄띄엄", "ex": "I’ve been drawing on and off for years.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "What are you into these days?", "ko": "요즘 뭐에 빠져 지내세요?"},
+          {"speaker": "B", "en": "I took up pottery last spring.", "ko": "작년 봄에 도예를 취미로 시작했어요."},
+          {"speaker": "A", "en": "Really? Are you good at it?", "ko": "정말요? 잘하세요?"},
+          {"speaker": "B", "en": "Not yet. I go on and off, but it’s fun.", "ko": "아직은요. 띄엄띄엄 하지만 재미있어요."},
+          {"speaker": "A", "en": "I’d like to have a go at something new too.", "ko": "저도 새로운 걸 한번 해 보고 싶어요."},
+          {"speaker": "B", "en": "Come to a class with me next month.", "ko": "다음 달에 저랑 같이 수업 들으러 와요."}
         ]},
-        {"label": "Unit 3", "name": "성격 · 첫인상 묘사하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 3", "name": "성격 · 첫인상 묘사하기", "note": "Describing Personality & Vibes · 핵심 표현 5", "items": [
           {"en": "come across as + adjective", "say": "come across as tired", "ipa": "", "pos": "표현", "ko": "~한 인상을 주다", "ex": "She comes across as shy at first.", "tip": "비슷한 말: seem · give the impression of being"},
           {"en": "easygoing", "ipa": "", "pos": "단어", "ko": "편안하고 태평한", "ex": "My brother is really easygoing.", "tip": "비슷한 말: laid-back · chill"},
           {"en": "outgoing", "ipa": "", "pos": "단어", "ko": "사교적이고 적극적인", "ex": "She’s outgoing and talks to everyone.", "tip": ""},
           {"en": "down to earth", "ipa": "", "pos": "표현", "ko": "소탈하고 현실적인", "ex": "He’s down to earth for a famous chef.", "tip": ""},
           {"en": "get along with + someone", "say": "get along with Jenny", "ipa": "", "pos": "표현", "ko": "~와 잘 지내다", "ex": "I get along with my new team.", "tip": "비슷한 말: click with · hit it off with"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "How was the new manager?", "ko": "새 매니저분은 어떠셨어요?"},
+          {"speaker": "B", "en": "She comes across as strict, but she’s easygoing.", "ko": "처음엔 엄격한 인상을 주지만 편안한 분이에요."},
+          {"speaker": "A", "en": "Good. Does she get along with the team?", "ko": "다행이네요. 팀과 잘 지내세요?"},
+          {"speaker": "B", "en": "So far, yes. She’s outgoing and asks a lot of questions.", "ko": "지금까지는요. 사교적이고 질문도 많이 하세요."},
+          {"speaker": "A", "en": "I heard she’s very practical, too.", "ko": "실용적이기도 하다고 들었어요."},
+          {"speaker": "B", "en": "Exactly. Very down to earth.", "ko": "맞아요. 정말 소탈하고 현실적이에요."}
         ]},
-        {"label": "Unit 4", "name": "병원 · 약국에서 증상 자세히 말하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 4", "name": "병원 · 약국에서 증상 자세히 말하기", "note": "At the Clinic & Pharmacy · 핵심 표현 5", "items": [
           {"en": "symptom", "ipa": "/ˈsɪmptəm/", "pos": "단어", "ko": "증상", "ex": "My main symptom is a sore throat.", "tip": "비슷한 말: sign · complaint"},
           {"en": "I’ve had it for + time", "say": "I’ve had it for six", "ipa": "", "pos": "표현", "ko": "~동안 계속됐어요", "ex": "I’ve had it for three days.", "tip": ""},
           {"en": "prescription", "ipa": "/prɪˈskrɪpʃn/", "pos": "단어", "ko": "처방전", "ex": "The doctor gave me a prescription.", "tip": "비슷한 말: script (informal)"},
           {"en": "take it three times a day", "ipa": "", "pos": "표현", "ko": "하루 세 번 드세요", "ex": "Take this after meals, three times a day.", "tip": ""},
           {"en": "side effects", "ipa": "", "pos": "표현", "ko": "부작용", "ex": "Does this medicine have any side effects?", "tip": "비슷한 말: reactions · aftereffects"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "What brings you in today?", "ko": "오늘 어디가 불편해서 오셨어요?"},
+          {"speaker": "B", "en": "I have a bad cough and a headache.", "ko": "기침이 심하고 머리가 아파요."},
+          {"speaker": "A", "en": "How long have you had it for?", "ko": "얼마나 지속됐어요?"},
+          {"speaker": "B", "en": "Four days. My main symptom is a sore throat.", "ko": "4일 됐어요. 주요 증상은 목이 아픈 거예요."},
+          {"speaker": "A", "en": "Let me check. I’ll write you a prescription.", "ko": "진찰해 볼게요. 처방전을 써 드릴게요."},
+          {"speaker": "B", "en": "Thank you. Are there any side effects?", "ko": "감사합니다. 부작용이 있나요?"}
         ]},
-        {"label": "Unit 5", "name": "쇼핑 · 교환 및 환불 요청하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 5", "name": "쇼핑 · 교환 및 환불 요청하기", "note": "Shopping, Exchanges & Refunds · 핵심 표현 5", "items": [
           {"en": "receipt", "ipa": "/rɪˈsiːt/", "pos": "단어", "ko": "영수증", "ex": "Can I see your receipt, please?", "tip": "비슷한 말: proof of purchase"},
           {"en": "refund", "ipa": "/ˈriːfʌnd/", "pos": "단어", "ko": "환불 (명사)", "ex": "I’d like a refund, please.", "tip": "비슷한 말: get my money back"},
           {"en": "exchange + noun for + noun", "say": "exchange coffee for coffee", "ipa": "", "pos": "표현", "ko": "~을 ~로 교환하다", "ex": "Can I exchange this shirt for a larger size?", "tip": ""},
           {"en": "It doesn’t fit.", "say": "It doesn’t fit", "ipa": "", "pos": "표현", "ko": "사이즈가 안 맞아요", "ex": "It doesn’t fit. It’s too tight.", "tip": ""},
           {"en": "be final sale", "ipa": "", "pos": "표현", "ko": "반품·교환할 수 없다", "ex": "These shoes are final sale.", "tip": "비슷한 말: no returns"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, I’d like to return this shirt.", "ko": "안녕하세요, 이 셔츠를 반품하고 싶어요."},
+          {"speaker": "B", "en": "Do you have the receipt?", "ko": "영수증 있으세요?"},
+          {"speaker": "A", "en": "Yes, here. It doesn’t fit.", "ko": "네, 여기요. 사이즈가 안 맞아요."},
+          {"speaker": "B", "en": "Would you like an exchange or a refund?", "ko": "교환을 원하세요, 환불을 원하세요?"},
+          {"speaker": "A", "en": "A refund, please.", "ko": "환불로 할게요."},
+          {"speaker": "B", "en": "No problem. It isn’t final sale, so we can help.", "ko": "괜찮아요. 반품·교환 불가 상품이 아니라서 도와드릴 수 있어요."}
         ]},
-        {"label": "Unit 6", "name": "약속 변경 · 정중하게 거절하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 6", "name": "약속 변경 · 정중하게 거절하기", "note": "Rescheduling & Turning Down Politely · 핵심 표현 5", "items": [
           {"en": "Would you mind + verb-ing?", "say": "Would you mind waiting?", "ipa": "", "pos": "표현", "ko": "~해 주실 수 있나요?", "ex": "Would you mind moving it to Friday?", "tip": "비슷한 말: Could we push it to + day?"},
           {"en": "I’m afraid I can’t make it.", "say": "I’m afraid I can’t make it", "ipa": "", "pos": "표현", "ko": "유감이지만 못 갈 것 같아요", "ex": "I’m afraid I can’t make it tonight.", "tip": "비슷한 말: I won’t be able to make it."},
           {"en": "push it back", "ipa": "", "pos": "표현", "ko": "일정을 뒤로 미루다", "ex": "Can we push it back an hour?", "tip": "비슷한 말: move it later · postpone it"},
           {"en": "reschedule", "ipa": "/ˌriːˈskedʒuːl/", "pos": "단어", "ko": "일정을 다시 잡다", "ex": "Let’s reschedule for next week.", "tip": ""},
           {"en": "schedule", "ipa": "/ˈskedʒuːl/", "pos": "단어", "ko": "일정 · 스케줄", "ex": "Let me check my schedule.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Sorry, something came up. I’m afraid I can’t make it today.", "ko": "죄송해요, 일이 생겼어요. 오늘은 못 갈 것 같아요."},
+          {"speaker": "B", "en": "No problem. Do you want to reschedule?", "ko": "괜찮아요. 일정을 다시 잡으실래요?"},
+          {"speaker": "A", "en": "Yes. Would you mind moving it to Thursday?", "ko": "네. 목요일로 옮겨 주실 수 있나요?"},
+          {"speaker": "B", "en": "Thursday works. Same time?", "ko": "목요일 괜찮아요. 같은 시간이요?"},
+          {"speaker": "A", "en": "Can we push it back one hour?", "ko": "한 시간 뒤로 미룰 수 있을까요?"},
+          {"speaker": "B", "en": "Sure. I’ll send a new invite.", "ko": "그러죠. 새 초대를 보낼게요."}
         ]},
-        {"label": "Unit 7", "name": "여행지 추천 & 경험 나누기", "note": "핵심 표현", "items": [
+        {"label": "Unit 7", "name": "여행지 추천 & 경험 나누기", "note": "Travel Stories & Recommendations · 핵심 표현 5", "items": [
           {"en": "recommend", "ipa": "/ˌrekəˈmend/", "pos": "단어", "ko": "추천하다", "ex": "Can you recommend a quiet guesthouse?", "tip": "비슷한 말: suggest · point me to"},
           {"en": "It’s worth + verb-ing", "say": "It’s worth waiting", "ipa": "", "pos": "표현", "ko": "~할 가치가 있다", "ex": "It’s worth visiting the old market.", "tip": "비슷한 말: You shouldn’t miss + noun"},
           {"en": "breathtaking", "ipa": "/ˈbreθteɪkɪŋ/", "pos": "단어", "ko": "숨이 멎을 듯한", "ex": "The view from the hill was breathtaking.", "tip": ""},
           {"en": "off the beaten track", "ipa": "", "pos": "표현", "ko": "사람이 드문 · 외진", "ex": "We found a beach off the beaten track.", "tip": ""},
           {"en": "get around", "ipa": "", "pos": "표현", "ko": "돌아다니다 · 이동하다", "ex": "It’s easy to get around by bus.", "tip": "비슷한 말: travel around"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Where did you go on your last trip?", "ko": "지난 여행은 어디로 다녀오셨어요?"},
+          {"speaker": "B", "en": "Jeju. I’d recommend it to anyone.", "ko": "제주도요. 누구에게나 추천하고 싶어요."},
+          {"speaker": "A", "en": "What should I see there?", "ko": "거기서 뭘 보면 좋을까요?"},
+          {"speaker": "B", "en": "It’s worth hiking Hallasan. The view is breathtaking.", "ko": "한라산 등반은 해 볼 가치가 있어요. 경치가 숨이 멎을 듯해요."},
+          {"speaker": "A", "en": "Is it crowded?", "ko": "사람이 많아요?"},
+          {"speaker": "B", "en": "Only the main path. Try a trail off the beaten track.", "ko": "주요 등산로만요. 사람이 드문 샛길을 한번 가 보세요."}
         ]},
-        {"label": "Unit 8", "name": "최근 본 영화 · 콘텐츠 추천하기", "note": "핵심 표현", "items": [
+        {"label": "Unit 8", "name": "최근 본 영화 · 콘텐츠 추천하기", "note": "Talking About Shows & Movies · 핵심 표현 5", "items": [
           {"en": "genre", "ipa": "/ˈʒɑːnrə/", "pos": "단어", "ko": "장르", "ex": "What genre do you usually watch?", "tip": "비슷한 말: kind · type"},
           {"en": "It’s about + noun", "say": "It’s about coffee", "ipa": "", "pos": "표현", "ko": "~에 관한 이야기예요", "ex": "It’s about a family restaurant.", "tip": ""},
           {"en": "the plot", "ipa": "", "pos": "표현", "ko": "줄거리", "ex": "The plot is simple but moving.", "tip": "비슷한 말: the storyline"},
           {"en": "be worth watching", "ipa": "", "pos": "표현", "ko": "볼 만하다", "ex": "It’s slow at first, but worth watching.", "tip": ""},
           {"en": "be hooked", "ipa": "", "pos": "표현", "ko": "푹 빠지다", "ex": "I was hooked after one episode.", "tip": "비슷한 말: binge-watch · can’t stop watching"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "What did you watch last week?", "ko": "지난주에 뭐 보셨어요?"},
+          {"speaker": "B", "en": "A series called Midnight Kitchen. I was hooked.", "ko": "‘미드나잇 키친’이라는 시리즈를 봤어요. 푹 빠졌어요."},
+          {"speaker": "A", "en": "What genre is it?", "ko": "장르가 뭐예요?"},
+          {"speaker": "B", "en": "A drama. It’s about a family restaurant.", "ko": "드라마예요. 한 가족 식당에 관한 이야기예요."},
+          {"speaker": "A", "en": "Is the plot complicated?", "ko": "줄거리가 복잡해요?"},
+          {"speaker": "B", "en": "No, but it’s worth watching for the acting.", "ko": "아니요, 그런데 연기 때문에 볼 만해요."}
         ]},
-        {"label": "Unit 9", "name": "집안일 · 생활 습관 바꾸기", "note": "핵심 표현", "items": [
+        {"label": "Unit 9", "name": "집안일 · 생활 습관 바꾸기", "note": "Chores & Building Habits · 핵심 표현 5", "items": [
           {"en": "do the laundry", "ipa": "", "pos": "표현", "ko": "빨래하다", "ex": "I do the laundry on Sundays.", "tip": ""},
           {"en": "tidy up", "ipa": "", "pos": "표현", "ko": "정리하다", "ex": "Let’s tidy up before guests arrive.", "tip": "비슷한 말: clean up · clear up"},
           {"en": "I’m trying to + verb", "say": "I’m trying to share", "ipa": "", "pos": "표현", "ko": "~하려고 노력 중이에요", "ex": "I’m trying to cook more often.", "tip": "비슷한 말: I’m working on + verb-ing"},
           {"en": "get into the habit of + verb-ing", "say": "get into the habit of waiting", "ipa": "", "pos": "표현", "ko": "~하는 습관을 들이다", "ex": "I want to get into the habit of reading at night.", "tip": ""},
           {"en": "put off + noun", "say": "put off coffee", "ipa": "", "pos": "표현", "ko": "미루다", "ex": "I always put off the dishes.", "tip": "비슷한 말: delay · leave it for later"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Do you share the chores at home?", "ko": "집에서 집안일을 나눠 하세요?"},
+          {"speaker": "B", "en": "Mostly. I do the laundry, and my son tidies up.", "ko": "대부분요. 저는 빨래를 하고, 아들은 정리를 해요."},
+          {"speaker": "A", "en": "Nice. Are you starting any new habits?", "ko": "좋네요. 새로 들이려는 습관이 있으세요?"},
+          {"speaker": "B", "en": "I’m trying to walk every morning.", "ko": "매일 아침 걷기를 하려고 노력 중이에요."},
+          {"speaker": "A", "en": "Good luck. I always put off exercise.", "ko": "잘되시길 바라요. 저는 운동을 늘 미뤄요."},
+          {"speaker": "B", "en": "Start with ten minutes. Then get into the habit.", "ko": "10분으로 시작해 보세요. 그러면 습관이 될 거예요."}
         ]},
-        {"label": "Unit 10", "name": "의견 말하기 & 가벼운 동의 · 반대", "note": "핵심 표현", "items": [
+        {"label": "Unit 10", "name": "의견 말하기 & 가벼운 동의 · 반대", "note": "Sharing Opinions & Agreeing · 핵심 표현 5", "items": [
           {"en": "I’d say + sentence", "say": "I’d say I agree", "ipa": "", "pos": "표현", "ko": "제 생각엔 ~인 것 같아요", "ex": "I’d say it’s worth the price.", "tip": "비슷한 말: I’d guess · I’d reckon"},
           {"en": "I see your point, but + sentence", "say": "I see your point, but I agree", "ipa": "", "pos": "표현", "ko": "무슨 말인지 알지만", "ex": "I see your point, but it’s too expensive.", "tip": ""},
           {"en": "That’s fair.", "say": "That’s fair", "ipa": "", "pos": "표현", "ko": "그럴 만하네요", "ex": "That’s fair. I hadn’t thought of that.", "tip": "비슷한 말: Fair enough."},
           {"en": "to be honest", "ipa": "", "pos": "표현", "ko": "솔직히 말하면", "ex": "To be honest, I’m not sure about it.", "tip": "비슷한 말: honestly · if I’m honest"},
           {"en": "It depends.", "say": "It depends", "ipa": "", "pos": "표현", "ko": "경우에 따라 달라요", "ex": "It depends on the day.", "tip": ""}
+        ], "dialogue": [
+          {"speaker": "A", "en": "What do you think of the new cafe?", "ko": "새 카페는 어떠세요?"},
+          {"speaker": "B", "en": "I’d say it’s overpriced. To be honest, the coffee is average.", "ko": "제 생각엔 값이 너무 비싸요. 솔직히 커피는 평범해요."},
+          {"speaker": "A", "en": "I see your point, but the seats are comfortable.", "ko": "무슨 말인지 알지만, 자리가 편해요."},
+          {"speaker": "B", "en": "That’s fair. It’s good for long talks.", "ko": "그럴 만하네요. 오래 이야기하기는 좋아요."},
+          {"speaker": "A", "en": "So, would you go again?", "ko": "그럼 다시 가실 거예요?"},
+          {"speaker": "B", "en": "It depends. Maybe on a quiet weekday.", "ko": "경우에 따라 달라요. 한산한 평일에 한번쯤요."}
+        ]},
+        {"label": "Unit 11", "name": "공항 지연 · 재예약하기", "note": "Airport Delays & Rebooking · 핵심 표현 5", "items": [
+          {"en": "be delayed", "say": "be delayed", "ipa": "/dɪˈleɪd/", "pos": "표현", "ko": "지연됐을 때 써요", "ex": "My flight was delayed by three hours.", "exKo": "제 비행기가 3시간 지연됐어요.", "tip": "비슷한 말: be pushed back · run late · by + 시간은 ~만큼이라는 뜻이에요."},
+          {"en": "rebook", "say": "rebook", "ipa": "/ˌriːˈbʊk/", "pos": "단어", "ko": "재예약할 때 써요", "ex": "Can I rebook for the next flight?", "exKo": "다음 비행기로 재예약할 수 있을까요?", "tip": "re + book = 다시 예약하다 · 비슷한 말: book again · change my flight"},
+          {"en": "connecting flight", "say": "connecting flight", "ipa": "/kəˈnektɪŋ flaɪt/", "pos": "단어", "ko": "환승편이에요", "ex": "I missed my connecting flight to Busan.", "exKo": "부산행 환승편을 놓쳤어요.", "tip": "비슷한 말: layover (환승 대기) · transfer flight"},
+          {"en": "wait on standby", "say": "wait on standby", "ipa": "/weɪt ɑːn ˈstændbaɪ/", "pos": "표현", "ko": "대기 명단으로 기다려요", "ex": "Could I wait on standby for the next flight?", "exKo": "다음 비행기 대기 명단으로 기다릴 수 있을까요?", "tip": "비슷한 말: be put on standby · on standby는 자리가 나면 탑승하는 대기 상태예요."},
+          {"en": "compensation", "say": "compensation", "ipa": "/ˌkɑːmpenˈseɪʃn/", "pos": "단어", "ko": "보상이에요", "ex": "Can I get compensation for the delay?", "exKo": "지연에 대한 보상을 받을 수 있을까요?", "tip": "비슷한 말: a voucher (이용권) · a travel credit · 동사형은 compensate예요."}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, my flight was delayed again.", "ko": "안녕하세요, 제 비행기가 또 지연됐어요."},
+          {"speaker": "B", "en": "I’m sorry about that. Would you like to rebook?", "ko": "안타깝습니다. 재예약해 드릴까요?"},
+          {"speaker": "A", "en": "Yes. Is there a seat on the next flight?", "ko": "네. 다음 비행기에 자리가 있나요?"},
+          {"speaker": "B", "en": "Let me check. I can put you on standby.", "ko": "확인해 볼게요. 대기 명단에 올려 드릴 수 있어요."},
+          {"speaker": "A", "en": "Thank you. How do I ask for compensation?", "ko": "감사합니다. 보상은 어떻게 신청하나요?"},
+          {"speaker": "B", "en": "I can offer a voucher for the wait.", "ko": "기다리신 것에 대해 이용권을 드릴 수 있어요."}
+        ]},
+        {"label": "Unit 12", "name": "렌터카 빌리기 · 드라이브 여행", "note": "Renting a Car & Road Trips · 핵심 표현 5", "items": [
+          {"en": "rent a car", "say": "rent a car", "ipa": "/rent ə kɑːr/", "pos": "표현", "ko": "차를 빌릴 때 써요", "ex": "I’d like to rent a car for the weekend.", "exKo": "주말에 차를 빌리고 싶어요.", "tip": "비슷한 말: hire a car (영국식) · book a rental"},
+          {"en": "driver’s license", "say": "driver’s license", "ipa": "/ˈlaɪsns/", "pos": "단어", "ko": "운전면허예요", "ex": "Please show your driver’s license.", "exKo": "운전면허증을 보여 주세요.", "tip": "영국식은 driving licence예요 · 비슷한 말: driving permit"},
+          {"en": "insurance", "say": "insurance", "ipa": "/ɪnˈʃʊrəns/", "pos": "단어", "ko": "보험이에요", "ex": "Is insurance included in the price?", "exKo": "보험료가 가격에 포함되어 있나요?", "tip": "비슷한 말: coverage · a damage waiver · 포함되어 있다는 included예요."},
+          {"en": "fill up the tank", "say": "fill up the tank", "ipa": "/fɪl ʌp ðə tæŋk/", "pos": "표현", "ko": "기름을 가득 채워요", "ex": "Please fill up the tank before returning.", "exKo": "반납 전에 기름을 가득 채워 주세요.", "tip": "비슷한 말: fill it up · get gas (미국식) · petrol (영국식)"},
+          {"en": "drop off the car", "say": "drop off the car", "ipa": "/drɑːp ɔːf ðə kɑːr/", "pos": "표현", "ko": "차를 반납할 때 써요", "ex": "I’ll drop off the car on Monday.", "exKo": "월요일에 차를 반납할게요.", "tip": "비슷한 말: return the car · hand back the keys"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, I’d like to rent a car for the weekend.", "ko": "안녕하세요, 주말에 차를 빌리고 싶어요."},
+          {"speaker": "B", "en": "Sure. May I see your driver’s license?", "ko": "그러세요. 운전면허증 좀 보여 주시겠어요?"},
+          {"speaker": "A", "en": "Here. Is insurance included in the price?", "ko": "여기요. 보험료가 가격에 포함되어 있나요?"},
+          {"speaker": "B", "en": "Yes. Just fill up the tank before returning.", "ko": "네. 반납 전에 기름만 가득 채워 주세요."},
+          {"speaker": "A", "en": "Got it. Where do I drop off the car?", "ko": "알겠습니다. 차는 어디에 반납하나요?"},
+          {"speaker": "B", "en": "At our airport counter. Safe travels!", "ko": "저희 공항 카운터에 반납하시면 돼요. 안전한 여행 되세요!"}
+        ]},
+        {"label": "Unit 13", "name": "아파트 구하기 · 집 수리 요청", "note": "Renting an Apartment & Asking for Repairs · 핵심 표현 5", "items": [
+          {"en": "lease", "say": "lease", "ipa": "/liːs/", "pos": "단어", "ko": "임대차 계약이에요", "ex": "We signed a one-year lease.", "exKo": "1년 임대차 계약을 체결했어요.", "tip": "비슷한 말: rental contract · rental agreement"},
+          {"en": "deposit", "say": "deposit", "ipa": "/dɪˈpɑːzɪt/", "pos": "단어", "ko": "보증금이에요", "ex": "The deposit is two months’ rent.", "exKo": "보증금은 두 달치 월세예요.", "tip": "비슷한 말: security deposit · advance payment"},
+          {"en": "landlord", "say": "landlord", "ipa": "/ˈlændlɔːrd/", "pos": "단어", "ko": "집주인이에요", "ex": "I’ll call the landlord about the leak.", "exKo": "누수 건으로 집주인에게 전화할게요.", "tip": "집을 빌려주는 사람이에요 · 비슷한 말: the owner"},
+          {"en": "have a leak", "say": "have a leak", "ipa": "/hæv ə liːk/", "pos": "표현", "ko": "누수가 있어요", "ex": "The kitchen pipe has a leak.", "exKo": "주방 파이프에서 물이 새요.", "tip": "leak는 물이 새다는 뜻이에요 · 물이 샌 자국은 water stain이라고 해요."},
+          {"en": "get it fixed", "say": "get it fixed", "ipa": "/ɡet ɪt fɪkst/", "pos": "표현", "ko": "고치게 할 때 써요", "ex": "Could you get it fixed this week?", "exKo": "이번 주에 고칠 수 있게 해 주시겠어요?", "tip": "비슷한 말: have it repaired · send someone over · get + 물건 + p.p.는 ~을 고치게 하다는 뜻이에요."}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, the sink in my bathroom is leaking.", "ko": "안녕하세요, 제 욕실 세면대에서 물이 새요."},
+          {"speaker": "B", "en": "Sorry to hear that. When did you notice it?", "ko": "안타깝네요. 언제 발견하셨어요?"},
+          {"speaker": "A", "en": "Yesterday. Could you get it fixed this week?", "ko": "어제요. 이번 주에 고칠 수 있게 해 주시겠어요?"},
+          {"speaker": "B", "en": "I’ll call a plumber today. Are you home Friday?", "ko": "오늘 배관공에게 전화할게요. 금요일에 집에 계세요?"},
+          {"speaker": "A", "en": "Yes, any time after two. Also, my lease ends soon.", "ko": "네, 2시 이후면 언제든요. 그리고 제 임대차 계약이 곧 끝나요."},
+          {"speaker": "B", "en": "Right. We can talk about the deposit then.", "ko": "그렇죠. 그때 보증금 이야기를 해요."}
+        ]},
+        {"label": "Unit 14", "name": "손님 초대 · 저녁 초대 예절", "note": "Hosting Guests & Dinner Etiquette · 핵심 표현 5", "items": [
+          {"en": "host", "say": "host", "ipa": "/hoʊst/", "pos": "단어", "ko": "손님을 접대할 때 써요", "ex": "We’re hosting six friends on Saturday.", "exKo": "토요일에 친구 여섯 명을 초대해 접대해요.", "tip": "비슷한 말: have guests over · invite people over"},
+          {"en": "potluck", "say": "potluck", "ipa": "/ˈpɑːtlʌk/", "pos": "단어", "ko": "각자 음식을 가져오는 모임이에요", "ex": "Let’s make it a potluck dinner.", "exKo": "각자 음식을 가져오는 저녁 모임으로 해요.", "tip": "비슷한 말: a shared meal · potluck dinner라고 하면 각자 한 접시씩 가져와요."},
+          {"en": "bring a dish", "say": "bring a dish", "ipa": "/brɪŋ ə dɪʃ/", "pos": "표현", "ko": "음식을 하나 가져가요", "ex": "Shall I bring a dish? I’ll make pasta salad.", "exKo": "제가 음식을 하나 가져갈까요? 파스타 샐러드를 만들게요.", "tip": "비슷한 말: bring something to share · chip in (비용을 나눠 내다)"},
+          {"en": "help yourself", "say": "help yourself", "ipa": "/help jərˈself/", "pos": "표현", "ko": "마음껏 드세요", "ex": "Help yourself to anything on the table.", "exKo": "식탁에 있는 건 마음껏 드세요.", "tip": "비슷한 말: feel free to take · dig in"},
+          {"en": "dietary restrictions", "say": "dietary restrictions", "ipa": "/ˈdaɪəteri rɪˈstrɪkʃnz/", "pos": "단어", "ko": "식이 제한이에요", "ex": "Does anyone have dietary restrictions?", "exKo": "식이 제한이 있으신 분 계세요?", "tip": "비슷한 말: food allergies · vegetarian (채식주의자)"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Are you hosting anything this weekend?", "ko": "이번 주말에 손님을 초대하시나요?"},
+          {"speaker": "B", "en": "Yes, a potluck dinner for six friends.", "ko": "네, 친구 여섯 명과 각자 음식을 가져오는 저녁 모임을 해요."},
+          {"speaker": "A", "en": "Fun! Shall I bring a dish?", "ko": "재미있겠네요! 제가 음식을 하나 가져갈까요?"},
+          {"speaker": "B", "en": "Yes, please. Do you have any dietary restrictions?", "ko": "네, 그래 주세요. 식이 제한이 있으세요?"},
+          {"speaker": "A", "en": "None. I’ll make a pasta salad.", "ko": "없어요. 파스타 샐러드를 만들게요."},
+          {"speaker": "B", "en": "Perfect. Come by six, and help yourself to snacks.", "ko": "좋아요. 6시쯤 오시고, 간식은 마음껏 드세요."}
+        ]},
+        {"label": "Unit 15", "name": "택배 · 배달 문제 해결하기", "note": "Delivery & Parcel Problems · 핵심 표현 5", "items": [
+          {"en": "parcel", "say": "parcel", "ipa": "/ˈpɑːrsl/", "pos": "단어", "ko": "소포 · 택배예요", "ex": "I’m waiting for a parcel from home.", "exKo": "집에서 보낸 소포를 기다리고 있어요.", "tip": "미국식은 package예요 · 비슷한 말: a delivery"},
+          {"en": "tracking number", "say": "tracking number", "ipa": "/ˈtrækɪŋ ˈnʌmbər/", "pos": "단어", "ko": "운송장 번호예요", "ex": "Here’s my tracking number.", "exKo": "제 운송장 번호는 이거예요.", "tip": "비슷한 말: tracking code · track my order (주문 조회를 하다)"},
+          {"en": "be out for delivery", "say": "be out for delivery", "ipa": "/aʊt fɔːr dɪˈlɪvəri/", "pos": "표현", "ko": "배송 출발한 상태예요", "ex": "It says it’s out for delivery.", "exKo": "배송 출발 상태라고 나와 있어요.", "tip": "비슷한 말: be on its way · be on the truck"},
+          {"en": "leave it at the door", "say": "leave it at the door", "ipa": "/liːv ɪt æt ðə dɔːr/", "pos": "표현", "ko": "문 앞에 놓고 가 주세요", "ex": "Please leave it at the door.", "exKo": "문 앞에 놓고 가 주세요.", "tip": "비슷한 말: leave it with the front desk (프런트에 맡기세요) · leave it with a neighbor"},
+          {"en": "be missing", "say": "be missing", "ipa": "/ˈmɪsɪŋ/", "pos": "표현", "ko": "분실됐어요", "ex": "My parcel is missing. It never arrived.", "exKo": "제 택배가 분실됐어요. 배달되지 않았어요.", "tip": "비슷한 말: never arrive · get lost"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, I’m calling about a missing parcel.", "ko": "안녕하세요, 분실된 택배 때문에 전화드렸어요."},
+          {"speaker": "B", "en": "Sorry about that. Do you have the tracking number?", "ko": "죄송합니다. 운송장 번호 있으세요?"},
+          {"speaker": "A", "en": "Yes. It’s been out for delivery since Monday.", "ko": "네. 월요일부터 배송 출발 상태예요."},
+          {"speaker": "B", "en": "I see. Was it left at the door or with a neighbor?", "ko": "알겠습니다. 문 앞에 놓였나요, 아니면 이웃에게 맡겼나요?"},
+          {"speaker": "A", "en": "Neither. I checked everywhere.", "ko": "둘 다 아니에요. 여기저기 다 확인해 봤어요."},
+          {"speaker": "B", "en": "Then I’ll open a case and update you today.", "ko": "그럼 접수를 진행하고 오늘 알려 드릴게요."}
+        ]},
+        {"label": "Unit 16", "name": "기기 문제 · 고객 지원 문의", "note": "Handling Tech Problems & Support · 핵심 표현 5", "items": [
+          {"en": "restart", "say": "restart", "ipa": "/ˌriːˈstɑːrt/", "pos": "단어", "ko": "다시 시작할 때 써요", "ex": "Try to restart your phone first.", "exKo": "먼저 휴대폰을 다시 시작해 보세요.", "tip": "비슷한 말: turn it off and on · reboot"},
+          {"en": "freeze", "say": "freeze", "ipa": "/friːz/", "pos": "단어", "ko": "화면이 멈출 때 써요", "ex": "My screen freezes every morning.", "exKo": "제 화면이 매일 아침 멈춰요.", "tip": "비슷한 말: stop working · hang · 과거형은 froze예요."},
+          {"en": "reset", "say": "reset", "ipa": "/ˌriːˈset/", "pos": "단어", "ko": "초기화할 때 써요", "ex": "You may need to reset the password.", "exKo": "비밀번호를 초기화해야 할 수도 있어요.", "tip": "비슷한 말: start over · factory reset (공장 초기화)"},
+          {"en": "back up", "say": "back up", "ipa": "/bæk ʌp/", "pos": "표현", "ko": "백업할 때 써요", "ex": "Did you back up your photos?", "exKo": "사진은 백업해 두셨어요?", "tip": "명사로는 backup이에요 · 비슷한 말: save a copy · sync to the cloud"},
+          {"en": "tech support", "say": "tech support", "ipa": "/tek səˈpɔːrt/", "pos": "단어", "ko": "기술 지원이에요", "ex": "I called tech support this morning.", "exKo": "오늘 아침에 기술 지원에 전화했어요.", "tip": "비슷한 말: customer service · help desk"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, my phone screen keeps freezing.", "ko": "안녕하세요, 휴대폰 화면이 계속 멈춰요."},
+          {"speaker": "B", "en": "Let’s try a quick fix. Please restart your phone.", "ko": "간단한 방법부터 해 볼게요. 휴대폰을 다시 시작해 주세요."},
+          {"speaker": "A", "en": "I did. It froze again after five minutes.", "ko": "해 봤어요. 5분 만에 또 멈췄어요."},
+          {"speaker": "B", "en": "Okay. Did you back up your photos?", "ko": "알겠습니다. 사진은 백업해 두셨어요?"},
+          {"speaker": "A", "en": "Yes, last night. Should I reset it?", "ko": "네, 어젯밤에요. 초기화해야 할까요?"},
+          {"speaker": "B", "en": "Try that first. If it fails, call tech support again.", "ko": "먼저 그렇게 해 보세요. 안 되면 기술 지원에 다시 전화하세요."}
+        ]},
+        {"label": "Unit 17", "name": "일과 삶의 균형 · 경계 짓기", "note": "Work-Life Balance & Boundaries · 핵심 표현 5", "items": [
+          {"en": "work-life balance", "say": "work-life balance", "ipa": "/ˌwɜːrk laɪf ˈbæləns/", "pos": "단어", "ko": "일과 삶의 균형이에요", "ex": "I’m trying to keep a work-life balance.", "exKo": "일과 삶의 균형을 지키려고 노력 중이에요.", "tip": "비슷한 말: a healthy balance · time for myself"},
+          {"en": "boundary", "say": "boundary", "ipa": "/ˈbaʊndri/", "pos": "단어", "ko": "경계선이에요", "ex": "I set a boundary around evening emails.", "exKo": "저녁 이메일에 경계선을 정해 두었어요.", "tip": "비슷한 말: limit · draw a line · set a boundary는 선을 긋다는 뜻이에요."},
+          {"en": "overtime", "say": "overtime", "ipa": "/ˈoʊvərtaɪm/", "pos": "단어", "ko": "초과 근무 · 야근이에요", "ex": "I worked overtime three nights this week.", "exKo": "이번 주에 사흘 밤 초과 근무를 했어요.", "tip": "비슷한 말: late nights · extra hours · work overtime은 야근하다는 뜻이에요."},
+          {"en": "unplug", "say": "unplug", "ipa": "/ˌʌnˈplʌɡ/", "pos": "단어", "ko": "전자기기에서 벗어날 때 써요", "ex": "I unplug every Sunday afternoon.", "exKo": "저는 일요일 오후마다 전자기기에서 벗어나요.", "tip": "원래 뜻은 플러그를 뽑다예요 · 비슷한 말: disconnect · take a break from screens"},
+          {"en": "log off", "say": "log off", "ipa": "/lɔːɡ ɔːf/", "pos": "표현", "ko": "접속을 끊을 때 써요", "ex": "I log off at six, no matter what.", "exKo": "저는 무슨 일이 있어도 6시에 접속을 끊어요.", "tip": "비슷한 말: clock out (퇴근하다) · shut down my laptop"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "You look tired. Working late again?", "ko": "피곤해 보여요. 또 야근하셨어요?"},
+          {"speaker": "B", "en": "Yes. I’ve worked overtime every night this week.", "ko": "네. 이번 주 내내 매일 밤 초과 근무를 했어요."},
+          {"speaker": "A", "en": "That’s too much. How do you find a balance?", "ko": "너무 심하네요. 균형은 어떻게 찾으세요?"},
+          {"speaker": "B", "en": "I’m trying to set a boundary with evening emails.", "ko": "저녁 이메일에 경계선을 두려고 노력 중이에요."},
+          {"speaker": "A", "en": "Good idea. What time do you log off?", "ko": "좋은 생각이에요. 몇 시에 접속을 끊으세요?"},
+          {"speaker": "B", "en": "Six. And I unplug completely on Sundays.", "ko": "6시요. 그리고 일요일에는 전자기기에서 완전히 벗어나요."}
+        ]},
+        {"label": "Unit 18", "name": "이웃 · 동네 생활 이야기", "note": "Neighbors & Neighborhood Life · 핵심 표현 5", "items": [
+          {"en": "neighbor", "say": "neighbor", "ipa": "/ˈneɪbər/", "pos": "단어", "ko": "이웃이에요", "ex": "Our new neighbors moved in last week.", "exKo": "새 이웃이 지난주에 이사 왔어요.", "tip": "비슷한 말: the people next door · folks on the block"},
+          {"en": "move in", "say": "move in", "ipa": "/muːv ɪn/", "pos": "표현", "ko": "이사 들어올 때 써요", "ex": "They moved in on Saturday.", "exKo": "그들은 토요일에 이사 왔어요.", "tip": "비슷한 말: move out (이사 나가다) · move into + place"},
+          {"en": "keep it down", "say": "keep it down", "ipa": "/kiːp ɪt daʊn/", "pos": "표현", "ko": "조용히 해 달라고 할 때 써요", "ex": "Could you keep it down after ten?", "exKo": "10시 이후에는 조용히 해 주시겠어요?", "tip": "비슷한 말: hold the noise · be quiet"},
+          {"en": "lend", "say": "lend", "ipa": "/lend/", "pos": "단어", "ko": "빌려줄 때 써요", "ex": "Could you lend me a ladder for an hour?", "exKo": "사다리를 한 시간만 빌려 주실 수 있을까요?", "tip": "lend는 내가 빌려주다, borrow는 내가 빌리다예요 · 비슷한 말: let me borrow"},
+          {"en": "recycling day", "say": "recycling day", "ipa": "/ˌriːˈsaɪklɪŋ deɪ/", "pos": "단어", "ko": "재활용 수거일이에요", "ex": "Don’t forget it’s recycling day.", "exKo": "오늘이 재활용 수거일인 거 잊지 마세요.", "tip": "비슷한 말: trash pickup (쓰레기 수거) · garbage day"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi! We moved in next door on Saturday.", "ko": "안녕하세요! 토요일에 옆집으로 이사 왔어요."},
+          {"speaker": "B", "en": "Welcome! I’m Mina. Do you need anything?", "ko": "환영해요! 저는 미나예요. 필요한 거 있으세요?"},
+          {"speaker": "A", "en": "Thank you. Could you lend me a ladder?", "ko": "감사합니다. 사다리 좀 빌려 주실 수 있을까요?"},
+          {"speaker": "B", "en": "Of course. By the way, could you keep it down after ten?", "ko": "물론이죠. 그런데 10시 이후에는 조용히 해 주시겠어요?"},
+          {"speaker": "A", "en": "Sure, no problem. Is Tuesday recycling day?", "ko": "네, 문제없어요. 화요일이 재활용 수거일인가요?"},
+          {"speaker": "B", "en": "Yes, and trash pickup is on Friday morning.", "ko": "네, 그리고 쓰레기 수거는 금요일 아침이에요."}
+        ]},
+        {"label": "Unit 19", "name": "돈 관리 · 가계부 이야기", "note": "Money & Budgeting · 핵심 표현 5", "items": [
+          {"en": "budget", "say": "budget", "ipa": "/ˈbʌdʒɪt/", "pos": "단어", "ko": "예산이에요", "ex": "We set a monthly budget for food.", "exKo": "저희는 식비로 쓸 월 예산을 정했어요.", "tip": "비슷한 말: a spending plan · a limit · on a budget은 예산이 빠듯하다는 뜻이에요."},
+          {"en": "save up for + noun", "say": "save up for a trip", "ipa": "/seɪv ʌp fɔːr/", "pos": "표현", "ko": "~을 위해 돈을 모아요", "ex": "I’m saving up for a new bike.", "exKo": "새 자전거를 사려고 돈을 모으고 있어요.", "tip": "비슷한 말: put money aside for · set aside"},
+          {"en": "cut back on + noun", "say": "cut back on takeout", "ipa": "/kʌt bæk ɑːn/", "pos": "표현", "ko": "~을 줄일 때 써요", "ex": "I need to cut back on takeout.", "exKo": "배달 음식을 줄여야 해요.", "tip": "비슷한 말: spend less on · trim"},
+          {"en": "afford", "say": "afford", "ipa": "/əˈfɔːrd/", "pos": "단어", "ko": "~할 돈이 있어요", "ex": "I can’t afford a new car right now.", "exKo": "지금은 새 차를 살 돈이 없어요.", "tip": "can/can’t afford + 명사 · to + 동사로 써요 · 비슷한 말: pay for"},
+          {"en": "split the bill", "say": "split the bill", "ipa": "/splɪt ðə bɪl/", "pos": "표현", "ko": "나눠 낼 때 써요", "ex": "Should we split the bill?", "exKo": "나눠서 낼까요?", "tip": "비슷한 말: go halves · separate checks (각자 계산)"}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Eating out is getting expensive.", "ko": "외식이 점점 비싸지네요."},
+          {"speaker": "B", "en": "Tell me about it. I need to cut back on takeout.", "ko": "그러게요. 저는 배달 음식을 줄여야 해요."},
+          {"speaker": "A", "en": "Same. I’m saving up for a trip in spring.", "ko": "저도요. 봄 여행을 위해 돈을 모으고 있어요."},
+          {"speaker": "B", "en": "Nice! Do you follow a monthly budget?", "ko": "좋네요! 월 예산을 지키세요?"},
+          {"speaker": "A", "en": "I try. Let’s set one for eating out.", "ko": "지키려고 노력해요. 외식 예산을 정해 봐요."},
+          {"speaker": "B", "en": "Deal. Let’s start with one small limit.", "ko": "좋아요. 작은 한도부터 시작해요."}
+        ]},
+        {"label": "Unit 20", "name": "여행 중 문제 해결 · 정중히 요청하기", "note": "Solving Travel Mix-ups Politely · 핵심 표현 5", "items": [
+          {"en": "mix-up", "say": "mix-up", "ipa": "/ˈmɪks ʌp/", "pos": "단어", "ko": "착오 · 혼동이에요", "ex": "There seems to be a mix-up with my booking.", "exKo": "제 예약에 착오가 있는 것 같아요.", "tip": "비슷한 말: mistake · confusion"},
+          {"en": "double-check", "say": "double-check", "ipa": "/ˌdʌbl ˈtʃek/", "pos": "표현", "ko": "다시 확인할 때 써요", "ex": "Could you double-check my reservation?", "exKo": "제 예약을 다시 확인해 주실 수 있나요?", "tip": "비슷한 말: check again · make sure"},
+          {"en": "be overbooked", "say": "be overbooked", "ipa": "/ˌoʊvərˈbʊkt/", "pos": "표현", "ko": "예약이 초과됐어요", "ex": "The hotel is overbooked tonight.", "exKo": "오늘 밤은 호텔 예약이 초과됐어요.", "tip": "비슷한 말: fully booked · full up"},
+          {"en": "sort it out", "say": "sort it out", "ipa": "/sɔːrt ɪt aʊt/", "pos": "표현", "ko": "해결할 때 써요", "ex": "I’m sure we can sort it out.", "exKo": "분명히 해결할 수 있을 거예요.", "tip": "비슷한 말: fix it · work it out"},
+          {"en": "upgrade", "say": "upgrade", "ipa": "/ˈʌpɡreɪd/", "pos": "단어", "ko": "무료 업그레이드예요", "ex": "They gave us a free upgrade.", "exKo": "그쪽에서 무료 업그레이드를 해 줬어요.", "tip": "비슷한 말: an upgrade to + room · 반대말은 downgrade예요."}
+        ], "dialogue": [
+          {"speaker": "A", "en": "Hi, there seems to be a mix-up with my booking.", "ko": "안녕하세요, 제 예약에 착오가 있는 것 같아요."},
+          {"speaker": "B", "en": "Let me check. May I see your confirmation?", "ko": "확인해 볼게요. 예약 확인서 좀 보여 주시겠어요?"},
+          {"speaker": "A", "en": "Here. I booked a double room for three nights.", "ko": "여기요. 3박 2인실을 예약했어요."},
+          {"speaker": "B", "en": "I’m sorry. We’re overbooked tonight.", "ko": "죄송합니다. 오늘 밤은 예약이 초과됐어요."},
+          {"speaker": "A", "en": "Could you double-check? I’d like to sort it out.", "ko": "다시 확인해 주실 수 있나요? 해결하고 싶어요."},
+          {"speaker": "B", "en": "Of course. We’ll move you to a twin room tonight.", "ko": "물론이죠. 오늘 밤은 트윈룸으로 옮겨 드릴게요."}
         ]}
       ]
     },
@@ -11758,6 +12222,7 @@
 
     renderLessonKit(set);
     renderCards();
+    renderDialogue(d);
     updateBar();
   }
 
@@ -12074,6 +12539,68 @@
     $("#cardList").innerHTML = html;
   }
 
+  /* ---------- 💬 Short Dialogue (6줄 대화) — day.dialogue 가 있을 때만 카드 아래에 그립니다 ---------- */
+  function renderDialogue(d) {
+    var box = $("#dialogueCard");
+    if (!box) return;
+    var lines = d && d.dialogue;
+    if (!lines || !lines.length) { box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    box.innerHTML =
+      '<div class="dlg-hd">' +
+        '<span class="dlg-ic" aria-hidden="true">💬</span>' +
+        '<div><b>Short Dialogue</b><small>' + lines.length + '줄 대화 · A와 B를 바꿔 읽어 보세요</small></div>' +
+        '<button class="dlg-all" data-act="speak-dlg-all" aria-label="대화 전체 듣기">🔊 전체 듣기</button>' +
+      '</div>' +
+      '<ol class="dlg-lines">' +
+      lines.map(function (ln, i) {
+        var who = String(ln.speaker || (i % 2 === 0 ? "A" : "B"));
+        return '<li class="dlg-ln' + (who === "B" ? " b" : "") + '" data-i="' + i + '">' +
+            '<span class="who" aria-hidden="true">' + esc(who) + '</span>' +
+            '<div class="dlg-tx">' +
+              '<p class="dlg-en">' + esc(ln.en) + '</p>' +
+              (ln.ko ? '<p class="dlg-ko">' + esc(ln.ko) + '</p>' : '') +
+            '</div>' +
+            '<button class="dlg-spk" data-act="speak-dlg" aria-label="' + (i + 1) + '번째 줄 듣기">🔈</button>' +
+          '</li>';
+      }).join("") +
+      '</ol>';
+  }
+
+  $("#dialogueCard").addEventListener("click", function (e) {
+    var cur = state.set ? state.set.days[state.day] : null;
+    var lines = (cur && cur.dialogue) || [];
+    var btn = e.target.closest("[data-act]");
+    if (btn) {
+      var act = btn.getAttribute("data-act");
+      if (act === "speak-dlg-all") {
+        if (!SPEECH_OK) { speechBlockedNotice(); return; }
+        if (lines.length) speak(lines.map(function (x) { return x.en; }).join(" "), btn);
+        return;
+      }
+      if (act === "speak-dlg") {
+        if (!SPEECH_OK) { speechBlockedNotice(); return; }
+        var li = btn.closest(".dlg-ln");
+        var idx = li ? parseInt(li.getAttribute("data-i"), 10) : -1;
+        if (lines[idx]) speak(lines[idx].en, btn);
+        return;
+      }
+      return;
+    }
+    /* 가려진 해석·영어 줄을 누르면 그 줄만 다시 보여 줍니다 */
+    var ko = e.target.closest(".dlg-ko");
+    if (ko) {
+      var li1 = ko.closest(".dlg-ln");
+      if (li1 && li1.classList.contains("masked")) { toggleMask(li1); syncAllChips(); }
+      return;
+    }
+    var en = e.target.closest(".dlg-en");
+    if (en) {
+      var li2 = en.closest(".dlg-ln");
+      if (li2 && li2.classList.contains("enmasked")) { toggleEnMask(li2); syncAllChips(); }
+    }
+  });
+
   function toneIndex(el) {
     var card = el.closest(".card");
     return card ? parseInt(card.getAttribute("data-i"), 10) : -1;
@@ -12165,7 +12692,7 @@
   function toggleEnMask(card) { setCardMask(card, "en", !card.classList.contains("enmasked")); }
 
   function syncAllChips() {
-    var cards = $$(".card");
+    var cards = $$(".card, .dlg-ln");
     var koAll = cards.length > 0;
     var enAll = cards.length > 0;
     cards.forEach(function (c) {
@@ -12183,7 +12710,7 @@
   }
 
   function maskAll(kind, on) {
-    $$(".card").forEach(function (c) { setCardMask(c, kind, on); });
+    $$(".card, .dlg-ln").forEach(function (c) { setCardMask(c, kind, on); });
   }
 
   function updateBar() {
