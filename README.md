@@ -36,6 +36,7 @@
 - "준비 중" 카드는 만들지 않고 그리드 아래 한 줄 안내 바(`.lv-more` — `📖 Level 1~7 각 레벨 대표 1권 맛보기 · 신간 스토리북·코믹북이 계속 추가됩니다`)로만 알립니다. 새 레벨 이미지가 들어오면 `LV_AUTO` 가 `lvBuild()` 를 다시 불러 카드가 자동으로 추가됩니다(스토리북 → 코믹북 순, 레벨 순 · 레벨당 1장).
 - 카드에 쓰는 이미지: `assets/textbooks/{slug}-1..3.webp`(1280×720) 와 카드용 `{slug}-1-sm.webp` / `{slug}-2-sm.webp`(560×315). 성인 생활영어는 `every-lv1`·`every-lv2` 카드로 분리해 각각 `every-lv1-1..3.webp`·`every-lv2-1..3.webp`를 그대로 씁니다. 어학시험은 시험별 카드(`exam-opic`·`exam-toeic`·`exam-ielts`)로 분리했고, `data-srcs`가 `exam-1.webp`(교재 소개) + 해당 시험 첫 단원(`exam-2.webp` OPIc / `exam-3.webp` 토익스피킹 / `exam-4.webp` IELTS) 순서입니다. `exam-4.webp`·`exam-4-sm.webp`·`exam-3-sm.webp`는 `MoreTalk_Exam_Preview_4.png`·`_3.png`(원본 PDF 4쪽 IELTS·3쪽 TOEIC Speaking)에서 만들었습니다.
 - 빈 레벨에 새 자료를 넣을 때: `assets/textbooks/lv-story-{level}-1..3.webp`, `lv-story-{level}-1..2-sm.webp`(코믹북은 `lv-comic-...`) 이름으로 이미지만 바꿔 넣으면 새로고침하는 순간 카드가 열립니다. 빈 레벨 자리에는 1×1 자리표시용 `lv-{kind}-{level}-1-sm.webp` 가 들어 있습니다(404 방지).
+- 2026-12-26: 비즈니스 Lv.1 카드(`business-lv1`)를 4쪽 시범본에서 **10유닛 완본(12쪽)** 미리보기로 교체했습니다 — `business-lv1-1..3.webp` = 표지·목차(1쪽) / Unit 1(2쪽) / Unit 10(11쪽), `data-pages="표지|첫 단원|한 장 더"`. 미니노트에는 `bk-biz-lv1`(비즈니스 영어 Lv.1 · 초급 · Unit 1~10 · 50표현) 세트가 `BOOK_SETS` 에 추가됐습니다(홈 6주제·`?set=daily` 는 그대로).
 - 수강료 상단(`#pricing .section-head`): 1줄 안내 + 3열 표(`.tuition-table` — 수업 횟수 | 4주 총 횟수 | 변경·보강) + 1줄 안내(`.tuition-note`). 값: 주1회→4회→1회, 주2회→8회→2회, 주3회→12회→3회, 주5회→20회→4회. (dajeong-web `src/styles-overrides.css` 도 같은 표 스타일)
 
 ### 법적 고지 페이지
