@@ -310,19 +310,24 @@
     margin-top:14px; background:#fff; border:1px solid var(--line); border-radius:20px;
     padding:14px 14px 10px; box-shadow:0 2px 6px rgba(16,35,60,.045);
   }
-  .dlg-hd{display:flex; align-items:center; gap:9px; margin-bottom:10px}
+  .dlg-hd{display:flex; align-items:center; flex-wrap:wrap; gap:9px; margin-bottom:10px}
   .dlg-hd .dlg-ic{
     flex:none; width:32px; height:32px; border-radius:10px; display:grid; place-items:center;
     background:var(--blue-soft); font-size:16px;
   }
+  .dlg-hd .dlg-ttl{flex:1 1 200px; min-width:0}
   .dlg-hd b{display:block; font-size:15.5px; font-weight:900; letter-spacing:-.01em; color:var(--ink)}
   .dlg-hd small{display:block; font-size:11px; font-weight:700; color:var(--muted); margin-top:1px; line-height:1.35}
+  .dlg-hd .dlg-btns{margin-left:auto; flex:none; display:flex; align-items:center; gap:6px}
   .dlg-hd .dlg-all{
-    margin-left:auto; flex:none; min-height:40px; padding:0 11px; border-radius:12px;
+    flex:none; min-height:40px; padding:0 11px; border-radius:12px;
     background:var(--blue-soft); color:var(--blue2); border:1px solid #CDE5FF;
     font-size:11.5px; font-weight:800; white-space:nowrap;
   }
   .dlg-hd .dlg-all:active{background:#DCEBFF}
+  .dlg-hd .dlg-ko-all{background:var(--orange-soft); color:var(--orange2); border-color:#FFD2B5}
+  .dlg-hd .dlg-ko-all:active{background:#FFE3CE}
+  .dlg-hd .dlg-ko-all[aria-pressed="true"]{background:var(--orange); color:#fff; border-color:var(--orange)}
   .dlg-lines{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px}
   .dlg-ln{display:flex; align-items:flex-start; gap:8px; padding:8px 4px 8px 8px; border-radius:14px; background:#F8FAFD}
   .dlg-ln.b{background:#F3F9F6}
@@ -14080,14 +14085,18 @@
     box.innerHTML =
       '<div class="dlg-hd">' +
         '<span class="dlg-ic" aria-hidden="true">💬</span>' +
-        '<div><b>Short Dialogue</b><small>' + esc(dsub) + '</small></div>' +
-        '<button class="dlg-all" data-act="speak-dlg-all" aria-label="대화 전체 듣기">🔊 전체 듣기</button>' +
+        '<div class="dlg-ttl"><b>Short Dialogue</b><small>' + esc(dsub) + '</small></div>' +
+        '<div class="dlg-btns">' +
+          '<button class="dlg-all dlg-ko-all" data-act="toggle-dlg-ko" aria-pressed="false" aria-label="대화 한글 해석 모두 보기">해석 보기</button>' +
+          '<button class="dlg-all" data-act="speak-dlg-all" aria-label="대화 전체 듣기">🔊 전체 듣기</button>' +
+        '</div>' +
       '</div>' +
       '<ol class="dlg-lines">' +
       lines.map(function (ln, i) {
         var who = String(ln.speaker || (i % 2 === 0 ? "A" : "B"));
         var alt = who === "B" || (who !== "A" && i % 2 === 1);
-        return '<li class="dlg-ln' + (alt ? " b" : "") + '" data-i="' + i + '">' +
+        /* 한글 해석은 기본 가림(masked) — 헤더 '해석 보기' 버튼이나 줄 탭으로 보여 준다 */
+        return '<li class="dlg-ln' + (alt ? " b" : "") + (ln.ko ? " masked" : "") + '" data-i="' + i + '">' +
             '<span class="who" aria-hidden="true">' + esc(who) + '</span>' +
             '<div class="dlg-tx">' +
               '<p class="dlg-en">' + esc(ln.en) + '</p>' +
@@ -14097,6 +14106,7 @@
           '</li>';
       }).join("") +
       '</ol>';
+    syncDlgKoBtn();
   }
 
   $("#dialogueCard").addEventListener("click", function (e) {
@@ -14105,6 +14115,24 @@
     var btn = e.target.closest("[data-act]");
     if (btn) {
       var act = btn.getAttribute("data-act");
+      if (act === "toggle-dlg-ko") {
+        var ls0 = $$("#dialogueCard .dlg-ln");
+        var nKo0 = 0, shown0 = 0;
+        for (var j0 = 0; j0 < ls0.length; j0++) {
+          if (!ls0[j0].querySelector(".dlg-ko")) continue;
+          nKo0++;
+          if (!ls0[j0].classList.contains("masked")) shown0++;
+        }
+        /* 6줄이 모두 보이고 있으면 전부 가리고, 하나라도 가려져 있으면 6줄 전부 보여 준다 */
+        var hide0 = nKo0 > 0 && shown0 === nKo0;
+        for (var k0 = 0; k0 < ls0.length; k0++) {
+          if (ls0[k0].querySelector(".dlg-ko")) setCardMask(ls0[k0], "ko", hide0);
+        }
+        syncDlgKoBtn();
+        syncAllChips();
+        toast(hide0 ? "대화 해석을 모두 가렸어요" : "대화 해석을 모두 보여 드려요");
+        return;
+      }
       if (act === "speak-dlg-all") {
         if (!SPEECH_OK) { speechBlockedNotice(); return; }
         if (lines.length) speak(lines.map(function (x) { return x.en; }).join(" "), btn);
@@ -14210,14 +14238,35 @@
 
   function setCardMask(card, kind, on) {
     if (!card) return;
+    var isDlg = card.classList.contains("dlg-ln");
     if (kind === "ko") {
       card.classList.toggle("masked", !!on);
-      if (on) card.classList.remove("enmasked");   /* 한 카드에서 둘 다 켜지지 않게 */
+      if (on && !isDlg) card.classList.remove("enmasked");   /* 카드에서 둘 다 켜지지 않게 — 대화 줄은 해석·영어 가림을 따로 둔다 */
     } else {
       card.classList.toggle("enmasked", !!on);
-      if (on) card.classList.remove("masked");
+      if (on && !isDlg) card.classList.remove("masked");
     }
     syncCardMask(card);
+    if (isDlg) syncDlgKoBtn();
+  }
+
+  /* 대화 카드 전용 '해석 보기 / 해석 가리기' 버튼 — 6줄 한글 해석 전체 상태를 문구에 반영 */
+  function syncDlgKoBtn() {
+    var box = $("#dialogueCard");
+    if (!box) return;
+    var btn = box.querySelector('[data-act="toggle-dlg-ko"]');
+    if (!btn) return;
+    var lns = box.querySelectorAll(".dlg-ln");
+    var n = 0, shown = 0;
+    for (var i = 0; i < lns.length; i++) {
+      if (!lns[i].querySelector(".dlg-ko")) continue;
+      n++;
+      if (!lns[i].classList.contains("masked")) shown++;
+    }
+    var on = n > 0 && shown === n;   /* 6줄 모두 보이면 '해석 가리기', 아니면 '해석 보기' */
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.setAttribute("aria-label", on ? "대화 한글 해석 모두 가리기" : "대화 한글 해석 모두 보기");
+    btn.textContent = on ? "해석 가리기" : "해석 보기";
   }
 
   function toggleMask(card) { setCardMask(card, "ko", !card.classList.contains("masked")); }
@@ -14278,7 +14327,7 @@
 
   $("#hideEnAll").addEventListener("click", function () {
     var on = !state.enMaskedAll;
-    if (on) maskAll("ko", false);          /* 영어 가리기를 켜면 뜻 가리기는 해제 */
+    if (on) $$(".card").forEach(function (c) { setCardMask(c, "ko", false); });   /* 영어 가리기를 켜면 카드 뜻 가리기는 해제 — 대화 해석 가림 상태는 그대로 */
     maskAll("en", on);
     syncAllChips();
     toast(on ? "영어를 모두 가렸어요 · 뜻만 보고 영어로 말해 보세요" : "영어를 다시 보여 드려요");
