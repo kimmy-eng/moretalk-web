@@ -38,6 +38,7 @@
 - 빈 레벨에 새 자료를 넣을 때: `assets/textbooks/lv-story-{level}-1..3.webp`, `lv-story-{level}-1..2-sm.webp`(코믹북은 `lv-comic-...`) 이름으로 이미지만 바꿔 넣으면 새로고침하는 순간 카드가 열립니다. 빈 레벨 자리에는 1×1 자리표시용 `lv-{kind}-{level}-1-sm.webp` 가 들어 있습니다(404 방지).
 - 2026-12-26: 비즈니스 Lv.1 카드(`business-lv1`)를 4쪽 시범본에서 **10유닛 완본(12쪽)** 미리보기로 교체했습니다 — `business-lv1-1..3.webp` = 표지·목차(1쪽) / Unit 1(2쪽) / Unit 10(11쪽), `data-pages="표지|첫 단원|한 장 더"`. 미니노트에는 `bk-biz-lv1`(비즈니스 영어 Lv.1 · 초급 · Unit 1~10 · 50표현) 세트가 `BOOK_SETS` 에 추가됐습니다(홈 6주제·`?set=daily` 는 그대로).
 - 2026-12-26(Lv.2): 비즈니스 Lv.2 카드(`business-lv2`)를 4쪽 시범본에서 **10유닛 완본(12쪽)** 미리보기로 교체했습니다 — `business-lv2-1..3.webp` = 표지·목차(1쪽) / Unit 1(2쪽) / Unit 10(11쪽), `data-pages="표지|첫 단원|한 장 더"`. 미니노트에는 `bk-biz-lv2`(비즈니스 영어 Lv.2 · 중급 · Unit 1~10 · 50표현) 세트가 `BOOK_SETS` 에 추가됐습니다(홈 6주제·`?set=daily` 는 그대로).
+- 2026-12-26(Lv.3): 비즈니스 Lv.3 카드(`business-lv3`)를 4쪽 시범본에서 **10유닛 완본(12쪽)** 미리보기로 교체했습니다 — `business-lv3-1..3.webp` = 표지·목차(1쪽) / Unit 1(2쪽) / Unit 10(11쪽), `data-pages="표지|첫 단원|한 장 더"`. 미니노트에는 `bk-biz-lv3`(비즈니스 영어 Lv.3 · 고급 · Unit 1~10 · 50표현) 세트가 `BOOK_SETS` 에 추가됐습니다(홈 6주제·`?set=daily` 는 그대로).
 - 수강료 상단(`#pricing .section-head`): 1줄 안내 + 3열 표(`.tuition-table` — 수업 횟수 | 4주 총 횟수 | 변경·보강) + 1줄 안내(`.tuition-note`). 값: 주1회→4회→1회, 주2회→8회→2회, 주3회→12회→3회, 주5회→20회→4회. (dajeong-web `src/styles-overrides.css` 도 같은 표 스타일)
 
 ### 법적 고지 페이지
