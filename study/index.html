@@ -19938,7 +19938,7 @@
     if (!btn.getAttribute("data-idle-text")) btn.setAttribute("data-idle-text", btn.textContent.trim());
     btn.classList.toggle("playing", !!on);
     btn.classList.toggle("speaking", !!on);
-    btn.textContent = on ? "⏸ 멈추기" : btn.getAttribute("data-idle-text");
+    btn.textContent = on ? (btn.getAttribute("data-play-text") || "⏸ 멈추기") : btn.getAttribute("data-idle-text");
     btn.setAttribute("aria-pressed", on ? "true" : "false");
   }
   function stopMp3() {
@@ -20040,14 +20040,16 @@
     return s.replace(/\u0001(\d+)\u0001/g, function (_, i) { return '<mark class="em-hi">' + marks[+i] + '</mark>'; });
   }
 
-  function examQItems(items, badgeFn) {
-    return '<ol class="ex-qlist">' + (items || []).map(function (q, i) {
+  function examQItems(items, badgeFn, audioPrefix, audioStart) {
+    return '<ol class="ex-qlist">' + (items || []).map(function (raw, i) {
+      var q = (typeof raw === "string") ? { text: raw } : (raw || {});
       var badge = badgeFn ? badgeFn(q, i) : (q.id || ("Q" + (i + 1)));
       var cls = /^IM2/i.test(badge) ? " im2" : /^IH/i.test(badge) ? " ih" : /^AL/i.test(badge) ? " al" : (i === 0 ? " im2" : "");
       var say = q.text || q.ref || "";
+      var audio = audioPrefix ? (audioPrefix + (i + 1 + (audioStart || 0)) + ".mp3") : "";
       return '<li class="ex-q"><span class="ex-q-badge' + cls + '">' + esc(badge) + '</span>' +
         '<p class="ex-q-tx">' + (q.time ? '<span class="ex-time" style="margin-right:6px">⏱ ' + esc(q.time) + '</span>' : '') + esc(say) + '</p>' +
-        (q.text ? '<button class="ex-spk" type="button" data-act="speak-exam" data-say="' + esc(q.text) + '" aria-label="' + esc(badge) + ' 질문 듣기">🔈</button>' : '') +
+        (q.text ? '<button class="ex-spk" type="button" data-act="speak-exam" data-play-text="⏸"' + (audio ? ' data-audio="' + esc(audio) + '"' : '') + ' data-say="' + esc(q.text) + '" aria-label="' + esc(badge) + ' 질문 듣기">🔈</button>' : '') +
         '</li>';
     }).join("") + '</ol>';
   }
@@ -20067,27 +20069,31 @@
 
   function examToeicPrompt(prep, d) {
     var p = prep.prompt || {};
+    var u2 = pad2(prep.unit || 0);
+    var qPrefix = "exam-q/toeic-u" + u2 + "-q";
     var html = '<div class="ex-sub">' + esc(d.name) + '<small>' + esc(prep.part || "") + '</small></div>';
     if (p.style === "questions" || p.style === "opinion") {
-      html += examQItems(p.items);
+      html += examQItems(p.items, null, qPrefix);
     } else if (p.style === "readAloud") {
       html += '<div class="ex-formula"><span><b>준비</b> ' + esc(p.prep || "") + '</span><i>→</i><span><b>읽기</b> ' + esc(p.read || "") + '</span></div>';
       html += (p.passages || []).map(function (pg, i) {
         return '<div class="ex-passage" style="margin-top:8px"><div class="ex-passage-h">' + esc(pg.id || ("Q" + (i + 1))) + ' · ' + esc(pg.title || "") +
           (pg.time ? ' · ⏱ ' + esc(pg.time) : '') + '</div>' +
           '<p>' + esc(pg.text || "") + '</p>' +
-          '<div style="text-align:right"><button class="ex-spk" type="button" data-act="speak-exam" data-say="' + esc(pg.text || "") + '" aria-label="' + esc(pg.id || "지문") + ' 지문 듣기">🔈</button></div></div>';
+          '<div style="text-align:right"><button class="ex-spk" type="button" data-act="speak-exam" data-play-text="⏸" data-audio="' + esc(qPrefix + (i + 1) + ".mp3") + '" data-say="' + esc(pg.text || "") + '" aria-label="' + esc(pg.id || "지문") + ' 지문 듣기">🔈</button></div></div>';
       }).join("");
     } else if (p.style === "picture") {
+      var picSay = p.instruction || "Describe the picture.";
       html += '<div class="ex-formula"><span><b>준비</b> ' + esc(p.prep || "") + '</span><i>→</i><span><b>말하기</b> ' + esc(p.speak || "") + '</span></div>';
-      html += '<div class="ex-quote" style="margin-top:8px"><b>' + esc(p.instruction || "Describe the picture.") + '</b><br>' +
+      html += '<div class="ex-quote" style="margin-top:8px; display:flex; align-items:flex-start; gap:6px"><div style="flex:1"><b>' + esc(picSay) + '</b><br>' +
         '교재의 사진(' + esc(p.scene === "office" ? "Office & Meeting Scene" : "Street, Cafe & Public Space") + ')을 보고 ' +
-        esc(p.speak || "30초") + ' 동안 묘사해 보세요.</div>';
+        esc(p.speak || "30초") + ' 동안 묘사해 보세요.</div>' +
+        '<button class="ex-spk" style="margin-top:-6px; margin-right:-4px" type="button" data-act="speak-exam" data-play-text="⏸" data-audio="' + esc(qPrefix + "1.mp3") + '" data-say="' + esc(picSay) + '" aria-label="사진 묘사 지시문 듣기">🔈</button></div>';
     } else if (p.style === "information") {
       if (p.tableTitle) html += '<div class="ex-table-cap">' + esc(p.tableTitle) + '</div>';
       html += examTable(prep.table);
       if (p.caller) html += '<div class="ex-quote">' + esc(p.caller) + '</div>';
-      html += examQItems(p.items);
+      html += examQItems(p.items, null, qPrefix);
     } else if (p.style === "mock") {
       if (p.summary) html += '<div class="ex-quote">' + esc(p.summary) + '</div>';
       var refBlock = function (title, items) {
@@ -20095,27 +20101,31 @@
           (items || []).map(function (q) { return '<p style="font-size:13px">' + esc(q.id + ' · ' + (q.ref || q.text || "")) + '</p>'; }).join("") + '</div>';
       };
       html += refBlock("PART 1 · READ ALOUD", p.part1) + refBlock("PART 2 · DESCRIBE A PICTURE", p.part2);
-      if (p.part3) html += '<div class="em-block-h" style="margin-top:10px">PART 3 · RESPONDING TO QUESTIONS</div>' + examQItems(p.part3);
+      var mockN = (p.part3 || []).length;
+      if (p.part3) html += '<div class="em-block-h" style="margin-top:10px">PART 3 · RESPONDING TO QUESTIONS</div>' + examQItems(p.part3, null, qPrefix, 0);
       if (prep.table) html += examTable(prep.table);
-      if (p.part4) html += '<div class="em-block-h" style="margin-top:10px">PART 4 · USE INFORMATION PROVIDED</div>' + examQItems(p.part4);
-      if (p.part5) html += '<div class="em-block-h" style="margin-top:10px">PART 5 · EXPRESS AN OPINION</div>' + examQItems([p.part5]);
+      if (p.part4) html += '<div class="em-block-h" style="margin-top:10px">PART 4 · USE INFORMATION PROVIDED</div>' + examQItems(p.part4, null, qPrefix, mockN);
+      mockN += (p.part4 || []).length;
+      if (p.part5) html += '<div class="em-block-h" style="margin-top:10px">PART 5 · EXPRESS AN OPINION</div>' + examQItems([p.part5], null, qPrefix, mockN);
     } else {
-      html += examQItems(p.items);
+      html += examQItems(p.items, null, qPrefix);
     }
     return html;
   }
 
   function examIeltsPrompt(prep, d) {
     var cc = prep.cueCard || {};
-    var say = [cc.prompt || ""].concat(cc.bullets || []).join(" ");
+    var u2 = pad2(prep.unit || 0);
+    var qPrefix = "exam-q/ielts-u" + u2 + "-q";
+    var say = (cc.prompt || "") + " You should say: " + (cc.bullets || []).join("; ") + ".";
     var html = '<div class="ex-sub">' + esc(d.name) + '<small>' + esc(d.note || "") + '</small></div>';
     html += '<div class="ex-cue"><span class="ex-cue-tag">PART 2 · CUE CARD</span>' +
       '<div class="ex-cue-row"><span class="ex-time">⏱ ' + esc(cc.prep || "1 min") + ' 준비</span>' +
       '<span class="ex-time">🎙 ' + esc(cc.speaking || "2 min") + ' 말하기</span>' +
-      '<button class="ex-spk" style="margin-left:auto; width:42px; height:42px; border-radius:11px; background:#fff; display:grid; place-items:center" type="button" data-act="speak-exam" data-say="' + esc(say) + '" aria-label="Cue card 전체 듣기">🔈</button></div>' +
+      '<button class="ex-spk" style="margin-left:auto; width:42px; height:42px; border-radius:11px; background:#fff; display:grid; place-items:center" type="button" data-act="speak-exam" data-play-text="⏸" data-audio="exam-q/ielts-u' + u2 + '-cue.mp3" data-say="' + esc(say) + '" aria-label="Cue card 전체 듣기">🔈</button></div>' +
       '<p>' + esc(cc.prompt || "") + '</p><ul>' +
       (cc.bullets || []).map(function (b) { return '<li>' + esc(b) + '</li>'; }).join("") + '</ul></div>';
-    html += '<div class="em-block-h" style="color:var(--mint2); margin-top:10px">PART 3 · DISCUSSION</div>' + examQItems(prep.part3, function (q, i) { return "Q" + (i + 1); });
+    html += '<div class="em-block-h" style="color:var(--mint2); margin-top:10px">PART 3 · DISCUSSION</div>' + examQItems(prep.part3, function (q, i) { return "Q" + (i + 1); }, qPrefix);
     return html;
   }
 
@@ -20136,6 +20146,7 @@
       return;
     }
     var kind = prep.kind;
+    var qPrefix = "exam-q/" + (kind === "opic" ? "opic" : kind === "toeic" ? "toeic" : "ielts") + "-u" + pad2(prep.unit || 0) + "-q";
     var kicker = kind === "opic" ? '<span class="ex-kicker">🎯 OPIc 질문지</span>'
       : kind === "toeic" ? '<span class="ex-kicker blue">📋 TOEIC Speaking 문항</span>'
       : '<span class="ex-kicker mint">🎙️ IELTS Speaking 질문</span>';
@@ -20145,7 +20156,7 @@
     var target = kind === "opic" && prep.target ? '<span class="ex-target">' + esc(prep.target) + '</span>' : "";
     var body = kind === "opic" ? (
         '<div class="ex-sub">' + esc(d.name) + '<small>' + esc(d.note || "") + '</small></div>' +
-        examQItems(prep.questions, function (q) { return q.label || ""; }) +
+        examQItems(prep.questions, function (q) { return q.label || ""; }, qPrefix) +
         (prep.formula && prep.formula.steps && prep.formula.steps.length
           ? '<div class="ex-formula">' + prep.formula.steps.map(function (s) {
               return '<span><b>' + s.step + '</b> ' + esc(s.label) + '</span>';
@@ -20220,7 +20231,10 @@
   $("#examPrep").addEventListener("click", function (e) {
     var btn = e.target.closest('[data-act="speak-exam"]');
     if (!btn) return;
-    speak(btn.getAttribute("data-say") || "", btn);
+    var say = btn.getAttribute("data-say") || "";
+    var audio = btn.getAttribute("data-audio") || "";
+    if (audio) { playMp3OrTts(audio, btn, say); return; }
+    speak(say, btn);
   });
   $("#examPrep").addEventListener("input", function (e) {
     var ta = e.target && e.target.id === "examMemo" ? e.target : null;
@@ -20279,6 +20293,10 @@
               '<button class="ko-eye en" data-act="enmask" aria-pressed="false" aria-label="' + String(i + 1) + '번 영어 가리기">영어 가리기</button>' +
             '</span>' +
           '</div>' +
+          '<div class="card-actions">' +
+            '<button class="btn-listen" data-act="speak">🔊 원어민 듣기</button>' +
+            '<button class="btn-check" data-act="check" aria-pressed="' + (on ? "true" : "false") + '">✓ 따라 말했어요</button>' +
+          '</div>' +
           '<div class="card-ex">' +
             '<div class="ex-body">' +
               '<p class="ex-en">' + esc(it.ex) + '</p>' +
@@ -20287,10 +20305,6 @@
             '<button class="ex-spk" data-act="speak-ex" aria-label="' + String(i + 1) + '번 예문 듣기">🔈</button>' +
           '</div>' +
           (it.tip ? '<p class="card-tip">💡 ' + esc(it.tip) + '</p>' : '') +
-          '<div class="card-actions">' +
-            '<button class="btn-listen" data-act="speak">🔊 원어민 듣기</button>' +
-            '<button class="btn-check" data-act="check" aria-pressed="' + (on ? "true" : "false") + '">✓ 따라 말했어요</button>' +
-          '</div>' +
         '</article>';
     }).join("");
     $("#cardList").innerHTML = html;
