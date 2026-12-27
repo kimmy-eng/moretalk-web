@@ -790,6 +790,20 @@
   .ex-hint b{color:var(--orange2); margin-right:3px}
   .ex-sec-h{display:flex; align-items:center; flex-wrap:wrap; gap:7px; margin:2px 2px 0; font-size:14px; font-weight:900; letter-spacing:-.01em; color:var(--ink)}
   .ex-sec-h span{margin-left:auto; font-size:10.5px; font-weight:800; color:var(--muted)}
+  /* 질문지 머리말의 AI 음성 MP3 속도 토글 (.em-rate · .dlg-rate 와 같은 data-act="mp3-rate") */
+  .ex-top-right{margin-left:auto; display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:6px; min-width:0}
+  .ex-top-right .ex-target{margin-left:0}
+  .ex-rate{
+    flex:none; min-height:40px; padding:0 11px; border-radius:12px; font-size:11.5px; font-weight:900;
+    letter-spacing:-.01em; white-space:nowrap; background:#F2F5FA; color:var(--ink2); border:1px solid var(--line);
+    display:inline-flex; align-items:center; justify-content:center;
+  }
+  .ex-rate:active{background:#E5EBF4}
+  .ex-rate.slow{background:var(--orange-soft); color:var(--orange2); border-color:#FFD2B5}
+  /* 어학시험 3세트: 원어민 듣기 속도 3단계 바 + 뜻/영어 가리기 칩을 '핵심 표현 5개' 머리말 아래로 옮긴 자리 */
+  .exam-tools{margin:8px 0 8px}
+  .exam-tools .speed-row{margin-bottom:8px}
+  .exam-tools .exam-mask-row{display:flex; flex-wrap:wrap; gap:8px}
   .exam-model{margin-top:16px; background:#fff; border:1px solid var(--line); border-radius:20px; padding:14px 14px 12px; box-shadow:0 2px 6px rgba(16,35,60,.045)}
   .exam-model-hd b{display:block; font-size:15.5px; font-weight:900; letter-spacing:-.01em}
   .exam-model-hd small{display:block; font-size:11px; font-weight:700; color:var(--muted); margin-top:2px; line-height:1.4}
@@ -934,8 +948,8 @@
             수업 전 5분이면 충분합니다.
           </p>
 
-          <div class="speed-row">
-            <span class="speed-lb" title="단어·예문 원어민 듣기(TTS) 속도 — AI 음성은 🎧 버튼 옆 속도 버튼으로 바꿔요">원어민 듣기 속도</span>
+          <div class="speed-row" id="speedRow">
+            <span class="speed-lb" id="speedLabel" title="단어·예문 원어민 듣기(TTS) 속도 — AI 음성은 🎧 버튼 옆 속도 버튼으로 바꿔요">원어민 듣기 속도</span>
             <div class="seg" role="group" aria-label="원어민 듣기 속도 선택 (단어·예문 TTS)">
               <button class="rate-btn" data-rate="0.65" aria-pressed="false">0.65x 천천히</button>
               <button class="rate-btn on" data-rate="0.8" aria-pressed="true">0.8x 보통</button>
@@ -943,7 +957,7 @@
             </div>
           </div>
 
-          <div class="tool-row">
+          <div class="tool-row" id="toolRow">
             <button class="chip" id="hideAll" aria-pressed="false">👁 뜻 모두 가리기</button>
             <button class="chip" id="hideEnAll" aria-pressed="false">🙈 영어 모두 가리기</button>
             <span class="chip-static" id="setMeta">Day 1 · 11개 · 약 5분</span>
@@ -20135,6 +20149,54 @@
     }).join(" ");
   }
 
+  /* 어학시험 예습형 3세트에서만 — 상단의 원어민 듣기 3단계 속도 바(speedRow)와
+     뜻/영어 가리기 칩(hideAll · hideEnAll)을 '핵심 표현 5개' 머리말 바로 아래로 옮겼다가,
+     다른 87개 세트에서는 원래 자리(상단)로 되돌립니다. 노드는 그대로 움직이므로
+     기존 이벤트 리스너와 id 도 살아 있습니다. */
+  var learnSpeedRow = $("#speedRow");
+  var learnToolRow = $("#toolRow");
+  var learnHideAll = $("#hideAll");
+  var learnHideEnAll = $("#hideEnAll");
+  var learnSpeedLabel = $("#speedLabel");
+  var SPEED_LABEL_TITLE_DEFAULT = learnSpeedLabel ? learnSpeedLabel.getAttribute("title") : "";
+  var SPEED_LABEL_TITLE_EXAM = "질문·표현 🔈 원어민 듣기(TTS) 속도 — AI 음성(🎧)은 질문지·모범 답변의 '속도' 버튼으로 바꿔요";
+  function placeLearnToolsForExam(exam) {
+    if (!learnSpeedRow || !learnToolRow || !learnHideAll || !learnHideEnAll) return;
+    if (!exam) {
+      /* 원래 자리(상단: 속도 바 → 가리기 칩 + 세트 정보)로 되돌리기 */
+      if (learnToolRow.parentNode && learnSpeedRow.nextElementSibling !== learnToolRow) {
+        learnToolRow.parentNode.insertBefore(learnSpeedRow, learnToolRow);
+      }
+      var meta = $("#setMeta");
+      if (meta && learnHideAll.parentNode !== learnToolRow) {
+        learnToolRow.insertBefore(learnHideAll, meta);
+        learnToolRow.insertBefore(learnHideEnAll, meta);
+      }
+      if (learnSpeedLabel) {
+        learnSpeedLabel.textContent = "원어민 듣기 속도";
+        learnSpeedLabel.setAttribute("title", SPEED_LABEL_TITLE_DEFAULT);
+      }
+      return;
+    }
+    /* 어학시험: #examPrep 의 마지막(.ex-sec-h = '🎯 핵심 표현 5개') 바로 아래에 도구 줄을 붙인다 */
+    var box = $("#examPrep");
+    if (!box) return;
+    var slot = document.createElement("div");
+    slot.id = "examTools";
+    slot.className = "exam-tools";
+    var maskRow = document.createElement("div");
+    maskRow.className = "exam-mask-row";
+    maskRow.appendChild(learnHideAll);
+    maskRow.appendChild(learnHideEnAll);
+    slot.appendChild(learnSpeedRow);
+    slot.appendChild(maskRow);
+    box.appendChild(slot);
+    if (learnSpeedLabel) {
+      learnSpeedLabel.textContent = "🔈 듣기 속도";
+      learnSpeedLabel.setAttribute("title", SPEED_LABEL_TITLE_EXAM);
+    }
+  }
+
   function renderExamPrep(set, d) {
     var box = $("#examPrep"), modelBox = $("#examModel"), baBox = $("#examBeforeAfter");
     if (!box) return;
@@ -20143,6 +20205,7 @@
       box.hidden = true; box.innerHTML = "";
       if (modelBox) { modelBox.hidden = true; modelBox.innerHTML = ""; }
       if (baBox) { baBox.hidden = true; baBox.innerHTML = ""; }
+      placeLearnToolsForExam(false);
       return;
     }
     var kind = prep.kind;
@@ -20176,7 +20239,11 @@
 
     box.innerHTML =
       '<div class="ex-card" aria-label="질문지">' +
-        '<div class="ex-card-top">' + kicker + timeChip + target + '</div>' +
+        '<div class="ex-card-top">' + kicker + timeChip +
+          '<span class="ex-top-right">' + target +
+            '<button class="ex-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + mp3RateText(state.mp3Rate) + '</button>' +
+          '</span>' +
+        '</div>' +
         body +
       '</div>' +
       '<div class="ex-card" aria-label="내 키워드 메모">' +
@@ -20187,6 +20254,8 @@
       '</div>' +
       '<div class="ex-sec-h">🎯 핵심 표현 5개 <span>뜻 가리기 · 영어 가리기 그대로 써요</span></div>';
     box.hidden = false;
+    placeLearnToolsForExam(true);
+    syncMp3RateButtons();
 
     if (modelBox) {
       modelBox.innerHTML =
@@ -20229,6 +20298,8 @@
   }
 
   $("#examPrep").addEventListener("click", function (e) {
+    var rateBtn = e.target.closest('[data-act="mp3-rate"]');
+    if (rateBtn) { toggleMp3Rate(); return; }
     var btn = e.target.closest('[data-act="speak-exam"]');
     if (!btn) return;
     var say = btn.getAttribute("data-say") || "";
@@ -21005,7 +21076,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.8-exam-audio-1.0x",
+    version: "4.9-exam-speed-layout",
     daily: DAILY_LATEST,        /* 매일 아침 업데이트가 적는 마지막 갱신 (전체 세트) */
     freeTalk: freeTalkLatest(), /* ?set=daily(프리톡 링크)가 여는 세트·회차 — 항상 뉴스·시사 이슈 최신 */
     newsIssueSets: NEWS_ISSUE_SETS,
