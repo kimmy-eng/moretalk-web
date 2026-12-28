@@ -24141,7 +24141,7 @@
     $("#introText").hidden = isArt;
     if (!isArt) {
       $("#introText").innerHTML = isFree
-        ? "<b>프리토크 예습 순서</b> — ① Warm-Up &amp; A/B Pick a Side → ② Let's Talk 5 Questions → ③ 내 키워드 메모 → ④ 핵심 표현 5개 → ⑤ Before → After → ⑥ Quick Starters &amp; 1-Minute Challenge. 질문·표현·After 문장은 <b>🔈 버튼</b>으로 AI 음성으로 들을 수 있어요."
+        ? "<b>프리토크 예습 순서</b> — ① Warm-Up &amp; A/B Pick a Side → ② 핵심 표현 5개. 질문·표현은 <b>🔈 버튼</b>으로 AI 음성으로 들을 수 있어요."
         : isExam
         ? "<b>어학시험 예습 순서</b> — ① 질문지 → ② 내 키워드 메모 → ③ 핵심 표현 5개 → ④ 모범 답변(기본 가림 · AI 음성) → ⑤ Before → After. 질문·표현은 <b>🔈 버튼</b>으로 자연스러운 원어민 음성으로 들을 수 있어요."
         : DEFAULT_INTRO_HTML;
@@ -24754,10 +24754,14 @@
   }
 
   /* ============================================================
-     프리토크 20주제 예습형 미니노트 — Warm-Up & A/B Pick a Side → Let's Talk 5 Questions
-       → 내 키워드 메모 → 핵심 표현 5개 → Before → After 3쌍 → Quick Starters 4 → 1-Minute Challenge
-       · 질문·표현·After AI 음성 MP3: freetalk/t{01..20}-{warmup|q1..5|e1..5|after1..3}.mp3 (280개)
-       · 질문·After 버튼은 #examPrep·#examBeforeAfter 클릭 위임이 playMp3OrTts(rel, btn, say) 로 재생
+     프리토크 20주제 예습형 미니노트 — 5분 예습용 핵심 2구역 (2026-12-28 축소)
+       ① Warm-Up & A/B Pick a Side (주제 헤더 · 속도 토글 · Warm-Up 질문 · A/B 두 편)
+       ② 핵심 표현 5개 (기존 단어 카드 5개 + TTS 3단계 속도 바 · 가리기 칩 · 짧은 테스트 버튼)
+       · Let's Talk 5 Questions · 내 키워드 메모 · Before → After · Quick Starters · 1-Minute Challenge 는
+         수업 시간에 강사와 진행하므로 화면에서 뺐다(데이터·freetalk MP3 파일은 그대로 둠).
+       · AI 음성 MP3: freetalk/t{01..20}-{warmup|e1..5}.mp3 를 재생,
+         나머지(tNN-q1..5 · after1..3)는 파일만 남겨 다음에 다시 쓸 수 있게 둠.
+       · 버튼은 #examPrep 클릭 위임이 playMp3OrTts(rel, btn, say) 로 재생
          (기본 1.0x · '속도' 버튼으로 1.0x ↔ 0.85x · 실패 시에만 TTS 폴백 + 토스트).
      ============================================================ */
   function ftAudio(name) { return name ? "freetalk/" + name + ".mp3" : ""; }
@@ -24788,10 +24792,7 @@
     var box = $("#examPrep"), modelBox = $("#examModel"), baBox = $("#examBeforeAfter");
     if (!box) return;
     var ft = d.freetalk || {};
-    var qs = ft.questions || [];
     var prefix = ft.audioPrefix || "";
-    var key = memoKey(set.id, ft.unit || (state.day + 1));
-    var saved = loadMemos()[key] || "";
     var warm = ft.warmup || {};
 
     var html =
@@ -24818,81 +24819,23 @@
         '<div class="ft-ab">' + ftSideHtml(ft.sideA, "a") +
           '<span class="ft-side-vs" aria-hidden="true">VS</span>' + ftSideHtml(ft.sideB, "b") + '</div>' +
       '</div>' +
-
-      '<div class="ex-card" aria-label="Let\'s Talk 질문 5개">' +
-        '<div class="ft-sec-h">💬 Let\'s Talk <span>5 Questions · 질문을 눌러 AI 음성으로 들어요</span></div>' +
-        '<ol class="ex-qlist">' + qs.map(function (q, i) {
-          return '<li class="ex-q ft-q">' +
-            '<span class="ex-q-badge' + ftBadgeClass(q.level) + '">Q' + (i + 1) + '</span>' +
-            '<div class="ft-q-body">' +
-              '<div class="ft-q-meta"><span class="ft-tag">' + esc(q.tag || "") + '</span>' +
-                (q.level ? '<span class="ft-lv' + ftLevelClass(q.level) + '">' + esc(q.level) + '</span>' : "") + '</div>' +
-              '<p class="ex-q-tx">' + esc(q.en || "") + '</p>' +
-              (q.ko ? '<p class="ft-ko ft-masked">' + esc(q.ko) + '</p>' : "") +
-            '</div>' +
-            ftSpkBtn(ftAudio(prefix + "-q" + (i + 1)), q.en || "", "Q" + (i + 1) + " 질문 듣기") +
-          '</li>';
-        }).join("") + '</ol>' +
-      '</div>' +
-
-      '<div class="ex-card" aria-label="내 키워드 메모">' +
-        '<div class="ex-card-top"><span class="ex-kicker blue">📝 내 키워드 메모</span><span class="ex-time">이 기기에 자동 저장</span></div>' +
-        '<textarea class="ex-memo" id="examMemo" data-memo-key="' + esc(key) + '" placeholder="질문을 보고 답에 넣을 키워드만 적어 보세요 (영어·한국어 모두 OK)" aria-label="내 키워드 메모">' + esc(saved) + '</textarea>' +
-        '<div class="ex-memo-row"><span class="ex-memo-hint">서버로 보내지 않고 이 휴대폰에만 저장돼요.</span><span class="ex-memo-save" id="examMemoSave">' + (saved ? "저장됨 ✓" : "") + '</span></div>' +
-      '</div>' +
       '<div class="ex-sec-h">🎯 핵심 표현 5개 <span>뜻 가리기 · 영어 가리기 그대로 써요</span></div>';
 
     box.innerHTML = html;
     box.hidden = false;
-    box.setAttribute("aria-label", "프리토크 워밍업과 렛츠 토크 질문·내 키워드 메모");
+    box.setAttribute("aria-label", "프리토크 Warm-Up & A/B 선택과 핵심 표현 5개");
     placeLearnToolsForExam(true);
     syncMp3RateButtons();
 
     if (modelBox) { modelBox.hidden = true; modelBox.innerHTML = ""; }
-
-    if (baBox) {
-      var bas = ft.beforeAfter || [];
-      var starters = ft.starters || [];
-      var tw = ft.twist || {};
-      var ba =
-        '<div class="ex-ba-label">↗ Before → After <span>3쌍 · 더 자연스럽게 바꿔 말해 봐요</span></div>' +
-        bas.map(function (u, i) {
-          return '<div class="ft-ba-item">' +
-            '<div class="ft-ba-no"><i>' + (i + 1) + '</i> Say It More Naturally</div>' +
-            '<div class="ex-ba-row">' +
-              '<div class="ex-ba before"><span class="ex-ba-tag">' + esc(u.beforeLabel || "Before") + '</span><p>' + markHi(u.before || "", []) + '</p></div>' +
-              '<div class="ex-ba-arrow" aria-hidden="true">↓</div>' +
-              '<div class="ex-ba after">' +
-                '<div class="ft-ba-top"><span class="ex-ba-tag">' + esc(u.afterLabel || "After") + '</span>' +
-                  ftSpkBtn(ftAudio(prefix + "-after" + (i + 1)), u.after || "", "After " + (i + 1) + "번 문장 듣기", "ft-ba-spk") + '</div>' +
-                '<p>' + markHi(u.after || "", u.highlights || []) + '</p>' +
-                (u.ko ? '<p class="ft-ko ft-masked">' + esc(u.ko) + '</p>' : "") +
-              '</div>' +
-            '</div>' +
-            (u.note ? '<p class="ft-ba-note">💡 ' + esc(u.note) + '</p>' : "") +
-          '</div>';
-        }).join("") +
-        '<div class="ft-divider"></div>' +
-        '<div class="ex-ba-label">🗣️ Quick Starters <span>4문항 · 빈칸을 채워 바로 말해 봐요</span></div>' +
-        '<ol class="ft-start">' + starters.map(function (s, i) {
-          return '<li><span class="ft-num">' + (i + 1) + '</span><div><p class="ft-en">' + esc(s.en || "") + '</p>' +
-            (s.ko ? '<p class="ft-ko ft-masked">' + esc(s.ko) + '</p>' : "") + '</div></li>';
-        }).join("") + '</ol>' +
-        '<div class="ft-challenge-card" aria-label="1-Minute Challenge">' +
-          '<div class="ft-challenge-hd"><b>⏱ 1-Minute Challenge</b><span class="ex-time">60초 · 1분 말하기</span></div>' +
-          '<p>' + esc(tw.en || "") + '</p>' +
-          (tw.ko ? '<small class="ft-ko ft-masked">' + esc(tw.ko) + '</small>' : "") +
-          (ft.twistSub ? '<small>' + esc(ft.twistSub) + '</small>' : "") +
-        '</div>';
-      baBox.innerHTML = ba;
-      baBox.hidden = false;
-      baBox.setAttribute("aria-label", "Before After 3쌍과 Quick Starters, 1-Minute Challenge");
-    }
+    /* Before → After · Quick Starters · 1-Minute Challenge 는 수업 시간에 강사와 진행 — 화면에서 뺀다 */
+    if (baBox) { baBox.hidden = true; baBox.innerHTML = ""; }
     syncFtKoBtn();
   }
 
-  /* 프리토크 20주제 전용 — 한글 해석 기본 가림(ft-masked) · 맨 위 '해석 보기 / 해석 가리기' 전체 토글 */
-  var FT_KO_SEL = "#examPrep .ft-ko, #examPrep .ft-ko-l, #examPrep .ft-ko-name, #examBeforeAfter .ft-ko";
+  /* 프리토크 20주제 전용 — 한글 해석 기본 가림(ft-masked) · 맨 위 '해석 보기 / 해석 가리기' 전체 토글
+     대상은 남아 있는 Warm-Up & A/B 구역 9곳: Warm-Up 해석 1 + A/B 팀명 한글 2 + A/B 각 줄 해석 6 */
+  var FT_KO_SEL = "#examPrep .ft-ko, #examPrep .ft-ko-l, #examPrep .ft-ko-name";
   function ftKoMasked(el) {
     return el.classList.contains("ft-ko") || el.classList.contains("ft-ko-l") || el.classList.contains("ft-ko-name");
   }
@@ -25831,7 +25774,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "5.1-freetalk-ko-hidden",
+    version: "5.2-freetalk-short",
     daily: DAILY_LATEST,        /* 매일 아침 업데이트가 적는 마지막 갱신 (전체 세트) */
     freeTalk: freeTalkLatest(), /* ?set=daily(프리톡 링크)가 여는 세트·회차 — 항상 뉴스·시사 이슈 최신 */
     newsIssueSets: NEWS_ISSUE_SETS,
