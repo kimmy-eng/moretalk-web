@@ -849,6 +849,61 @@
   .dlg-hd .dlg-all.playing.speaking{animation:pulseSpeak .9s ease-in-out infinite}
   .dlg-hd .dlg-rate{background:#F2F5FA; color:var(--ink2); border-color:var(--line)}
   .dlg-hd .dlg-rate.slow{background:var(--orange-soft); color:var(--orange2); border-color:#FFD2B5}
+
+
+  /* ---------- 프리토크 20주제 예습형 미니노트 (2026-12-28) ---------- */
+  .ft-sec-h{display:flex; align-items:center; flex-wrap:wrap; gap:6px; margin:2px 0 8px; font-size:13.5px; font-weight:900; letter-spacing:-.01em; color:var(--ink)}
+  .ft-sec-h span{margin-left:auto; font-size:10.5px; font-weight:800; color:var(--muted)}
+  .ft-ko{display:block; margin-top:3px; font-size:12px; font-weight:700; line-height:1.5; color:var(--muted); word-break:keep-all; overflow-wrap:anywhere}
+  .ft-warmup .ex-cue-row{margin-bottom:4px}
+  .ft-warmup .ex-spk{margin-left:auto; width:42px; height:42px; margin-top:-6px; margin-right:-4px; border-radius:11px; background:#fff; display:grid; place-items:center}
+  .ft-warmup p{font-size:16.5px; font-weight:900; line-height:1.45; letter-spacing:-.015em; color:var(--ink); overflow-wrap:anywhere}
+  .ft-warmup p.ft-ko{font-size:12.5px; font-weight:700; line-height:1.55; letter-spacing:0; color:var(--muted); margin-top:4px}
+  .ft-ab{display:flex; flex-direction:column; gap:7px; margin-top:10px}
+  .ft-side{border-radius:14px; padding:10px 11px 9px; border:1px solid var(--line); background:#F8FAFD}
+  .ft-side.a{background:linear-gradient(180deg,#FFF8F1,#FFFDFB); border-color:#FFDCC2}
+  .ft-side.b{background:linear-gradient(180deg,#F3F8FF,#FBFDFF); border-color:#CDE3FF}
+  .ft-side-h{display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:5px}
+  .ft-side-h b{font-size:14px; font-weight:900; letter-spacing:-.01em; color:var(--ink)}
+  .ft-side-h small{font-size:11px; font-weight:800; color:var(--muted)}
+  .ft-side-em{font-size:15px; line-height:1}
+  .ft-side-vs{align-self:center; font-size:10px; font-weight:900; color:var(--orange2); letter-spacing:.06em; background:#fff; border:1px solid #FFDCC2; border-radius:99px; padding:2px 9px; margin:-13px 0; position:relative; z-index:1}
+  .ft-bullets{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:5px}
+  .ft-bullets li{display:flex; flex-direction:column; gap:1px; padding-left:12px; position:relative}
+  .ft-bullets li::before{content:""; position:absolute; left:0; top:7px; width:5px; height:5px; border-radius:50%; background:var(--orange)}
+  .ft-bullets .ft-en{font-size:13.5px; font-weight:800; line-height:1.42; color:var(--ink); overflow-wrap:anywhere}
+  .ft-bullets .ft-ko-l{font-size:11px; font-weight:700; line-height:1.42; color:var(--muted); word-break:keep-all}
+  .ft-q{padding:10px 8px 10px 11px}
+  .ft-q-body{flex:1 1 auto; min-width:0}
+  .ft-q-meta{display:flex; align-items:center; flex-wrap:wrap; gap:5px; margin-bottom:3px}
+  .ft-tag{font-size:9.5px; font-weight:900; letter-spacing:.03em; color:var(--blue2); background:var(--blue-soft); border-radius:99px; padding:2px 7px}
+  .ft-lv{font-size:9.5px; font-weight:900; border-radius:99px; padding:2px 7px; color:#8A5B0A; background:var(--amber-soft)}
+  .ft-lv.medium{color:var(--mint2); background:var(--mint-soft)}
+  .ft-lv.deeper{color:var(--orange2); background:var(--orange-soft)}
+  .ft-q .ex-q-tx{font-size:15px}
+  .ft-ba-item{padding:11px 0 0; margin-top:11px; border-top:1px dashed var(--line)}
+  .ft-ba-item:first-of-type{padding-top:0; margin-top:0; border-top:0}
+  .ft-ba-no{display:flex; align-items:center; gap:5px; font-size:10.5px; font-weight:900; color:var(--orange2); letter-spacing:.01em; margin-bottom:5px}
+  .ft-ba-no i{font-style:normal; display:inline-grid; place-items:center; width:19px; height:19px; border-radius:7px; background:var(--orange-soft); color:var(--orange2); font-size:10.5px}
+  .ft-ba-top{display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:3px}
+  .ft-ba-top .ex-ba-tag{margin-bottom:0}
+  .ft-ba-spk{flex:none; width:38px; height:38px; margin:-9px -5px -9px 0; border-radius:10px; display:grid; place-items:center; font-size:15px; color:var(--mint2); background:transparent}
+  .ft-ba-spk:active{background:#D2F3EA}
+  .ex-ba p.ft-ko{font-size:12px; font-weight:700; line-height:1.5; color:#3E6E62; margin-top:4px}
+  .ft-ba-note{font-size:11.5px; font-weight:800; color:var(--mint2); background:#fff; border-radius:9px; padding:5px 8px; margin-top:6px; line-height:1.45; word-break:keep-all}
+  .ft-divider{margin:14px 0 10px; border-top:1.5px solid var(--line)}
+  .ex-ba-label span{margin-left:6px; font-size:10.5px; font-weight:800; color:var(--muted); letter-spacing:0}
+  .ft-start{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+  .ft-start li{display:flex; align-items:flex-start; gap:8px; background:#F8FAFD; border-radius:14px; padding:10px 11px}
+  .ft-start .ft-num{flex:none; width:22px; height:22px; border-radius:8px; display:grid; place-items:center; font-size:11px; font-weight:900; color:#fff; background:var(--mint2); margin-top:1px}
+  .ft-start .ft-en{font-size:15px; font-weight:800; line-height:1.45; color:var(--ink); overflow-wrap:anywhere}
+  .ft-challenge-card{background:linear-gradient(180deg,#FFF7EF,#FFFDFB); border:1.5px solid #FFDCC2; border-radius:16px; padding:12px 13px 13px; margin-top:14px}
+  .ft-challenge-hd{display:flex; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:6px}
+  .ft-challenge-hd b{font-size:14px; font-weight:900; letter-spacing:-.01em; color:var(--orange2)}
+  .ft-challenge-hd .ex-time{margin-left:auto}
+  .ft-challenge p{font-size:16.5px; font-weight:900; line-height:1.45; letter-spacing:-.015em; color:var(--ink); overflow-wrap:anywhere}
+  .ft-challenge small{display:block; margin-top:6px; font-size:12px; font-weight:700; line-height:1.5; color:var(--ink2); word-break:keep-all}
+  .ft-challenge small.ft-ko{margin-top:4px; font-size:12.5px; color:var(--muted)}
 </style>
 </head>
 <body>
@@ -16268,6 +16323,3948 @@
 ];
   Array.prototype.push.apply(SETS, EXAM_SETS);
 
+  /* ============================================================
+     프리토크 20주제 예습형 미니노트 (2026-12-28) — MoreTalk Free Talk · 20 Topics
+       · Topic 01~20 (20회차) × 핵심 표현 5 = 100표현
+       · 회차마다: Warm-Up & A/B Pick a Side → Let's Talk 5 Questions → 내 키워드 메모 →
+         핵심 표현 5개 → Before → After 3쌍 → Quick Starters 4 → 1-Minute Challenge
+       · AI 음성는 /study/audio/freetalk/t{01..20}-{warmup|q1..5|e1..5|after1..3}.mp3 (280개)
+     ============================================================ */
+  var FREETALK_SETS =   [
+   {
+    "id": "bk-freetalk-20-topics",
+    "grp": "book",
+    "cat": "freetalk",
+    "icon": "🎙️",
+    "soft": "var(--orange-soft)",
+    "tag": "프리토크 20주제 · 예습형 미니노트",
+    "title": "MoreTalk Free Talk · 20 Topics",
+    "short": "프리토크 20주제",
+    "sub": "Warm-Up & A/B → Let's Talk 5 → 핵심 표현 5 → Before → After 3 → Quick Starters & 1-Minute Challenge",
+    "time": "10분",
+    "days": [
+     {
+      "label": "Topic 01",
+      "name": "Morning Person vs. Night Owl",
+      "note": "일상 · 취향",
+      "items": [
+       {
+        "en": "night owl",
+        "say": "night owl",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "올빼미형, 밤에 활동적인 사람",
+        "ex": "My sister is a total night owl — she never sleeps before 2 a.m.",
+        "exKo": "제 여동생은 완전 올빼미형이에요. 밤 2시 전에는 절대 자지 않아요.",
+        "tip": "",
+        "audio": "freetalk/t01-e1.mp3"
+       },
+       {
+        "en": "early bird",
+        "say": "early bird",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "아침형, 일찍 일어나는 사람",
+        "ex": "I'm an early bird, so I go for a walk before breakfast.",
+        "exKo": "저는 아침형이라 아침 식사 전에 산책을 해요.",
+        "tip": "",
+        "audio": "freetalk/t01-e2.mp3"
+       },
+       {
+        "en": "hit the snooze button",
+        "say": "hit the snooze button",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "알람을 미루고 다시 잠들다",
+        "ex": "I set three alarms, but I still hit the snooze button every morning.",
+        "exKo": "저는 알람을 세 개 맞추지만, 아침마다 여전히 알람을 미루고 다시 자요.",
+        "tip": "",
+        "audio": "freetalk/t01-e3.mp3"
+       },
+       {
+        "en": "stay up late",
+        "say": "stay up late",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "늦게까지 깨어 있다",
+        "ex": "On Fridays, I stay up late watching my favorite show.",
+        "exKo": "금요일에는 좋아하는 프로그램을 보느라 늦게까지 깨어 있어요.",
+        "tip": "",
+        "audio": "freetalk/t01-e4.mp3"
+       },
+       {
+        "en": "get a head start",
+        "say": "get a head start",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "남보다 일찍 시작하다, 앞서 출발하다",
+        "ex": "I wake up at six to get a head start on the day.",
+        "exKo": "저는 하루를 남보다 먼저 시작하려고 6시에 일어나요.",
+        "tip": "",
+        "audio": "freetalk/t01-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "01",
+       "unit": 1,
+       "theme": "Everyday Life & Preferences",
+       "themeKo": "일상 · 취향",
+       "audioPrefix": "t01",
+       "sideA": {
+        "emoji": "☀️",
+        "name": "Team Morning",
+        "ko": "아침형 팀",
+        "bullets": [
+         {
+          "en": "Sunrise gives instant energy",
+          "ko": "일출이 즉시 에너지를 줘요."
+         },
+         {
+          "en": "Quiet, clear morning start",
+          "ko": "조용하고 맑게 아침을 시작해요."
+         },
+         {
+          "en": "Early finish — free evening",
+          "ko": "일찍 끝나서 저녁 시간이 자유로워요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🌙",
+        "name": "Team Night Owl",
+        "ko": "올빼미형 팀",
+        "bullets": [
+         {
+          "en": "Best ideas come at midnight",
+          "ko": "가장 좋은 아이디어는 자정에 떠올라요."
+         },
+         {
+          "en": "Peaceful, zero distractions",
+          "ko": "방해가 전혀 없어 평온해요."
+         },
+         {
+          "en": "No rush — the night is mine",
+          "ko": "서두를 필요 없이 밤이 온전히 제 것이에요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Are you a morning person or a night owl? Tell us with one word — or one emoji!",
+        "ko": "아침형인가요, 올빼미형인가요? 한 단어로, 또는 이모지 하나로 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "DAILY HABIT",
+         "level": "Easy",
+         "en": "What time do you usually wake up, and what's the first thing you do?",
+         "ko": "보통 몇 시에 일어나시고, 가장 먼저 하는 일은 무엇인가요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the funniest or worst sleep story you've ever had?",
+         "ko": "지금까지 겪은 가장 웃기거나 최악이었던 잠 얘기는 무엇인가요?"
+        },
+        {
+         "tag": "IDEAL WEEKEND",
+         "level": "Medium",
+         "en": "If you could design your perfect weekend morning or night, what would it look like?",
+         "ko": "완벽한 주말 아침이나 밤을 직접 만들 수 있다면 어떤 모습일까요?"
+        },
+        {
+         "tag": "WORK & STUDY",
+         "level": "Deeper",
+         "en": "When do you focus best — early morning or late at night? Why?",
+         "ko": "아침과 늦은 밤 중 언제 가장 집중이 잘되나요? 왜 그런가요?"
+        },
+        {
+         "tag": "SWITCH SIDES?",
+         "level": "Deeper",
+         "en": "Would you switch sides for one week — morning ↔ night? Why or why not?",
+         "ko": "일주일 동안 편을 바꿔 볼 의향이 있나요? 왜 그런가요, 아니면 왜 아닌가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I'm not a morning person because I always sleep late at night.",
+         "after": "I'm definitely not a morning person — I always end up staying up past midnight.",
+         "note": "stay up past midnight · end up + -ing",
+         "highlights": [
+          "end up staying up past midnight"
+         ],
+         "ko": "저는 확실히 아침형이 아니에요. 항상 자정이 넘도록 깨어 있게 되거든요."
+        },
+        {
+         "before": "If I can choose, I want to wake up early to do many things.",
+         "after": "If I had the choice, I'd wake up early so I can get a head start on the day.",
+         "note": "If I had the choice … · get a head start",
+         "highlights": [
+          "get a head start on the day"
+         ],
+         "ko": "만약 선택할 수 있다면, 하루를 일찍 시작할 수 있도록 아침에 일찍 일어나고 싶어요."
+        },
+        {
+         "before": "I set my alarm for 7, but I turn it off again and again.",
+         "after": "I set my alarm for 7, but I hit the snooze button at least three times.",
+         "note": "hit the snooze button · at least three times",
+         "highlights": [
+          "hit the snooze button"
+         ],
+         "ko": "저는 알람을 7시에 맞추지만, 최소 세 번은 알람을 미루고 다시 자요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "To be honest, I'm more of a ______ because ______.",
+         "ko": "솔직히 저는 ______ 편이에요. 왜냐하면 ______."
+        },
+        {
+         "en": "My usual routine is ______, and the first thing I do is ______.",
+         "ko": "제 평소 루틴은 ______이고, 제일 먼저 하는 일은 ______이에요."
+        },
+        {
+         "en": "The best time for me to focus is ______ because ______.",
+         "ko": "제가 가장 집중이 잘되는 시간은 ______이에요. 왜냐하면 ______."
+        },
+        {
+         "en": "If I switched for a week, I think I would ______.",
+         "ko": "일주일 동안 바꿔 본다면, 저는 ______할 것 같아요."
+        }
+       ],
+       "twist": {
+        "en": "Convince your teacher to join your team in 60 seconds!",
+        "ko": "60초 안에 선생님을 우리 팀으로 데려와 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winning pitch."
+      }
+     },
+     {
+      "label": "Topic 02",
+      "name": "Cooking at Home vs. Eating Out",
+      "note": "일상 · 취향",
+      "items": [
+       {
+        "en": "eat out",
+        "say": "eat out",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "외식하다, 밖에서 먹다",
+        "ex": "We usually eat out on Saturday nights because nobody wants to cook.",
+        "exKo": "토요일 밤에는 아무도 요리하고 싶지 않아서 보통 외식해요.",
+        "tip": "",
+        "audio": "freetalk/t02-e1.mp3"
+       },
+       {
+        "en": "order delivery",
+        "say": "order delivery",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "배달을 주문하다",
+        "ex": "When it rains, I just order delivery and stay in.",
+        "exKo": "비가 오면 그냥 배달을 주문하고 집에 있어요.",
+        "tip": "",
+        "audio": "freetalk/t02-e2.mp3"
+       },
+       {
+        "en": "home-cooked meal",
+        "say": "home-cooked meal",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "집밥, 집에서 만든 식사",
+        "ex": "Nothing feels better than a home-cooked meal after a long trip.",
+        "exKo": "긴 여행에서 돌아오면 집밥만큼 좋은 게 없어요.",
+        "tip": "",
+        "audio": "freetalk/t02-e3.mp3"
+       },
+       {
+        "en": "do the dishes",
+        "say": "do the dishes",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "설거지를 하다",
+        "ex": "My brother cooks, and I do the dishes.",
+        "exKo": "남동생이 요리하고 저는 설거지를 해요.",
+        "tip": "",
+        "audio": "freetalk/t02-e4.mp3"
+       },
+       {
+        "en": "have a craving for",
+        "say": "have a craving for",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 몹시 먹고 싶어하다",
+        "ex": "I have a craving for something sweet right now.",
+        "exKo": "지금 당장 단 게 몹시 먹고 싶어요.",
+        "tip": "",
+        "audio": "freetalk/t02-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "02",
+       "unit": 2,
+       "theme": "Everyday Life & Preferences",
+       "themeKo": "일상 · 취향",
+       "audioPrefix": "t02",
+       "sideA": {
+        "emoji": "🍳",
+        "name": "Team Cook",
+        "ko": "집밥 팀",
+        "bullets": [
+         {
+          "en": "Cheaper and much healthier",
+          "ko": "더 저렴하고 훨씬 건강해요."
+         },
+         {
+          "en": "You know what's in your food",
+          "ko": "음식에 무엇이 들었는지 알 수 있어요."
+         },
+         {
+          "en": "Cooking together is fun",
+          "ko": "함께 요리하면 즐거워요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🥡",
+        "name": "Team Eat Out",
+        "ko": "외식 팀",
+        "bullets": [
+         {
+          "en": "Zero dishes, zero stress",
+          "ko": "설거지도, 스트레스도 없어요."
+         },
+         {
+          "en": "Food you can't make at home",
+          "ko": "집에서는 만들 수 없는 음식을 먹을 수 있어요."
+         },
+         {
+          "en": "Fast and easy after work",
+          "ko": "퇴근 후에 빠르고 간편해요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you cook at home or eat out more often? Tell us with one word!",
+        "ko": "집에서 요리를 더 자주 하시나요, 외식을 더 자주 하시나요? 한 단어로 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "DAILY HABIT",
+         "level": "Easy",
+         "en": "How often do you cook at home, and what's your go-to dish?",
+         "ko": "집에서 얼마나 자주 요리하시고, 자주 해 먹는 요리는 무엇인가요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the best meal you've ever had at a restaurant?",
+         "ko": "식당에서 먹어 본 최고의 식사는 무엇이었나요?"
+        },
+        {
+         "tag": "IDEAL EVENING",
+         "level": "Medium",
+         "en": "If you had a free evening and plenty of money, would you cook or go out to eat? Why?",
+         "ko": "저녁 시간이 자유롭고 돈도 넉넉하다면, 요리하시겠어요, 외식하시겠어요? 왜 그런가요?"
+        },
+        {
+         "tag": "COST & HEALTH",
+         "level": "Deeper",
+         "en": "Eating out saves time, but is it worth the extra cost? What do you think?",
+         "ko": "외식은 시간을 아껴 주지만, 그 추가 비용을 낼 만한 가치가 있다고 생각하시나요?"
+        },
+        {
+         "tag": "SWITCH SIDES?",
+         "level": "Deeper",
+         "en": "Could you cook at home every day for a month? Why or why not?",
+         "ko": "한 달 동안 매일 집에서 요리할 수 있으실까요? 왜 그런가요, 아니면 왜 아닌가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I eat out a lot because I don't like cooking.",
+         "after": "To be honest, I usually just order delivery because I'm not big on cooking.",
+         "note": "order delivery · be not big on + noun/-ing",
+         "highlights": [
+          "order delivery",
+          "not big on cooking"
+         ],
+         "ko": "솔직히 저는 요리를 그다지 좋아하지 않아서 보통 배달을 주문해요."
+        },
+        {
+         "before": "A home-cooked meal is healthier than restaurant food.",
+         "after": "Nothing beats a home-cooked meal — you know exactly what's in it.",
+         "note": "Nothing beats + noun · what's in it",
+         "highlights": [
+          "Nothing beats a home-cooked meal"
+         ],
+         "ko": "집밥만 한 게 없어요. 안에 무엇이 들었는지 정확히 알 수 있으니까요."
+        },
+        {
+         "before": "When I want something spicy, I go to a Thai restaurant.",
+         "after": "Whenever I have a craving for something spicy, I grab a quick bite nearby.",
+         "note": "have a craving for + noun · grab a quick bite",
+         "highlights": [
+          "have a craving for"
+         ],
+         "ko": "매운 게 먹고 싶어질 때면, 근처에서 간단히 뭐라도 사 먹어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "To be honest, I eat out more often than I cook because ______.",
+         "ko": "솔직히 저는 요리보다 외식을 더 자주 해요. 왜냐하면 ______."
+        },
+        {
+         "en": "My go-to dish when I'm tired is ______, and it takes only ______ minutes.",
+         "ko": "지칠 때 자주 해 먹는 음식은 ______이고, ______분이면 충분해요."
+        },
+        {
+         "en": "The best home-cooked meal I've ever had is ______.",
+         "ko": "제가 먹어 본 집밥 중 최고는 ______이에요."
+        },
+        {
+         "en": "I like eating out because I never have to do the dishes or ______.",
+         "ko": "외식이 좋은 이유는 설거지를 안 해도 되고 ______도 안 해도 되기 때문이에요."
+        }
+       ],
+       "twist": {
+        "en": "Turn your favorite dish into a restaurant pitch in 60 seconds!",
+        "ko": "좋아하는 요리를 60초 안에 식당 메뉴처럼 소개해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 03",
+      "name": "Cats, Dogs, or Neither?",
+      "note": "일상 · 취향",
+      "items": [
+       {
+        "en": "dog person",
+        "say": "dog person",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "개를 좋아하는 사람",
+        "ex": "I'm a dog person — I say hello to every puppy I meet.",
+        "exKo": "저는 개를 좋아하는 사람이라, 만나는 강아지마다 인사를 해요.",
+        "tip": "",
+        "audio": "freetalk/t03-e1.mp3"
+       },
+       {
+        "en": "cat person",
+        "say": "cat person",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "고양이를 좋아하는 사람",
+        "ex": "My roommate is a cat person, but she likes dogs, too.",
+        "exKo": "제 룸메이트는 고양이를 좋아하지만 강아지도 좋아해요.",
+        "tip": "",
+        "audio": "freetalk/t03-e2.mp3"
+       },
+       {
+        "en": "take care of",
+        "say": "take care of",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 돌보다, 챙기다",
+        "ex": "Who takes care of your plants when you travel?",
+        "exKo": "여행할 때 누가 식물을 돌봐 주나요?",
+        "tip": "",
+        "audio": "freetalk/t03-e3.mp3"
+       },
+       {
+        "en": "adopt a pet",
+        "say": "adopt a pet",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "반려동물을 입양하다",
+        "ex": "They adopted a pet from a shelter last spring.",
+        "exKo": "그들은 지난봄에 보호소에서 반려동물을 입양했어요.",
+        "tip": "",
+        "audio": "freetalk/t03-e4.mp3"
+       },
+       {
+        "en": "animal lover",
+        "say": "animal lover",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "동물을 무척 좋아하는 사람",
+        "ex": "My aunt is an animal lover — she has two cats and a rabbit.",
+        "exKo": "제 이모는 동물을 무척 좋아해서 고양이 두 마리와 토끼 한 마리를 키워요.",
+        "tip": "",
+        "audio": "freetalk/t03-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "03",
+       "unit": 3,
+       "theme": "Everyday Life & Preferences",
+       "themeKo": "일상 · 취향",
+       "audioPrefix": "t03",
+       "sideA": {
+        "emoji": "🐶",
+        "name": "Team Dog",
+        "ko": "강아지 팀",
+        "bullets": [
+         {
+          "en": "Always happy to see you",
+          "ko": "항상 반갑게 맞아 줘요."
+         },
+         {
+          "en": "Gets you outside every day",
+          "ko": "매일 밖으로 나가게 해 줘요."
+         },
+         {
+          "en": "Loyal and full of energy",
+          "ko": "충성스럽고 에너지가 넘쳐요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🐱",
+        "name": "Team Cat",
+        "ko": "고양이 팀",
+        "bullets": [
+         {
+          "en": "Quiet and easy to care for",
+          "ko": "조용하고 돌보기 쉬워요."
+         },
+         {
+          "en": "Cozy on your lap all day",
+          "ko": "하루 종일 무릎 위에서 포근하게 있어요."
+         },
+         {
+          "en": "Independent, but so sweet",
+          "ko": "독립적이지만 정말 다정해요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Cats, dogs, or neither? Tell us which one you are — and why!",
+        "ko": "고양이, 강아지, 아니면 둘 다 아닌가요? 어떤 쪽인지, 그리고 왜인지 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "PETS AT HOME",
+         "level": "Easy",
+         "en": "Do you have a pet now, or did you have one as a child?",
+         "ko": "지금 반려동물을 키우시나요, 아니면 어렸을 때 키운 적이 있으신가요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the cutest or funniest thing a pet has done around you?",
+         "ko": "주변에서 반려동물이 했던 가장 귀엽거나 웃긴 일은 무엇인가요?"
+        },
+        {
+         "tag": "DREAM PET",
+         "level": "Medium",
+         "en": "If you could have any animal as a pet, what would it be, and what would you name it?",
+         "ko": "어떤 동물이든 반려동물로 키울 수 있다면 무엇을 키우고 싶고, 이름은 무엇으로 짓겠어요?"
+        },
+        {
+         "tag": "CITY & PETS",
+         "level": "Deeper",
+         "en": "Are pets a luxury, or a normal part of family life? What do you think?",
+         "ko": "반려동물은 사치일까요, 아니면 가족 생활의 당연한 일부일까요? 어떻게 생각하시나요?"
+        },
+        {
+         "tag": "RESPONSIBILITY",
+         "level": "Deeper",
+         "en": "A pet is a lifelong friend — and a lot of work. Should busy people have one?",
+         "ko": "반려동물은 평생 친구이지만 돌볼 일도 많아요. 바쁜 사람도 키워야 할까요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I am a dog person because dogs are friendly.",
+         "after": "I'm definitely a dog person — dogs are always happy to see you.",
+         "note": "a dog person = a dog lover",
+         "highlights": [
+          "dog person"
+         ],
+         "ko": "저는 확실히 개를 좋아하는 사람이에요. 강아지는 항상 반갑게 맞아 주니까요."
+        },
+        {
+         "before": "I don't have a pet right now, but I want to adopt one.",
+         "after": "I don't have a pet right now, but I'd love to adopt a dog someday.",
+         "note": "I'd love to + verb · someday",
+         "highlights": [
+          "adopt a dog someday"
+         ],
+         "ko": "지금은 반려동물이 없지만, 언젠가 강아지를 입양하고 싶어요."
+        },
+        {
+         "before": "A cat is easy to take care of because it is quiet.",
+         "after": "Cats are easier to take care of because they're quiet and independent.",
+         "note": "easier to + verb · independent",
+         "highlights": [
+          "take care of"
+         ],
+         "ko": "고양이는 조용하고 독립적이라서 돌보기 더 쉬워요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "I'm more of a ______ person because ______.",
+         "ko": "저는 ______을 더 좋아하는 편이에요. 왜냐하면 ______."
+        },
+        {
+         "en": "The pet I'd love to have is ______, and I'd name it ______.",
+         "ko": "제가 꼭 키워 보고 싶은 반려동물은 ______이고, 이름은 ______로 짓고 싶어요."
+        },
+        {
+         "en": "Living with a pet is ______, but ______.",
+         "ko": "반려동물과 함께 사는 건 ______이지만, ______."
+        },
+        {
+         "en": "If my friend wanted to adopt a pet, I would tell them ______.",
+         "ko": "친구가 반려동물을 입양하고 싶어 한다면, 저는 ______라고 말할 거예요."
+        }
+       ],
+       "twist": {
+        "en": "Pitch a pet to someone who has never had one — in 60 seconds!",
+        "ko": "한 번도 반려동물을 키워 본 적 없는 사람에게 60초 동안 반려동물을 추천해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 04",
+      "name": "Reading Books vs. Watching Videos",
+      "note": "일상 · 취향",
+      "items": [
+       {
+        "en": "page-turner",
+        "say": "page-turner",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "손에서 놓기 어려운 책",
+        "ex": "Her new novel is a real page-turner — I finished it in two days.",
+        "exKo": "그녀의 새 소설은 정말 손에서 놓기 어려운 책이라 이틀 만에 다 읽었어요.",
+        "tip": "",
+        "audio": "freetalk/t04-e1.mp3"
+       },
+       {
+        "en": "binge-watch",
+        "say": "binge-watch",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "몰아서 보다",
+        "ex": "I sometimes binge-watch a whole drama on weekends.",
+        "exKo": "저는 주말에 가끔 드라마를 전부 몰아서 봐요.",
+        "tip": "",
+        "audio": "freetalk/t04-e2.mp3"
+       },
+       {
+        "en": "look up",
+        "say": "look up",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "찾아보다, 검색해 보다",
+        "ex": "I always look up new words while I read.",
+        "exKo": "저는 책을 읽으면서 새로운 단어를 늘 찾아봐요.",
+        "tip": "",
+        "audio": "freetalk/t04-e3.mp3"
+       },
+       {
+        "en": "get the hang of",
+        "say": "get the hang of",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "요령을 익히다",
+        "ex": "It took me a week to get the hang of the new app.",
+        "exKo": "새 앱의 요령을 익히는 데 일주일이 걸렸어요.",
+        "tip": "",
+        "audio": "freetalk/t04-e4.mp3"
+       },
+       {
+        "en": "at your own pace",
+        "say": "at your own pace",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "자기 속도에 맞춰",
+        "ex": "Online courses let you learn at your own pace.",
+        "exKo": "온라인 강의는 자기 속도에 맞춰 배울 수 있게 해 줘요.",
+        "tip": "",
+        "audio": "freetalk/t04-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "04",
+       "unit": 4,
+       "theme": "Everyday Life & Preferences",
+       "themeKo": "일상 · 취향",
+       "audioPrefix": "t04",
+       "sideA": {
+        "emoji": "📚",
+        "name": "Team Books",
+        "ko": "책 팀",
+        "bullets": [
+         {
+          "en": "Deep focus, deeper ideas",
+          "ko": "깊게 집중하고, 더 깊이 생각해요."
+         },
+         {
+          "en": "You set your own pace",
+          "ko": "속도는 제가 정해요."
+         },
+         {
+          "en": "Quiet time just for you",
+          "ko": "나만을 위한 조용한 시간이에요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🎬",
+        "name": "Team Videos",
+        "ko": "영상 팀",
+        "bullets": [
+         {
+          "en": "You see it, so you remember",
+          "ko": "눈으로 보니까 기억에 남아요."
+         },
+         {
+          "en": "Learn fast at 2x speed",
+          "ko": "2배속으로 빠르게 배워요."
+         },
+         {
+          "en": "Endless videos on any topic",
+          "ko": "어떤 주제든 영상이 끝없이 있어요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you learn more from books or from videos? Tell us why!",
+        "ko": "책에서 더 많이 배우시나요, 영상에서 더 많이 배우시나요? 이유도 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "DAILY HABIT",
+         "level": "Easy",
+         "en": "When did you last read a book or watch a video to learn something?",
+         "ko": "무언가를 배우려고 마지막으로 책을 읽거나 영상을 본 건 언제였나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the best book or video you've enjoyed recently?",
+         "ko": "최근에 재미있게 본 책이나 영상 중 최고는 무엇이었나요?"
+        },
+        {
+         "tag": "LEARNING STYLE",
+         "level": "Medium",
+         "en": "Do you prefer to read the instructions or watch a video when you buy something new? Why?",
+         "ko": "새 물건을 살 때 설명서를 읽는 편인가요, 영상을 보는 편인가요? 왜 그런가요?"
+        },
+        {
+         "tag": "FOCUS & TIME",
+         "level": "Deeper",
+         "en": "Videos are faster, but do they help us remember as much as books do? What do you think?",
+         "ko": "영상은 더 빠르지만, 책만큼 잘 기억하게 해 줄까요? 어떻게 생각하시나요?"
+        },
+        {
+         "tag": "SWITCH SIDES?",
+         "level": "Deeper",
+         "en": "If you could only use one of them for a year, which would you choose?",
+         "ko": "일 년 동안 둘 중 하나만 쓸 수 있다면 어떤 것을 고르시겠어요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I like reading books because they help me think deeply.",
+         "after": "I love reading because a good page-turner makes me slow down and think.",
+         "note": "a good page-turner = an exciting book",
+         "highlights": [
+          "page-turner"
+         ],
+         "ko": "좋은 책 한 권이 제가 속도를 늦추고 생각하게 해 줘서 저는 독서를 좋아해요."
+        },
+        {
+         "before": "I often watch short videos to learn new things.",
+         "after": "I often binge-watch short videos on new topics, but I forget them the next day.",
+         "note": "binge-watch = watch many at once",
+         "highlights": [
+          "binge-watch"
+         ],
+         "ko": "새로운 주제의 짧은 영상을 몰아서 보지만, 다음 날이면 다 잊어버려요."
+        },
+        {
+         "before": "When I don't know a word, I look for it on my phone.",
+         "after": "Whenever I come across a new word, I look it up right away.",
+         "note": "look up a word · right away",
+         "highlights": [
+          "look it up"
+         ],
+         "ko": "새로운 단어를 만나면 바로 찾아봐요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "Lately, the best book I've read is ______ because ______.",
+         "ko": "최근에 읽은 최고의 책은 ______이고, ______라서 좋았어요."
+        },
+        {
+         "en": "When I want to learn something new, I usually ______.",
+         "ko": "새로운 걸 배우고 싶을 때 저는 보통 ______."
+        },
+        {
+         "en": "A great video can teach you a lot, but a book helps you ______.",
+         "ko": "좋은 영상은 많은 것을 가르쳐 주지만, 책은 ______하게 도와줘요."
+        },
+        {
+         "en": "If someone says videos are a waste of time, I would say ______.",
+         "ko": "영상은 시간 낭비라고 말하는 사람에게 저는 ______라고 말할 거예요."
+        }
+       ],
+       "twist": {
+        "en": "Teach us one thing you learned from a book or video in 60 seconds!",
+        "ko": "책이나 영상에서 배운 한 가지를 60초 동안 가르쳐 주세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 05",
+      "name": "Minimalist vs. Collector",
+      "note": "일상 · 취향",
+      "items": [
+       {
+        "en": "tidy up",
+        "say": "tidy up",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "정리하다, 치우다",
+        "ex": "I tidy up my desk every Friday afternoon.",
+        "exKo": "저는 금요일 오후마다 책상을 정리해요.",
+        "tip": "",
+        "audio": "freetalk/t05-e1.mp3"
+       },
+       {
+        "en": "let go of",
+        "say": "let go of",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 버리다, 놓아주다",
+        "ex": "It's hard to let go of things with memories.",
+        "exKo": "추억이 담긴 물건은 버리기가 어려워요.",
+        "tip": "",
+        "audio": "freetalk/t05-e2.mp3"
+       },
+       {
+        "en": "spark joy",
+        "say": "spark joy",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "기쁨을 주다, 설레게 하다",
+        "ex": "This old chair doesn't spark joy anymore, so I'm selling it.",
+        "exKo": "이 낡은 의자는 더 이상 기쁨을 주지 않아서 팔기로 했어요.",
+        "tip": "",
+        "audio": "freetalk/t05-e3.mp3"
+       },
+       {
+        "en": "hold on to",
+        "say": "hold on to",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 계속 간직하다",
+        "ex": "I still hold on to my high school diary.",
+        "exKo": "저는 아직도 고등학교 때 일기를 간직하고 있어요.",
+        "tip": "",
+        "audio": "freetalk/t05-e4.mp3"
+       },
+       {
+        "en": "throw away",
+        "say": "throw away",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "버리다, 내다 버리다",
+        "ex": "Don't throw away that box — I need it for moving.",
+        "exKo": "그 상자는 버리지 마세요. 이사할 때 필요해요.",
+        "tip": "",
+        "audio": "freetalk/t05-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "05",
+       "unit": 5,
+       "theme": "Everyday Life & Preferences",
+       "themeKo": "일상 · 취향",
+       "audioPrefix": "t05",
+       "sideA": {
+        "emoji": "🧺",
+        "name": "Team Minimalist",
+        "ko": "미니멀리스트 팀",
+        "bullets": [
+         {
+          "en": "Less stuff, less stress",
+          "ko": "물건이 적을수록 스트레스도 적어요."
+         },
+         {
+          "en": "Easy to clean and move",
+          "ko": "청소도 이사도 쉬워요."
+         },
+         {
+          "en": "Buy only what you need",
+          "ko": "필요한 것만 사요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🛍️",
+        "name": "Team Collector",
+        "ko": "수집가 팀",
+        "bullets": [
+         {
+          "en": "Every item has a story",
+          "ko": "물건마다 사연이 있어요."
+         },
+         {
+          "en": "Joy from finding rare pieces",
+          "ko": "희귀한 물건을 찾을 때 기쁨을 느껴요."
+         },
+         {
+          "en": "Collections show who you are",
+          "ko": "수집품이 저를 보여 줘요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you keep things or throw them away? Tell us which side you're on!",
+        "ko": "물건을 모으시나요, 버리시나요? 어느 편인지 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "YOUR ROOM",
+         "level": "Easy",
+         "en": "What is one thing in your room that you will never throw away?",
+         "ko": "방 안에서 절대 버리지 않을 물건 한 가지는 무엇인가요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's something you bought and later wondered why you bought it?",
+         "ko": "샀다가 나중에 왜 샀는지 의문이 들었던 물건은 무엇인가요?"
+        },
+        {
+         "tag": "TINY SPACE",
+         "level": "Medium",
+         "en": "If you moved to a small apartment, what would you keep, and what would you let go of?",
+         "ko": "작은 아파트로 이사한다면 무엇을 남기고, 무엇을 버리시겠어요?"
+        },
+        {
+         "tag": "WHY WE KEEP",
+         "level": "Deeper",
+         "en": "Why do some people feel calm with fewer things while others love to collect?",
+         "ko": "왜 어떤 사람은 물건이 적을수록 편안함을 느끼고, 어떤 사람은 수집을 좋아할까요?"
+        },
+        {
+         "tag": "YOUR CHOICE",
+         "level": "Deeper",
+         "en": "Is buying less really better for the planet, or just a trend? What do you think?",
+         "ko": "덜 사는 것이 정말 지구에 더 좋을까요, 아니면 그냥 유행일까요? 어떻게 생각하시나요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I have too many things in my room, so I want to tidy up.",
+         "after": "My room is full of things I don't need, so I should really tidy up this weekend.",
+         "note": "should really + verb · this weekend",
+         "highlights": [
+          "tidy up"
+         ],
+         "ko": "제 방에는 필요 없는 물건이 가득해서 이번 주말에는 정말 정리해야 해요."
+        },
+        {
+         "before": "I keep old letters because they are important to me.",
+         "after": "I hold on to old letters because each one reminds me of a special time.",
+         "note": "hold on to = keep, not throw away",
+         "highlights": [
+          "hold on to"
+         ],
+         "ko": "저는 낡은 편지들을 계속 간직해요. 각각이 특별한 시절을 떠올리게 하니까요."
+        },
+        {
+         "before": "I throw away things that I don't use anymore.",
+         "after": "If something doesn't spark joy, I let go of it without thinking twice.",
+         "note": "spark joy · without thinking twice",
+         "highlights": [
+          "spark joy",
+          "let go of it without thinking twice"
+         ],
+         "ko": "기쁨을 주지 않는 물건이라면 망설임 없이 놓아줘요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "One thing I can't let go of is ______ because ______.",
+         "ko": "제가 도저히 버릴 수 없는 것은 ______이에요. 왜냐하면 ______."
+        },
+        {
+         "en": "When my room gets messy, I usually ______.",
+         "ko": "방이 어질러지면 저는 보통 ______."
+        },
+        {
+         "en": "I like to keep ______, even though ______.",
+         "ko": "저는 ______를 간직하는 편이에요. 비록 ______일지라도요."
+        },
+        {
+         "en": "A minimalist home sounds ______, but ______.",
+         "ko": "미니멀한 집은 ______하게 들리지만, ______."
+        }
+       ],
+       "twist": {
+        "en": "Sell one thing you own to the class in 60 seconds!",
+        "ko": "내 물건 하나를 골라 60초 안에 반 친구들에게 팔아 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 06",
+      "name": "Small Talk: Fun or Awkward?",
+      "note": "사람 · 습관 · 삶",
+      "items": [
+       {
+        "en": "break the ice",
+        "say": "break the ice",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "어색한 분위기를 깨다",
+        "ex": "A simple compliment can break the ice at a party.",
+        "exKo": "파티에서 간단한 칭찬 한마디면 어색한 분위기를 깰 수 있어요.",
+        "tip": "",
+        "audio": "freetalk/t06-e1.mp3"
+       },
+       {
+        "en": "icebreaker",
+        "say": "icebreaker",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "분위기를 띄우는 질문·이야기",
+        "ex": "The teacher started with a fun icebreaker.",
+        "exKo": "선생님은 재미있는 분위기 띄우기 질문으로 시작하셨어요.",
+        "tip": "",
+        "audio": "freetalk/t06-e2.mp3"
+       },
+       {
+        "en": "catch up with",
+        "say": "catch up with",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~와 근황을 나누다",
+        "ex": "Let's grab coffee and catch up with each other soon.",
+        "exKo": "조만간 커피 마시면서 서로 근황을 나눠요.",
+        "tip": "",
+        "audio": "freetalk/t06-e3.mp3"
+       },
+       {
+        "en": "make small talk",
+        "say": "make small talk",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "가벼운 잡담을 하다",
+        "ex": "I find it hard to make small talk with strangers.",
+        "exKo": "저는 낯선 사람과 가벼운 잡담을 나누기가 어려워요.",
+        "tip": "",
+        "audio": "freetalk/t06-e4.mp3"
+       },
+       {
+        "en": "awkward silence",
+        "say": "awkward silence",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "어색한 침묵",
+        "ex": "Everyone looked at the floor during the awkward silence.",
+        "exKo": "어색한 침묵 동안 모두 바닥만 쳐다봤어요.",
+        "tip": "",
+        "audio": "freetalk/t06-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "06",
+       "unit": 6,
+       "theme": "People, Habits & Life",
+       "themeKo": "사람 · 습관 · 삶",
+       "audioPrefix": "t06",
+       "sideA": {
+        "emoji": "💬",
+        "name": "Team Small Talk",
+        "ko": "스몰토크 팀",
+        "bullets": [
+         {
+          "en": "A quick way to break the ice",
+          "ko": "어색함을 빨리 깨는 방법이에요."
+         },
+         {
+          "en": "Easy topics, zero pressure",
+          "ko": "쉬운 주제라 부담이 없어요."
+         },
+         {
+          "en": "Makes people feel welcome",
+          "ko": "사람들을 편하게 맞아 줘요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🤫",
+        "name": "Team Deep Talk",
+        "ko": "깊은 대화 팀",
+        "bullets": [
+         {
+          "en": "Real answers, not the weather",
+          "ko": "날씨 말고 진짜 대답을 나눠요."
+         },
+         {
+          "en": "Silence is fine with friends",
+          "ko": "친구끼리는 침묵도 괜찮아요."
+         },
+         {
+          "en": "Fewer words, deeper bonds",
+          "ko": "말은 적어도 더 깊이 이어져요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Small talk: fun or awkward? Tell us how you feel about it!",
+        "ko": "스몰토크는 재미있나요, 어색한가요? 어떻게 느끼는지 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "EVERYDAY TALK",
+         "level": "Easy",
+         "en": "What do you usually talk about with coworkers or neighbors?",
+         "ko": "직장 동료나 이웃과 보통 어떤 이야기를 나누시나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's a fun question someone asked you that made you smile?",
+         "ko": "누군가 물어봐서 미소가 지어졌던 재미있는 질문은 무엇이었나요?"
+        },
+        {
+         "tag": "GOOD OPENERS",
+         "level": "Medium",
+         "en": "What is a safe topic to start a conversation with a stranger, and why?",
+         "ko": "낯선 사람과 대화를 시작할 때 안전한 주제는 무엇이고, 왜 그런가요?"
+        },
+        {
+         "tag": "AWKWARD MOMENTS",
+         "level": "Deeper",
+         "en": "Why do some people love chatting about the weather while others hate it?",
+         "ko": "왜 어떤 사람은 날씨 얘기를 좋아하고, 어떤 사람은 싫어할까요?"
+        },
+        {
+         "tag": "DEEP OR LIGHT",
+         "level": "Deeper",
+         "en": "Can small talk lead to real friendship, or is it just polite noise? What do you think?",
+         "ko": "스몰토크가 진짜 친구 사이로 이어질 수 있을까요, 아니면 그냥 예의상 하는 말일까요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I don't like small talk because I never know what to say.",
+         "after": "I'm not a fan of small talk — I never know how to break the ice.",
+         "note": "be not a fan of + noun · how to + verb",
+         "highlights": [
+          "break the ice"
+         ],
+         "ko": "저는 가벼운 잡담을 별로 좋아하지 않아요. 어떻게 분위기를 깨야 할지 모르겠거든요."
+        },
+        {
+         "before": "I met my friend for coffee, and we talked for two hours.",
+         "after": "I met an old friend for coffee, and we spent two hours catching up.",
+         "note": "catch up with a friend · spend time + -ing",
+         "highlights": [
+          "catching up"
+         ],
+         "ko": "오랜만에 친구를 만나 커피를 마시며 두 시간 동안 근황을 나눴어요."
+        },
+        {
+         "before": "It's awkward when nobody talks in the elevator.",
+         "after": "I usually make small talk to avoid an awkward silence in the elevator.",
+         "note": "make small talk · avoid an awkward silence",
+         "highlights": [
+          "make small talk",
+          "awkward silence"
+         ],
+         "ko": "엘리베이터에서 어색한 침묵을 피하려고 보통 가벼운 잡담을 걸어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "To be honest, small talk is ______ for me because ______.",
+         "ko": "솔직히 저에게 스몰토크는 ______해요. 왜냐하면 ______."
+        },
+        {
+         "en": "A good way to break the ice is to ask ______.",
+         "ko": "분위기를 깨는 좋은 방법은 ______을 물어보는 거예요."
+        },
+        {
+         "en": "When I meet someone new, the first thing I say is ______.",
+         "ko": "새로운 사람을 만나면 제가 먼저 하는 말은 ______이에요."
+        },
+        {
+         "en": "If nobody talks in the elevator, I usually ______.",
+         "ko": "엘리베이터에서 아무도 말을 안 하면 저는 보통 ______."
+        }
+       ],
+       "twist": {
+        "en": "Keep a conversation alive with your teacher for 60 seconds!",
+        "ko": "60초 동안 선생님과 대화를 끊기지 않게 이어 가 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 07",
+      "name": "Solo Time vs. Group Hangouts",
+      "note": "사람 · 습관 · 삶",
+      "items": [
+       {
+        "en": "me time",
+        "say": "me time",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "혼자만의 시간",
+        "ex": "I take a hot bath on Sunday night as my me time.",
+        "exKo": "일요일 밤에는 혼자만의 시간으로 따뜻한 목욕을 해요.",
+        "tip": "",
+        "audio": "freetalk/t07-e1.mp3"
+       },
+       {
+        "en": "hang out with",
+        "say": "hang out with",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~와 어울려 놀다",
+        "ex": "I love to hang out with my cousins on holidays.",
+        "exKo": "명절에는 사촌들과 어울려 노는 걸 좋아해요.",
+        "tip": "",
+        "audio": "freetalk/t07-e2.mp3"
+       },
+       {
+        "en": "recharge",
+        "say": "recharge",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "재충전하다, 기운을 차리다",
+        "ex": "A short walk after lunch helps me recharge.",
+        "exKo": "점심 후에 짧게 산책하면 기운이 다시 나요.",
+        "tip": "",
+        "audio": "freetalk/t07-e3.mp3"
+       },
+       {
+        "en": "have a blast",
+        "say": "have a blast",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "정말 신나게 놀다",
+        "ex": "We had a blast at karaoke last night.",
+        "exKo": "어젯밤 노래방에서 정말 신나게 놀았어요.",
+        "tip": "",
+        "audio": "freetalk/t07-e4.mp3"
+       },
+       {
+        "en": "peace and quiet",
+        "say": "peace and quiet",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "평온함과 고요함",
+        "ex": "I go to the library for some peace and quiet.",
+        "exKo": "저는 평온함과 고요함을 찾아 도서관에 가요.",
+        "tip": "",
+        "audio": "freetalk/t07-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "07",
+       "unit": 7,
+       "theme": "People, Habits & Life",
+       "themeKo": "사람 · 습관 · 삶",
+       "audioPrefix": "t07",
+       "sideA": {
+        "emoji": "🧘",
+        "name": "Team Solo Time",
+        "ko": "혼자만의 시간 팀",
+        "bullets": [
+         {
+          "en": "Recharge with no pressure",
+          "ko": "부담 없이 재충전해요."
+         },
+         {
+          "en": "Do exactly what I want",
+          "ko": "하고 싶은 걸 정확히 내 마음대로 해요."
+         },
+         {
+          "en": "Quiet time to think clearly",
+          "ko": "생각을 정리하는 조용한 시간이에요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "👯",
+        "name": "Team Group",
+        "ko": "함께하는 팀",
+        "bullets": [
+         {
+          "en": "Laughs you can't have alone",
+          "ko": "혼자서는 못 하는 웃음이 있어요."
+         },
+         {
+          "en": "New ideas from other people",
+          "ko": "다른 사람에게서 새로운 아이디어를 얻어요."
+         },
+         {
+          "en": "Memories are better shared",
+          "ko": "추억은 함께 나눌 때 더 좋아요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you recharge alone or with friends? Pick your side and tell us why!",
+        "ko": "혼자서 충전하시나요, 친구들과 충전하시나요? 편을 고르고 이유를 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "WEEKEND PLAN",
+         "level": "Easy",
+         "en": "What do you usually do when you have a free afternoon?",
+         "ko": "자유로운 오후가 있으면 보통 무엇을 하시나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's a fun night out with friends that you still remember?",
+         "ko": "친구들과 보낸 밤 중에 아직도 기억에 남는 즐거운 밤은 무엇인가요?"
+        },
+        {
+         "tag": "PERFECT DAY",
+         "level": "Medium",
+         "en": "What does your perfect solo day look like, from morning to night?",
+         "ko": "완벽한 혼자만의 하루는 아침부터 밤까지 어떤 모습인가요?"
+        },
+        {
+         "tag": "ENERGY & PEOPLE",
+         "level": "Deeper",
+         "en": "After a long week, do you feel more refreshed alone or with a group?",
+         "ko": "힘든 한 주를 보낸 뒤, 혼자 있을 때 더 개운한가요, 여럿이 있을 때 더 개운한가요?"
+        },
+        {
+         "tag": "BALANCE",
+         "level": "Deeper",
+         "en": "Can too much time alone make us lonely? How do you find the right balance?",
+         "ko": "혼자 보내는 시간이 너무 많으면 외로워질까요? 알맞은 균형은 어떻게 찾으시나요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I spend Sunday alone because I want some rest.",
+         "after": "I spend my Sunday alone because I need some me time to recharge.",
+         "note": "need some me time · to recharge",
+         "highlights": [
+          "me time",
+          "recharge"
+         ],
+         "ko": "저는 재충전할 혼자만의 시간이 필요해서 일요일은 혼자 보내요."
+        },
+        {
+         "before": "I meet my friends on Friday night, and we have a good time.",
+         "after": "I hang out with my friends on Friday nights, and we always have a blast.",
+         "note": "hang out with + person · have a blast",
+         "highlights": [
+          "hang out with",
+          "have a blast"
+         ],
+         "ko": "금요일 밤에는 친구들과 어울려 놀고, 항상 정말 신나게 즐겨요."
+        },
+        {
+         "before": "I like to be alone, but sometimes I feel lonely.",
+         "after": "I love peace and quiet, but I still need to see friends now and then.",
+         "note": "peace and quiet · now and then",
+         "highlights": [
+          "peace and quiet"
+         ],
+         "ko": "저는 평온함과 고요함을 사랑하지만, 가끔은 친구를 만나는 것도 필요해요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "After a busy week, I recharge by ______.",
+         "ko": "바쁜 한 주가 끝나면 저는 ______하며 재충전해요."
+        },
+        {
+         "en": "My favorite thing to do with friends is ______ because ______.",
+         "ko": "친구들과 함께 제일 좋아하는 일은 ______이에요. 왜냐하면 ______."
+        },
+        {
+         "en": "Being alone is ______, but being with a group is ______.",
+         "ko": "혼자 있는 건 ______이지만, 여럿이 함께하는 건 ______."
+        },
+        {
+         "en": "If my friends called me for a late-night hangout, I would ______.",
+         "ko": "친구들이 늦은 밤에 놀자고 전화하면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Plan your perfect weekend in 60 seconds — solo or group!",
+        "ko": "완벽한 주말을 60초 동안 계획해 보세요. 혼자서, 또는 함께!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 08",
+      "name": "Keeping a Journal & Daily Habits",
+      "note": "사람 · 습관 · 삶",
+      "items": [
+       {
+        "en": "keep a journal",
+        "say": "keep a journal",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "일기를 쓰다",
+        "ex": "I keep a journal to record small wins.",
+        "exKo": "저는 작은 성취를 기록하려고 일기를 써요.",
+        "tip": "",
+        "audio": "freetalk/t08-e1.mp3"
+       },
+       {
+        "en": "stick to a habit",
+        "say": "stick to a habit",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "습관을 꾸준히 지키다",
+        "ex": "It's easier to stick to a habit when you start small.",
+        "exKo": "작게 시작하면 습관을 꾸준히 지키기가 더 쉬워요.",
+        "tip": "",
+        "audio": "freetalk/t08-e2.mp3"
+       },
+       {
+        "en": "break a habit",
+        "say": "break a habit",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "(나쁜) 습관을 끊다",
+        "ex": "I'm trying to break a habit of checking my phone in bed.",
+        "exKo": "저는 침대에서 휴대폰을 보는 나쁜 습관을 끊으려고 해요.",
+        "tip": "",
+        "audio": "freetalk/t08-e3.mp3"
+       },
+       {
+        "en": "make a to-do list",
+        "say": "make a to-do list",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "할 일 목록을 만들다",
+        "ex": "I make a to-do list every morning before work.",
+        "exKo": "저는 출근 전 매일 아침 할 일 목록을 만들어요.",
+        "tip": "",
+        "audio": "freetalk/t08-e4.mp3"
+       },
+       {
+        "en": "look back on",
+        "say": "look back on",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 돌아보다",
+        "ex": "Looking back on this year, I'm proud of myself.",
+        "exKo": "올해를 돌아보면 제 자신이 자랑스러워요.",
+        "tip": "",
+        "audio": "freetalk/t08-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "08",
+       "unit": 8,
+       "theme": "People, Habits & Life",
+       "themeKo": "사람 · 습관 · 삶",
+       "audioPrefix": "t08",
+       "sideA": {
+        "emoji": "📓",
+        "name": "Team Journal",
+        "ko": "기록 팀",
+        "bullets": [
+         {
+          "en": "Memories I can reread later",
+          "ko": "나중에 다시 읽을 수 있는 기억이에요."
+         },
+         {
+          "en": "A clear head before bed",
+          "ko": "자기 전에 머리가 맑아져요."
+         },
+         {
+          "en": "Easy to see my progress",
+          "ko": "제 성장을 보기 쉬워요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "☁️",
+        "name": "Team Free Flow",
+        "ko": "자유 흐름 팀",
+        "bullets": [
+         {
+          "en": "Freedom to change plans",
+          "ko": "계획을 바꿀 자유가 있어요."
+         },
+         {
+          "en": "Less pressure, more fun",
+          "ko": "부담은 적고 재미는 커요."
+         },
+         {
+          "en": "I remember what matters",
+          "ko": "중요한 건 기억해요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you write things down or keep habits in your head? Tell us!",
+        "ko": "무언가를 적으시나요, 아니면 습관을 머릿속에만 담아 두시나요? 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "DAILY ROUTINE",
+         "level": "Easy",
+         "en": "What is one thing you do every single morning?",
+         "ko": "매일 아침 꼭 하는 일 한 가지는 무엇인가요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "Have you ever forgotten a great idea or a plan? What happened?",
+         "ko": "좋은 아이디어나 계획을 잊어버린 적이 있나요? 무슨 일이 있었나요?"
+        },
+        {
+         "tag": "GOOD HABITS",
+         "level": "Medium",
+         "en": "Which habit would you love to start if it took only five minutes a day?",
+         "ko": "하루 5분이면 된다면 시작해 보고 싶은 습관은 무엇인가요?"
+        },
+        {
+         "tag": "WHY IT WORKS",
+         "level": "Deeper",
+         "en": "Do you think writing things down really helps us keep them? Why or why not?",
+         "ko": "글을 적어 두면 정말 기억하는 데 도움이 될까요? 왜 그런가요, 아니면 왜 아닌가요?"
+        },
+        {
+         "tag": "TRY IT FOR A WEEK",
+         "level": "Deeper",
+         "en": "If you had to keep a journal for a whole week, what would you write about?",
+         "ko": "일주일 동안 일기를 꼭 써야 한다면, 어떤 내용을 쓰시겠어요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I write in my diary every night before I sleep.",
+         "after": "I keep a journal every night before bed to clear my mind.",
+         "note": "keep a journal · before bed",
+         "highlights": [
+          "keep a journal"
+         ],
+         "ko": "저는 머리를 맑게 하려고 자기 전에 매일 밤 일기를 써요."
+        },
+        {
+         "before": "I want to read every day, but I often stop after a week.",
+         "after": "I'm trying to stick to a daily reading habit, but it's hard to stay consistent.",
+         "note": "stick to + noun · stay consistent",
+         "highlights": [
+          "stick to a daily reading habit"
+         ],
+         "ko": "매일 독서하는 습관을 꾸준히 지키려고 하지만, 꾸준히 하기가 어려워요."
+        },
+        {
+         "before": "I look at old photos and think about my school days.",
+         "after": "I love looking back on old photos and seeing how much I've changed.",
+         "note": "look back on + noun",
+         "highlights": [
+          "looking back on"
+         ],
+         "ko": "저는 오래된 사진을 돌아보며 제가 얼마나 달라졌는지 보는 걸 좋아해요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "One habit I want to build this year is ______ because ______.",
+         "ko": "올해 꼭 만들고 싶은 습관은 ______이에요. 왜냐하면 ______."
+        },
+        {
+         "en": "Every night before bed, I usually ______.",
+         "ko": "매일 자기 전에 저는 보통 ______."
+        },
+        {
+         "en": "I keep a list of ______ on my phone.",
+         "ko": "저는 휴대폰에 ______ 목록을 저장해 둬요."
+        },
+        {
+         "en": "When I look back on last year, I feel ______.",
+         "ko": "작년을 돌아보면 ______한 기분이 들어요."
+        }
+       ],
+       "twist": {
+        "en": "Describe your daily routine in 60 seconds — and add one new habit!",
+        "ko": "60초 동안 하루 일과를 설명하고, 새 습관 하나를 더해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 09",
+      "name": "The Best Gift You Ever Got",
+      "note": "사람 · 습관 · 삶",
+      "items": [
+       {
+        "en": "wrap a gift",
+        "say": "wrap a gift",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "선물을 포장하다",
+        "ex": "It takes me longer to wrap a gift than to choose one.",
+        "exKo": "저는 선물을 고르는 것보다 포장하는 데 시간이 더 걸려요.",
+        "tip": "",
+        "audio": "freetalk/t09-e1.mp3"
+       },
+       {
+        "en": "unwrap a present",
+        "say": "unwrap a present",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "선물 포장을 풀다",
+        "ex": "The kids couldn't wait to unwrap their presents.",
+        "exKo": "아이들은 선물 포장을 풀고 싶어 안달이었어요.",
+        "tip": "",
+        "audio": "freetalk/t09-e2.mp3"
+       },
+       {
+        "en": "a thoughtful gift",
+        "say": "a thoughtful gift",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "마음이 담긴 선물",
+        "ex": "A handwritten note makes any gift a thoughtful gift.",
+        "exKo": "손으로 쓴 편지 한 장이면 어떤 선물이든 마음이 담긴 선물이 돼요.",
+        "tip": "",
+        "audio": "freetalk/t09-e3.mp3"
+       },
+       {
+        "en": "gift card",
+        "say": "gift card",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "상품권, 기프트 카드",
+        "ex": "A gift card is useful, but it feels a little less personal.",
+        "exKo": "상품권은 유용하지만 조금 덜 개인적으로 느껴져요.",
+        "tip": "",
+        "audio": "freetalk/t09-e4.mp3"
+       },
+       {
+        "en": "surprise party",
+        "say": "surprise party",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "깜짝 파티",
+        "ex": "Her friends planned a surprise party for her birthday.",
+        "exKo": "친구들이 그녀의 생일을 위해 깜짝 파티를 준비했어요.",
+        "tip": "",
+        "audio": "freetalk/t09-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "09",
+       "unit": 9,
+       "theme": "People, Habits & Life",
+       "themeKo": "사람 · 습관 · 삶",
+       "audioPrefix": "t09",
+       "sideA": {
+        "emoji": "🎁",
+        "name": "Team Giver",
+        "ko": "주는 팀",
+        "bullets": [
+         {
+          "en": "Choosing the perfect gift",
+          "ko": "완벽한 선물을 고르는 즐거움이 있어요."
+         },
+         {
+          "en": "Love seeing their happy face",
+          "ko": "기뻐하는 얼굴을 보는 게 좋아요."
+         },
+         {
+          "en": "A gift says 'I know you'",
+          "ko": "선물은 '널 안다'는 말이에요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🎀",
+        "name": "Team Receiver",
+        "ko": "받는 팀",
+        "bullets": [
+         {
+          "en": "The surprise feels amazing",
+          "ko": "깜짝 놀라는 기분이 정말 좋아요."
+         },
+         {
+          "en": "I love unwrapping the box",
+          "ko": "상자를 뜯는 순간이 좋아요."
+         },
+         {
+          "en": "It's a memory I can keep",
+          "ko": "간직할 수 있는 추억이에요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Are you better at giving gifts or getting them? Pick a side!",
+        "ko": "선물을 주는 게 더 잘 맞나요, 받는 게 더 잘 맞나요? 편을 고르세요!"
+       },
+       "questions": [
+        {
+         "tag": "BEST GIFT",
+         "level": "Easy",
+         "en": "What's the best gift you've ever gotten? Who gave it to you?",
+         "ko": "지금까지 받은 선물 중 최고는 무엇이었나요? 누가 주었나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the worst or funniest gift you've ever gotten?",
+         "ko": "지금까지 받은 가장 안 좋거나 웃긴 선물은 무엇이었나요?"
+        },
+        {
+         "tag": "PERFECT GIFT",
+         "level": "Medium",
+         "en": "If you could give your best friend anything, what would it be and why?",
+         "ko": "가장 친한 친구에게 무엇이든 줄 수 있다면 무엇을 주고 싶고, 왜인가요?"
+        },
+        {
+         "tag": "MEANING OF GIFTS",
+         "level": "Deeper",
+         "en": "Is a gift more meaningful when it's expensive or when it's personal? Why?",
+         "ko": "선물은 비쌀 때 더 의미 있을까요, 마음이 담겼을 때 더 의미 있을까요? 왜인가요?"
+        },
+        {
+         "tag": "MEMORY & VALUE",
+         "level": "Deeper",
+         "en": "Which gift do you think people remember the longest — food, money, or a trip? Why?",
+         "ko": "음식, 돈, 여행 중 어떤 선물을 사람들이 가장 오래 기억할까요? 왜인가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I got a watch from my father for my birthday.",
+         "after": "My dad got me this watch for my birthday — it was such a thoughtful gift.",
+         "note": "get someone a gift · such a + adj + noun",
+         "highlights": [
+          "such a thoughtful gift"
+         ],
+         "ko": "아빠가 생일에 이 시계를 선물해 주셨어요. 정말 마음이 담긴 선물이었어요."
+        },
+        {
+         "before": "For my mom's birthday, I want to give her some flowers.",
+         "after": "For my mom's birthday, I'm going to wrap a gift and add a handwritten card.",
+         "note": "wrap a gift · a handwritten card",
+         "highlights": [
+          "wrap a gift"
+         ],
+         "ko": "엄마 생신에는 선물을 포장하고 손편지를 함께 넣을 거예요."
+        },
+        {
+         "before": "My friends had a party for me last year.",
+         "after": "My friends threw a surprise party for me last year, and it was a night to remember.",
+         "note": "throw a party · a night to remember",
+         "highlights": [
+          "surprise party"
+         ],
+         "ko": "친구들이 작년에 저를 위해 깜짝 파티를 열어 줬는데, 잊지 못할 밤이었어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "The best gift I've ever gotten was ______ because ______.",
+         "ko": "제가 받은 최고의 선물은 ______이었어요. 왜냐하면 ______."
+        },
+        {
+         "en": "When I wrap a gift, I usually ______.",
+         "ko": "선물을 포장할 때 저는 보통 ______."
+        },
+        {
+         "en": "A gift is meaningful when ______.",
+         "ko": "선물은 ______할 때 의미가 있어요."
+        },
+        {
+         "en": "If I had to give my teacher a present, I would choose ______.",
+         "ko": "선생님께 선물을 드려야 한다면 ______을 고르겠어요."
+        }
+       ],
+       "twist": {
+        "en": "Describe the best gift you ever got in 60 seconds — and why it mattered!",
+        "ko": "지금까지 받은 최고의 선물을 60초 동안 설명하고, 왜 소중했는지 말해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 10",
+      "name": "Planned Trips vs. Spontaneous Trips",
+      "note": "여행 · 음식",
+      "items": [
+       {
+        "en": "book a ticket",
+        "say": "book a ticket",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "표를 예약하다",
+        "ex": "I booked a ticket to Jeju for next month.",
+        "exKo": "저는 다음 달 제주행 표를 예약했어요.",
+        "tip": "",
+        "audio": "freetalk/t10-e1.mp3"
+       },
+       {
+        "en": "pack light",
+        "say": "pack light",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "짐을 가볍게 싸다",
+        "ex": "I always pack light when I travel alone.",
+        "exKo": "저는 혼자 여행할 때 항상 짐을 가볍게 싸요.",
+        "tip": "",
+        "audio": "freetalk/t10-e2.mp3"
+       },
+       {
+        "en": "hit the road",
+        "say": "hit the road",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "떠나다, 길을 나서다",
+        "ex": "We'll hit the road early tomorrow morning.",
+        "exKo": "우리는 내일 아침 일찍 길을 나설 거예요.",
+        "tip": "",
+        "audio": "freetalk/t10-e3.mp3"
+       },
+       {
+        "en": "go with the flow",
+        "say": "go with the flow",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "흐름에 따르다, 즉흥적으로 가다",
+        "ex": "On vacation, I like to go with the flow.",
+        "exKo": "휴가 때는 흐름에 따르는 걸 좋아해요.",
+        "tip": "",
+        "audio": "freetalk/t10-e4.mp3"
+       },
+       {
+        "en": "last-minute trip",
+        "say": "last-minute trip",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "임박해서 잡은 여행",
+        "ex": "We took a last-minute trip to Busan and loved it.",
+        "exKo": "우리는 임박해서 부산 여행을 잡았는데 정말 좋았어요.",
+        "tip": "",
+        "audio": "freetalk/t10-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "10",
+       "unit": 10,
+       "theme": "Travel & Food",
+       "themeKo": "여행 · 음식",
+       "audioPrefix": "t10",
+       "sideA": {
+        "emoji": "🗓️",
+        "name": "Team Planner",
+        "ko": "계획 팀",
+        "bullets": [
+         {
+          "en": "See more with a clear plan",
+          "ko": "뚜렷한 계획으로 더 많이 봐요."
+         },
+         {
+          "en": "Fewer surprises, less stress",
+          "ko": "돌발 상황이 적고 스트레스도 적어요."
+         },
+         {
+          "en": "Book early and save money",
+          "ko": "일찍 예약하면 돈을 아껴요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🎲",
+        "name": "Team No Plan",
+        "ko": "즉흥 팀",
+        "bullets": [
+         {
+          "en": "The magic is in the surprise",
+          "ko": "마법은 예상치 못한 순간에 있어요."
+         },
+         {
+          "en": "Follow your mood that day",
+          "ko": "그날 기분을 따라가요."
+         },
+         {
+          "en": "No schedule, pure freedom",
+          "ko": "일정 없이 완전한 자유예요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you plan every detail or just go? Pick your travel style!",
+        "ko": "모든 걸 계획하시나요, 아니면 그냥 떠나시나요? 여행 스타일을 골라 보세요!"
+       },
+       "questions": [
+        {
+         "tag": "LAST TRIP",
+         "level": "Easy",
+         "en": "Where did you go on your last trip, and who went with you?",
+         "ko": "마지막 여행은 어디로 가셨고, 누구와 함께 가셨나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the best or worst travel day you've ever had?",
+         "ko": "지금까지 겪은 최고 또는 최악의 여행 날은 어땠나요?"
+        },
+        {
+         "tag": "PLAN OR GO",
+         "level": "Medium",
+         "en": "If you had three days off, would you plan every hour or decide each morning?",
+         "ko": "사흘 휴가가 있다면 매 시간을 계획하시겠어요, 아침마다 그날 일을 정하시겠어요?"
+        },
+        {
+         "tag": "PLANNING",
+         "level": "Deeper",
+         "en": "Do you think careful planning makes a trip better or worse? Why?",
+         "ko": "꼼꼼한 계획이 여행을 더 좋게 만든다고 생각하시나요, 아니면 더 나쁘게 만든다고 생각하시나요?"
+        },
+        {
+         "tag": "MISSED TRAINS",
+         "level": "Deeper",
+         "en": "Have you ever missed a train or a flight? Would a better plan have helped?",
+         "ko": "기차나 비행기를 놓친 적이 있나요? 더 나은 계획이 도움이 되었을까요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I always make a plan before I travel.",
+         "after": "I always book my tickets early and make a detailed plan before I travel.",
+         "note": "book tickets early · make a plan",
+         "highlights": [
+          "book my tickets early"
+         ],
+         "ko": "저는 여행 전에 항상 표를 일찍 예약하고 꼼꼼한 계획을 세워요."
+        },
+        {
+         "before": "I did not plan my trip, so I was worried.",
+         "after": "I packed light and just went with the flow — no plan, no stress.",
+         "note": "pack light · go with the flow",
+         "highlights": [
+          "packed light",
+          "went with the flow"
+         ],
+         "ko": "짐을 가볍게 싸고 그냥 흐름에 따랐어요. 계획도 스트레스도 없었어요."
+        },
+        {
+         "before": "We left early in the morning and drove to the beach.",
+         "after": "We hit the road at 6 a.m. and drove straight to the beach.",
+         "note": "hit the road = start a trip",
+         "highlights": [
+          "hit the road"
+         ],
+         "ko": "우리는 아침 6시에 길을 나서 해변까지 곧장 달렸어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "Before a trip, I always ______.",
+         "ko": "여행 전에 저는 항상 ______."
+        },
+        {
+         "en": "The best trip I've ever taken was to ______, because ______.",
+         "ko": "제가 지금까지 떠난 최고의 여행지는 ______이었어요. 왜냐하면 ______."
+        },
+        {
+         "en": "I'm more of a planner, so a last-minute trip makes me feel ______.",
+         "ko": "저는 계획을 세우는 편이라서 임박한 여행은 ______하게 느껴져요."
+        },
+        {
+         "en": "If my flight were canceled, I would ______.",
+         "ko": "비행기가 취소되면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Plan a three-day trip for your teacher in 60 seconds — start to finish!",
+        "ko": "선생님을 위한 3일 여행을 처음부터 끝까지 60초 동안 계획해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 11",
+      "name": "City Break vs. Nature Escape",
+      "note": "여행 · 음식",
+      "items": [
+       {
+        "en": "city break",
+        "say": "city break",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "도시로 떠나는 짧은 여행",
+        "ex": "We planned a quick city break in Seoul.",
+        "exKo": "우리는 서울로 짧은 도시 여행을 계획했어요.",
+        "tip": "",
+        "audio": "freetalk/t11-e1.mp3"
+       },
+       {
+        "en": "escape the city",
+        "say": "escape the city",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "도시를 벗어나다",
+        "ex": "Let's escape the city and spend the weekend by the sea.",
+        "exKo": "도시를 벗어나 주말을 바닷가에서 보내요.",
+        "tip": "",
+        "audio": "freetalk/t11-e2.mp3"
+       },
+       {
+        "en": "scenic view",
+        "say": "scenic view",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "아름다운 경치, 절경",
+        "ex": "The scenic view from the bridge was amazing.",
+        "exKo": "다리 위에서 본 경치가 정말 멋졌어요.",
+        "tip": "",
+        "audio": "freetalk/t11-e3.mp3"
+       },
+       {
+        "en": "nightlife",
+        "say": "nightlife",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "밤 문화, 나이트라이프",
+        "ex": "This town has great nightlife on weekends.",
+        "exKo": "이 도시는 주말마다 밤 문화가 멋져요.",
+        "tip": "",
+        "audio": "freetalk/t11-e4.mp3"
+       },
+       {
+        "en": "fresh air",
+        "say": "fresh air",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "신선한 공기",
+        "ex": "I opened the window to get some fresh air.",
+        "exKo": "신선한 공기를 마시려고 창문을 열었어요.",
+        "tip": "",
+        "audio": "freetalk/t11-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "11",
+       "unit": 11,
+       "theme": "Travel & Food",
+       "themeKo": "여행 · 음식",
+       "audioPrefix": "t11",
+       "sideA": {
+        "emoji": "🏙️",
+        "name": "Team City Break",
+        "ko": "도시 여행 팀",
+        "bullets": [
+         {
+          "en": "Museums, cafés, and shows",
+          "ko": "박물관, 카페, 공연이 있어요."
+         },
+         {
+          "en": "Great food on every street",
+          "ko": "어느 거리에서나 맛있는 음식이 있어요."
+         },
+         {
+          "en": "Close and open late at night",
+          "ko": "가깝고 밤늦게까지 열어요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🏞️",
+        "name": "Team Nature",
+        "ko": "자연 팀",
+        "bullets": [
+         {
+          "en": "Fresh air and quiet views",
+          "ko": "신선한 공기와 고요한 풍경이 있어요."
+         },
+         {
+          "en": "Slow down and unplug",
+          "ko": "천천히, 전자기기에서 벗어나요."
+         },
+         {
+          "en": "Stars you can't see at home",
+          "ko": "집에서는 못 보는 별을 봐요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "City break or nature escape? Choose your perfect weekend!",
+        "ko": "도시로 짧은 여행일까요, 자연으로의 휴식일까요? 완벽한 주말을 골라 보세요!"
+       },
+       "questions": [
+        {
+         "tag": "WEEKEND PLAN",
+         "level": "Easy",
+         "en": "Would you rather spend a weekend in a big city or in the mountains? Why?",
+         "ko": "주말을 큰 도시에서 보내고 싶으신가요, 산에서 보내고 싶으신가요? 왜인가요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the best trip you've taken — in a city or in nature?",
+         "ko": "지금까지 다녀온 최고의 여행은 도시와 자연 중 어디였나요?"
+        },
+        {
+         "tag": "FIVE THINGS",
+         "level": "Medium",
+         "en": "What five things would you put in your bag for a mountain trip?",
+         "ko": "산 여행을 간다면 가방에 다섯 가지는 무엇을 넣겠어요?"
+        },
+        {
+         "tag": "STRESS & REST",
+         "level": "Deeper",
+         "en": "Do you think a busy city can be relaxing, or does it only add stress?",
+         "ko": "분주한 도시도 쉬게 해 줄 수 있을까요, 아니면 스트레스만 더할까요?"
+        },
+        {
+         "tag": "SWITCH SIDES?",
+         "level": "Deeper",
+         "en": "Which side do you think people need more after a busy year — city or nature?",
+         "ko": "바쁜 한 해를 보낸 사람에게는 도시와 자연 중 어디가 더 필요할까요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I want to go to a big city for a short trip.",
+         "after": "I'd rather take a city break and check out cafés and museums.",
+         "note": "a city break = a short city trip",
+         "highlights": [
+          "city break"
+         ],
+         "ko": "도시 여행을 떠나 카페와 박물관을 둘러보고 싶어요."
+        },
+        {
+         "before": "I like nature because the air is fresh and quiet.",
+         "after": "I need to escape the city and get some fresh air and quiet.",
+         "note": "escape the city · get some fresh air",
+         "highlights": [
+          "escape the city",
+          "fresh air"
+         ],
+         "ko": "도시를 벗어나 신선한 공기와 고요함을 누려야 해요."
+        },
+        {
+         "before": "We saw a beautiful view from the top of the mountain.",
+         "after": "The scenic view from the top of the mountain was worth the long hike.",
+         "note": "a scenic view · be worth + noun",
+         "highlights": [
+          "scenic view"
+         ],
+         "ko": "산꼭대기에서 본 경치는 긴 등산을 할 만한 가치가 있었어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "For a short break, I prefer ______ because ______.",
+         "ko": "짧은 휴가라면 저는 ______을 더 좋아해요. 왜냐하면 ______."
+        },
+        {
+         "en": "The most beautiful place I've ever seen is ______.",
+         "ko": "제가 본 가장 아름다운 곳은 ______이에요."
+        },
+        {
+         "en": "A city break is exciting, but it can be ______.",
+         "ko": "도시 여행은 신나지만 ______할 수도 있어요."
+        },
+        {
+         "en": "When I feel tired of the city, I ______.",
+         "ko": "도시에 지치면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Sell your perfect weekend to your teacher in 60 seconds — city or nature!",
+        "ko": "도시와 자연 중 완벽한 주말을 60초 동안 선생님께 추천해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 12",
+      "name": "Food While Traveling",
+      "note": "여행 · 음식",
+      "items": [
+       {
+        "en": "street food",
+        "say": "street food",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "길거리 음식",
+        "ex": "The street food in Taipei was cheap and delicious.",
+        "exKo": "타이베이의 길거리 음식은 싸고 맛있었어요.",
+        "tip": "",
+        "audio": "freetalk/t12-e1.mp3"
+       },
+       {
+        "en": "local dish",
+        "say": "local dish",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "그 지역 요리, 향토 음식",
+        "ex": "Every region has its own local dish.",
+        "exKo": "지역마다 고유의 향토 음식이 있어요.",
+        "tip": "",
+        "audio": "freetalk/t12-e2.mp3"
+       },
+       {
+        "en": "picky eater",
+        "say": "picky eater",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "입이 짧은 사람, 편식하는 사람",
+        "ex": "Don't worry, I'm not a picky eater.",
+        "exKo": "걱정 마세요. 저는 편식하는 사람이 아니에요.",
+        "tip": "",
+        "audio": "freetalk/t12-e3.mp3"
+       },
+       {
+        "en": "order by picture",
+        "say": "order by picture",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "사진을 보고 주문하다",
+        "ex": "Since I couldn't read the menu, I ordered by picture.",
+        "exKo": "메뉴를 읽을 수 없어서 사진을 보고 주문했어요.",
+        "tip": "",
+        "audio": "freetalk/t12-e4.mp3"
+       },
+       {
+        "en": "food poisoning",
+        "say": "food poisoning",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "식중독",
+        "ex": "I got food poisoning from bad seafood.",
+        "exKo": "상한 해산물을 먹고 식중독에 걸렸어요.",
+        "tip": "",
+        "audio": "freetalk/t12-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "12",
+       "unit": 12,
+       "theme": "Travel & Food",
+       "themeKo": "여행 · 음식",
+       "audioPrefix": "t12",
+       "sideA": {
+        "emoji": "🍜",
+        "name": "Team Try It All",
+        "ko": "다 먹어 보기 팀",
+        "bullets": [
+         {
+          "en": "Street food is half the trip",
+          "ko": "길거리 음식이 여행의 절반이에요."
+         },
+         {
+          "en": "New flavors, new stories",
+          "ko": "새로운 맛, 새로운 이야기가 있어요."
+         },
+         {
+          "en": "Locals know the best spots",
+          "ko": "현지인이 최고의 맛집을 알아요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🍔",
+        "name": "Team Familiar",
+        "ko": "익숙한 맛 팀",
+        "bullets": [
+         {
+          "en": "No stomach trouble abroad",
+          "ko": "해외에서 배탈 걱정이 없어요."
+         },
+         {
+          "en": "Simple and reliable meals",
+          "ko": "간단하고 믿을 수 있는 식사예요."
+         },
+         {
+          "en": "I can enjoy what I know",
+          "ko": "아는 음식을 즐길 수 있어요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "On a trip, do you try local food or stick to what you know?",
+        "ko": "여행 중 현지 음식을 시도하시나요, 아는 음식을 고수하시나요?"
+       },
+       "questions": [
+        {
+         "tag": "TRAVEL FOOD",
+         "level": "Easy",
+         "en": "What's the most delicious street food you've ever tried?",
+         "ko": "지금까지 먹어 본 길거리 음식 중 가장 맛있었던 것은 무엇인가요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the strangest food you've seen in another country?",
+         "ko": "다른 나라에서 본 가장 신기한 음식은 무엇이었나요?"
+        },
+        {
+         "tag": "SAFE OR BRAVE",
+         "level": "Medium",
+         "en": "When you travel, how do you decide which restaurant is safe to try?",
+         "ko": "여행할 때 어떤 식당이 안전한지 어떻게 정하시나요?"
+        },
+        {
+         "tag": "FOOD & MEMORY",
+         "level": "Deeper",
+         "en": "Why do we remember some travel meals for years? What makes food so special?",
+         "ko": "왜 어떤 여행 식사는 몇 년이 지나도 기억날까요? 음식이 특별한 이유는 무엇일까요?"
+        },
+        {
+         "tag": "PICKY EATERS",
+         "level": "Deeper",
+         "en": "Is trying local food really part of the travel experience, or can you skip it?",
+         "ko": "현지 음식을 먹어 보는 게 정말 여행 경험의 일부일까요, 아니면 건너뛰어도 될까요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I tried the street food in Bangkok, and it was delicious.",
+         "after": "The street food in Bangkok turned out to be the best meal of my trip.",
+         "note": "turn out to be + noun/adj",
+         "highlights": [
+          "street food"
+         ],
+         "ko": "방콕의 길거리 음식은 결국 이번 여행 최고의 한 끼였어요."
+        },
+        {
+         "before": "My brother is a picky eater, so he looks for familiar food.",
+         "after": "My brother is such a picky eater that he only looks for familiar food abroad.",
+         "note": "such a + noun + that … · abroad",
+         "highlights": [
+          "picky eater"
+         ],
+         "ko": "제 형은 편식이 심해서 해외에서도 익숙한 음식만 찾아요."
+        },
+        {
+         "before": "I could not read the menu, so I ordered by picture.",
+         "after": "Since the menu was all in Thai, I just ordered by picture and hoped for the best.",
+         "note": "order by picture · hope for the best",
+         "highlights": [
+          "ordered by picture"
+         ],
+         "ko": "메뉴가 전부 태국어여서 그냥 사진을 보고 주문하고 잘되길 바랐어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "The best food I've had on a trip was ______ in ______.",
+         "ko": "여행 중 먹어 본 최고의 음식은 ______에 있는 ______이었어요."
+        },
+        {
+         "en": "When I see a dish I've never tried, I usually ______.",
+         "ko": "한 번도 먹어 본 적 없는 요리를 보면 저는 보통 ______."
+        },
+        {
+         "en": "I'm not a picky eater, so I'm happy to try ______.",
+         "ko": "저는 편식하는 사람이 아니어서 기쁘게 ______을 시도해요."
+        },
+        {
+         "en": "If the menu has no pictures and no English, I ______.",
+         "ko": "메뉴에 사진도 없고 영어도 없으면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Describe the best meal of your life to your teacher in 60 seconds!",
+        "ko": "인생 최고의 한 끼를 60초 동안 선생님께 설명해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 13",
+      "name": "Working from Home vs. Office",
+      "note": "업무 · 비즈니스",
+      "items": [
+       {
+        "en": "work from home",
+        "say": "work from home",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "재택근무하다",
+        "ex": "I work from home three days a week.",
+        "exKo": "저는 일주일에 사흘 재택근무를 해요.",
+        "tip": "",
+        "audio": "freetalk/t13-e1.mp3"
+       },
+       {
+        "en": "rush hour",
+        "say": "rush hour",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "출퇴근 혼잡 시간, 러시아워",
+        "ex": "I try to avoid rush hour when I can.",
+        "exKo": "가능하면 출퇴근 혼잡 시간을 피하려고 해요.",
+        "tip": "",
+        "audio": "freetalk/t13-e2.mp3"
+       },
+       {
+        "en": "stay focused",
+        "say": "stay focused",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "집중력을 유지하다",
+        "ex": "I play soft music to stay focused.",
+        "exKo": "집중력을 유지하려고 잔잔한 음악을 틀어요.",
+        "tip": "",
+        "audio": "freetalk/t13-e3.mp3"
+       },
+       {
+        "en": "team meeting",
+        "say": "team meeting",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "팀 회의",
+        "ex": "We have a short team meeting every Monday.",
+        "exKo": "우리는 매주 월요일 짧은 팀 회의를 해요.",
+        "tip": "",
+        "audio": "freetalk/t13-e4.mp3"
+       },
+       {
+        "en": "clock out",
+        "say": "clock out",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "퇴근하다, 일을 끝내다",
+        "ex": "I usually clock out at six.",
+        "exKo": "저는 보통 6시에 퇴근해요.",
+        "tip": "",
+        "audio": "freetalk/t13-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "13",
+       "unit": 13,
+       "theme": "Work & Business",
+       "themeKo": "업무 · 비즈니스",
+       "audioPrefix": "t13",
+       "sideA": {
+        "emoji": "🏠",
+        "name": "Team Remote",
+        "ko": "재택 팀",
+        "bullets": [
+         {
+          "en": "No commute, more sleep",
+          "ko": "출퇴근이 없어 더 잘 자요."
+         },
+         {
+          "en": "Focus in comfy clothes",
+          "ko": "편한 옷으로 집중해요."
+         },
+         {
+          "en": "Quiet space, my own rules",
+          "ko": "조용한 공간에서 내 규칙대로 해요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🏢",
+        "name": "Team Office",
+        "ko": "사무실 팀",
+        "bullets": [
+         {
+          "en": "A clear line after work",
+          "ko": "일과 끝이 분명해요."
+         },
+         {
+          "en": "Teamwork happens faster",
+          "ko": "팀워크가 더 빨리 만들어져요."
+         },
+         {
+          "en": "See people every day",
+          "ko": "매일 사람을 만나요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Working from home or going to the office — which one would you pick?",
+        "ko": "재택근무와 사무실 출근 중 어느 쪽을 고르시겠어요?"
+       },
+       "questions": [
+        {
+         "tag": "WORK ROUTINE",
+         "level": "Easy",
+         "en": "Where do you work or study best — at home or somewhere else?",
+         "ko": "집에서 일하거나 공부할 때가 가장 잘 맞나요, 아니면 다른 곳이 더 잘 맞나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the funniest thing that happened during a video meeting?",
+         "ko": "화상 회의 중에 있었던 가장 웃긴 일은 무엇인가요?"
+        },
+        {
+         "tag": "IDEAL SETUP",
+         "level": "Medium",
+         "en": "If you could design your ideal workday, when and where would you work?",
+         "ko": "이상적인 출근일을 만들 수 있다면 언제, 어디서 일하시겠어요?"
+        },
+        {
+         "tag": "TEAMWORK",
+         "level": "Deeper",
+         "en": "Is it easier to build a strong team at home or in the office? Why?",
+         "ko": "강한 팀은 집에서 만들기 쉬운가요, 사무실에서 만들기 쉬운가요? 왜인가요?"
+        },
+        {
+         "tag": "FUTURE OF WORK",
+         "level": "Deeper",
+         "en": "Will most people still go to an office in ten years? Why or why not?",
+         "ko": "10년 뒤에도 대부분의 사람이 사무실에 출근할까요? 왜 그런가요, 아니면 왜 아닌가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I like working from home because I do not need to drive.",
+         "after": "I love working from home because I don't have to deal with rush hour.",
+         "note": "work from home · deal with rush hour",
+         "highlights": [
+          "working from home",
+          "rush hour"
+         ],
+         "ko": "저는 출퇴근 혼잡 시간을 겪지 않아도 돼서 재택근무를 좋아해요."
+        },
+        {
+         "before": "It is hard to stay focused at home when my family is there.",
+         "after": "When I'm home, it's hard to stay focused because there's always something to do.",
+         "note": "it's hard to + verb · there's always…",
+         "highlights": [
+          "stay focused"
+         ],
+         "ko": "집에서는 항상 할 일이 있어서 집중력을 유지하기가 어려워요."
+        },
+        {
+         "before": "I finish work at six and go home.",
+         "after": "I clock out at six, and I try to leave work at work.",
+         "note": "clock out · leave work at work",
+         "highlights": [
+          "clock out",
+          "leave work at work"
+         ],
+         "ko": "저는 6시에 퇴근하고, 일은 일터에 두려고 노력해요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "Working from home is great because ______.",
+         "ko": "재택근무는 ______해서 좋아요."
+        },
+        {
+         "en": "The hardest part of my workday is ______.",
+         "ko": "제 근무일에서 가장 힘든 부분은 ______이에요."
+        },
+        {
+         "en": "At the office, I get more ______ than at home.",
+         "ko": "사무실에서는 집보다 ______을 더 얻어요."
+        },
+        {
+         "en": "If my boss called a team meeting at 8 a.m., I would ______.",
+         "ko": "상사가 아침 8시에 팀 회의를 소집하면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Convince your teacher to hire you — remote or on-site — in 60 seconds!",
+        "ko": "재택과 출근 중 어느 쪽이든, 60초 동안 선생님에게 나를 채용해 달라고 설득해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 14",
+      "name": "Meetings: Helpful or Too Long?",
+      "note": "업무 · 비즈니스",
+      "items": [
+       {
+        "en": "agenda",
+        "say": "agenda",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "회의 안건, 의제",
+        "ex": "Please read the agenda before the meeting.",
+        "exKo": "회의 전에 안건을 꼭 읽어 주세요.",
+        "tip": "",
+        "audio": "freetalk/t14-e1.mp3"
+       },
+       {
+        "en": "on the same page",
+        "say": "on the same page",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "의견이 일치하는, 마음이 통하는",
+        "ex": "Let's make sure we're all on the same page.",
+        "exKo": "우리 모두 의견이 일치하는지 꼭 확인해요.",
+        "tip": "",
+        "audio": "freetalk/t14-e2.mp3"
+       },
+       {
+        "en": "run a meeting",
+        "say": "run a meeting",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "회의를 진행하다",
+        "ex": "She knows how to run a meeting in thirty minutes.",
+        "exKo": "그녀는 회의를 30분 만에 진행하는 법을 알아요.",
+        "tip": "",
+        "audio": "freetalk/t14-e3.mp3"
+       },
+       {
+        "en": "wrap up",
+        "say": "wrap up",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "마무리하다, 끝내다",
+        "ex": "Let's wrap up this call and send a summary.",
+        "exKo": "이 통화는 마무리하고 요약을 보내요.",
+        "tip": "",
+        "audio": "freetalk/t14-e4.mp3"
+       },
+       {
+        "en": "follow up on",
+        "say": "follow up on",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~에 대해 후속 조치하다",
+        "ex": "I'll follow up on that question by email.",
+        "exKo": "그 질문은 이메일로 후속 조치할게요.",
+        "tip": "",
+        "audio": "freetalk/t14-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "14",
+       "unit": 14,
+       "theme": "Work & Business",
+       "themeKo": "업무 · 비즈니스",
+       "audioPrefix": "t14",
+       "sideA": {
+        "emoji": "👍",
+        "name": "Team Useful",
+        "ko": "유용한 회의 팀",
+        "bullets": [
+         {
+          "en": "Same news for everyone",
+          "ko": "모두가 같은 소식을 들어요."
+         },
+         {
+          "en": "Good ideas come from talking",
+          "ko": "좋은 아이디어는 대화에서 나와요."
+         },
+         {
+          "en": "Decisions get made faster",
+          "ko": "결정이 더 빨리 나요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "⏳",
+        "name": "Team Too Long",
+        "ko": "너무 긴 회의 팀",
+        "bullets": [
+         {
+          "en": "Most emails would be enough",
+          "ko": "대부분 메일로 충분해요."
+         },
+         {
+          "en": "Long meetings waste time",
+          "ko": "긴 회의는 시간을 낭비해요."
+         },
+         {
+          "en": "I lose focus in ten minutes",
+          "ko": "10분이면 집중이 흐트러져요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Are meetings helpful or too long? Pick a side and tell us!",
+        "ko": "회의는 유용한가요, 너무 긴가요? 편을 골라 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "YOUR EXPERIENCE",
+         "level": "Easy",
+         "en": "How many meetings do you have in a normal week?",
+         "ko": "보통 일주일에 회의가 몇 번 있나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the longest or most boring meeting you've ever sat through?",
+         "ko": "지금까지 겪은 가장 길거나 지루한 회의는 무엇이었나요?"
+        },
+        {
+         "tag": "GOOD MEETING",
+         "level": "Medium",
+         "en": "What makes a meeting useful and enjoyable for you?",
+         "ko": "어떤 회의가 유용하고 즐거우신가요?"
+        },
+        {
+         "tag": "TIME & COST",
+         "level": "Deeper",
+         "en": "Do you think most meetings could be a short email instead? Why or why not?",
+         "ko": "대부분의 회의는 짧은 메일로 대신할 수 있을까요? 왜 그런가요, 아니면 왜 아닌가요?"
+        },
+        {
+         "tag": "RULES",
+         "level": "Deeper",
+         "en": "If you could make one rule for all meetings, what would it be?",
+         "ko": "모든 회의에 적용할 규칙을 하나 만들 수 있다면 무엇으로 하시겠어요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "The meeting was long, and we did not decide anything.",
+         "after": "The meeting dragged on for two hours, and we still didn't decide anything.",
+         "note": "drag on = go on too long",
+         "highlights": [
+          "dragged on"
+         ],
+         "ko": "회의가 두 시간이나 끌었는데, 우리는 여전히 아무것도 정하지 못했어요."
+        },
+        {
+         "before": "Let's finish the meeting now because we are busy.",
+         "after": "Let's wrap up the meeting now so everyone can get back to work.",
+         "note": "wrap up a meeting · get back to work",
+         "highlights": [
+          "wrap up"
+         ],
+         "ko": "모두가 일로 돌아갈 수 있도록 지금 회의를 마무리해요."
+        },
+        {
+         "before": "I read the agenda before the meeting.",
+         "after": "I always read the agenda before the meeting so we're on the same page.",
+         "note": "read the agenda · be on the same page",
+         "highlights": [
+          "agenda",
+          "on the same page"
+         ],
+         "ko": "우리 의견이 일치하도록 저는 항상 회의 전에 안건을 읽어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "My last meeting was about ______, and it was ______.",
+         "ko": "제 마지막 회의는 ______에 관한 것이었고, ______했어요."
+        },
+        {
+         "en": "A meeting is useful when ______.",
+         "ko": "회의는 ______할 때 유용해요."
+        },
+        {
+         "en": "If a meeting is too long, I usually ______.",
+         "ko": "회의가 너무 길면 저는 보통 ______."
+        },
+        {
+         "en": "Before I run a meeting, I always ______.",
+         "ko": "회의를 진행하기 전에 저는 항상 ______."
+        }
+       ],
+       "twist": {
+        "en": "Run a 60-second meeting with your teacher — short, clear, and useful!",
+        "ko": "60초 동안 선생님과 짧고 명확하고 유용한 회의를 진행해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 15",
+      "name": "Good Feedback vs. Hard Feedback",
+      "note": "업무 · 비즈니스",
+      "items": [
+       {
+        "en": "give feedback",
+        "say": "give feedback",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "피드백을 주다",
+        "ex": "It's important to give feedback kindly.",
+        "exKo": "친절하게 피드백을 주는 것이 중요해요.",
+        "tip": "",
+        "audio": "freetalk/t15-e1.mp3"
+       },
+       {
+        "en": "point out",
+        "say": "point out",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 지적하다, 짚어 주다",
+        "ex": "My coach pointed out a small mistake in my swing.",
+        "exKo": "코치가 제 스윙의 작은 실수를 짚어 줬어요.",
+        "tip": "",
+        "audio": "freetalk/t15-e2.mp3"
+       },
+       {
+        "en": "take it personally",
+        "say": "take it personally",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "개인적으로 받아들이다",
+        "ex": "Try not to take it personally — it's just advice.",
+        "exKo": "개인적으로 받아들이지 마세요. 그냥 조언일 뿐이에요.",
+        "tip": "",
+        "audio": "freetalk/t15-e3.mp3"
+       },
+       {
+        "en": "positive feedback",
+        "say": "positive feedback",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "긍정적인 피드백",
+        "ex": "Positive feedback makes me want to try harder.",
+        "exKo": "긍정적인 피드백을 들으면 더 열심히 하고 싶어져요.",
+        "tip": "",
+        "audio": "freetalk/t15-e4.mp3"
+       },
+       {
+        "en": "be open to",
+        "say": "be open to",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 열린 마음으로 받아들이다",
+        "ex": "She is always open to new ideas.",
+        "exKo": "그녀는 항상 새로운 아이디어를 열린 마음으로 받아들여요.",
+        "tip": "",
+        "audio": "freetalk/t15-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "15",
+       "unit": 15,
+       "theme": "Work & Business",
+       "themeKo": "업무 · 비즈니스",
+       "audioPrefix": "t15",
+       "sideA": {
+        "emoji": "🎯",
+        "name": "Team Honest",
+        "ko": "솔직한 팀",
+        "bullets": [
+         {
+          "en": "I know exactly what to fix",
+          "ko": "무엇을 고쳐야 하는지 정확히 알아요."
+         },
+         {
+          "en": "Honesty saves time",
+          "ko": "솔직함은 시간을 아껴 줘요."
+         },
+         {
+          "en": "Tough words stick with me",
+          "ko": "매운 말이 오래 기억에 남아요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🌸",
+        "name": "Team Gentle",
+        "ko": "다정한 팀",
+        "bullets": [
+         {
+          "en": "Kind words keep me going",
+          "ko": "다정한 말이 힘이 돼요."
+         },
+         {
+          "en": "Easy to hear and accept",
+          "ko": "듣고 받아들이기 쉬워요."
+         },
+         {
+          "en": "I can ask questions freely",
+          "ko": "자유롭게 질문할 수 있어요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Hard truth or gentle words? How do you like your feedback?",
+        "ko": "솔직한 말과 다정한 말 중 어떤 피드백이 좋으신가요?"
+       },
+       "questions": [
+        {
+         "tag": "LAST FEEDBACK",
+         "level": "Easy",
+         "en": "When did you last get advice or feedback that helped you?",
+         "ko": "도움이 되었던 조언이나 피드백을 마지막으로 받은 건 언제였나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the kindest or hardest feedback you've ever received?",
+         "ko": "지금까지 받은 가장 다정하거나 가장 힘든 피드백은 무엇이었나요?"
+        },
+        {
+         "tag": "GIVING FEEDBACK",
+         "level": "Medium",
+         "en": "How do you tell a friend that their cooking or work needs to improve?",
+         "ko": "친구의 요리나 일이 더 나아져야 한다는 걸 어떻게 말해 주시겠어요?"
+        },
+        {
+         "tag": "KIND OR HONEST",
+         "level": "Deeper",
+         "en": "Can honest feedback be kind at the same time? How would you do it?",
+         "ko": "솔직한 피드백이 동시에 다정할 수 있을까요? 어떻게 하시겠어요?"
+        },
+        {
+         "tag": "AT WORK",
+         "level": "Deeper",
+         "en": "Do you think bosses should give more praise or more honest criticism? Why?",
+         "ko": "상사는 칭찬을 더 많이 해야 할까요, 솔직한 비판을 더 많이 해야 할까요? 왜인가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "My teacher told me my essay had a few problems.",
+         "after": "My teacher pointed out a few problems in my essay, and she was right.",
+         "note": "point out + noun · be right",
+         "highlights": [
+          "pointed out"
+         ],
+         "ko": "선생님이 제 에세이의 문제 몇 가지를 짚어 주셨는데, 정말 맞는 말씀이었어요."
+        },
+        {
+         "before": "I do not like negative feedback, but I know it helps me.",
+         "after": "It's hard not to take it personally, but I know honest feedback helps me grow.",
+         "note": "take it personally · help + object + verb",
+         "highlights": [
+          "take it personally"
+         ],
+         "ko": "개인적으로 받아들이지 않기가 어렵지만, 솔직한 피드백이 제가 성장하도록 도와준다는 걸 알아요."
+        },
+        {
+         "before": "I always try to listen to my friends' advice.",
+         "after": "I try to be open to my friends' advice, even when it's hard to hear.",
+         "note": "be open to + noun · even when…",
+         "highlights": [
+          "be open to"
+         ],
+         "ko": "듣기 힘들 때도 있지만, 친구들의 조언을 열린 마음으로 받아들이려고 해요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "The best feedback I've ever received was ______.",
+         "ko": "제가 받은 최고의 피드백은 ______이었어요."
+        },
+        {
+         "en": "When someone points out my mistake, I usually ______.",
+         "ko": "누군가 제 실수를 짚어 주면 저는 보통 ______."
+        },
+        {
+         "en": "I prefer feedback that is ______ because ______.",
+         "ko": "저는 ______한 피드백을 더 좋아해요. 왜냐하면 ______."
+        },
+        {
+         "en": "If my friend asked me to review their work, I would ______.",
+         "ko": "친구가 자기 일을 검토해 달라고 하면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Give your teacher honest feedback about today's class in 60 seconds!",
+        "ko": "오늘 수업에 대해 선생님께 60초 동안 솔직한 피드백을 해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 16",
+      "name": "Work-Life Balance & Unplugging",
+      "note": "업무 · 비즈니스",
+      "items": [
+       {
+        "en": "unplug",
+        "say": "unplug",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "전자기기에서 벗어나다",
+        "ex": "I unplug for an hour after dinner every night.",
+        "exKo": "저는 매일 저녁 식사 후 한 시간 동안 전자기기에서 벗어나요.",
+        "tip": "",
+        "audio": "freetalk/t16-e1.mp3"
+       },
+       {
+        "en": "burn out",
+        "say": "burn out",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "번아웃되다, 지쳐 버리다",
+        "ex": "If you work every weekend, you will burn out soon.",
+        "exKo": "주말마다 일하면 곧 번아웃될 거예요.",
+        "tip": "",
+        "audio": "freetalk/t16-e2.mp3"
+       },
+       {
+        "en": "set boundaries",
+        "say": "set boundaries",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "경계를 정하다",
+        "ex": "I set boundaries between work and family time.",
+        "exKo": "저는 일과 가족 시간 사이에 경계를 정해요.",
+        "tip": "",
+        "audio": "freetalk/t16-e3.mp3"
+       },
+       {
+        "en": "after hours",
+        "say": "after hours",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "업무 시간 외에, 근무 시간 이후",
+        "ex": "Please don't call me after hours unless it's urgent.",
+        "exKo": "급한 일이 아니면 업무 시간 외에는 전화하지 마세요.",
+        "tip": "",
+        "audio": "freetalk/t16-e4.mp3"
+       },
+       {
+        "en": "quality time",
+        "say": "quality time",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "소중하게 보내는 시간",
+        "ex": "Sunday dinner is our quality time as a family.",
+        "exKo": "일요일 저녁 식사는 우리 가족이 소중하게 보내는 시간이에요.",
+        "tip": "",
+        "audio": "freetalk/t16-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "16",
+       "unit": 16,
+       "theme": "Work & Business",
+       "themeKo": "업무 · 비즈니스",
+       "audioPrefix": "t16",
+       "sideA": {
+        "emoji": "🌙",
+        "name": "Team Unplug",
+        "ko": "꺼두기 팀",
+        "bullets": [
+         {
+          "en": "Work stays at work",
+          "ko": "일은 회사에 두고 와요."
+         },
+         {
+          "en": "Evenings are for rest",
+          "ko": "저녁은 쉬는 시간이에요."
+         },
+         {
+          "en": "Better sleep, better mornings",
+          "ko": "잠도 잘 자고 아침도 상쾌해요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "📱",
+        "name": "Team Always On",
+        "ko": "늘 연결 팀",
+        "bullets": [
+         {
+          "en": "I never miss a message",
+          "ko": "메시지를 절대 놓치지 않아요."
+         },
+         {
+          "en": "Flexible and always ready",
+          "ko": "유연하고 늘 준비돼 있어요."
+         },
+         {
+          "en": "Checking work keeps me calm",
+          "ko": "일을 확인하면 마음이 편해요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you unplug after work or stay connected? Pick your side!",
+        "ko": "퇴근 후 전자기기에서 벗어나시나요, 계속 연결되어 계시나요? 편을 고르세요!"
+       },
+       "questions": [
+        {
+         "tag": "AFTER WORK",
+         "level": "Easy",
+         "en": "What do you usually do right after you finish work or study?",
+         "ko": "일이나 공부를 마치고 바로 무엇을 보통 하시나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "When was the last time you turned off your phone for a whole day?",
+         "ko": "하루 종일 휴대폰을 꺼 둔 게 마지막으로 언제였나요?"
+        },
+        {
+         "tag": "PERFECT EVENING",
+         "level": "Medium",
+         "en": "What does a perfectly balanced evening look like for you?",
+         "ko": "완벽하게 균형 잡힌 저녁은 어떤 모습인가요?"
+        },
+        {
+         "tag": "BOUNDARIES",
+         "level": "Deeper",
+         "en": "Is it polite to answer work messages at night, or should we wait until morning?",
+         "ko": "밤에 업무 메시지에 답하는 게 예의일까요, 아침까지 기다려야 할까요?"
+        },
+        {
+         "tag": "ALWAYS ON",
+         "level": "Deeper",
+         "en": "Can a person really be happy if they are always connected to work? Why or why not?",
+         "ko": "항상 일과 연결되어 있으면 정말 행복할 수 있을까요? 왜 그런가요, 아니면 왜 아닌가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I check my email after dinner every night.",
+         "after": "I try not to check my email after hours, so I can actually unplug.",
+         "note": "after hours · actually + verb",
+         "highlights": [
+          "after hours",
+          "unplug"
+         ],
+         "ko": "제대로 전자기기에서 벗어나려고 업무 시간 외에는 이메일을 확인하지 않으려고 해요."
+        },
+        {
+         "before": "I work too much, and I feel tired all the time.",
+         "after": "I've been working too much lately, and I feel like I'm burning out.",
+         "note": "burn out · feel like + clause",
+         "highlights": [
+          "burning out"
+         ],
+         "ko": "요즘 일을 너무 많이 해서 번아웃되는 기분이에요."
+        },
+        {
+         "before": "I want to spend more time with my family on weekends.",
+         "after": "I set boundaries on weekends so I can spend quality time with my family.",
+         "note": "set boundaries · spend quality time",
+         "highlights": [
+          "set boundaries",
+          "quality time"
+         ],
+         "ko": "주말에는 가족과 소중한 시간을 보내려고 경계를 정해요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "After work, the first thing I do is ______.",
+         "ko": "퇴근 후에 제가 가장 먼저 하는 일은 ______."
+        },
+        {
+         "en": "I unplug best when I ______.",
+         "ko": "저는 ______할 때 가장 잘 전자기기에서 벗어나요."
+        },
+        {
+         "en": "Checking messages late at night makes me feel ______.",
+         "ko": "늦은 밤에 메시지를 확인하면 ______한 기분이 들어요."
+        },
+        {
+         "en": "If my boss texted me on Sunday, I would ______.",
+         "ko": "상사가 일요일에 문자를 보내면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Plan a screen-free evening for your teacher in 60 seconds!",
+        "ko": "전자기기 없이 보내는 저녁을 60초 동안 선생님을 위해 계획해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 17",
+      "name": "AI Assistants in Daily Life",
+      "note": "아이디어 · 기술 · 미래",
+      "items": [
+       {
+        "en": "AI assistant",
+        "say": "AI assistant",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "AI 비서, 인공지능 도우미",
+        "ex": "My AI assistant helps me plan my week.",
+        "exKo": "제 AI 비서가 일주일 계획을 세우는 걸 도와줘요.",
+        "tip": "",
+        "audio": "freetalk/t17-e1.mp3"
+       },
+       {
+        "en": "double-check",
+        "say": "double-check",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "다시 확인하다, 재확인하다",
+        "ex": "I always double-check the address before I send a package.",
+        "exKo": "택배를 보내기 전에 항상 주소를 다시 확인해요.",
+        "tip": "",
+        "audio": "freetalk/t17-e2.mp3"
+       },
+       {
+        "en": "save time",
+        "say": "save time",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "시간을 아끼다",
+        "ex": "Taking the subway can save time in rush hour.",
+        "exKo": "출퇴근 시간에는 지하철을 타면 시간을 아낄 수 있어요.",
+        "tip": "",
+        "audio": "freetalk/t17-e3.mp3"
+       },
+       {
+        "en": "rely on",
+        "say": "rely on",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~에 의지하다, 믿고 기대다",
+        "ex": "You can rely on her to keep a secret.",
+        "exKo": "그녀는 비밀을 지키니 믿고 의지해도 돼요.",
+        "tip": "",
+        "audio": "freetalk/t17-e4.mp3"
+       },
+       {
+        "en": "make mistakes",
+        "say": "make mistakes",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "실수하다",
+        "ex": "Even smart people make mistakes sometimes.",
+        "exKo": "똑똑한 사람도 가끔 실수해요.",
+        "tip": "",
+        "audio": "freetalk/t17-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "17",
+       "unit": 17,
+       "theme": "Ideas, Tech & Future",
+       "themeKo": "아이디어 · 기술 · 미래",
+       "audioPrefix": "t17",
+       "sideA": {
+        "emoji": "🤖",
+        "name": "Team AI Helper",
+        "ko": "AI 도우미 팀",
+        "bullets": [
+         {
+          "en": "Saves time on small tasks",
+          "ko": "자잘한 일에서 시간을 아껴요."
+         },
+         {
+          "en": "Answers any question fast",
+          "ko": "어떤 질문이든 빨리 답해요."
+         },
+         {
+          "en": "Helpful for work and study",
+          "ko": "일과 공부에 도움이 돼요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🙋",
+        "name": "Team Human",
+        "ko": "사람 팀",
+        "bullets": [
+         {
+          "en": "I trust my own judgment more",
+          "ko": "제 판단을 더 믿어요."
+         },
+         {
+          "en": "People understand feelings",
+          "ko": "사람은 감정을 이해해요."
+         },
+         {
+          "en": "Some things should be human",
+          "ko": "사람이 해야 할 일도 있어요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Do you use AI helpers or prefer to do it yourself? Pick a side!",
+        "ko": "AI 도우미를 쓰시나요, 직접 하시는 편인가요? 편을 고르세요!"
+       },
+       "questions": [
+        {
+         "tag": "DAILY USE",
+         "level": "Easy",
+         "en": "Have you ever used an AI assistant? What did you ask it?",
+         "ko": "AI 도우미를 써 본 적이 있나요? 무엇을 물어봤나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What's the most useful or funniest answer an AI has given you?",
+         "ko": "AI가 해 준 답 중 가장 유용하거나 웃긴 것은 무엇이었나요?"
+        },
+        {
+         "tag": "EVERYDAY TASKS",
+         "level": "Medium",
+         "en": "Which everyday task would you happily give to an AI assistant, and why?",
+         "ko": "어떤 일상 업무를 AI 도우미에게 기쁘게 맡기시겠어요? 왜인가요?"
+        },
+        {
+         "tag": "TRUST",
+         "level": "Deeper",
+         "en": "Do you think AI answers are always right? How do you check them?",
+         "ko": "AI의 답은 항상 맞다고 생각하시나요? 어떻게 확인하시나요?"
+        },
+        {
+         "tag": "FUTURE",
+         "level": "Deeper",
+         "en": "What is one thing you would never ask an AI to do for you? Why?",
+         "ko": "AI에게 절대 부탁하지 않을 일 한 가지는 무엇인가요? 왜인가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I use an AI assistant to write emails at work.",
+         "after": "I rely on an AI assistant to save time when I write emails at work.",
+         "note": "rely on + noun · save time",
+         "highlights": [
+          "rely on",
+          "save time"
+         ],
+         "ko": "직장에서 이메일을 쓸 때 시간을 아끼려고 AI 비서에게 의지해요."
+        },
+        {
+         "before": "AI can be wrong, so I check the answer again.",
+         "after": "AI can make mistakes, so I always double-check the answer.",
+         "note": "make mistakes · double-check",
+         "highlights": [
+          "make mistakes",
+          "double-check"
+         ],
+         "ko": "AI는 실수할 수 있어서 저는 항상 답을 다시 확인해요."
+        },
+        {
+         "before": "I ask my phone questions about the weather and traffic.",
+         "after": "I ask my AI assistant a quick question about the weather before I leave.",
+         "note": "a quick question · before I leave",
+         "highlights": [
+          "AI assistant"
+         ],
+         "ko": "나가기 전에 날씨에 대해 AI 비서에게 간단히 물어봐요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "The last time I used an AI assistant, I asked it ______.",
+         "ko": "AI 비서를 마지막으로 쓴 건 ______을 물어봤을 때였어요."
+        },
+        {
+         "en": "AI helps me save time when ______.",
+         "ko": "AI는 ______할 때 제 시간을 아껴 줘요."
+        },
+        {
+         "en": "I don't fully trust AI because ______.",
+         "ko": "AI를 완전히 믿지 못하는 이유는 ______."
+        },
+        {
+         "en": "If AI could do my homework, I would still ______.",
+         "ko": "AI가 제 숙제를 해 줄 수 있어도 저는 여전히 ______."
+        }
+       ],
+       "twist": {
+        "en": "Explain what AI changed in your daily life in 60 seconds!",
+        "ko": "AI가 일상에서 바꾼 것을 60초 동안 설명해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 18",
+      "name": "Cashless Society: Convenient or Risky?",
+      "note": "아이디어 · 기술 · 미래",
+      "items": [
+       {
+        "en": "tap to pay",
+        "say": "tap to pay",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "카드를 대고 결제하다",
+        "ex": "In many cafés, you can just tap to pay.",
+        "exKo": "많은 카페에서 그냥 카드를 대고 결제할 수 있어요.",
+        "tip": "",
+        "audio": "freetalk/t18-e1.mp3"
+       },
+       {
+        "en": "in cash",
+        "say": "in cash",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "현금으로",
+        "ex": "I paid for the tickets in cash.",
+        "exKo": "저는 표 값을 현금으로 냈어요.",
+        "tip": "",
+        "audio": "freetalk/t18-e2.mp3"
+       },
+       {
+        "en": "card reader",
+        "say": "card reader",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "카드 결제기",
+        "ex": "Sorry, the card reader isn't working today.",
+        "exKo": "죄송하지만 오늘 카드 결제기가 작동하지 않아요.",
+        "tip": "",
+        "audio": "freetalk/t18-e3.mp3"
+       },
+       {
+        "en": "spending habit",
+        "say": "spending habit",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "소비 습관, 지출 습관",
+        "ex": "Tracking my spending habits helped me save money.",
+        "exKo": "소비 습관을 기록하니 돈을 모으는 데 도움이 되었어요.",
+        "tip": "",
+        "audio": "freetalk/t18-e4.mp3"
+       },
+       {
+        "en": "run out of cash",
+        "say": "run out of cash",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "현금이 떨어지다",
+        "ex": "I ran out of cash, so I paid by card.",
+        "exKo": "현금이 떨어져서 카드로 결제했어요.",
+        "tip": "",
+        "audio": "freetalk/t18-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "18",
+       "unit": 18,
+       "theme": "Ideas, Tech & Future",
+       "themeKo": "아이디어 · 기술 · 미래",
+       "audioPrefix": "t18",
+       "sideA": {
+        "emoji": "💳",
+        "name": "Team Cashless",
+        "ko": "현금 없는 팀",
+        "bullets": [
+         {
+          "en": "Pay in one tap or scan",
+          "ko": "탭 한 번, 스캔 한 번으로 결제해요."
+         },
+         {
+          "en": "No coins in my pocket",
+          "ko": "주머니에 동전이 없어요."
+         },
+         {
+          "en": "Easy to track my spending",
+          "ko": "지출을 추적하기 쉬워요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "💵",
+        "name": "Team Cash",
+        "ko": "현금 팀",
+        "bullets": [
+         {
+          "en": "Cash works even offline",
+          "ko": "현금은 오프라인에서도 통해요."
+         },
+         {
+          "en": "I spend less with paper money",
+          "ko": "지폐를 쓰면 덜 써요."
+         },
+         {
+          "en": "Not everyone has a card",
+          "ko": "모두가 카드를 가진 건 아니에요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Tap to pay or cash in hand? Pick a side and tell us!",
+        "ko": "탭 결제와 현금 중 어느 쪽을 고르시겠어요? 편을 고르고 알려 주세요!"
+       },
+       "questions": [
+        {
+         "tag": "PAYMENT HABIT",
+         "level": "Easy",
+         "en": "How do you usually pay — by card, phone, or cash?",
+         "ko": "보통 카드, 휴대폰, 현금 중 무엇으로 결제하시나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "When was the last time you used cash? What did you buy?",
+         "ko": "마지막으로 현금을 쓴 게 언제였나요? 무엇을 샀나요?"
+        },
+        {
+         "tag": "SMALL SHOPS",
+         "level": "Medium",
+         "en": "Some small shops still take only cash. What do you think about that?",
+         "ko": "아직 현금만 받는 작은 가게들이 있어요. 어떻게 생각하시나요?"
+        },
+        {
+         "tag": "RISKS",
+         "level": "Deeper",
+         "en": "What could go wrong if a whole city stops using cash?",
+         "ko": "도시 전체가 현금을 안 쓰게 되면 무엇이 잘못될 수 있을까요?"
+        },
+        {
+         "tag": "OLDER PEOPLE",
+         "level": "Deeper",
+         "en": "Should every shop still accept cash for older people? Why or why not?",
+         "ko": "어르신들을 위해 모든 가게가 현금을 계속 받아야 할까요? 왜 그런가요, 아니면 왜 아닌가요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I usually pay by phone, so I do not carry a wallet.",
+         "after": "I usually just tap to pay, so I don't even carry a wallet anymore.",
+         "note": "tap to pay · not even… anymore",
+         "highlights": [
+          "tap to pay"
+         ],
+         "ko": "저는 보통 그냥 카드를 대고 결제해서 이제 지갑도 안 가지고 다녀요."
+        },
+        {
+         "before": "I spend too much money when I use my card.",
+         "after": "I noticed I spend more with my card, so I've changed my spending habits.",
+         "note": "spending habit · change + noun",
+         "highlights": [
+          "spending habits"
+         ],
+         "ko": "카드로 결제할 때 돈을 더 많이 쓰는 걸 느껴서 소비 습관을 바꿨어요."
+        },
+        {
+         "before": "I want to buy a drink, but I have no cash.",
+         "after": "I ran out of cash, so I just tapped my card and bought the drink.",
+         "note": "run out of cash · tap a card",
+         "highlights": [
+          "ran out of cash"
+         ],
+         "ko": "현금이 떨어져서 그냥 카드를 대고 음료를 샀어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "The last time I paid in cash was ______.",
+         "ko": "제가 마지막으로 현금으로 결제한 건 ______이었어요."
+        },
+        {
+         "en": "I prefer paying by phone because ______.",
+         "ko": "저는 ______해서 휴대폰 결제를 더 좋아해요."
+        },
+        {
+         "en": "A cashless society could be dangerous if ______.",
+         "ko": "현금 없는 사회는 ______하면 위험할 수 있어요."
+        },
+        {
+         "en": "When I run out of cash, I usually ______.",
+         "ko": "현금이 떨어지면 저는 보통 ______."
+        }
+       ],
+       "twist": {
+        "en": "Argue for or against a cashless city in 60 seconds!",
+        "ko": "현금 없는 도시에 찬성할지 반대할지 60초 동안 주장해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 19",
+      "name": "Social Media & Real Friendship",
+      "note": "아이디어 · 기술 · 미래",
+      "items": [
+       {
+        "en": "keep in touch",
+        "say": "keep in touch",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "연락을 유지하다",
+        "ex": "We keep in touch through a group chat.",
+        "exKo": "우리는 단체 채팅방으로 연락을 유지해요.",
+        "tip": "",
+        "audio": "freetalk/t19-e1.mp3"
+       },
+       {
+        "en": "face to face",
+        "say": "face to face",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "얼굴을 맞대고, 직접 만나서",
+        "ex": "It's always better to talk face to face.",
+        "exKo": "얼굴을 맞대고 이야기하는 게 항상 더 좋아요.",
+        "tip": "",
+        "audio": "freetalk/t19-e2.mp3"
+       },
+       {
+        "en": "scroll through",
+        "say": "scroll through",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "~을 계속 넘겨 보다",
+        "ex": "I scroll through my phone before I sleep.",
+        "exKo": "자기 전에 휴대폰을 계속 넘겨 봐요.",
+        "tip": "",
+        "audio": "freetalk/t19-e3.mp3"
+       },
+       {
+        "en": "meet up",
+        "say": "meet up",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "만나다, 모임을 갖다",
+        "ex": "Let's meet up at the café on Saturday.",
+        "exKo": "토요일에 그 카페에서 만나요.",
+        "tip": "",
+        "audio": "freetalk/t19-e4.mp3"
+       },
+       {
+        "en": "real-life friend",
+        "say": "real-life friend",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "현실 속 친구",
+        "ex": "My best real-life friend lives next door.",
+        "exKo": "제 최고의 현실 친구는 옆집에 살아요.",
+        "tip": "",
+        "audio": "freetalk/t19-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "19",
+       "unit": 19,
+       "theme": "Ideas, Tech & Future",
+       "themeKo": "아이디어 · 기술 · 미래",
+       "audioPrefix": "t19",
+       "sideA": {
+        "emoji": "📱",
+        "name": "Team Online",
+        "ko": "온라인 팀",
+        "bullets": [
+         {
+          "en": "Keep up with faraway friends",
+          "ko": "멀리 있는 친구와도 연락해요."
+         },
+         {
+          "en": "Quick replies, quick plans",
+          "ko": "빠른 답장, 빠른 약속이에요."
+         },
+         {
+          "en": "New friends, same hobbies",
+          "ko": "같은 취미의 새 친구를 만나요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🤝",
+        "name": "Team Real Life",
+        "ko": "현실 팀",
+        "bullets": [
+         {
+          "en": "Coffee beats chat bubbles",
+          "ko": "커피 한 잔이 채팅 말풍선보다 나아요."
+         },
+         {
+          "en": "I know who really shows up",
+          "ko": "누가 진짜 와 주는지 알아요."
+         },
+         {
+          "en": "Less scrolling, more talking",
+          "ko": "스크롤은 줄이고 대화는 늘려요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Does social media bring friends closer or push them apart? Pick a side!",
+        "ko": "소셜 미디어가 친구를 더 가깝게 할까요, 멀어지게 할까요? 편을 고르세요!"
+       },
+       "questions": [
+        {
+         "tag": "DAILY SCROLL",
+         "level": "Easy",
+         "en": "How much time do you spend on social media on a normal day?",
+         "ko": "평소 하루에 소셜 미디어를 얼마나 하시나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "Have you ever met a friend online first? How did it go?",
+         "ko": "온라인에서 먼저 만난 친구가 있나요? 어땠나요?"
+        },
+        {
+         "tag": "KEEPING IN TOUCH",
+         "level": "Medium",
+         "en": "What's the best way to stay close to friends who live far away?",
+         "ko": "멀리 사는 친구와 가깝게 지내는 가장 좋은 방법은 무엇인가요?"
+        },
+        {
+         "tag": "REAL OR FAKE",
+         "level": "Deeper",
+         "en": "Can online friends be as real as friends you meet face to face? Why?",
+         "ko": "온라인 친구도 직접 만나는 친구만큼 진짜일 수 있을까요? 왜인가요?"
+        },
+        {
+         "tag": "BALANCE",
+         "level": "Deeper",
+         "en": "If you deleted social media for a month, how would your friendships change?",
+         "ko": "한 달 동안 소셜 미디어를 지운다면 우정이 어떻게 달라질까요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I talk to my friend in Canada on the phone every month.",
+         "after": "I keep in touch with my friend in Canada through video calls.",
+         "note": "keep in touch with + person",
+         "highlights": [
+          "keep in touch"
+         ],
+         "ko": "저는 화상 통화로 캐나다에 있는 친구와 연락을 유지해요."
+        },
+        {
+         "before": "I want to see my friends more often, but we are all busy.",
+         "after": "We're all busy, but we still try to meet up face to face once a month.",
+         "note": "meet up · face to face · once a month",
+         "highlights": [
+          "meet up",
+          "face to face"
+         ],
+         "ko": "우리 모두 바쁘지만, 한 달에 한 번은 얼굴을 맞대고 만나려고 해요."
+        },
+        {
+         "before": "I use my phone for two hours before I sleep.",
+         "after": "I scroll through my phone for an hour before bed, and then I can't sleep.",
+         "note": "scroll through + noun · before bed",
+         "highlights": [
+          "scroll through"
+         ],
+         "ko": "자기 전에 한 시간 동안 휴대폰을 계속 넘겨 보고 나면 잠이 안 와요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "I stay in touch with my best friend by ______.",
+         "ko": "저는 ______으로 가장 친한 친구와 연락을 유지해요."
+        },
+        {
+         "en": "Social media is useful for ______, but not for ______.",
+         "ko": "소셜 미디어는 ______에는 유용하지만, ______에는 그렇지 않아요."
+        },
+        {
+         "en": "The best way to meet up with friends is ______.",
+         "ko": "친구들과 가장 좋은 만남 방법은 ______이에요."
+        },
+        {
+         "en": "If I deleted my social media for a month, I would ______.",
+         "ko": "한 달 동안 소셜 미디어를 지운다면 저는 ______."
+        }
+       ],
+       "twist": {
+        "en": "Describe your best friend to your teacher in 60 seconds — no names!",
+        "ko": "이름은 빼고, 가장 친한 친구를 60초 동안 선생님께 설명해 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     },
+     {
+      "label": "Topic 20",
+      "name": "Learning a New Skill as an Adult",
+      "note": "아이디어 · 기술 · 미래",
+      "items": [
+       {
+        "en": "pick up a new skill",
+        "say": "pick up a new skill",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "새로운 기술을 익히다",
+        "ex": "I'd like to pick up a new skill this year.",
+        "exKo": "올해 새로운 기술을 하나 익히고 싶어요.",
+        "tip": "",
+        "audio": "freetalk/t20-e1.mp3"
+       },
+       {
+        "en": "from scratch",
+        "say": "from scratch",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "처음부터, 맨 처음부터",
+        "ex": "She learned to play the piano from scratch at fifty.",
+        "exKo": "그녀는 쉰 살에 피아노를 처음부터 배웠어요.",
+        "tip": "",
+        "audio": "freetalk/t20-e2.mp3"
+       },
+       {
+        "en": "make progress",
+        "say": "make progress",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "실력이 늘다, 진전을 보이다",
+        "ex": "You can make progress if you practice every day.",
+        "exKo": "매일 연습하면 실력이 늘 수 있어요.",
+        "tip": "",
+        "audio": "freetalk/t20-e3.mp3"
+       },
+       {
+        "en": "step by step",
+        "say": "step by step",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "단계별로, 차근차근",
+        "ex": "Learn the basics step by step.",
+        "exKo": "기본기를 차근차근 배우세요.",
+        "tip": "",
+        "audio": "freetalk/t20-e4.mp3"
+       },
+       {
+        "en": "give up",
+        "say": "give up",
+        "ipa": "",
+        "pos": "표현",
+        "ko": "포기하다",
+        "ex": "Don't give up after your first mistake.",
+        "exKo": "첫 실수 후에 포기하지 마세요.",
+        "tip": "",
+        "audio": "freetalk/t20-e5.mp3"
+       }
+      ],
+      "freetalk": {
+       "no": "20",
+       "unit": 20,
+       "theme": "Ideas, Tech & Future",
+       "themeKo": "아이디어 · 기술 · 미래",
+       "audioPrefix": "t20",
+       "sideA": {
+        "emoji": "🎓",
+        "name": "Team Class",
+        "ko": "수업 팀",
+        "bullets": [
+         {
+          "en": "A teacher keeps me on track",
+          "ko": "선생님이 제가 길을 잃지 않게 잡아 줘요."
+         },
+         {
+          "en": "Step by step, no gaps",
+          "ko": "차근차근, 빈틈이 없어요."
+         },
+         {
+          "en": "Classmates push me to try",
+          "ko": "반 친구들이 제가 도전하도록 밀어줘요."
+         }
+        ]
+       },
+       "sideB": {
+        "emoji": "🔧",
+        "name": "Team DIY",
+        "ko": "혼자 배우기 팀",
+        "bullets": [
+         {
+          "en": "I learn best by trying",
+          "ko": "직접 해 보면서 배우는 게 제일 잘 맞아요."
+         },
+         {
+          "en": "Free videos and apps work",
+          "ko": "무료 영상과 앱으로 충분해요."
+         },
+         {
+          "en": "I go at my own speed",
+          "ko": "내 속도대로 가요."
+         }
+        ]
+       },
+       "warmup": {
+        "en": "Starting a new skill as an adult — class or on your own? Pick a side!",
+        "ko": "어른이 되어 새로운 기술을 배울 때, 수업과 독학 중 어느 쪽을 고르시겠어요?"
+       },
+       "questions": [
+        {
+         "tag": "LAST TIME",
+         "level": "Easy",
+         "en": "What is the last new skill you learned, and how did you learn it?",
+         "ko": "마지막으로 새로 배운 기술은 무엇이고, 어떻게 배웠나요?"
+        },
+        {
+         "tag": "STORY TIME",
+         "level": "Easy",
+         "en": "What did you learn that was hard at first but easy later?",
+         "ko": "처음에는 어려웠지만 나중에는 쉬워진 것은 무엇이었나요?"
+        },
+        {
+         "tag": "DREAM SKILL",
+         "level": "Medium",
+         "en": "If you had one year to master a new skill, what would you choose and why?",
+         "ko": "새로운 기술 하나를 마스터할 일 년이 있다면 무엇을 고르시겠어요? 왜인가요?"
+        },
+        {
+         "tag": "AGE & LEARNING",
+         "level": "Deeper",
+         "en": "Is it really harder to learn new things as an adult? Why or why not?",
+         "ko": "어른이 되면 정말 새로운 것을 배우기 더 어려울까요? 왜 그런가요, 아니면 왜 아닌가요?"
+        },
+        {
+         "tag": "ADVICE",
+         "level": "Deeper",
+         "en": "What advice would you give to someone who feels too old to start something new?",
+         "ko": "무언가를 시작하기에 너무 늙었다고 느끼는 사람에게 어떤 조언을 해 주시겠어요?"
+        }
+       ],
+       "beforeAfter": [
+        {
+         "before": "I want to learn to play the guitar this year.",
+         "after": "I'd like to pick up a new skill this year — maybe the guitar.",
+         "note": "pick up a skill = learn it",
+         "highlights": [
+          "pick up a new skill"
+         ],
+         "ko": "올해 새로운 기술을 하나 익혀 보고 싶어요. 어쩌면 기타일 수도 있어요."
+        },
+        {
+         "before": "I started learning English again from the beginning.",
+         "after": "I started learning English from scratch, and I'm making progress every week.",
+         "note": "from scratch · make progress",
+         "highlights": [
+          "from scratch",
+          "making progress"
+         ],
+         "ko": "저는 영어를 처음부터 다시 배우기 시작했고, 매주 실력이 늘고 있어요."
+        },
+        {
+         "before": "I stopped learning the piano because it was too difficult.",
+         "after": "The piano was tough at first, but I didn't give up and took it step by step.",
+         "note": "give up · step by step",
+         "highlights": [
+          "didn't give up",
+          "step by step"
+         ],
+         "ko": "피아노는 처음에 힘들었지만, 포기하지 않고 차근차근 해 나갔어요."
+        }
+       ],
+       "starters": [
+        {
+         "en": "A skill I'd love to pick up is ______ because ______.",
+         "ko": "제가 꼭 익히고 싶은 기술은 ______이에요. 왜냐하면 ______."
+        },
+        {
+         "en": "When something is hard, I usually ______.",
+         "ko": "무언가 어려우면 저는 보통 ______."
+        },
+        {
+         "en": "I learn best when I ______.",
+         "ko": "저는 ______할 때 가장 잘 배워요."
+        },
+        {
+         "en": "If I started a new hobby from scratch today, I would choose ______.",
+         "ko": "오늘 처음부터 새 취미를 시작한다면 ______을 고르겠어요."
+        }
+       ],
+       "twist": {
+        "en": "Teach your teacher one small skill in 60 seconds!",
+        "ko": "작은 기술 하나를 60초 동안 선생님께 가르쳐 보세요!"
+       },
+       "twistSub": "Use at least two of the 5 Useful Expressions above. Your teacher picks the winner."
+      }
+     }
+    ]
+   }
+  ];
+  Array.prototype.push.apply(SETS, FREETALK_SETS);
+
 
   /* 세트의 전체 표현 = Day 회차를 이어 붙인 것 (홈 집계·공개 훅용) */
   function prepareSet(s) {
@@ -20094,6 +24091,7 @@
     var set = state.set;
     var d = set.days[state.day];
     var isExam = !!(d && d.examPrep);
+    var isFree = !!(d && d.freetalk);
     if (!state.checkedByDay[state.day] || state.checkedByDay[state.day].length !== d.items.length) {
       state.checkedByDay[state.day] = d.items.map(function () { return false; });
     }
@@ -20132,13 +24130,17 @@
     }
     $("#introText").hidden = isArt;
     if (!isArt) {
-      $("#introText").innerHTML = isExam
+      $("#introText").innerHTML = isFree
+        ? "<b>프리토크 예습 순서</b> — ① Warm-Up &amp; A/B Pick a Side → ② Let's Talk 5 Questions → ③ 내 키워드 메모 → ④ 핵심 표현 5개 → ⑤ Before → After → ⑥ Quick Starters &amp; 1-Minute Challenge. 질문·표현·After 문장은 <b>🔈 버튼</b>으로 AI 음성으로 들을 수 있어요."
+        : isExam
         ? "<b>어학시험 예습 순서</b> — ① 질문지 → ② 내 키워드 메모 → ③ 핵심 표현 5개 → ④ 모범 답변(기본 가림 · AI 음성) → ⑤ Before → After. 질문·표현은 <b>🔈 버튼</b>으로 자연스러운 원어민 음성으로 들을 수 있어요."
         : DEFAULT_INTRO_HTML;
     }
 
     $("#learnCount").textContent = d.items.length + "개";
-    $("#setMeta").textContent = isExam
+    $("#setMeta").textContent = isFree
+      ? d.label + " · " + d.name + " · 프리토크 · 표현 " + d.items.length + "개"
+      : isExam
       ? d.label + " · " + d.name + " · 예습형 · 표현 " + d.items.length + "개"
       : (isArt ? d.note : d.label + " · " + d.note) + " · " + d.items.length +
         "개 · 약 " + Math.max(3, Math.round(d.items.length * 0.45)) + "분";
@@ -20741,11 +24743,147 @@
     }
   }
 
+  /* ============================================================
+     프리토크 20주제 예습형 미니노트 — Warm-Up & A/B Pick a Side → Let's Talk 5 Questions
+       → 내 키워드 메모 → 핵심 표현 5개 → Before → After 3쌍 → Quick Starters 4 → 1-Minute Challenge
+       · 질문·표현·After AI 음성 MP3: freetalk/t{01..20}-{warmup|q1..5|e1..5|after1..3}.mp3 (280개)
+       · 질문·After 버튼은 #examPrep·#examBeforeAfter 클릭 위임이 playMp3OrTts(rel, btn, say) 로 재생
+         (기본 1.0x · '속도' 버튼으로 1.0x ↔ 0.85x · 실패 시에만 TTS 폴백 + 토스트).
+     ============================================================ */
+  function ftAudio(name) { return name ? "freetalk/" + name + ".mp3" : ""; }
+  function ftLevelClass(lv) {
+    var s = String(lv || "").toLowerCase();
+    return s === "medium" ? " medium" : s === "deeper" ? " deeper" : "";
+  }
+  /* 질문 배지 색 — Easy(파랑) · Medium(보라) · Deeper(주황) */
+  function ftBadgeClass(lv) {
+    var s = String(lv || "").toLowerCase();
+    return s === "medium" ? " ih" : s === "deeper" ? " al" : " im2";
+  }
+  function ftSpkBtn(rel, say, label, cls) {
+    return '<button class="ex-spk' + (cls ? " " + cls : "") + '" type="button" data-act="speak-exam" data-play-text="⏸"' +
+      (rel ? ' data-audio="' + esc(rel) + '"' : "") + ' data-say="' + esc(say) + '" aria-label="' + esc(label) + '">🔈</button>';
+  }
+  function ftSideHtml(s, cls) {
+    s = s || {};
+    return '<div class="ft-side ' + cls + '">' +
+      '<div class="ft-side-h"><span class="ft-side-em" aria-hidden="true">' + esc(s.emoji || "") + '</span>' +
+        '<b>' + esc(s.name || "") + '</b>' + (s.ko ? '<small>' + esc(s.ko) + '</small>' : "") + '</div>' +
+      '<ul class="ft-bullets">' + (s.bullets || []).map(function (bl) {
+        return '<li><span class="ft-en">' + esc(bl.en || "") + '</span>' +
+          (bl.ko ? '<span class="ft-ko-l">' + esc(bl.ko) + '</span>' : "") + '</li>';
+      }).join("") + '</ul></div>';
+  }
+  function renderFreetalkPrep(set, d) {
+    var box = $("#examPrep"), modelBox = $("#examModel"), baBox = $("#examBeforeAfter");
+    if (!box) return;
+    var ft = d.freetalk || {};
+    var qs = ft.questions || [];
+    var prefix = ft.audioPrefix || "";
+    var key = memoKey(set.id, ft.unit || (state.day + 1));
+    var saved = loadMemos()[key] || "";
+    var warm = ft.warmup || {};
+
+    var html =
+      '<div class="ex-card" aria-label="Warm-Up과 A/B 선택">' +
+        '<div class="ex-card-top">' +
+          '<span class="ex-kicker">🎙️ Free Talk · Topic ' + esc(ft.no || "") + '</span>' +
+          '<span class="ex-time">⏱ Warm-Up 1분</span>' +
+          '<span class="ex-top-right"><span class="ex-target">' + esc(ft.theme || "") + '</span>' +
+            '<button class="ex-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + mp3RateText(state.mp3Rate) + '</button>' +
+          '</span>' +
+        '</div>' +
+        '<div class="ex-sub">' + esc(d.name) + '<small>' + esc(ft.themeKo || "") + ' · ' + esc(ft.theme || "") + '</small></div>' +
+        '<div class="ft-sec-h">☀️ Warm-Up &amp; A/B Pick a Side <span>먼저 내 편을 골라 봐요</span></div>' +
+        '<div class="ex-cue ft-warmup">' +
+          '<div class="ex-cue-row"><span class="ex-cue-tag">WARM-UP · 1 MIN</span>' +
+            ftSpkBtn(ftAudio(prefix + "-warmup"), warm.en || "", "Warm-Up 질문 듣기") + '</div>' +
+          '<p>' + esc(warm.en || "") + '</p>' +
+          (warm.ko ? '<p class="ft-ko">' + esc(warm.ko) + '</p>' : "") +
+        '</div>' +
+        '<div class="ft-ab">' + ftSideHtml(ft.sideA, "a") +
+          '<span class="ft-side-vs" aria-hidden="true">VS</span>' + ftSideHtml(ft.sideB, "b") + '</div>' +
+      '</div>' +
+
+      '<div class="ex-card" aria-label="Let\'s Talk 질문 5개">' +
+        '<div class="ft-sec-h">💬 Let\'s Talk <span>5 Questions · 질문을 눌러 AI 음성으로 들어요</span></div>' +
+        '<ol class="ex-qlist">' + qs.map(function (q, i) {
+          return '<li class="ex-q ft-q">' +
+            '<span class="ex-q-badge' + ftBadgeClass(q.level) + '">Q' + (i + 1) + '</span>' +
+            '<div class="ft-q-body">' +
+              '<div class="ft-q-meta"><span class="ft-tag">' + esc(q.tag || "") + '</span>' +
+                (q.level ? '<span class="ft-lv' + ftLevelClass(q.level) + '">' + esc(q.level) + '</span>' : "") + '</div>' +
+              '<p class="ex-q-tx">' + esc(q.en || "") + '</p>' +
+              (q.ko ? '<p class="ft-ko">' + esc(q.ko) + '</p>' : "") +
+            '</div>' +
+            ftSpkBtn(ftAudio(prefix + "-q" + (i + 1)), q.en || "", "Q" + (i + 1) + " 질문 듣기") +
+          '</li>';
+        }).join("") + '</ol>' +
+      '</div>' +
+
+      '<div class="ex-card" aria-label="내 키워드 메모">' +
+        '<div class="ex-card-top"><span class="ex-kicker blue">📝 내 키워드 메모</span><span class="ex-time">이 기기에 자동 저장</span></div>' +
+        '<textarea class="ex-memo" id="examMemo" data-memo-key="' + esc(key) + '" placeholder="질문을 보고 답에 넣을 키워드만 적어 보세요 (영어·한국어 모두 OK)" aria-label="내 키워드 메모">' + esc(saved) + '</textarea>' +
+        '<div class="ex-memo-row"><span class="ex-memo-hint">서버로 보내지 않고 이 휴대폰에만 저장돼요.</span><span class="ex-memo-save" id="examMemoSave">' + (saved ? "저장됨 ✓" : "") + '</span></div>' +
+      '</div>' +
+      '<div class="ex-sec-h">🎯 핵심 표현 5개 <span>뜻 가리기 · 영어 가리기 그대로 써요</span></div>';
+
+    box.innerHTML = html;
+    box.hidden = false;
+    box.setAttribute("aria-label", "프리토크 워밍업과 렛츠 토크 질문·내 키워드 메모");
+    placeLearnToolsForExam(true);
+    syncMp3RateButtons();
+
+    if (modelBox) { modelBox.hidden = true; modelBox.innerHTML = ""; }
+
+    if (baBox) {
+      var bas = ft.beforeAfter || [];
+      var starters = ft.starters || [];
+      var tw = ft.twist || {};
+      var ba =
+        '<div class="ex-ba-label">↗ Before → After <span>3쌍 · 더 자연스럽게 바꿔 말해 봐요</span></div>' +
+        bas.map(function (u, i) {
+          return '<div class="ft-ba-item">' +
+            '<div class="ft-ba-no"><i>' + (i + 1) + '</i> Say It More Naturally</div>' +
+            '<div class="ex-ba-row">' +
+              '<div class="ex-ba before"><span class="ex-ba-tag">' + esc(u.beforeLabel || "Before") + '</span><p>' + markHi(u.before || "", []) + '</p></div>' +
+              '<div class="ex-ba-arrow" aria-hidden="true">↓</div>' +
+              '<div class="ex-ba after">' +
+                '<div class="ft-ba-top"><span class="ex-ba-tag">' + esc(u.afterLabel || "After") + '</span>' +
+                  ftSpkBtn(ftAudio(prefix + "-after" + (i + 1)), u.after || "", "After " + (i + 1) + "번 문장 듣기", "ft-ba-spk") + '</div>' +
+                '<p>' + markHi(u.after || "", u.highlights || []) + '</p>' +
+                (u.ko ? '<p class="ft-ko">' + esc(u.ko) + '</p>' : "") +
+              '</div>' +
+            '</div>' +
+            (u.note ? '<p class="ft-ba-note">💡 ' + esc(u.note) + '</p>' : "") +
+          '</div>';
+        }).join("") +
+        '<div class="ft-divider"></div>' +
+        '<div class="ex-ba-label">🗣️ Quick Starters <span>4문항 · 빈칸을 채워 바로 말해 봐요</span></div>' +
+        '<ol class="ft-start">' + starters.map(function (s, i) {
+          return '<li><span class="ft-num">' + (i + 1) + '</span><div><p class="ft-en">' + esc(s.en || "") + '</p>' +
+            (s.ko ? '<p class="ft-ko">' + esc(s.ko) + '</p>' : "") + '</div></li>';
+        }).join("") + '</ol>' +
+        '<div class="ft-challenge-card" aria-label="1-Minute Challenge">' +
+          '<div class="ft-challenge-hd"><b>⏱ 1-Minute Challenge</b><span class="ex-time">60초 · 1분 말하기</span></div>' +
+          '<p>' + esc(tw.en || "") + '</p>' +
+          (tw.ko ? '<small class="ft-ko">' + esc(tw.ko) + '</small>' : "") +
+          (ft.twistSub ? '<small>' + esc(ft.twistSub) + '</small>' : "") +
+        '</div>';
+      baBox.innerHTML = ba;
+      baBox.hidden = false;
+      baBox.setAttribute("aria-label", "Before After 3쌍과 Quick Starters, 1-Minute Challenge");
+    }
+  }
+
   function renderExamPrep(set, d) {
     var box = $("#examPrep"), modelBox = $("#examModel"), baBox = $("#examBeforeAfter");
     if (!box) return;
+    if (d && d.freetalk) { renderFreetalkPrep(set, d); return; }
+    box.setAttribute("aria-label", "어학시험 질문지와 내 키워드 메모");
     var prep = d && d.examPrep;
     if (!prep) {
+      box.setAttribute("aria-label", "질문지와 내 키워드 메모");
       box.hidden = true; box.innerHTML = "";
       if (modelBox) { modelBox.hidden = true; modelBox.innerHTML = ""; }
       if (baBox) { baBox.hidden = true; baBox.innerHTML = ""; }
@@ -20860,6 +24998,16 @@
     saveMemos(memos);
     var sv = $("#examMemoSave");
     if (sv) sv.textContent = "저장됨 ✓";
+  });
+  $("#examBeforeAfter").addEventListener("click", function (e) {
+    var rateBtn = e.target.closest('[data-act="mp3-rate"]');
+    if (rateBtn) { toggleMp3Rate(); return; }
+    var btn = e.target.closest('[data-act="speak-exam"]');
+    if (!btn) return;
+    var say = btn.getAttribute("data-say") || "";
+    var audio = btn.getAttribute("data-audio") || "";
+    if (audio) { playMp3OrTts(audio, btn, say); return; }
+    speak(say, btn);
   });
   $("#examModel").addEventListener("click", function (e) {
     var btn = e.target.closest("[data-act]");
@@ -21626,7 +25774,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "4.9-exam-speed-layout",
+    version: "5.0-freetalk-20",
     daily: DAILY_LATEST,        /* 매일 아침 업데이트가 적는 마지막 갱신 (전체 세트) */
     freeTalk: freeTalkLatest(), /* ?set=daily(프리톡 링크)가 여는 세트·회차 — 항상 뉴스·시사 이슈 최신 */
     newsIssueSets: NEWS_ISSUE_SETS,
@@ -21663,6 +25811,7 @@
     buildQuiz: buildQuiz,
     senseClass: senseClass,
     examSets: EXAM_SETS,        /* 어학시험 예습형 3세트 (bk-exam-opic · bk-exam-toeic · bk-exam-ielts) */
+    freetalkSets: FREETALK_SETS, /* 프리토크 20주제 예습형 1세트 (bk-freetalk-20-topics · Topic 01~20) */
     getRate: function () { return state.rate; },
     getMp3Rate: function () { return state.mp3Rate; },
     setMp3Rate: setMp3Rate,
