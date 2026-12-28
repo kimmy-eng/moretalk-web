@@ -854,7 +854,17 @@
   /* ---------- 프리토크 20주제 예습형 미니노트 (2026-12-28) ---------- */
   .ft-sec-h{display:flex; align-items:center; flex-wrap:wrap; gap:6px; margin:2px 0 8px; font-size:13.5px; font-weight:900; letter-spacing:-.01em; color:var(--ink)}
   .ft-sec-h span{margin-left:auto; font-size:10.5px; font-weight:800; color:var(--muted)}
+  /* 한글 해석 기본 가림 + 맨 위 '해석 보기 / 해석 가리기' 전체 토글 + 가려진 줄을 탭하면 그 줄만 보기 */
+  .ft-ko-bar{display:flex; align-items:center; gap:8px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:8px 9px 8px 14px; box-shadow:0 2px 6px rgba(16,35,60,.045)}
+  .ft-ko-bar-tx{flex:1 1 auto; min-width:0; line-height:1.3}
+  .ft-ko-bar-tx b{display:block; font-size:13px; font-weight:900; letter-spacing:-.01em; color:var(--ink)}
+  .ft-ko-bar-tx small{display:block; margin-top:1px; font-size:10.5px; font-weight:700; color:var(--muted)}
+  .ft-ko-all{flex:none; min-height:44px; padding:0 16px; border-radius:99px; background:var(--orange-soft); border:1px solid #FFD9C2; color:var(--orange2); font-size:13px; font-weight:900; letter-spacing:-.01em; cursor:pointer; -webkit-tap-highlight-color:transparent; touch-action:manipulation; white-space:nowrap}
+  .ft-ko-all:active{background:#FFE4D4}
+  .ft-ko-all[aria-pressed="true"]{background:#fff}
   .ft-ko{display:block; margin-top:3px; font-size:12px; font-weight:700; line-height:1.5; color:var(--muted); word-break:keep-all; overflow-wrap:anywhere}
+  .ft-ko, .ft-ko-l, .ft-ko-name{transition:filter .15s ease, opacity .15s ease}
+  .ft-ko.ft-masked, .ft-ko-l.ft-masked, .ft-ko-name.ft-masked{filter:blur(6px); opacity:.45; user-select:none; -webkit-user-select:none; cursor:pointer}
   .ft-warmup .ex-cue-row{margin-bottom:4px}
   .ft-warmup .ex-spk{margin-left:auto; width:42px; height:42px; margin-top:-6px; margin-right:-4px; border-radius:11px; background:#fff; display:grid; place-items:center}
   .ft-warmup p{font-size:16.5px; font-weight:900; line-height:1.45; letter-spacing:-.015em; color:var(--ink); overflow-wrap:anywhere}
@@ -24768,10 +24778,10 @@
     s = s || {};
     return '<div class="ft-side ' + cls + '">' +
       '<div class="ft-side-h"><span class="ft-side-em" aria-hidden="true">' + esc(s.emoji || "") + '</span>' +
-        '<b>' + esc(s.name || "") + '</b>' + (s.ko ? '<small>' + esc(s.ko) + '</small>' : "") + '</div>' +
+        '<b>' + esc(s.name || "") + '</b>' + (s.ko ? '<small class="ft-ko-name ft-masked">' + esc(s.ko) + '</small>' : "") + '</div>' +
       '<ul class="ft-bullets">' + (s.bullets || []).map(function (bl) {
         return '<li><span class="ft-en">' + esc(bl.en || "") + '</span>' +
-          (bl.ko ? '<span class="ft-ko-l">' + esc(bl.ko) + '</span>' : "") + '</li>';
+          (bl.ko ? '<span class="ft-ko-l ft-masked">' + esc(bl.ko) + '</span>' : "") + '</li>';
       }).join("") + '</ul></div>';
   }
   function renderFreetalkPrep(set, d) {
@@ -24785,6 +24795,10 @@
     var warm = ft.warmup || {};
 
     var html =
+      '<div class="ft-ko-bar">' +
+        '<span class="ft-ko-bar-tx"><b>🙈 한글 해석</b><small>기본은 가려 두었어요 · 가려진 줄을 탭하면 그 줄만 보여요</small></span>' +
+        '<button class="ft-ko-all" type="button" data-act="toggle-ft-ko" aria-pressed="false" aria-label="프리토크 한글 해석 모두 보기">해석 보기</button>' +
+      '</div>' +
       '<div class="ex-card" aria-label="Warm-Up과 A/B 선택">' +
         '<div class="ex-card-top">' +
           '<span class="ex-kicker">🎙️ Free Talk · Topic ' + esc(ft.no || "") + '</span>' +
@@ -24799,7 +24813,7 @@
           '<div class="ex-cue-row"><span class="ex-cue-tag">WARM-UP · 1 MIN</span>' +
             ftSpkBtn(ftAudio(prefix + "-warmup"), warm.en || "", "Warm-Up 질문 듣기") + '</div>' +
           '<p>' + esc(warm.en || "") + '</p>' +
-          (warm.ko ? '<p class="ft-ko">' + esc(warm.ko) + '</p>' : "") +
+          (warm.ko ? '<p class="ft-ko ft-masked">' + esc(warm.ko) + '</p>' : "") +
         '</div>' +
         '<div class="ft-ab">' + ftSideHtml(ft.sideA, "a") +
           '<span class="ft-side-vs" aria-hidden="true">VS</span>' + ftSideHtml(ft.sideB, "b") + '</div>' +
@@ -24814,7 +24828,7 @@
               '<div class="ft-q-meta"><span class="ft-tag">' + esc(q.tag || "") + '</span>' +
                 (q.level ? '<span class="ft-lv' + ftLevelClass(q.level) + '">' + esc(q.level) + '</span>' : "") + '</div>' +
               '<p class="ex-q-tx">' + esc(q.en || "") + '</p>' +
-              (q.ko ? '<p class="ft-ko">' + esc(q.ko) + '</p>' : "") +
+              (q.ko ? '<p class="ft-ko ft-masked">' + esc(q.ko) + '</p>' : "") +
             '</div>' +
             ftSpkBtn(ftAudio(prefix + "-q" + (i + 1)), q.en || "", "Q" + (i + 1) + " 질문 듣기") +
           '</li>';
@@ -24852,7 +24866,7 @@
                 '<div class="ft-ba-top"><span class="ex-ba-tag">' + esc(u.afterLabel || "After") + '</span>' +
                   ftSpkBtn(ftAudio(prefix + "-after" + (i + 1)), u.after || "", "After " + (i + 1) + "번 문장 듣기", "ft-ba-spk") + '</div>' +
                 '<p>' + markHi(u.after || "", u.highlights || []) + '</p>' +
-                (u.ko ? '<p class="ft-ko">' + esc(u.ko) + '</p>' : "") +
+                (u.ko ? '<p class="ft-ko ft-masked">' + esc(u.ko) + '</p>' : "") +
               '</div>' +
             '</div>' +
             (u.note ? '<p class="ft-ba-note">💡 ' + esc(u.note) + '</p>' : "") +
@@ -24862,18 +24876,54 @@
         '<div class="ex-ba-label">🗣️ Quick Starters <span>4문항 · 빈칸을 채워 바로 말해 봐요</span></div>' +
         '<ol class="ft-start">' + starters.map(function (s, i) {
           return '<li><span class="ft-num">' + (i + 1) + '</span><div><p class="ft-en">' + esc(s.en || "") + '</p>' +
-            (s.ko ? '<p class="ft-ko">' + esc(s.ko) + '</p>' : "") + '</div></li>';
+            (s.ko ? '<p class="ft-ko ft-masked">' + esc(s.ko) + '</p>' : "") + '</div></li>';
         }).join("") + '</ol>' +
         '<div class="ft-challenge-card" aria-label="1-Minute Challenge">' +
           '<div class="ft-challenge-hd"><b>⏱ 1-Minute Challenge</b><span class="ex-time">60초 · 1분 말하기</span></div>' +
           '<p>' + esc(tw.en || "") + '</p>' +
-          (tw.ko ? '<small class="ft-ko">' + esc(tw.ko) + '</small>' : "") +
+          (tw.ko ? '<small class="ft-ko ft-masked">' + esc(tw.ko) + '</small>' : "") +
           (ft.twistSub ? '<small>' + esc(ft.twistSub) + '</small>' : "") +
         '</div>';
       baBox.innerHTML = ba;
       baBox.hidden = false;
       baBox.setAttribute("aria-label", "Before After 3쌍과 Quick Starters, 1-Minute Challenge");
     }
+    syncFtKoBtn();
+  }
+
+  /* 프리토크 20주제 전용 — 한글 해석 기본 가림(ft-masked) · 맨 위 '해석 보기 / 해석 가리기' 전체 토글 */
+  var FT_KO_SEL = "#examPrep .ft-ko, #examPrep .ft-ko-l, #examPrep .ft-ko-name, #examBeforeAfter .ft-ko";
+  function ftKoMasked(el) {
+    return el.classList.contains("ft-ko") || el.classList.contains("ft-ko-l") || el.classList.contains("ft-ko-name");
+  }
+  function setFtKoMask(on) {
+    $$(FT_KO_SEL).forEach(function (el) { el.classList.toggle("ft-masked", !!on); });
+    syncFtKoBtn();
+  }
+  function syncFtKoBtn() {
+    var btn = $("#examPrep [data-act=\"toggle-ft-ko\"]");
+    if (!btn) return;
+    var els = $$(FT_KO_SEL);
+    var masked = 0;
+    for (var i = 0; i < els.length; i++) { if (els[i].classList.contains("ft-masked")) masked++; }
+    var allShown = els.length > 0 && masked === 0;   /* 전부 보이면 '해석 가리기', 하나라도 가려져 있으면 '해석 보기' */
+    btn.setAttribute("aria-pressed", allShown ? "true" : "false");
+    btn.setAttribute("aria-label", allShown ? "프리토크 한글 해석 모두 가리기" : "프리토크 한글 해석 모두 보기");
+    btn.textContent = allShown ? "해석 가리기" : "해석 보기";
+  }
+  function toggleFtKoAll() {
+    var els = $$(FT_KO_SEL);
+    var allShown = els.length > 0 && els.every(function (el) { return !el.classList.contains("ft-masked"); });
+    setFtKoMask(allShown);   /* 전부 보이고 있으면 전부 가리고, 아니면 전부 보여 준다 */
+    toast(allShown ? "한글 해석을 모두 가렸어요" : "한글 해석을 모두 보여 드려요");
+  }
+  /* 가려진 해석 한 줄을 탭하면 그 줄만 보여 준다 */
+  function revealFtKoTap(target) {
+    var el = target && target.closest ? target.closest(".ft-ko.ft-masked, .ft-ko-l.ft-masked, .ft-ko-name.ft-masked") : null;
+    if (!el || !ftKoMasked(el)) return false;
+    el.classList.remove("ft-masked");
+    syncFtKoBtn();
+    return true;
   }
 
   function renderExamPrep(set, d) {
@@ -24980,10 +25030,14 @@
   }
 
   $("#examPrep").addEventListener("click", function (e) {
+    if (e.target.closest('[data-act="toggle-ft-ko"]')) { toggleFtKoAll(); return; }
     var rateBtn = e.target.closest('[data-act="mp3-rate"]');
     if (rateBtn) { toggleMp3Rate(); return; }
     var btn = e.target.closest('[data-act="speak-exam"]');
-    if (!btn) return;
+    if (!btn) {
+      revealFtKoTap(e.target);
+      return;
+    }
     var say = btn.getAttribute("data-say") || "";
     var audio = btn.getAttribute("data-audio") || "";
     if (audio) { playMp3OrTts(audio, btn, say); return; }
@@ -25003,7 +25057,10 @@
     var rateBtn = e.target.closest('[data-act="mp3-rate"]');
     if (rateBtn) { toggleMp3Rate(); return; }
     var btn = e.target.closest('[data-act="speak-exam"]');
-    if (!btn) return;
+    if (!btn) {
+      revealFtKoTap(e.target);
+      return;
+    }
     var say = btn.getAttribute("data-say") || "";
     var audio = btn.getAttribute("data-audio") || "";
     if (audio) { playMp3OrTts(audio, btn, say); return; }
@@ -25774,7 +25831,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "5.0-freetalk-20",
+    version: "5.1-freetalk-ko-hidden",
     daily: DAILY_LATEST,        /* 매일 아침 업데이트가 적는 마지막 갱신 (전체 세트) */
     freeTalk: freeTalkLatest(), /* ?set=daily(프리톡 링크)가 여는 세트·회차 — 항상 뉴스·시사 이슈 최신 */
     newsIssueSets: NEWS_ISSUE_SETS,
