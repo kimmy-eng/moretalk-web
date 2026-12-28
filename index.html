@@ -1611,7 +1611,7 @@
             <span class="value-num">02</span>
           </div>
           <h3>재미있는 자체 제작 스토리북 수업</h3>
-          <span class="value-tag amber">명작 · 전래 · 뮤지컬 · 영화</span>
+          <span class="value-tag amber">명작 · 전래동화 · 뮤지컬 · 영화</span>
           <p>
             연령과 목표에 맞춰 명작·전래동화·뮤지컬·영화 스토리를 읽고, 읽은 장면을 영어로 다시 말합니다.
             한 편을 가볍게 읽는 단편 에디션과 4회차로 깊이 읽는 정규 4파트 에디션이 있습니다.
@@ -2816,6 +2816,7 @@
      · 맛보기 페이지 구성은 kind 별 pages 라벨로 정합니다 —
          스토리북 5장: 표지 · BEFORE YOU READ · PART 1 READ 1 · PART 1 READ 2 · PART 1 CHECK IN
          코믹북 6장:   표지 · SCENE 1~4 · CHECK IN (Part 1)
+         (한 장면이 두 쪽인 책은 levels 항목에 pages 를 따로 적습니다 — 이미지 상단의 장면 배지·제목과 같은 이름으로)
        "준비 중"인 레벨에 위 이름으로 이미지만 넣으면, 새로고침하는 순간 바로 카드가 열립니다.
        (빈 레벨 자리에는 1×1 자리표시용 lv-{kind}-{level}-1-sm.webp 가 깔려 있어 404가 나지 않으며,
         진짜 이미지(가로 16px 초과)로 바뀌는 순간 카드가 열립니다.)
@@ -2904,20 +2905,20 @@
         { level: 2, slug: "comic-lv2-story17", name: "코믹북 Level 2 · 브레멘 음악대", forText: "나이 들어 일자리를 잃은 당나귀·개·고양이·수탉이 브레멘 음악대를 꿈꾸며 떠나는 이야기" },
         { level: 2, slug: "comic-lv2-pussinboots", name: "코믹북 Level 2 · 장화 신은 고양이", forText: "빨간 장화를 신은 꾀 많은 고양이 푸스가 가난한 톰을 왕과 공주의 성으로 이끄는 이야기" },
         { level: 3, slug: "comic-lv3", name: "코믹북 Level 3 · 모비 딕", forText: "바다로 나선 이슈메일과 하얀 고래의 마지막 추격" },
-        { level: 3, slug: "comic-lv3-piper", name: "코믹북 Level 3 · 피리 부는 사나이", forText: "약속을 어긴 마을과 피리 부는 사나이의 이야기", pick: true },
+        { level: 3, slug: "comic-lv3-piper", name: "코믹북 Level 3 · 피리 부는 사나이", forText: "약속을 어긴 마을과 피리 부는 사나이의 이야기", pick: true, pages: ["표지", "SCENE 1 · Rats, Rats, Everywhere!", "SCENE 1 · The Stranger's Promise", "SCENE 2 · The Magic Pipe", "SCENE 2 · The Piper's Reward", "CHECK IN"] },
         { level: 3, slug: "comic-lv3-story18", name: "코믹북 Level 3 · 알리바바와 40인의 도적", forText: "‘열려라 참깨!’ 동굴의 보물을 지키려는 알리바바와 영리한 하녀 모르기아나의 이야기" },
         { level: 3, slug: "comic-lv3-story25", name: "코믹북 Level 3 · 신드바드의 모험", forText: "고래 섬과 다이아몬드 계곡을 지나며 가난한 짐꾼이 용기와 나눔으로 자기 운을 찾는 아라비안 나이트 모험" },
         { level: 4, slug: "comic-lv4", name: "코믹북 Level 4 · 맥베스", forText: "마녀의 예언을 들은 장군의 욕망과 비극" },
-        { level: 4, slug: "comic-lv4-crusoe", name: "코믹북 Level 4 · 로빈슨 크루소", forText: "무인도에서 28년을 버틴 크루소의 모험", pick: true },
+        { level: 4, slug: "comic-lv4-crusoe", name: "코믹북 Level 4 · 로빈슨 크루소", forText: "무인도에서 28년을 버틴 크루소의 모험", pick: true, pages: ["표지", "PART 1 · SCENE 1 · The Storm at Sea", "PART 1 · SCENE 1 · Alone on the Shore", "PART 1 · SCENE 2 · The Raft", "PART 1 · SCENE 2 · My First Home", "CHECK IN"] },
         { level: 4, slug: "comic-lv4-story19", name: "코믹북 Level 4 · 로빈 후드", forText: "부자에게서 빼앗아 가난한 이에게 나눠 준 로빈 후드와 황금 화살 시합" },
         { level: 5, slug: "comic-lv5", name: "코믹북 Level 5 · 지킬 박사와 하이드", forText: "한 사람 안에 숨은 두 얼굴, 런던의 미스터리" },
         { level: 5, slug: "comic-lv5-story14", name: "코믹북 Level 5 · 투명 인간", forText: "붕대로 감싼 낯선 손님의 비밀을 따라가는 과학 미스터리", pick: true },
         { level: 5, slug: "comic-lv5-story20", name: "코믹북 Level 5 · 아서 왕과 바위 속의 검", forText: "바위에 꽂힌 검을 뽑은 소년 아서가 원탁의 기사와 좋은 왕이 되어 가는 영국 전설" },
-        { level: 6, slug: "comic-lv6", name: "코믹북 Level 6 · 셜록 홈즈: 붉은 머리 연맹", forText: "붉은 머리 연맹의 수수께끼를 푸는 셜록 홈즈", pick: true },
+        { level: 6, slug: "comic-lv6", name: "코믹북 Level 6 · 셜록 홈즈: 붉은 머리 연맹", forText: "붉은 머리 연맹의 수수께끼를 푸는 셜록 홈즈", pick: true, pages: ["표지", "SCENE 1 · The Red-Headed Client", "SCENE 1 · The Red-Headed League", "SCENE 2 · The League Is Dissolved", "SCENE 2 · The Assistant in the Cellar", "CHECK IN"] },
         { level: 6, slug: "comic-lv6-story15", name: "코믹북 Level 6 · 셜록 홈즈: 얼룩 끈의 비밀", forText: "셜록 홈즈가 얼룩 끈의 비밀을 파헤치는 추리 모험" },
         { level: 6, slug: "comic-lv6-story22", name: "코믹북 Level 6 · 바스커빌 가의 개", forText: "황야의 거대한 사냥개 전설을 셜록 홈즈와 왓슨이 추리로 풀어내는 셜록 홈즈 모험" },
         { level: 7, slug: "comic-lv7", name: "코믹북 Level 7 · 몬테크리스토 백작", forText: "누명을 쓴 젊은 선원의 복수와 구원" },
-        { level: 7, slug: "comic-lv7-story13", name: "코믹북 Level 7 · 해저 2만리", forText: "노틸러스호와 니모 선장의 해저 세계를 따라가는 4파트 클래식 모험", pick: true },
+        { level: 7, slug: "comic-lv7-story13", name: "코믹북 Level 7 · 해저 2만리", forText: "노틸러스호와 니모 선장의 해저 세계를 따라가는 4파트 클래식 모험", pick: true, pages: ["표지", "PART 1 · SCENE 1 · A Monster in the Oceans", "PART 1 · SCENE 1 · The Crash in the Dark", "PART 1 · SCENE 2 · Inside the Iron Vessel", "PART 1 · SCENE 2 · The Nautilus", "CHECK IN"] },
         { level: 7, slug: "comic-lv7-story24", name: "코믹북 Level 7 · 한여름 밤의 꿈", forText: "요정의 장난과 사랑의 물약 한 방울로 뒤섞인 네 젊은이의 사랑을 그린 셰익스피어 희극" }
       ]
     }
@@ -2930,7 +2931,8 @@
 
   function lvCardHtml(kind, e) {
     var conf = LEVEL_BOOKS[kind];
-    var pagesAttr = conf.pages ? ' data-pages="' + lvEsc(conf.pages.join("|")) + '"' : "";
+    var pages = e.pages || conf.pages;
+    var pagesAttr = pages ? ' data-pages="' + lvEsc(pages.join("|")) + '"' : "";
     var kindLabel = kind === "story" ? "스토리북" : "코믹북";
     return "" +
       '<button type="button" class="tb-card lv-card" data-tb="' + lvEsc(e.slug) + '" data-group="' + kind + '" data-lv-kind="' + kind + '"' + pagesAttr + ' aria-haspopup="dialog">' +
