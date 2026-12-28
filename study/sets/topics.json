@@ -1,10 +1,10 @@
 {
   "schema": "moretalk.daily-topics.v1",
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
   "note": "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01·02·03·04·05·08 6개) 공용 원본. 수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. 성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다.",
   "dailyLatest": {
-    "setId": "business",
+    "setId": "phrasal",
     "day": 6
   },
   "sets": [
@@ -2371,10 +2371,162 @@
               "tip": "성과·점수·분위기를 아래로 처지게 만들 때 써요."
             }
           ]
+        },
+        {
+          "label": "Day 6",
+          "name": "실전",
+          "note": "정치·사회 헤드라인 구동사 12",
+          "createdAt": "2026-12-29",
+          "items": [
+            {
+              "en": "push through",
+              "say": "push through",
+              "ipa": "/pʊʃ θruː/",
+              "pos": "구동사",
+              "ko": "밀어붙여 관철하다, 강행하다",
+              "ex": "The ruling party used its majority to push through the bill despite fierce opposition.",
+              "exKo": "여당은 거센 반대에도 다수당의 힘으로 법안을 밀어붙여 통과시켰어요.",
+              "tip": "through를 '쓰루'로 약하게 붙여 읽어요. 반대를 뚫고 끝까지 밀고 나간다는 뜻이에요.",
+              "audio": "news/phrasal-d6-01-w.mp3",
+              "exAudio": "news/phrasal-d6-01-e.mp3"
+            },
+            {
+              "en": "push back",
+              "say": "push back",
+              "ipa": "/pʊʃ bæk/",
+              "pos": "구동사",
+              "ko": "반발하다, 반박하며 맞서다",
+              "ex": "Local unions pushed back on the plan, saying the criteria were unclear.",
+              "exKo": "지역 노조들은 기준이 불분명하다며 그 계획에 반발했어요.",
+              "tip": "push back on(against) + 대상으로 '~에 반박하다'. 명사형 pushback은 '반발'이에요.",
+              "audio": "news/phrasal-d6-02-w.mp3",
+              "exAudio": "news/phrasal-d6-02-e.mp3"
+            },
+            {
+              "en": "fend off",
+              "say": "fend off",
+              "ipa": "/fend ɔːf/",
+              "pos": "구동사",
+              "ko": "막아내다, 격퇴하다",
+              "ex": "The central bank formed a task force to fend off the relocation plan.",
+              "exKo": "한국은행은 이전 계획을 막아내기 위해 태스크포스를 꾸렸어요.",
+              "tip": "fend off + 공격·위협·요구. off를 힘 있게 끊어 '펜드 오프'처럼 읽어요.",
+              "audio": "news/phrasal-d6-03-w.mp3",
+              "exAudio": "news/phrasal-d6-03-e.mp3"
+            },
+            {
+              "en": "hold off on",
+              "say": "hold off on",
+              "ipa": "/hoʊld ɔːf ɑːn/",
+              "pos": "구동사",
+              "ko": "(결정·행동을) 미루다, 보류하다",
+              "ex": "Union members are holding off on large outdoor rallies for now.",
+              "exKo": "노조원들은 당분간 대규모 야외 집회를 미루고 있어요.",
+              "tip": "hold off on + 명사·-ing. 뒤에 대상을 빼고 hold off만 써도 '보류하다'가 돼요.",
+              "audio": "news/phrasal-d6-04-w.mp3",
+              "exAudio": "news/phrasal-d6-04-e.mp3"
+            },
+            {
+              "en": "move ahead with",
+              "say": "move ahead with",
+              "ipa": "/muːv əˈhed wɪð/",
+              "pos": "구동사",
+              "ko": "(계획·일정을) 그대로 진행하다",
+              "ex": "The Constitutional Court will move ahead with the impeachment trial as planned.",
+              "exKo": "헌법재판소는 예정대로 탄핵 심판을 진행할 거예요.",
+              "tip": "move ahead with + 계획·재판·일정. 멈추지 않고 밀고 나간다는 뉘앙스예요.",
+              "audio": "news/phrasal-d6-05-w.mp3",
+              "exAudio": "news/phrasal-d6-05-e.mp3"
+            },
+            {
+              "en": "draw up",
+              "say": "draw up",
+              "ipa": "/drɔː ʌp/",
+              "pos": "구동사",
+              "ko": "(계획·지침서를) 작성하다",
+              "ex": "The regulator plans to draw up guidelines for the transition next month.",
+              "exKo": "규제 당국은 다음 달 전환 지침을 작성할 계획이에요.",
+              "tip": "draw up a plan / guidelines / contract 조합으로 자주 써요. 서류를 '그려 올린다'는 이미지예요.",
+              "audio": "news/phrasal-d6-06-w.mp3",
+              "exAudio": "news/phrasal-d6-06-e.mp3"
+            },
+            {
+              "en": "lay out",
+              "say": "lay out",
+              "ipa": "/leɪ aʊt/",
+              "pos": "구동사",
+              "ko": "(입장·계획을) 밝히다, 설명하다",
+              "ex": "The bank will lay out its position to lawmakers this week.",
+              "exKo": "은행은 이번 주 의원들에게 입장을 밝힐 예정이에요.",
+              "tip": "원래 '펼쳐 놓다'라는 뜻에서 '차근차근 제시하다'로 확장됐어요. lay out plans/position.",
+              "audio": "news/phrasal-d6-07-w.mp3",
+              "exAudio": "news/phrasal-d6-07-e.mp3"
+            },
+            {
+              "en": "step down",
+              "say": "step down",
+              "ipa": "/step daʊn/",
+              "pos": "구동사",
+              "ko": "물러나다, 사퇴하다",
+              "ex": "The party leader refused to step down despite the growing backlash.",
+              "exKo": "당 대표는 커지는 반발에도 물러나지 않겠다고 했어요.",
+              "tip": "step down from + 직책. resign과 같은 뜻이지만 뉴스에서는 step down을 더 즐겨 써요.",
+              "audio": "news/phrasal-d6-08-w.mp3",
+              "exAudio": "news/phrasal-d6-08-e.mp3"
+            },
+            {
+              "en": "usher in",
+              "say": "usher in",
+              "ipa": "/ˈʌʃər ɪn/",
+              "pos": "구동사",
+              "ko": "(새 시대·변화를) 열다, 불러오다",
+              "ex": "The fast growth of AI is ushering in fundamental changes in security.",
+              "exKo": "AI의 빠른 성장이 보안 분야에 근본적인 변화를 불러오고 있어요.",
+              "tip": "usher는 '안내하다'. usher in + 시대·변화·새 국면으로 '열다'라는 뜻이에요.",
+              "audio": "news/phrasal-d6-09-w.mp3",
+              "exAudio": "news/phrasal-d6-09-e.mp3"
+            },
+            {
+              "en": "rule out",
+              "say": "rule out",
+              "ipa": "/ruːl aʊt/",
+              "pos": "구동사",
+              "ko": "배제하다, 가능성을 없애다",
+              "ex": "Officials did not rule out further strikes if Cuba retaliates.",
+              "exKo": "당국은 쿠바가 보복하면 추가 공격 가능성을 배제하지 않았어요.",
+              "tip": "cannot rule out은 '배제할 수 없다'로 뉴스 단골 표현이에요. rule out + 명사·-ing.",
+              "audio": "news/phrasal-d6-10-w.mp3",
+              "exAudio": "news/phrasal-d6-10-e.mp3"
+            },
+            {
+              "en": "rein in",
+              "say": "rein in",
+              "ipa": "/reɪn ɪn/",
+              "pos": "구동사",
+              "ko": "억제하다, 제어하다",
+              "ex": "Voters who once supported the ruling bloc now want to rein it in.",
+              "exKo": "한때 여당을 지지했던 유권자들이 이제는 견제하고 싶어 해요.",
+              "tip": "rein은 말고삐. '고삐를 당기다'에서 '억제하다'가 됐어요. rain in과 발음이 같아요.",
+              "audio": "news/phrasal-d6-11-w.mp3",
+              "exAudio": "news/phrasal-d6-11-e.mp3"
+            },
+            {
+              "en": "wrap up",
+              "say": "wrap up",
+              "ipa": "/ræp ʌp/",
+              "pos": "구동사",
+              "ko": "마무리짓다, 끝내다",
+              "ex": "The government will deploy extra police to help crowds wrap up 2026 safely.",
+              "exKo": "정부는 인파가 2026년을 안전하게 마무리하도록 경찰을 추가 배치할 거예요.",
+              "tip": "wrap은 '싸다·포장하다'. '포장해서 끝내다'라는 이미지로 회의·한 해를 마무리할 때 써요.",
+              "audio": "news/phrasal-d6-12-w.mp3",
+              "exAudio": "news/phrasal-d6-12-e.mp3"
+            }
+          ]
         }
       ],
-      "dayCount": 5,
-      "itemCount": 57
+      "dayCount": 6,
+      "itemCount": 69
     },
     {
       "id": "news-kr",
