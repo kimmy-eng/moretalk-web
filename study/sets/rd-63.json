@@ -24,8 +24,8 @@
         { "en": "threaten", "ipa": "", "pos": "동사", "ko": "위태롭게 하다, 위협을 주다", "ex": "The fire threatens the animals.", "tip": "", "audio": "alist/rd-63-u01-07-w.mp3", "exAudio": "alist/rd-63-u01-07-e.mp3" },
         { "en": "specialized", "ipa": "", "pos": "형용사", "ko": "특수화된", "ex": "Polar bears have specialized fur.", "tip": "", "audio": "alist/rd-63-u01-08-w.mp3", "exAudio": "alist/rd-63-u01-08-e.mp3" },
         { "en": "grip", "ipa": "", "pos": "동사", "ko": "꽉 잡다", "ex": "The claws grip the ice.", "tip": "", "audio": "alist/rd-63-u01-09-w.mp3", "exAudio": "alist/rd-63-u01-09-e.mp3" },
-        { "en": "rely on", "say": "rely on the ice", "ipa": "", "pos": "표현", "ko": "…에 의존하다, …을 필요로 하다", "ex": "Polar bears rely on the ice.", "tip": "비슷한 말: depend on", "audio": "alist/rd-63-u01-10-w.mp3", "exAudio": "alist/rd-63-u01-10-e.mp3" },
-        { "en": "suitable for", "say": "suitable for polar bears", "ipa": "", "pos": "표현", "ko": "…에 알맞은[적합한]", "ex": "The Arctic is suitable for polar bears.", "tip": "", "audio": "alist/rd-63-u01-11-w.mp3", "exAudio": "alist/rd-63-u01-11-e.mp3" },
+        { "en": "rely on", "say": "rely on", "ipa": "", "pos": "표현", "ko": "…에 의존하다, …을 필요로 하다", "ex": "Polar bears rely on the ice.", "tip": "비슷한 말: depend on", "audio": "alist/rd-63-u01-10-w.mp3", "exAudio": "alist/rd-63-u01-10-e.mp3" },
+        { "en": "suitable for", "say": "suitable for", "ipa": "", "pos": "표현", "ko": "…에 알맞은[적합한]", "ex": "The Arctic is suitable for polar bears.", "tip": "", "audio": "alist/rd-63-u01-11-w.mp3", "exAudio": "alist/rd-63-u01-11-e.mp3" },
         { "en": "habitat", "ipa": "", "pos": "명사", "ko": "서식지", "ex": "The ice is their habitat.", "tip": "", "audio": "alist/rd-63-u01-12-w.mp3", "exAudio": "alist/rd-63-u01-12-e.mp3" }
       ]
     },
@@ -39,10 +39,10 @@
         { "en": "process", "ipa": "", "pos": "명사", "ko": "과정, 진행", "ex": "Photosynthesis is a process.", "tip": "", "audio": "alist/rd-63-u02-03-w.mp3", "exAudio": "alist/rd-63-u02-03-e.mp3" },
         { "en": "absorb", "ipa": "", "pos": "동사", "ko": "흡수하다, 빨아들이다", "ex": "Leaves absorb sunlight.", "tip": "", "audio": "alist/rd-63-u02-04-w.mp3", "exAudio": "alist/rd-63-u02-04-e.mp3" },
         { "en": "release", "ipa": "", "pos": "동사", "ko": "내뿜다, 방출하다", "ex": "Plants release oxygen.", "tip": "", "audio": "alist/rd-63-u02-05-w.mp3", "exAudio": "alist/rd-63-u02-05-e.mp3" },
-        { "en": "break down", "say": "break down in fall", "ipa": "", "pos": "표현", "ko": "분해되다, 부패하다", "ex": "Chlorophyll breaks down in fall.", "tip": "", "audio": "alist/rd-63-u02-06-w.mp3", "exAudio": "alist/rd-63-u02-06-e.mp3" },
+        { "en": "break down", "say": "break down", "ipa": "", "pos": "표현", "ko": "분해되다, 부패하다", "ex": "Chlorophyll breaks down in fall.", "tip": "", "audio": "alist/rd-63-u02-06-w.mp3", "exAudio": "alist/rd-63-u02-06-e.mp3" },
         { "en": "carbon dioxide", "ipa": "", "pos": "명사", "ko": "이산화탄소", "ex": "Plants take in carbon dioxide.", "tip": "", "audio": "alist/rd-63-u02-07-w.mp3", "exAudio": "alist/rd-63-u02-07-e.mp3" },
         { "en": "appear", "ipa": "", "pos": "동사", "ko": "(…처럼) 보이다, …인 것 같다", "ex": "The leaves appear yellow.", "tip": "", "audio": "alist/rd-63-u02-08-w.mp3", "exAudio": "alist/rd-63-u02-08-e.mp3" },
-        { "en": "prepare for", "say": "prepare for winter", "ipa": "", "pos": "표현", "ko": "(…에) 대비하다, (…을 위해) 준비하다", "ex": "Trees prepare for winter.", "tip": "", "audio": "alist/rd-63-u02-09-w.mp3", "exAudio": "alist/rd-63-u02-09-e.mp3" },
+        { "en": "prepare for", "say": "prepare for", "ipa": "", "pos": "표현", "ko": "(…에) 대비하다, (…을 위해) 준비하다", "ex": "Trees prepare for winter.", "tip": "", "audio": "alist/rd-63-u02-09-w.mp3", "exAudio": "alist/rd-63-u02-09-e.mp3" },
         { "en": "disappear", "ipa": "", "pos": "동사", "ko": "사라지다, 없어지다", "ex": "The green color disappears.", "tip": "반대말: appear", "audio": "alist/rd-63-u02-10-w.mp3", "exAudio": "alist/rd-63-u02-10-e.mp3" },
         { "en": "factory", "ipa": "", "pos": "명사", "ko": "공장, 제조소", "ex": "The leaf is a tiny food factory.", "tip": "", "audio": "alist/rd-63-u02-11-w.mp3", "exAudio": "alist/rd-63-u02-11-e.mp3" },
         { "en": "visible", "ipa": "", "pos": "형용사", "ko": "눈에 보이는, 볼 수 있는", "ex": "Other colors become visible.", "tip": "반대말: invisible", "audio": "alist/rd-63-u02-12-w.mp3", "exAudio": "alist/rd-63-u02-12-e.mp3" }
@@ -56,11 +56,11 @@
         { "en": "marine", "ipa": "", "pos": "형용사", "ko": "바다[해양]의, 바다에 사는", "ex": "Plastic harms marine animals.", "tip": "", "audio": "alist/rd-63-u03-01-w.mp3", "exAudio": "alist/rd-63-u03-01-e.mp3" },
         { "en": "chase", "ipa": "", "pos": "동사", "ko": "뒤쫓다", "ex": "Fish chase the plastic.", "tip": "", "audio": "alist/rd-63-u03-02-w.mp3", "exAudio": "alist/rd-63-u03-02-e.mp3" },
         { "en": "confuse", "ipa": "", "pos": "동사", "ko": "혼동하다", "ex": "Fish confuse plastic with food.", "tip": "confuse A with B", "audio": "alist/rd-63-u03-03-w.mp3", "exAudio": "alist/rd-63-u03-03-e.mp3" },
-        { "en": "get stuck", "say": "get stuck in plastic", "ipa": "", "pos": "표현", "ko": "꼼짝 못하게 되다, 갇히다", "ex": "Sea turtles get stuck in plastic.", "tip": "", "audio": "alist/rd-63-u03-04-w.mp3", "exAudio": "alist/rd-63-u03-04-e.mp3" },
+        { "en": "get stuck", "say": "get stuck", "ipa": "", "pos": "표현", "ko": "꼼짝 못하게 되다, 갇히다", "ex": "Sea turtles get stuck in plastic.", "tip": "", "audio": "alist/rd-63-u03-04-w.mp3", "exAudio": "alist/rd-63-u03-04-e.mp3" },
         { "en": "entangled", "ipa": "", "pos": "형용사", "ko": "얽힌, 걸린", "ex": "The turtle is entangled in a bag.", "tip": "", "audio": "alist/rd-63-u03-05-w.mp3", "exAudio": "alist/rd-63-u03-05-e.mp3" },
         { "en": "single-use", "ipa": "", "pos": "형용사", "ko": "일회용의", "ex": "Single-use plastic is a big problem.", "tip": "", "audio": "alist/rd-63-u03-06-w.mp3", "exAudio": "alist/rd-63-u03-06-e.mp3" },
         { "en": "deadly", "ipa": "", "pos": "형용사", "ko": "치명적인", "ex": "Plastic can be deadly to fish.", "tip": "", "audio": "alist/rd-63-u03-07-w.mp3", "exAudio": "alist/rd-63-u03-07-e.mp3" },
-        { "en": "result in", "say": "result in death", "ipa": "", "pos": "표현", "ko": "(결과적으로) …을 야기하다", "ex": "Plastic waste can result in death.", "tip": "", "audio": "alist/rd-63-u03-08-w.mp3", "exAudio": "alist/rd-63-u03-08-e.mp3" },
+        { "en": "result in", "say": "result in", "ipa": "", "pos": "표현", "ko": "(결과적으로) …을 야기하다", "ex": "Plastic waste can result in death.", "tip": "", "audio": "alist/rd-63-u03-08-w.mp3", "exAudio": "alist/rd-63-u03-08-e.mp3" },
         { "en": "at risk", "say": "at risk", "ipa": "", "pos": "표현", "ko": "위험에 처한", "ex": "Many animals are at risk.", "tip": "", "audio": "alist/rd-63-u03-09-w.mp3", "exAudio": "alist/rd-63-u03-09-e.mp3" },
         { "en": "contain", "ipa": "", "pos": "동사", "ko": "…을 가지다, 포함하다", "ex": "The bottle contains water.", "tip": "", "audio": "alist/rd-63-u03-10-w.mp3", "exAudio": "alist/rd-63-u03-10-e.mp3" },
         { "en": "swallow", "ipa": "", "pos": "동사", "ko": "삼키다", "ex": "Fish swallow small pieces of plastic.", "tip": "", "audio": "alist/rd-63-u03-11-w.mp3", "exAudio": "alist/rd-63-u03-11-e.mp3" },
@@ -140,7 +140,7 @@
         { "en": "behind", "ipa": "", "pos": "전치사", "ko": "(시간상으로) 뒤에, 늦게", "ex": "New York is behind Korea.", "tip": "반대말: ahead of", "audio": "alist/rd-63-u07-06-w.mp3", "exAudio": "alist/rd-63-u07-06-e.mp3" },
         { "en": "standard time", "ipa": "", "pos": "명사", "ko": "표준시", "ex": "The planes fly on standard time.", "tip": "", "audio": "alist/rd-63-u07-07-w.mp3", "exAudio": "alist/rd-63-u07-07-e.mp3" },
         { "en": "Prime Meridian", "ipa": "", "pos": "명사", "ko": "본초 자오선", "ex": "The Prime Meridian goes through London.", "tip": "", "audio": "alist/rd-63-u07-08-w.mp3", "exAudio": "alist/rd-63-u07-08-e.mp3" },
-        { "en": "pass through", "say": "pass through many countries", "ipa": "", "pos": "표현", "ko": "지나가다, 거쳐가다", "ex": "The line passes through many countries.", "tip": "", "audio": "alist/rd-63-u07-09-w.mp3", "exAudio": "alist/rd-63-u07-09-e.mp3" },
+        { "en": "pass through", "say": "pass through", "ipa": "", "pos": "표현", "ko": "지나가다, 거쳐가다", "ex": "The line passes through many countries.", "tip": "", "audio": "alist/rd-63-u07-09-w.mp3", "exAudio": "alist/rd-63-u07-09-e.mp3" },
         { "en": "local time", "ipa": "", "pos": "명사", "ko": "현지 시간", "ex": "What is the local time in Paris?", "tip": "", "audio": "alist/rd-63-u07-10-w.mp3", "exAudio": "alist/rd-63-u07-10-e.mp3" },
         { "en": "noon", "ipa": "", "pos": "명사", "ko": "정오, 낮 12시", "ex": "It is noon in London.", "tip": "", "audio": "alist/rd-63-u07-11-w.mp3", "exAudio": "alist/rd-63-u07-11-e.mp3" },
         { "en": "apart", "ipa": "", "pos": "부사", "ko": "떨어져, 떨어져서", "ex": "The two cities are 14 hours apart.", "tip": "", "audio": "alist/rd-63-u07-12-w.mp3", "exAudio": "alist/rd-63-u07-12-e.mp3" }
@@ -162,7 +162,7 @@
         { "en": "drawbridge", "ipa": "", "pos": "명사", "ko": "도개교, 가동교(들어올릴 수 있는 다리)", "ex": "The drawbridge goes up and down.", "tip": "", "audio": "alist/rd-63-u08-09-w.mp3", "exAudio": "alist/rd-63-u08-09-e.mp3" },
         { "en": "buy", "ipa": "", "pos": "동사", "ko": "사다, 구입하다", "ex": "People buy tickets here.", "tip": "", "audio": "alist/rd-63-u08-10-w.mp3", "exAudio": "alist/rd-63-u08-10-e.mp3" },
         { "en": "use", "ipa": "", "pos": "동사", "ko": "쓰다, 이용하다, 사용하다", "ex": "We use the castle as a museum now.", "tip": "", "audio": "alist/rd-63-u08-11-w.mp3", "exAudio": "alist/rd-63-u08-11-e.mp3" },
-        { "en": "used to", "say": "used to live here", "ipa": "", "pos": "표현", "ko": "과거 한때는 …이었다[했다]", "ex": "A king used to live here.", "tip": "used to + 동사원형", "audio": "alist/rd-63-u08-12-w.mp3", "exAudio": "alist/rd-63-u08-12-e.mp3" },
+        { "en": "used to", "say": "used to", "ipa": "", "pos": "표현", "ko": "과거 한때는 …이었다[했다]", "ex": "A king used to live here.", "tip": "used to + 동사원형", "audio": "alist/rd-63-u08-12-w.mp3", "exAudio": "alist/rd-63-u08-12-e.mp3" },
         { "en": "attraction", "ipa": "", "pos": "명사", "ko": "명소", "ex": "The castle is a famous attraction.", "tip": "", "audio": "alist/rd-63-u08-13-w.mp3", "exAudio": "alist/rd-63-u08-13-e.mp3" }
       ]
     },
@@ -173,12 +173,12 @@
       "items": [
         { "en": "glacier", "ipa": "", "pos": "명사", "ko": "빙하", "ex": "The glacier is a river of ice.", "tip": "", "audio": "alist/rd-63-u09-01-w.mp3", "exAudio": "alist/rd-63-u09-01-e.mp3" },
         { "en": "frozen", "ipa": "", "pos": "형용사", "ko": "얼어붙은, 언", "ex": "The water is frozen.", "tip": "", "audio": "alist/rd-63-u09-02-w.mp3", "exAudio": "alist/rd-63-u09-02-e.mp3" },
-        { "en": "pack down", "say": "pack down the snow", "ipa": "", "pos": "표현", "ko": "(눈, 흙을) 눌러 다지다", "ex": "Snow packs down and turns into ice.", "tip": "", "audio": "alist/rd-63-u09-03-w.mp3", "exAudio": "alist/rd-63-u09-03-e.mp3" },
+        { "en": "pack down", "say": "pack down", "ipa": "", "pos": "표현", "ko": "(눈, 흙을) 눌러 다지다", "ex": "Snow packs down and turns into ice.", "tip": "", "audio": "alist/rd-63-u09-03-w.mp3", "exAudio": "alist/rd-63-u09-03-e.mp3" },
         { "en": "source", "ipa": "", "pos": "명사", "ko": "근원, 원천, 수원", "ex": "The glacier is a source of fresh water.", "tip": "", "audio": "alist/rd-63-u09-04-w.mp3", "exAudio": "alist/rd-63-u09-04-e.mp3" },
         { "en": "sea level", "ipa": "", "pos": "명사", "ko": "(평균) 해수면", "ex": "Sea level is rising.", "tip": "", "audio": "alist/rd-63-u09-05-w.mp3", "exAudio": "alist/rd-63-u09-05-e.mp3" },
         { "en": "rise", "ipa": "", "pos": "동사", "ko": "올라가다, 오르다", "ex": "The sea level may rise.", "tip": "반대말: fall", "audio": "alist/rd-63-u09-06-w.mp3", "exAudio": "alist/rd-63-u09-06-e.mp3" },
-        { "en": "mass of", "say": "a mass of ice", "ipa": "", "pos": "표현", "ko": "대량의, 대규모의", "ex": "A mass of ice covers the land.", "tip": "", "audio": "alist/rd-63-u09-07-w.mp3", "exAudio": "alist/rd-63-u09-07-e.mp3" },
-        { "en": "appear to", "say": "appear to move slowly", "ipa": "", "pos": "표현", "ko": "(…하는 것처럼) 보이다", "ex": "The ice appears to move slowly.", "tip": "appear to + 동사원형", "audio": "alist/rd-63-u09-08-w.mp3", "exAudio": "alist/rd-63-u09-08-e.mp3" },
+        { "en": "mass of", "say": "mass of", "ipa": "", "pos": "표현", "ko": "대량의, 대규모의", "ex": "A mass of ice covers the land.", "tip": "", "audio": "alist/rd-63-u09-07-w.mp3", "exAudio": "alist/rd-63-u09-07-e.mp3" },
+        { "en": "appear to", "say": "appear to", "ipa": "", "pos": "표현", "ko": "(…하는 것처럼) 보이다", "ex": "The ice appears to move slowly.", "tip": "appear to + 동사원형", "audio": "alist/rd-63-u09-08-w.mp3", "exAudio": "alist/rd-63-u09-08-e.mp3" },
         { "en": "year-round", "say": "year-round", "ipa": "", "pos": "부사", "ko": "일년 내내", "ex": "The glacier stays frozen year-round.", "tip": "", "audio": "alist/rd-63-u09-09-w.mp3", "exAudio": "alist/rd-63-u09-09-e.mp3" },
         { "en": "cause", "ipa": "", "pos": "동사", "ko": "초래하다, 야기하다", "ex": "Melting ice causes floods.", "tip": "", "audio": "alist/rd-63-u09-10-w.mp3", "exAudio": "alist/rd-63-u09-10-e.mp3" },
         { "en": "range", "ipa": "", "pos": "명사", "ko": "산맥, 산줄기", "ex": "The mountain range is very long.", "tip": "", "audio": "alist/rd-63-u09-11-w.mp3", "exAudio": "alist/rd-63-u09-11-e.mp3" },
@@ -198,7 +198,7 @@
         { "en": "evaporate", "ipa": "", "pos": "동사", "ko": "증발하다", "ex": "Water evaporates from the sea.", "tip": "", "audio": "alist/rd-63-u10-05-w.mp3", "exAudio": "alist/rd-63-u10-05-e.mp3" },
         { "en": "condense", "ipa": "", "pos": "동사", "ko": "액화하다, 응결하다", "ex": "The vapor condenses into drops.", "tip": "", "audio": "alist/rd-63-u10-06-w.mp3", "exAudio": "alist/rd-63-u10-06-e.mp3" },
         { "en": "continuously", "ipa": "", "pos": "부사", "ko": "끊임없이, 계속해서", "ex": "Water moves continuously.", "tip": "", "audio": "alist/rd-63-u10-07-w.mp3", "exAudio": "alist/rd-63-u10-07-e.mp3" },
-        { "en": "run out of", "say": "run out of water", "ipa": "", "pos": "표현", "ko": "…이 없어지다, …을 다 써버리다", "ex": "We will not run out of water.", "tip": "", "audio": "alist/rd-63-u10-08-w.mp3", "exAudio": "alist/rd-63-u10-08-e.mp3" },
+        { "en": "run out of", "say": "run out of", "ipa": "", "pos": "표현", "ko": "…이 없어지다, …을 다 써버리다", "ex": "We will not run out of water.", "tip": "", "audio": "alist/rd-63-u10-08-w.mp3", "exAudio": "alist/rd-63-u10-08-e.mp3" },
         { "en": "create", "ipa": "", "pos": "동사", "ko": "만들어 내다, 창조하다", "ex": "The sun creates heat.", "tip": "", "audio": "alist/rd-63-u10-09-w.mp3", "exAudio": "alist/rd-63-u10-09-e.mp3" },
         { "en": "soak", "ipa": "", "pos": "동사", "ko": "스며들다", "ex": "The rain soaks into the ground.", "tip": "", "audio": "alist/rd-63-u10-10-w.mp3", "exAudio": "alist/rd-63-u10-10-e.mp3" },
         { "en": "form", "ipa": "", "pos": "명사", "ko": "형태, 모양", "ex": "Water has three forms.", "tip": "", "audio": "alist/rd-63-u10-11-w.mp3", "exAudio": "alist/rd-63-u10-11-e.mp3" },
@@ -240,8 +240,8 @@
         { "en": "Venus", "ipa": "", "pos": "명사", "ko": "비너스, 베누스", "ex": "Venus is the goddess of love and beauty.", "tip": "", "audio": "alist/rd-63-u12-08-w.mp3", "exAudio": "alist/rd-63-u12-08-e.mp3" },
         { "en": "Mars", "ipa": "", "pos": "명사", "ko": "마르스", "ex": "Mars is the god of war.", "tip": "", "audio": "alist/rd-63-u12-09-w.mp3", "exAudio": "alist/rd-63-u12-09-e.mp3" },
         { "en": "Neptune", "ipa": "", "pos": "명사", "ko": "넵튠, 넵투누스", "ex": "Neptune is the god of the sea.", "tip": "", "audio": "alist/rd-63-u12-10-w.mp3", "exAudio": "alist/rd-63-u12-10-e.mp3" },
-        { "en": "except for", "say": "except for Earth", "ipa": "", "pos": "표현", "ko": "…을 제외하고는, …외에는", "ex": "Except for Earth, the planets are named after Roman gods.", "tip": "", "audio": "alist/rd-63-u12-11-w.mp3", "exAudio": "alist/rd-63-u12-11-e.mp3" },
-        { "en": "give a name", "say": "give a name to each planet", "ipa": "", "pos": "표현", "ko": "이름을[명칭을] 붙이다", "ex": "The Romans gave a name to each planet.", "tip": "", "audio": "alist/rd-63-u12-12-w.mp3", "exAudio": "alist/rd-63-u12-12-e.mp3" },
+        { "en": "except for", "say": "except for", "ipa": "", "pos": "표현", "ko": "…을 제외하고는, …외에는", "ex": "Except for Earth, the planets are named after Roman gods.", "tip": "", "audio": "alist/rd-63-u12-11-w.mp3", "exAudio": "alist/rd-63-u12-11-e.mp3" },
+        { "en": "give a name", "say": "give a name", "ipa": "", "pos": "표현", "ko": "이름을[명칭을] 붙이다", "ex": "The Romans gave a name to each planet.", "tip": "", "audio": "alist/rd-63-u12-12-w.mp3", "exAudio": "alist/rd-63-u12-12-e.mp3" },
         { "en": "with the naked eye", "say": "with the naked eye", "ipa": "", "pos": "표현", "ko": "육안으로, 맨 눈으로", "ex": "You can see Venus with the naked eye.", "tip": "", "audio": "alist/rd-63-u12-13-w.mp3", "exAudio": "alist/rd-63-u12-13-e.mp3" }
       ]
     }

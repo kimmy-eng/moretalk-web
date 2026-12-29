@@ -23,7 +23,7 @@
         { "en": "breathing", "ipa": "", "pos": "명사", "ko": "호흡", "ex": "Breathing slows down in winter.", "tip": "" },
         { "en": "hibernation", "ipa": "", "pos": "명사", "ko": "겨울잠", "ex": "Hibernation helps animals save energy.", "tip": "" },
         { "en": "migration", "ipa": "", "pos": "명사", "ko": "이동, 이주", "ex": "The bird migration starts in fall.", "tip": "" },
-        { "en": "live off", "say": "live off their stored fat", "ipa": "", "pos": "표현", "ko": "…로 살아나가다", "ex": "Bears live off their stored fat.", "tip": "" },
+        { "en": "live off", "say": "live off", "ipa": "", "pos": "표현", "ko": "…로 살아나가다", "ex": "Bears live off their stored fat.", "tip": "" },
         { "en": "barely", "ipa": "", "pos": "부사", "ko": "간신히, 가까스로", "ex": "The bear barely moves all winter.", "tip": "비슷한 말: hardly" },
         { "en": "immediately", "ipa": "", "pos": "부사", "ko": "즉각, 곧", "ex": "The bear wakes up immediately when spring comes.", "tip": "" },
         { "en": "normal", "ipa": "", "pos": "명사", "ko": "정상", "ex": "Its body returns to normal.", "tip": "return to normal: 정상으로 돌아오다" }
@@ -44,7 +44,7 @@
         { "en": "dig", "ipa": "", "pos": "동사", "ko": "(구멍을) 파다", "ex": "They dig holes in the sand.", "tip": "" },
         { "en": "mate", "ipa": "", "pos": "동사", "ko": "(동물이) 짝짓기를 하다", "ex": "The crabs mate on the way.", "tip": "" },
         { "en": "return", "ipa": "", "pos": "동사", "ko": "돌아오다[가다]", "ex": "They return to the forest.", "tip": "" },
-        { "en": "as soon as", "say": "as soon as the eggs hatch", "ipa": "", "pos": "접속사", "ko": "…하자마자", "ex": "As soon as the eggs hatch, the babies go back.", "tip": "" },
+        { "en": "as soon as", "say": "as soon as", "ipa": "", "pos": "접속사", "ko": "…하자마자", "ex": "As soon as the eggs hatch, the babies go back.", "tip": "" },
         { "en": "by instinct", "say": "by instinct", "ipa": "", "pos": "표현", "ko": "본능적으로", "ex": "They know the way by instinct.", "tip": "" },
         { "en": "hatch", "ipa": "", "pos": "동사", "ko": "부화하다", "ex": "The eggs hatch in the sea.", "tip": "" }
       ]
@@ -62,7 +62,7 @@
         { "en": "erupt", "ipa": "", "pos": "동사", "ko": "(화산이) 분출하다", "ex": "The volcano can erupt at any time.", "tip": "" },
         { "en": "magma", "ipa": "", "pos": "명사", "ko": "마그마", "ex": "Magma is hot liquid rock inside the volcano.", "tip": "" },
         { "en": "lava", "ipa": "", "pos": "명사", "ko": "용암", "ex": "Lava flows down the mountain.", "tip": "" },
-        { "en": "pile up", "say": "pile up over time", "ipa": "", "pos": "표현", "ko": "쌓이다", "ex": "Lava and rock pile up over time.", "tip": "" },
+        { "en": "pile up", "say": "pile up", "ipa": "", "pos": "표현", "ko": "쌓이다", "ex": "Lava and rock pile up over time.", "tip": "" },
         { "en": "active", "ipa": "", "pos": "형용사", "ko": "활동 중인", "ex": "An active volcano erupts often.", "tip": "" },
         { "en": "dormant", "ipa": "", "pos": "형용사", "ko": "휴식 상태에 있는", "ex": "A dormant volcano is sleeping.", "tip": "" },
         { "en": "extinct", "ipa": "", "pos": "형용사", "ko": "활동을 멈춘", "ex": "An extinct volcano will not erupt again.", "tip": "" }
@@ -120,8 +120,8 @@
         { "en": "archaeologist", "ipa": "", "pos": "명사", "ko": "고고학자", "ex": "The archaeologist found the tomb.", "tip": "" },
         { "en": "tomb", "ipa": "", "pos": "명사", "ko": "무덤", "ex": "The tomb is under the sand.", "tip": "" },
         { "en": "the Valley of the Kings", "ipa": "", "pos": "명사", "ko": "왕가의 골짜기", "ex": "Many pharaohs are buried in the Valley of the Kings.", "tip": "" },
-        { "en": "peek into", "say": "peek into the tomb", "ipa": "", "pos": "표현", "ko": "…의 안을 엿보다", "ex": "We peek into the tomb.", "tip": "" },
-        { "en": "put a curse on", "say": "put a curse on the tomb", "ipa": "", "pos": "표현", "ko": "저주를 내리다", "ex": "People said a curse was put on the tomb.", "tip": "" },
+        { "en": "peek into", "say": "peek into", "ipa": "", "pos": "표현", "ko": "…의 안을 엿보다", "ex": "We peek into the tomb.", "tip": "" },
+        { "en": "put a curse on", "say": "put a curse on", "ipa": "", "pos": "표현", "ko": "저주를 내리다", "ex": "People said a curse was put on the tomb.", "tip": "" },
         { "en": "discover", "ipa": "", "pos": "동사", "ko": "발견하다", "ex": "They discovered the tomb in 1922.", "tip": "" },
         { "en": "priceless", "ipa": "", "pos": "형용사", "ko": "값을 매길 수 없는", "ex": "The mask is priceless.", "tip": "" },
         { "en": "mask", "ipa": "", "pos": "명사", "ko": "마스크", "ex": "The gold mask is beautiful.", "tip": "" }
@@ -137,7 +137,7 @@
         { "en": "architect", "ipa": "", "pos": "명사", "ko": "건축가", "ex": "The architect designed the temple.", "tip": "" },
         { "en": "influence", "ipa": "", "pos": "동사", "ko": "영향을 주다", "ex": "Greek ideas influence the world.", "tip": "" },
         { "en": "worship", "ipa": "", "pos": "동사", "ko": "숭배하다", "ex": "They worship many gods.", "tip": "" },
-        { "en": "pass down", "say": "pass down stories", "ipa": "", "pos": "표현", "ko": "물려주다", "ex": "They pass down stories to children.", "tip": "" },
+        { "en": "pass down", "say": "pass down", "ipa": "", "pos": "표현", "ko": "물려주다", "ex": "They pass down stories to children.", "tip": "" },
         { "en": "god", "ipa": "", "pos": "명사", "ko": "남신, 신", "ex": "Zeus is a Greek god.", "tip": "" },
         { "en": "goddess", "ipa": "", "pos": "명사", "ko": "여신", "ex": "Athena is a Greek goddess.", "tip": "" },
         { "en": "myths", "ipa": "", "pos": "명사", "ko": "신화", "ex": "Greek myths tell about heroes.", "tip": "" },
@@ -219,11 +219,11 @@
         { "en": "burn up", "say": "burn up", "ipa": "", "pos": "표현", "ko": "전소되다", "ex": "Meteors burn up in the atmosphere.", "tip": "" },
         { "en": "orbit", "ipa": "", "pos": "동사", "ko": "궤도를 돌다", "ex": "Comets orbit the sun.", "tip": "" },
         { "en": "glow", "ipa": "", "pos": "동사", "ko": "빛나다, 타다", "ex": "The comet glows in the sky.", "tip": "" },
-        { "en": "a streak of", "say": "a streak of light", "ipa": "", "pos": "표현", "ko": "한 줄기의", "ex": "We see a streak of light.", "tip": "" },
+        { "en": "a streak of", "say": "a streak of", "ipa": "", "pos": "표현", "ko": "한 줄기의", "ex": "We see a streak of light.", "tip": "" },
         { "en": "light", "ipa": "", "pos": "명사", "ko": "빛, 광선", "ex": "The light moves fast.", "tip": "" },
-        { "en": "a bit of", "say": "a bit of the rock", "ipa": "", "pos": "표현", "ko": "한 조각의, 소량의", "ex": "A bit of the rock falls to Earth.", "tip": "" },
+        { "en": "a bit of", "say": "a bit of", "ipa": "", "pos": "표현", "ko": "한 조각의, 소량의", "ex": "A bit of the rock falls to Earth.", "tip": "" },
         { "en": "rock", "ipa": "", "pos": "명사", "ko": "바위, 암석, 돌", "ex": "The rock is from space.", "tip": "" },
-        { "en": "a chunk of", "say": "a chunk of ice", "ipa": "", "pos": "표현", "ko": "덩어리의", "ex": "A chunk of ice is in the comet.", "tip": "" },
+        { "en": "a chunk of", "say": "a chunk of", "ipa": "", "pos": "표현", "ko": "덩어리의", "ex": "A chunk of ice is in the comet.", "tip": "" },
         { "en": "ice", "ipa": "", "pos": "명사", "ko": "얼음", "ex": "The comet is made of ice.", "tip": "" },
         { "en": "dust", "ipa": "", "pos": "명사", "ko": "먼지", "ex": "Dust makes the tail.", "tip": "" }
       ]
@@ -240,10 +240,10 @@
         { "en": "recognizable", "ipa": "", "pos": "형용사", "ko": "(쉽게) 알아볼 수 있는", "ex": "The Big Dipper is easily recognizable.", "tip": "" },
         { "en": "connect", "ipa": "", "pos": "동사", "ko": "잇다, 연결하다", "ex": "Connect the stars with lines.", "tip": "" },
         { "en": "visible", "ipa": "", "pos": "형용사", "ko": "(눈에) 보이는", "ex": "The stars are visible at night.", "tip": "반대말: invisible" },
-        { "en": "look for", "say": "look for the North Star", "ipa": "", "pos": "표현", "ko": "찾다", "ex": "Look for the North Star.", "tip": "" },
-        { "en": "appear to", "say": "appear to move", "ipa": "", "pos": "표현", "ko": "(…처럼) 보이다", "ex": "The stars appear to move.", "tip": "비슷한 말: seem to" },
-        { "en": "due to", "say": "due to the Earth's rotation", "ipa": "", "pos": "표현", "ko": "…때문에", "ex": "The stars seem to move due to the Earth's rotation.", "tip": "비슷한 말: because of" },
-        { "en": "divide into", "say": "divide the stars into groups", "ipa": "", "pos": "표현", "ko": "…으로 나누다", "ex": "They divide the stars into groups.", "tip": "" },
+        { "en": "look for", "say": "look for", "ipa": "", "pos": "표현", "ko": "찾다", "ex": "Look for the North Star.", "tip": "" },
+        { "en": "appear to", "say": "appear to", "ipa": "", "pos": "표현", "ko": "(…처럼) 보이다", "ex": "The stars appear to move.", "tip": "비슷한 말: seem to" },
+        { "en": "due to", "say": "due to", "ipa": "", "pos": "표현", "ko": "…때문에", "ex": "The stars seem to move due to the Earth's rotation.", "tip": "비슷한 말: because of" },
+        { "en": "divide into", "say": "divide into", "ipa": "", "pos": "표현", "ko": "…으로 나누다", "ex": "They divide the stars into groups.", "tip": "" },
         { "en": "astronomer", "ipa": "", "pos": "명사", "ko": "천문학자", "ex": "The astronomer studies the stars.", "tip": "" },
         { "en": "hunter", "ipa": "", "pos": "명사", "ko": "사냥꾼", "ex": "Orion is a great hunter.", "tip": "" }
       ]

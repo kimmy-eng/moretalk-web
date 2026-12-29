@@ -15,7 +15,7 @@
       "name": "밴드 연주",
       "note": "핵심 단어",
       "items": [
-        { "en": "play", "say": "play the drum", "ipa": "", "pos": "동사", "ko": "연주하다", "ex": "I play the drum.", "tip": "play + 악기: 악기를 연주하다" },
+        { "en": "play", "say": "play", "ipa": "", "pos": "동사", "ko": "연주하다", "ex": "I play the drum.", "tip": "play + 악기: 악기를 연주하다" },
         { "en": "drum", "ipa": "", "pos": "명사", "ko": "드럼, 북", "ex": "He plays the drum.", "tip": "" },
         { "en": "trumpet", "ipa": "", "pos": "명사", "ko": "트럼펫", "ex": "She plays the trumpet.", "tip": "" },
         { "en": "xylophone", "ipa": "", "pos": "명사", "ko": "실로폰", "ex": "I play the xylophone.", "tip": "" },
@@ -132,7 +132,7 @@
         { "en": "firefly", "ipa": "", "pos": "명사", "ko": "반딧불이", "ex": "A firefly shines at night.", "tip": "" },
         { "en": "fire", "ipa": "", "pos": "명사", "ko": "불꽃, 불", "ex": "Fire is hot.", "tip": "" },
         { "en": "sunflower", "ipa": "", "pos": "명사", "ko": "해바라기", "ex": "A sunflower looks like the sun.", "tip": "" },
-        { "en": "look like", "say": "look like a star", "ipa": "", "pos": "표현", "ko": "~처럼 보이다", "ex": "A starfish looks like a star.", "tip": "look like + 명사" },
+        { "en": "look like", "say": "look like", "ipa": "", "pos": "표현", "ko": "~처럼 보이다", "ex": "A starfish looks like a star.", "tip": "look like + 명사" },
         { "en": "guess", "ipa": "", "pos": "동사", "ko": "추측하다", "ex": "Can you guess?", "tip": "" },
         { "en": "star", "ipa": "", "pos": "명사", "ko": "별", "ex": "Stars shine at night.", "tip": "" },
         { "en": "horse", "ipa": "", "pos": "명사", "ko": "말", "ex": "I can ride a horse.", "tip": "" }
@@ -164,7 +164,7 @@
         { "en": "oink", "ipa": "", "pos": "동사", "ko": "꿀꿀 하고 울다", "ex": "The pig says oink.", "tip": "" },
         { "en": "baa", "ipa": "", "pos": "동사", "ko": "매 하고 울다", "ex": "The sheep says baa.", "tip": "" },
         { "en": "bark", "ipa": "", "pos": "동사", "ko": "짖다", "ex": "The dog barks at the cat.", "tip": "" },
-        { "en": "wag", "say": "wag its tail", "ipa": "", "pos": "동사", "ko": "(꼬리를) 흔들다", "ex": "Dogs wag their tails.", "tip": "" },
+        { "en": "wag", "say": "wag", "ipa": "", "pos": "동사", "ko": "(꼬리를) 흔들다", "ex": "Dogs wag their tails.", "tip": "" },
         { "en": "coat", "ipa": "", "pos": "명사", "ko": "(동물의) 털, 가죽", "ex": "The dog has a soft coat.", "tip": "" },
         { "en": "sheep", "ipa": "", "pos": "명사", "ko": "양", "ex": "The sheep is white.", "tip": "단수·복수 모양이 같음" },
         { "en": "tail", "ipa": "", "pos": "명사", "ko": "꼬리", "ex": "The pig has a curly tail.", "tip": "" }
@@ -199,7 +199,7 @@
         { "en": "grow", "ipa": "", "pos": "동사", "ko": "자라다", "ex": "Seeds grow into plants.", "tip": "" },
         { "en": "peach", "ipa": "", "pos": "명사", "ko": "복숭아", "ex": "A peach has one big seed.", "tip": "" },
         { "en": "watermelon", "ipa": "", "pos": "명사", "ko": "수박", "ex": "A watermelon has many seeds.", "tip": "" },
-        { "en": "inside", "say": "inside the watermelon", "ipa": "", "pos": "전치사", "ko": "~ 안에", "ex": "Look inside the watermelon.", "tip": "반대말: outside" }
+        { "en": "inside", "say": "inside", "ipa": "", "pos": "전치사", "ko": "~ 안에", "ex": "Look inside the watermelon.", "tip": "반대말: outside" }
       ]
     }
   ]

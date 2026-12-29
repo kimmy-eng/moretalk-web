@@ -19,7 +19,7 @@
         { "en": "floor", "ipa": "", "pos": "명사", "ko": "마루, 바닥", "ex": "We sit on the floor.", "tip": "", "audio": "alist/rd-32-u01-02-w.mp3", "exAudio": "alist/rd-32-u01-02-e.mp3" },
         { "en": "ladder", "ipa": "", "pos": "명사", "ko": "사다리", "ex": "Climb up the ladder.", "tip": "", "audio": "alist/rd-32-u01-03-w.mp3", "exAudio": "alist/rd-32-u01-03-e.mp3" },
         { "en": "secret", "ipa": "", "pos": "형용사", "ko": "비밀의", "ex": "This is our secret place.", "tip": "", "audio": "alist/rd-32-u01-04-w.mp3", "exAudio": "alist/rd-32-u01-04-e.mp3" },
-        { "en": "climb up", "say": "climb up the ladder", "ipa": "", "pos": "표현", "ko": "~에 오르다", "ex": "Climb up the ladder.", "tip": "반대말: climb down", "audio": "alist/rd-32-u01-05-w.mp3", "exAudio": "alist/rd-32-u01-05-e.mp3" },
+        { "en": "climb up", "say": "climb up", "ipa": "", "pos": "표현", "ko": "~에 오르다", "ex": "Climb up the ladder.", "tip": "반대말: climb down", "audio": "alist/rd-32-u01-05-w.mp3", "exAudio": "alist/rd-32-u01-05-e.mp3" },
         { "en": "invite", "ipa": "", "pos": "동사", "ko": "초대하다", "ex": "I invite my friends to my tree house.", "tip": "", "audio": "alist/rd-32-u01-06-w.mp3", "exAudio": "alist/rd-32-u01-06-e.mp3" },
         { "en": "play a game", "say": "play a game", "ipa": "", "pos": "표현", "ko": "게임을 하다", "ex": "Let's play a game.", "tip": "", "audio": "alist/rd-32-u01-07-w.mp3", "exAudio": "alist/rd-32-u01-07-e.mp3" },
         { "en": "place", "ipa": "", "pos": "명사", "ko": "장소", "ex": "This is a great place.", "tip": "", "audio": "alist/rd-32-u01-08-w.mp3", "exAudio": "alist/rd-32-u01-08-e.mp3" },
@@ -37,7 +37,7 @@
         { "en": "neighbor", "ipa": "", "pos": "명사", "ko": "이웃 (사람)", "ex": "My neighbor gives me candy.", "tip": "", "audio": "alist/rd-32-u02-03-w.mp3", "exAudio": "alist/rd-32-u02-03-e.mp3" },
         { "en": "trick-or-treat", "ipa": "", "pos": "표현", "ko": "trick or treat 놀이를 하다", "ex": "We trick-or-treat at night.", "tip": "", "audio": "alist/rd-32-u02-04-w.mp3", "exAudio": "alist/rd-32-u02-04-e.mp3" },
         { "en": "dress up", "say": "dress up", "ipa": "", "pos": "표현", "ko": "변장하다", "ex": "We dress up for Halloween.", "tip": "", "audio": "alist/rd-32-u02-05-w.mp3", "exAudio": "alist/rd-32-u02-05-e.mp3" },
-        { "en": "ring", "say": "ring the doorbell", "ipa": "", "pos": "동사", "ko": "(종·벨 등을) 울리다", "ex": "Ring the doorbell.", "tip": "", "audio": "alist/rd-32-u02-06-w.mp3", "exAudio": "alist/rd-32-u02-06-e.mp3" },
+        { "en": "ring", "say": "ring", "ipa": "", "pos": "동사", "ko": "(종·벨 등을) 울리다", "ex": "Ring the doorbell.", "tip": "", "audio": "alist/rd-32-u02-06-w.mp3", "exAudio": "alist/rd-32-u02-06-e.mp3" },
         { "en": "give", "ipa": "", "pos": "동사", "ko": "주다", "ex": "They give us candy.", "tip": "", "audio": "alist/rd-32-u02-07-w.mp3", "exAudio": "alist/rd-32-u02-07-e.mp3" },
         { "en": "empty", "ipa": "", "pos": "동사", "ko": "비우다", "ex": "I empty the bag.", "tip": "", "audio": "alist/rd-32-u02-08-w.mp3", "exAudio": "alist/rd-32-u02-08-e.mp3" },
         { "en": "piece", "ipa": "", "pos": "명사", "ko": "한 개, 한 조각, 부분", "ex": "I take one piece of candy.", "tip": "a piece of ~", "audio": "alist/rd-32-u02-09-w.mp3", "exAudio": "alist/rd-32-u02-09-e.mp3" },
@@ -57,7 +57,7 @@
         { "en": "hide", "ipa": "", "pos": "동사", "ko": "숨다", "ex": "The sun hides behind a cloud.", "tip": "", "audio": "alist/rd-32-u03-06-w.mp3", "exAudio": "alist/rd-32-u03-06-e.mp3" },
         { "en": "leave", "ipa": "", "pos": "동사", "ko": "떠나다", "ex": "Shadows leave at night.", "tip": "", "audio": "alist/rd-32-u03-07-w.mp3", "exAudio": "alist/rd-32-u03-07-e.mp3" },
         { "en": "sunshine", "ipa": "", "pos": "명사", "ko": "햇빛", "ex": "My shadow needs sunshine.", "tip": "", "audio": "alist/rd-32-u03-08-w.mp3", "exAudio": "alist/rd-32-u03-08-e.mp3" },
-        { "en": "when", "say": "when the sun shines", "ipa": "", "pos": "접속사", "ko": "~할 때", "ex": "When the sun shines, I see my shadow.", "tip": "", "audio": "alist/rd-32-u03-09-w.mp3", "exAudio": "alist/rd-32-u03-09-e.mp3" },
+        { "en": "when", "say": "when", "ipa": "", "pos": "접속사", "ko": "~할 때", "ex": "When the sun shines, I see my shadow.", "tip": "", "audio": "alist/rd-32-u03-09-w.mp3", "exAudio": "alist/rd-32-u03-09-e.mp3" },
         { "en": "darkness", "ipa": "", "pos": "명사", "ko": "어둠", "ex": "In darkness, I can't see my shadow.", "tip": "반대말: light", "audio": "alist/rd-32-u03-10-w.mp3", "exAudio": "alist/rd-32-u03-10-e.mp3" }
       ]
     },
@@ -74,7 +74,7 @@
         { "en": "lie", "ipa": "", "pos": "동사", "ko": "눕다", "ex": "Lie on the snow.", "tip": "", "audio": "alist/rd-32-u04-06-w.mp3", "exAudio": "alist/rd-32-u04-06-e.mp3" },
         { "en": "snowy", "ipa": "", "pos": "형용사", "ko": "눈이 내리는", "ex": "It was a snowy day.", "tip": "", "audio": "alist/rd-32-u04-07-w.mp3", "exAudio": "alist/rd-32-u04-07-e.mp3" },
         { "en": "shape", "ipa": "", "pos": "명사", "ko": "모양", "ex": "The snow angel has a pretty shape.", "tip": "", "audio": "alist/rd-32-u04-08-w.mp3", "exAudio": "alist/rd-32-u04-08-e.mp3" },
-        { "en": "a lot of", "say": "a lot of snow", "ipa": "", "pos": "표현", "ko": "많은", "ex": "There is a lot of snow.", "tip": "비슷한 말: lots of", "audio": "alist/rd-32-u04-09-w.mp3", "exAudio": "alist/rd-32-u04-09-e.mp3" },
+        { "en": "a lot of", "say": "a lot of", "ipa": "", "pos": "표현", "ko": "많은", "ex": "There is a lot of snow.", "tip": "비슷한 말: lots of", "audio": "alist/rd-32-u04-09-w.mp3", "exAudio": "alist/rd-32-u04-09-e.mp3" },
         { "en": "park", "ipa": "", "pos": "명사", "ko": "공원", "ex": "We play in the park.", "tip": "", "audio": "alist/rd-32-u04-10-w.mp3", "exAudio": "alist/rd-32-u04-10-e.mp3" }
       ]
     },
@@ -88,8 +88,8 @@
         { "en": "solar system", "ipa": "", "pos": "명사", "ko": "태양계", "ex": "Earth is in the solar system.", "tip": "", "audio": "alist/rd-32-u05-03-w.mp3", "exAudio": "alist/rd-32-u05-03-e.mp3" },
         { "en": "planet", "ipa": "", "pos": "명사", "ko": "행성", "ex": "Mars is a red planet.", "tip": "", "audio": "alist/rd-32-u05-04-w.mp3", "exAudio": "alist/rd-32-u05-04-e.mp3" },
         { "en": "take a trip", "say": "take a trip", "ipa": "", "pos": "표현", "ko": "여행하다", "ex": "Let's take a trip into space.", "tip": "", "audio": "alist/rd-32-u05-05-w.mp3", "exAudio": "alist/rd-32-u05-05-e.mp3" },
-        { "en": "move around", "say": "move around the sun", "ipa": "", "pos": "표현", "ko": "~주위를 돌며 움직이다", "ex": "Planets move around the sun.", "tip": "", "audio": "alist/rd-32-u05-06-w.mp3", "exAudio": "alist/rd-32-u05-06-e.mp3" },
-        { "en": "turn on", "say": "turn on the light", "ipa": "", "pos": "표현", "ko": "(~을) 켜다", "ex": "Turn on the light.", "tip": "반대말: turn off", "audio": "alist/rd-32-u05-07-w.mp3", "exAudio": "alist/rd-32-u05-07-e.mp3" },
+        { "en": "move around", "say": "move around", "ipa": "", "pos": "표현", "ko": "~주위를 돌며 움직이다", "ex": "Planets move around the sun.", "tip": "", "audio": "alist/rd-32-u05-06-w.mp3", "exAudio": "alist/rd-32-u05-06-e.mp3" },
+        { "en": "turn on", "say": "turn on", "ipa": "", "pos": "표현", "ko": "(~을) 켜다", "ex": "Turn on the light.", "tip": "반대말: turn off", "audio": "alist/rd-32-u05-07-w.mp3", "exAudio": "alist/rd-32-u05-07-e.mp3" },
         { "en": "those", "ipa": "", "pos": "대명사", "ko": "저것들 (that의 복수형)", "ex": "Those are stars.", "tip": "that의 복수형", "audio": "alist/rd-32-u05-08-w.mp3", "exAudio": "alist/rd-32-u05-08-e.mp3" },
         { "en": "ring", "ipa": "", "pos": "명사", "ko": "고리, 반지", "ex": "Saturn has a big ring.", "tip": "", "audio": "alist/rd-32-u05-09-w.mp3", "exAudio": "alist/rd-32-u05-09-e.mp3" },
         { "en": "heat", "ipa": "", "pos": "명사", "ko": "난방 (장치), 열", "ex": "The sun gives us heat.", "tip": "", "audio": "alist/rd-32-u05-10-w.mp3", "exAudio": "alist/rd-32-u05-10-e.mp3" }
@@ -107,7 +107,7 @@
         { "en": "grow food", "say": "grow food", "ipa": "", "pos": "표현", "ko": "식량을 재배하다", "ex": "Farmers grow food on the land.", "tip": "", "audio": "alist/rd-32-u06-05-w.mp3", "exAudio": "alist/rd-32-u06-05-e.mp3" },
         { "en": "sail", "ipa": "", "pos": "동사", "ko": "항해하다", "ex": "Boats sail on the water.", "tip": "", "audio": "alist/rd-32-u06-06-w.mp3", "exAudio": "alist/rd-32-u06-06-e.mp3" },
         { "en": "third", "ipa": "", "pos": "형용사", "ko": "세 번째의", "ex": "Earth is the third planet from the sun.", "tip": "", "audio": "alist/rd-32-u06-07-w.mp3", "exAudio": "alist/rd-32-u06-07-e.mp3" },
-        { "en": "through", "say": "through the city", "ipa": "", "pos": "전치사", "ko": "~ 사이로, ~을 통해", "ex": "The river runs through the city.", "tip": "", "audio": "alist/rd-32-u06-08-w.mp3", "exAudio": "alist/rd-32-u06-08-e.mp3" },
+        { "en": "through", "say": "through", "ipa": "", "pos": "전치사", "ko": "~ 사이로, ~을 통해", "ex": "The river runs through the city.", "tip": "", "audio": "alist/rd-32-u06-08-w.mp3", "exAudio": "alist/rd-32-u06-08-e.mp3" },
         { "en": "ocean", "ipa": "", "pos": "명사", "ko": "대양, 바다", "ex": "The ocean is very deep.", "tip": "", "audio": "alist/rd-32-u06-09-w.mp3", "exAudio": "alist/rd-32-u06-09-e.mp3" },
         { "en": "river", "ipa": "", "pos": "명사", "ko": "강", "ex": "The river is long and wide.", "tip": "", "audio": "alist/rd-32-u06-10-w.mp3", "exAudio": "alist/rd-32-u06-10-e.mp3" }
       ]
@@ -120,12 +120,12 @@
         { "en": "precious", "ipa": "", "pos": "형용사", "ko": "소중한", "ex": "Water is precious.", "tip": "비슷한 말: important", "audio": "alist/rd-32-u07-01-w.mp3", "exAudio": "alist/rd-32-u07-01-e.mp3" },
         { "en": "tap", "ipa": "", "pos": "명사", "ko": "수도꼭지", "ex": "Turn off the tap.", "tip": "", "audio": "alist/rd-32-u07-02-w.mp3", "exAudio": "alist/rd-32-u07-02-e.mp3" },
         { "en": "use", "ipa": "", "pos": "동사", "ko": "사용하다", "ex": "We use water every day.", "tip": "", "audio": "alist/rd-32-u07-03-w.mp3", "exAudio": "alist/rd-32-u07-03-e.mp3" },
-        { "en": "turn off", "say": "turn off the tap", "ipa": "", "pos": "표현", "ko": "(~을) 끄다", "ex": "Turn off the tap.", "tip": "반대말: turn on", "audio": "alist/rd-32-u07-04-w.mp3", "exAudio": "alist/rd-32-u07-04-e.mp3" },
+        { "en": "turn off", "say": "turn off", "ipa": "", "pos": "표현", "ko": "(~을) 끄다", "ex": "Turn off the tap.", "tip": "반대말: turn on", "audio": "alist/rd-32-u07-04-w.mp3", "exAudio": "alist/rd-32-u07-04-e.mp3" },
         { "en": "drink", "ipa": "", "pos": "동사", "ko": "마시다", "ex": "I drink water.", "tip": "", "audio": "alist/rd-32-u07-05-w.mp3", "exAudio": "alist/rd-32-u07-05-e.mp3" },
         { "en": "take a shower", "say": "take a shower", "ipa": "", "pos": "표현", "ko": "샤워하다", "ex": "I take a shower.", "tip": "", "audio": "alist/rd-32-u07-06-w.mp3", "exAudio": "alist/rd-32-u07-06-e.mp3" },
         { "en": "save", "ipa": "", "pos": "동사", "ko": "아끼다, 절약하다", "ex": "We save water.", "tip": "", "audio": "alist/rd-32-u07-07-w.mp3", "exAudio": "alist/rd-32-u07-07-e.mp3" },
         { "en": "waste", "ipa": "", "pos": "동사", "ko": "낭비하다", "ex": "Don't waste water.", "tip": "", "audio": "alist/rd-32-u07-08-w.mp3", "exAudio": "alist/rd-32-u07-08-e.mp3" },
-        { "en": "without", "say": "without water", "ipa": "", "pos": "전치사", "ko": "~없이", "ex": "We can't live without water.", "tip": "반대말: with", "audio": "alist/rd-32-u07-09-w.mp3", "exAudio": "alist/rd-32-u07-09-e.mp3" },
+        { "en": "without", "say": "without", "ipa": "", "pos": "전치사", "ko": "~없이", "ex": "We can't live without water.", "tip": "반대말: with", "audio": "alist/rd-32-u07-09-w.mp3", "exAudio": "alist/rd-32-u07-09-e.mp3" },
         { "en": "drop", "ipa": "", "pos": "명사", "ko": "방울", "ex": "One drop of water is precious.", "tip": "", "audio": "alist/rd-32-u07-10-w.mp3", "exAudio": "alist/rd-32-u07-10-e.mp3" }
       ]
     },
@@ -141,7 +141,7 @@
         { "en": "recycle", "ipa": "", "pos": "동사", "ko": "재활용하다", "ex": "We recycle paper and glass.", "tip": "", "audio": "alist/rd-32-u08-05-w.mp3", "exAudio": "alist/rd-32-u08-05-e.mp3" },
         { "en": "reuse", "ipa": "", "pos": "동사", "ko": "재사용하다", "ex": "I reuse my bag.", "tip": "", "audio": "alist/rd-32-u08-06-w.mp3", "exAudio": "alist/rd-32-u08-06-e.mp3" },
         { "en": "reduce", "ipa": "", "pos": "동사", "ko": "줄이다", "ex": "We reduce trash.", "tip": "", "audio": "alist/rd-32-u08-07-w.mp3", "exAudio": "alist/rd-32-u08-07-e.mp3" },
-        { "en": "put ~ into", "say": "put the bottle into the bin", "ipa": "", "pos": "표현", "ko": "~을 ∙∙∙에 넣다", "ex": "Put the bottle into the recycling bin.", "tip": "", "audio": "alist/rd-32-u08-08-w.mp3", "exAudio": "alist/rd-32-u08-08-e.mp3" },
+        { "en": "put ~ into", "say": "put into", "ipa": "", "pos": "표현", "ko": "~을 ∙∙∙에 넣다", "ex": "Put the bottle into the recycling bin.", "tip": "", "audio": "alist/rd-32-u08-08-w.mp3", "exAudio": "alist/rd-32-u08-08-e.mp3" },
         { "en": "mark", "ipa": "", "pos": "명사", "ko": "표시, 부호, 마크", "ex": "Look at the mark on the box.", "tip": "", "audio": "alist/rd-32-u08-09-w.mp3", "exAudio": "alist/rd-32-u08-09-e.mp3" },
         { "en": "amount", "ipa": "", "pos": "명사", "ko": "양, 합계", "ex": "The amount of trash is small.", "tip": "", "audio": "alist/rd-32-u08-10-w.mp3", "exAudio": "alist/rd-32-u08-10-e.mp3" }
       ]
@@ -175,7 +175,7 @@
         { "en": "live", "ipa": "", "pos": "동사", "ko": "살다", "ex": "Fish live in the sea.", "tip": "", "audio": "alist/rd-32-u10-05-w.mp3", "exAudio": "alist/rd-32-u10-05-e.mp3" },
         { "en": "swim", "ipa": "", "pos": "동사", "ko": "헤엄치다", "ex": "Fish swim fast.", "tip": "", "audio": "alist/rd-32-u10-06-w.mp3", "exAudio": "alist/rd-32-u10-06-e.mp3" },
         { "en": "breathe", "ipa": "", "pos": "동사", "ko": "숨을 쉬다", "ex": "Fish breathe under water.", "tip": "", "audio": "alist/rd-32-u10-07-w.mp3", "exAudio": "alist/rd-32-u10-07-e.mp3" },
-        { "en": "underneath", "say": "underneath the boat", "ipa": "", "pos": "전치사", "ko": "~의 아래에", "ex": "The fish swims underneath the boat.", "tip": "비슷한 말: under", "audio": "alist/rd-32-u10-08-w.mp3", "exAudio": "alist/rd-32-u10-08-e.mp3" },
+        { "en": "underneath", "say": "underneath", "ipa": "", "pos": "전치사", "ko": "~의 아래에", "ex": "The fish swims underneath the boat.", "tip": "비슷한 말: under", "audio": "alist/rd-32-u10-08-w.mp3", "exAudio": "alist/rd-32-u10-08-e.mp3" },
         { "en": "skin", "ipa": "", "pos": "명사", "ko": "(동물의) 껍질, 피부", "ex": "A fish has wet skin.", "tip": "", "audio": "alist/rd-32-u10-09-w.mp3", "exAudio": "alist/rd-32-u10-09-e.mp3" },
         { "en": "jellyfish", "ipa": "", "pos": "명사", "ko": "해파리", "ex": "A jellyfish has no backbone.", "tip": "", "audio": "alist/rd-32-u10-10-w.mp3", "exAudio": "alist/rd-32-u10-10-e.mp3" }
       ]
@@ -207,8 +207,8 @@
         { "en": "bug", "ipa": "", "pos": "명사", "ko": "벌레", "ex": "A bug lives on the tree.", "tip": "", "audio": "alist/rd-32-u12-03-w.mp3", "exAudio": "alist/rd-32-u12-03-e.mp3" },
         { "en": "nest", "ipa": "", "pos": "명사", "ko": "둥지", "ex": "A bird makes a nest.", "tip": "", "audio": "alist/rd-32-u12-04-w.mp3", "exAudio": "alist/rd-32-u12-04-e.mp3" },
         { "en": "make a nest", "say": "make a nest", "ipa": "", "pos": "표현", "ko": "둥지를 틀다", "ex": "Birds make a nest in the tree.", "tip": "", "audio": "alist/rd-32-u12-05-w.mp3", "exAudio": "alist/rd-32-u12-05-e.mp3" },
-        { "en": "cut down", "say": "cut down the trees", "ipa": "", "pos": "표현", "ko": "베어 쓰러뜨리다", "ex": "Don't cut down the trees.", "tip": "", "audio": "alist/rd-32-u12-06-w.mp3", "exAudio": "alist/rd-32-u12-06-e.mp3" },
-        { "en": "take away", "say": "take away their homes", "ipa": "", "pos": "표현", "ko": "빼앗다, 치우다", "ex": "Cutting down trees takes away their homes.", "tip": "", "audio": "alist/rd-32-u12-07-w.mp3", "exAudio": "alist/rd-32-u12-07-e.mp3" },
+        { "en": "cut down", "say": "cut down", "ipa": "", "pos": "표현", "ko": "베어 쓰러뜨리다", "ex": "Don't cut down the trees.", "tip": "", "audio": "alist/rd-32-u12-06-w.mp3", "exAudio": "alist/rd-32-u12-06-e.mp3" },
+        { "en": "take away", "say": "take away", "ipa": "", "pos": "표현", "ko": "빼앗다, 치우다", "ex": "Cutting down trees takes away their homes.", "tip": "", "audio": "alist/rd-32-u12-07-w.mp3", "exAudio": "alist/rd-32-u12-07-e.mp3" },
         { "en": "forest", "ipa": "", "pos": "명사", "ko": "숲", "ex": "Many animals live in the forest.", "tip": "", "audio": "alist/rd-32-u12-08-w.mp3", "exAudio": "alist/rd-32-u12-08-e.mp3" },
         { "en": "entire", "ipa": "", "pos": "형용사", "ko": "전체의", "ex": "We should save the entire forest.", "tip": "", "audio": "alist/rd-32-u12-09-w.mp3", "exAudio": "alist/rd-32-u12-09-e.mp3" },
         { "en": "should", "ipa": "", "pos": "조동사", "ko": "~해야 한다", "ex": "We should save trees.", "tip": "", "audio": "alist/rd-32-u12-10-w.mp3", "exAudio": "alist/rd-32-u12-10-e.mp3" }

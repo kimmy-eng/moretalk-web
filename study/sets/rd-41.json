@@ -77,7 +77,7 @@
         { "en": "need", "ipa": "", "pos": "동사", "ko": "~을 필요로 하다", "ex": "Desert plants need very little water.", "tip": "" },
         { "en": "thick", "ipa": "", "pos": "형용사", "ko": "굵은, 두꺼운", "ex": "The stem is thick.", "tip": "반대말: thin" },
         { "en": "heat", "ipa": "", "pos": "명사", "ko": "열기", "ex": "The desert heat is strong.", "tip": "" },
-        { "en": "during", "say": "during the day", "ipa": "", "pos": "전치사", "ko": "~ 동안", "ex": "The lizard hides during the day.", "tip": "" },
+        { "en": "during", "say": "during", "ipa": "", "pos": "전치사", "ko": "~ 동안", "ex": "The lizard hides during the day.", "tip": "" },
         { "en": "hare", "ipa": "", "pos": "명사", "ko": "토끼", "ex": "The hare has long ears.", "tip": "" },
         { "en": "shade", "ipa": "", "pos": "명사", "ko": "그늘", "ex": "The hare rests in the shade.", "tip": "" }
       ]
@@ -96,7 +96,7 @@
         { "en": "even", "ipa": "", "pos": "부사", "ko": "심지어", "ex": "Planes even carry cars.", "tip": "" },
         { "en": "underwater", "ipa": "", "pos": "부사", "ko": "물속에서", "ex": "The submarine moves underwater.", "tip": "" },
         { "en": "delivery", "ipa": "", "pos": "명사", "ko": "배달", "ex": "The delivery is fast.", "tip": "" },
-        { "en": "across", "say": "across the ocean", "ipa": "", "pos": "전치사", "ko": "가로질러, 건너서", "ex": "The ship sails across the ocean.", "tip": "" },
+        { "en": "across", "say": "across", "ipa": "", "pos": "전치사", "ko": "가로질러, 건너서", "ex": "The ship sails across the ocean.", "tip": "" },
         { "en": "cargo ship", "ipa": "", "pos": "명사", "ko": "화물선", "ex": "The cargo ship is very big.", "tip": "" }
       ]
     },
@@ -107,8 +107,8 @@
       "items": [
         { "en": "island", "ipa": "", "pos": "명사", "ko": "섬", "ex": "My home is on a small island.", "tip": "" },
         { "en": "bridge", "ipa": "", "pos": "명사", "ko": "다리", "ex": "The bridge is over the river.", "tip": "" },
-        { "en": "take", "say": "take the bus", "ipa": "", "pos": "동사", "ko": "(교통수단을) 타다, 시간이 ~ 걸리다", "ex": "I take the bus to school.", "tip": "" },
-        { "en": "ride", "say": "ride my bike", "ipa": "", "pos": "동사", "ko": "(자전거나 차를) 타다", "ex": "I ride my bike to school.", "tip": "" },
+        { "en": "take", "say": "take", "ipa": "", "pos": "동사", "ko": "(교통수단을) 타다, 시간이 ~ 걸리다", "ex": "I take the bus to school.", "tip": "" },
+        { "en": "ride", "say": "ride", "ipa": "", "pos": "동사", "ko": "(자전거나 차를) 타다", "ex": "I ride my bike to school.", "tip": "" },
         { "en": "cross", "ipa": "", "pos": "동사", "ko": "건너다", "ex": "We cross the bridge every day.", "tip": "" },
         { "en": "children", "ipa": "", "pos": "명사", "ko": "아이들 (child의 복수)", "ex": "The children walk to school.", "tip": "child의 복수형" },
         { "en": "way", "ipa": "", "pos": "명사", "ko": "방법, 방식", "ex": "This is the only way to get to school.", "tip": "" },
@@ -131,7 +131,7 @@
         { "en": "face", "ipa": "", "pos": "명사", "ko": "얼굴", "ex": "I paint my face.", "tip": "" },
         { "en": "hunting", "ipa": "", "pos": "명사", "ko": "사냥", "ex": "Face painting started with hunting.", "tip": "" },
         { "en": "reason", "ipa": "", "pos": "명사", "ko": "이유", "ex": "There are many reasons for it.", "tip": "" },
-        { "en": "lots of", "say": "lots of people", "ipa": "", "pos": "표현", "ko": "수많은", "ex": "Lots of people paint their faces.", "tip": "비슷한 말: many" },
+        { "en": "lots of", "say": "lots of", "ipa": "", "pos": "표현", "ko": "수많은", "ex": "Lots of people paint their faces.", "tip": "비슷한 말: many" },
         { "en": "people", "ipa": "", "pos": "명사", "ko": "사람들", "ex": "Many people love the game.", "tip": "" },
         { "en": "for fun", "say": "for fun", "ipa": "", "pos": "표현", "ko": "재미로", "ex": "We paint our faces for fun.", "tip": "" }
       ]
@@ -150,7 +150,7 @@
         { "en": "hit", "ipa": "", "pos": "동사", "ko": "치다, 때리다", "ex": "You hit a drum with a stick.", "tip": "" },
         { "en": "bow", "ipa": "", "pos": "명사", "ko": "(현악기의) 활", "ex": "You play the violin with a bow.", "tip": "" },
         { "en": "wind instrument", "ipa": "", "pos": "명사", "ko": "(목)관악기", "ex": "The flute is a wind instrument.", "tip": "" },
-        { "en": "be made of", "say": "be made of wood", "ipa": "", "pos": "표현", "ko": "~으로 만들어지다", "ex": "The flute is made of wood.", "tip": "be made of + 재료" },
+        { "en": "be made of", "say": "be made of", "ipa": "", "pos": "표현", "ko": "~으로 만들어지다", "ex": "The flute is made of wood.", "tip": "be made of + 재료" },
         { "en": "both", "ipa": "", "pos": "한정사", "ko": "둘 다", "ex": "Both of them are instruments.", "tip": "" }
       ]
     },
@@ -164,7 +164,7 @@
         { "en": "block", "ipa": "", "pos": "동사", "ko": "막다, 차단하다", "ex": "The smoke blocks the way.", "tip": "" },
         { "en": "tool", "ipa": "", "pos": "명사", "ko": "도구, 연장", "ex": "An axe is a tool.", "tip": "" },
         { "en": "equipment", "ipa": "", "pos": "명사", "ko": "장비, 용품", "ex": "The firefighters have special equipment.", "tip": "" },
-        { "en": "put out", "say": "put out the fire", "ipa": "", "pos": "표현", "ko": "(불을) 끄다", "ex": "They put out the fire.", "tip": "" },
+        { "en": "put out", "say": "put out", "ipa": "", "pos": "표현", "ko": "(불을) 끄다", "ex": "They put out the fire.", "tip": "" },
         { "en": "dangerous", "ipa": "", "pos": "형용사", "ko": "위험한", "ex": "The fire is dangerous.", "tip": "" },
         { "en": "turnout gear", "ipa": "", "pos": "명사", "ko": "방화복", "ex": "They wear turnout gear.", "tip": "" },
         { "en": "flame", "ipa": "", "pos": "명사", "ko": "불길, 불꽃", "ex": "The flames are very hot.", "tip": "" },
@@ -187,7 +187,7 @@
         { "en": "cold", "ipa": "", "pos": "명사", "ko": "추위", "ex": "The suit protects him from the cold.", "tip": "" },
         { "en": "hold", "ipa": "", "pos": "동사", "ko": "가지고 있다, 보유하다", "ex": "The suit holds air inside.", "tip": "" },
         { "en": "cord", "ipa": "", "pos": "명사", "ko": "끈, 줄", "ex": "The cord holds the astronaut.", "tip": "" },
-        { "en": "keep ~ from …", "say": "keep him from floating away", "ipa": "", "pos": "표현", "ko": "~가 …하지 못하게 하다", "ex": "The suit keeps him from floating away.", "tip": "keep + 목적어 + from + 동명사" }
+        { "en": "keep ~ from …", "say": "keep from", "ipa": "", "pos": "표현", "ko": "~가 …하지 못하게 하다", "ex": "The suit keeps him from floating away.", "tip": "keep + 목적어 + from + 동명사" }
       ]
     },
     {
@@ -219,7 +219,7 @@
         { "en": "far away", "say": "far away", "ipa": "", "pos": "표현", "ko": "멀리 떨어져", "ex": "The stars are far away.", "tip": "" },
         { "en": "study", "ipa": "", "pos": "동사", "ko": "연구하다", "ex": "Scientists study the stars.", "tip": "" },
         { "en": "bright", "ipa": "", "pos": "형용사", "ko": "밝은", "ex": "The light is very bright.", "tip": "" },
-        { "en": "too ~ to …", "say": "too far to see", "ipa": "", "pos": "표현", "ko": "너무 ~해서 …할 수 없다", "ex": "The star is too far to see.", "tip": "too + 형용사 + to + 동사원형" },
+        { "en": "too ~ to …", "say": "too to", "ipa": "", "pos": "표현", "ko": "너무 ~해서 …할 수 없다", "ex": "The star is too far to see.", "tip": "too + 형용사 + to + 동사원형" },
         { "en": "close", "ipa": "", "pos": "형용사", "ko": "가까운", "ex": "The moon looks close.", "tip": "반대말: far" },
         { "en": "send", "ipa": "", "pos": "동사", "ko": "보내다, 전송하다", "ex": "Telescopes send us pictures.", "tip": "" },
         { "en": "scientist", "ipa": "", "pos": "명사", "ko": "과학자", "ex": "The scientist looks at the sky.", "tip": "" },

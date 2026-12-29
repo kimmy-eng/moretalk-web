@@ -20,8 +20,8 @@
         { "en": "soil", "ipa": "", "pos": "명사", "ko": "흙, 토양", "ex": "The plant grows in the soil.", "tip": "", "audio": "alist/rd-42-u01-03-w.mp3", "exAudio": "alist/rd-42-u01-03-e.mp3" },
         { "en": "nutrient", "ipa": "", "pos": "명사", "ko": "영양소, 영양분", "ex": "Soil has nutrients for plants.", "tip": "", "audio": "alist/rd-42-u01-04-w.mp3", "exAudio": "alist/rd-42-u01-04-e.mp3" },
         { "en": "hold", "ipa": "", "pos": "동사", "ko": "잡고 있다, 지탱하다", "ex": "The stem holds the leaves.", "tip": "", "audio": "alist/rd-42-u01-05-w.mp3", "exAudio": "alist/rd-42-u01-05-e.mp3" },
-        { "en": "take in", "say": "take in water", "ipa": "", "pos": "표현", "ko": "흡수하다", "ex": "Roots take in water.", "tip": "비슷한 말: absorb", "audio": "alist/rd-42-u01-06-w.mp3", "exAudio": "alist/rd-42-u01-06-e.mp3" },
-        { "en": "hold up", "say": "hold up the plant", "ipa": "", "pos": "표현", "ko": "떠받치다", "ex": "The stem holds up the plant.", "tip": "", "audio": "alist/rd-42-u01-07-w.mp3", "exAudio": "alist/rd-42-u01-07-e.mp3" },
+        { "en": "take in", "say": "take in", "ipa": "", "pos": "표현", "ko": "흡수하다", "ex": "Roots take in water.", "tip": "비슷한 말: absorb", "audio": "alist/rd-42-u01-06-w.mp3", "exAudio": "alist/rd-42-u01-06-e.mp3" },
+        { "en": "hold up", "say": "hold up", "ipa": "", "pos": "표현", "ko": "떠받치다", "ex": "The stem holds up the plant.", "tip": "", "audio": "alist/rd-42-u01-07-w.mp3", "exAudio": "alist/rd-42-u01-07-e.mp3" },
         { "en": "grow", "ipa": "", "pos": "동사", "ko": "자라다", "ex": "Plants grow in the garden.", "tip": "", "audio": "alist/rd-42-u01-08-w.mp3", "exAudio": "alist/rd-42-u01-08-e.mp3" },
         { "en": "leaves", "ipa": "", "pos": "명사", "ko": "잎들 (leaf의 복수형)", "ex": "The leaves are green.", "tip": "leaf의 복수형", "audio": "alist/rd-42-u01-09-w.mp3", "exAudio": "alist/rd-42-u01-09-e.mp3" },
         { "en": "fruit", "ipa": "", "pos": "명사", "ko": "열매", "ex": "An apple is a fruit.", "tip": "", "audio": "alist/rd-42-u01-10-w.mp3", "exAudio": "alist/rd-42-u01-10-e.mp3" },
@@ -35,12 +35,12 @@
       "items": [
         { "en": "ground", "ipa": "", "pos": "명사", "ko": "땅, 토양", "ex": "We plant the seed in the ground.", "tip": "", "audio": "alist/rd-42-u02-01-w.mp3", "exAudio": "alist/rd-42-u02-01-e.mp3" },
         { "en": "seedling", "ipa": "", "pos": "명사", "ko": "묘목", "ex": "A tiny seedling comes up.", "tip": "", "audio": "alist/rd-42-u02-02-w.mp3", "exAudio": "alist/rd-42-u02-02-e.mp3" },
-        { "en": "plant", "say": "plant the seed", "ipa": "", "pos": "동사", "ko": "(씨앗을) 심다", "ex": "I plant the seed.", "tip": "", "audio": "alist/rd-42-u02-03-w.mp3", "exAudio": "alist/rd-42-u02-03-e.mp3" },
+        { "en": "plant", "say": "plant", "ipa": "", "pos": "동사", "ko": "(씨앗을) 심다", "ex": "I plant the seed.", "tip": "", "audio": "alist/rd-42-u02-03-w.mp3", "exAudio": "alist/rd-42-u02-03-e.mp3" },
         { "en": "bloom", "ipa": "", "pos": "동사", "ko": "꽃이 피다", "ex": "The flower blooms in spring.", "tip": "", "audio": "alist/rd-42-u02-04-w.mp3", "exAudio": "alist/rd-42-u02-04-e.mp3" },
         { "en": "fall", "ipa": "", "pos": "동사", "ko": "떨어지다", "ex": "The seeds fall to the ground.", "tip": "", "audio": "alist/rd-42-u02-05-w.mp3", "exAudio": "alist/rd-42-u02-05-e.mp3" },
         { "en": "most", "ipa": "", "pos": "한정사", "ko": "대부분의", "ex": "Most plants start as seeds.", "tip": "", "audio": "alist/rd-42-u02-06-w.mp3", "exAudio": "alist/rd-42-u02-06-e.mp3" },
         { "en": "day by day", "say": "day by day", "ipa": "", "pos": "표현", "ko": "나날이, 서서히, 날마다", "ex": "The seedling grows day by day.", "tip": "", "audio": "alist/rd-42-u02-07-w.mp3", "exAudio": "alist/rd-42-u02-07-e.mp3" },
-        { "en": "as", "say": "as it grows", "ipa": "", "pos": "접속사", "ko": "~하는 동안에, ~하면서", "ex": "As it grows, it makes leaves.", "tip": "", "audio": "alist/rd-42-u02-08-w.mp3", "exAudio": "alist/rd-42-u02-08-e.mp3" },
+        { "en": "as", "say": "as", "ipa": "", "pos": "접속사", "ko": "~하는 동안에, ~하면서", "ex": "As it grows, it makes leaves.", "tip": "", "audio": "alist/rd-42-u02-08-w.mp3", "exAudio": "alist/rd-42-u02-08-e.mp3" },
         { "en": "inside", "ipa": "", "pos": "부사", "ko": "안에, 속에", "ex": "The seed is inside the fruit.", "tip": "반대말: outside", "audio": "alist/rd-42-u02-09-w.mp3", "exAudio": "alist/rd-42-u02-09-e.mp3" },
         { "en": "soon", "ipa": "", "pos": "부사", "ko": "곧, 머지않아", "ex": "Soon the flower will bloom.", "tip": "", "audio": "alist/rd-42-u02-10-w.mp3", "exAudio": "alist/rd-42-u02-10-e.mp3" },
         { "en": "cycle", "ipa": "", "pos": "명사", "ko": "순환", "ex": "A plant's life is a cycle.", "tip": "", "audio": "alist/rd-42-u02-11-w.mp3", "exAudio": "alist/rd-42-u02-11-e.mp3" }
@@ -58,7 +58,7 @@
         { "en": "continue", "ipa": "", "pos": "동사", "ko": "계속되다", "ex": "The life cycle continues.", "tip": "", "audio": "alist/rd-42-u03-05-w.mp3", "exAudio": "alist/rd-42-u03-05-e.mp3" },
         { "en": "be born", "say": "be born", "ipa": "", "pos": "표현", "ko": "태어나다", "ex": "The baby animals are born in spring.", "tip": "", "audio": "alist/rd-42-u03-06-w.mp3", "exAudio": "alist/rd-42-u03-06-e.mp3" },
         { "en": "lay eggs", "say": "lay eggs", "ipa": "", "pos": "표현", "ko": "알을 낳다", "ex": "Frogs lay eggs in the water.", "tip": "", "audio": "alist/rd-42-u03-07-w.mp3", "exAudio": "alist/rd-42-u03-07-e.mp3" },
-        { "en": "take care of", "say": "take care of her babies", "ipa": "", "pos": "표현", "ko": "~을 돌보다", "ex": "The mother takes care of her babies.", "tip": "비슷한 말: look after", "audio": "alist/rd-42-u03-08-w.mp3", "exAudio": "alist/rd-42-u03-08-e.mp3" },
+        { "en": "take care of", "say": "take care of", "ipa": "", "pos": "표현", "ko": "~을 돌보다", "ex": "The mother takes care of her babies.", "tip": "비슷한 말: look after", "audio": "alist/rd-42-u03-08-w.mp3", "exAudio": "alist/rd-42-u03-08-e.mp3" },
         { "en": "drink", "ipa": "", "pos": "동사", "ko": "마시다", "ex": "The kitten drinks milk.", "tip": "", "audio": "alist/rd-42-u03-09-w.mp3", "exAudio": "alist/rd-42-u03-09-e.mp3" },
         { "en": "adult", "ipa": "", "pos": "형용사", "ko": "다 자란, 어른의", "ex": "The adult frog is big.", "tip": "", "audio": "alist/rd-42-u03-10-w.mp3", "exAudio": "alist/rd-42-u03-10-e.mp3" },
         { "en": "begin", "ipa": "", "pos": "동사", "ko": "시작하다", "ex": "A new life cycle begins.", "tip": "비슷한 말: start", "audio": "alist/rd-42-u03-11-w.mp3", "exAudio": "alist/rd-42-u03-11-e.mp3" }
@@ -114,7 +114,7 @@
         { "en": "jar", "ipa": "", "pos": "명사", "ko": "병", "ex": "Put the cream in a jar.", "tip": "", "audio": "alist/rd-42-u06-07-w.mp3", "exAudio": "alist/rd-42-u06-07-e.mp3" },
         { "en": "shake", "ipa": "", "pos": "동사", "ko": "흔들다", "ex": "Shake the jar.", "tip": "", "audio": "alist/rd-42-u06-08-w.mp3", "exAudio": "alist/rd-42-u06-08-e.mp3" },
         { "en": "thick", "ipa": "", "pos": "형용사", "ko": "걸쭉한", "ex": "The butter is thick.", "tip": "", "audio": "alist/rd-42-u06-09-w.mp3", "exAudio": "alist/rd-42-u06-09-e.mp3" },
-        { "en": "keep -ing", "say": "keep shaking the jar", "ipa": "", "pos": "표현", "ko": "계속해서 ~하다", "ex": "Keep shaking the jar.", "tip": "keep + 동명사", "audio": "alist/rd-42-u06-10-w.mp3", "exAudio": "alist/rd-42-u06-10-e.mp3" },
+        { "en": "keep -ing", "say": "keep -ing", "ipa": "", "pos": "표현", "ko": "계속해서 ~하다", "ex": "Keep shaking the jar.", "tip": "keep + 동명사", "audio": "alist/rd-42-u06-10-w.mp3", "exAudio": "alist/rd-42-u06-10-e.mp3" },
         { "en": "rinse", "ipa": "", "pos": "동사", "ko": "헹구다, 씻어내다", "ex": "Rinse the jar with water.", "tip": "", "audio": "alist/rd-42-u06-11-w.mp3", "exAudio": "alist/rd-42-u06-11-e.mp3" }
       ]
     },
@@ -126,8 +126,8 @@
         { "en": "carry", "ipa": "", "pos": "동사", "ko": "들고 나르다", "ex": "Ants can carry big things.", "tip": "", "audio": "alist/rd-42-u07-01-w.mp3", "exAudio": "alist/rd-42-u07-01-e.mp3" },
         { "en": "flap", "ipa": "", "pos": "동사", "ko": "(날개를) 퍼덕이다", "ex": "The dragonfly flaps its wings.", "tip": "", "audio": "alist/rd-42-u07-02-w.mp3", "exAudio": "alist/rd-42-u07-02-e.mp3" },
         { "en": "weigh", "ipa": "", "pos": "동사", "ko": "무게가 ~이다", "ex": "The insect weighs very little.", "tip": "", "audio": "alist/rd-42-u07-03-w.mp3", "exAudio": "alist/rd-42-u07-03-e.mp3" },
-        { "en": "30 times", "say": "thirty times", "ipa": "", "pos": "표현", "ko": "30번", "ex": "The ant can carry 30 times its weight.", "tip": "", "audio": "alist/rd-42-u07-04-w.mp3", "exAudio": "alist/rd-42-u07-04-e.mp3" },
-        { "en": "1,000 times", "say": "a thousand times", "ipa": "", "pos": "표현", "ko": "1,000배", "ex": "The sound is 1,000 times louder.", "tip": "", "audio": "alist/rd-42-u07-05-w.mp3", "exAudio": "alist/rd-42-u07-05-e.mp3" },
+        { "en": "30 times", "say": "30 times", "ipa": "", "pos": "표현", "ko": "30번", "ex": "The ant can carry 30 times its weight.", "tip": "", "audio": "alist/rd-42-u07-04-w.mp3", "exAudio": "alist/rd-42-u07-04-e.mp3" },
+        { "en": "1,000 times", "say": "1,000 times", "ipa": "", "pos": "표현", "ko": "1,000배", "ex": "The sound is 1,000 times louder.", "tip": "", "audio": "alist/rd-42-u07-05-w.mp3", "exAudio": "alist/rd-42-u07-05-e.mp3" },
         { "en": "cockroach", "ipa": "", "pos": "명사", "ko": "바퀴벌레", "ex": "A cockroach can run fast.", "tip": "", "audio": "alist/rd-42-u07-06-w.mp3", "exAudio": "alist/rd-42-u07-06-e.mp3" },
         { "en": "second", "ipa": "", "pos": "명사", "ko": "초, 1초", "ex": "It can run in one second.", "tip": "", "audio": "alist/rd-42-u07-07-w.mp3", "exAudio": "alist/rd-42-u07-07-e.mp3" },
         { "en": "dragonfly", "ipa": "", "pos": "명사", "ko": "잠자리", "ex": "A dragonfly has four wings.", "tip": "", "audio": "alist/rd-42-u07-08-w.mp3", "exAudio": "alist/rd-42-u07-08-e.mp3" },
@@ -151,7 +151,7 @@
         { "en": "protect", "ipa": "", "pos": "동사", "ko": "보호하다", "ex": "Bees protect their hive.", "tip": "", "audio": "alist/rd-42-u08-08-w.mp3", "exAudio": "alist/rd-42-u08-08-e.mp3" },
         { "en": "sweet", "ipa": "", "pos": "형용사", "ko": "달콤한", "ex": "Honey is sweet.", "tip": "", "audio": "alist/rd-42-u08-09-w.mp3", "exAudio": "alist/rd-42-u08-09-e.mp3" },
         { "en": "nectar", "ipa": "", "pos": "명사", "ko": "(꽃의) 꿀, 화밀", "ex": "Bees get nectar from flowers.", "tip": "", "audio": "alist/rd-42-u08-10-w.mp3", "exAudio": "alist/rd-42-u08-10-e.mp3" },
-        { "en": "turn into", "say": "turn into honey", "ipa": "", "pos": "표현", "ko": "~으로 변하다", "ex": "Nectar turns into honey.", "tip": "비슷한 말: become", "audio": "alist/rd-42-u08-11-w.mp3", "exAudio": "alist/rd-42-u08-11-e.mp3" }
+        { "en": "turn into", "say": "turn into", "ipa": "", "pos": "표현", "ko": "~으로 변하다", "ex": "Nectar turns into honey.", "tip": "비슷한 말: become", "audio": "alist/rd-42-u08-11-w.mp3", "exAudio": "alist/rd-42-u08-11-e.mp3" }
       ]
     },
     {
@@ -199,7 +199,7 @@
         { "en": "crescent", "ipa": "", "pos": "명사", "ko": "초승달 모양", "ex": "The moon looks like a crescent.", "tip": "", "audio": "alist/rd-42-u11-02-w.mp3", "exAudio": "alist/rd-42-u11-02-e.mp3" },
         { "en": "orbit", "ipa": "", "pos": "동사", "ko": "궤도를 돌다", "ex": "The moon orbits the Earth.", "tip": "", "audio": "alist/rd-42-u11-03-w.mp3", "exAudio": "alist/rd-42-u11-03-e.mp3" },
         { "en": "shine", "ipa": "", "pos": "동사", "ko": "비추다", "ex": "The moon shines at night.", "tip": "", "audio": "alist/rd-42-u11-04-w.mp3", "exAudio": "alist/rd-42-u11-04-e.mp3" },
-        { "en": "light up", "say": "light up the night sky", "ipa": "", "pos": "표현", "ko": "(빛으로) 환하게 만들다, 밝히다", "ex": "The moon lights up the night sky.", "tip": "", "audio": "alist/rd-42-u11-05-w.mp3", "exAudio": "alist/rd-42-u11-05-e.mp3" },
+        { "en": "light up", "say": "light up", "ipa": "", "pos": "표현", "ko": "(빛으로) 환하게 만들다, 밝히다", "ex": "The moon lights up the night sky.", "tip": "", "audio": "alist/rd-42-u11-05-w.mp3", "exAudio": "alist/rd-42-u11-05-e.mp3" },
         { "en": "change", "ipa": "", "pos": "동사", "ko": "변하다, 달라지다", "ex": "The moon's shape changes every night.", "tip": "", "audio": "alist/rd-42-u11-06-w.mp3", "exAudio": "alist/rd-42-u11-06-e.mp3" },
         { "en": "shape", "ipa": "", "pos": "명사", "ko": "모양", "ex": "The moon has a round shape.", "tip": "", "audio": "alist/rd-42-u11-07-w.mp3", "exAudio": "alist/rd-42-u11-07-e.mp3" },
         { "en": "actually", "ipa": "", "pos": "부사", "ko": "사실은, 실제로", "ex": "Actually, the moon is always round.", "tip": "", "audio": "alist/rd-42-u11-08-w.mp3", "exAudio": "alist/rd-42-u11-08-e.mp3" },

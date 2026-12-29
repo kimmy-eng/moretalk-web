@@ -81,7 +81,7 @@
     },
     {
      "en": "nine fifteen (=a quarter past nine)",
-     "say": "nine fifteen",
+     "say": "nine fifteen, a quarter past nine",
      "ipa": "",
      "pos": "표현",
      "ko": "9시 15분",
@@ -90,7 +90,7 @@
     },
     {
      "en": "nine thirty (=half past nine)",
-     "say": "nine thirty",
+     "say": "nine thirty, half past nine",
      "ipa": "",
      "pos": "표현",
      "ko": "9시 30분",
@@ -99,7 +99,7 @@
     },
     {
      "en": "nine forty-five (=a quarter to ten)",
-     "say": "nine forty-five",
+     "say": "nine forty-five, a quarter to ten",
      "ipa": "",
      "pos": "표현",
      "ko": "9시 45분",
@@ -108,7 +108,7 @@
     },
     {
      "en": "nine fifty-five (=five to ten)",
-     "say": "nine fifty-five",
+     "say": "nine fifty-five, five to ten",
      "ipa": "",
      "pos": "표현",
      "ko": "9시 55분",

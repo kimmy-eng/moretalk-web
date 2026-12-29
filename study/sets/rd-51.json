@@ -22,12 +22,12 @@
         { "en": "gill", "ipa": "", "pos": "명사", "ko": "아가미", "ex": "Fish breathe with gills.", "tip": "", "audio": "alist/rd-51-u01-05-w.mp3", "exAudio": "alist/rd-51-u01-05-e.mp3" },
         { "en": "lung", "ipa": "", "pos": "명사", "ko": "폐", "ex": "Frogs use lungs to breathe.", "tip": "", "audio": "alist/rd-51-u01-06-w.mp3", "exAudio": "alist/rd-51-u01-06-e.mp3" },
         { "en": "mammal", "ipa": "", "pos": "명사", "ko": "포유류", "ex": "A dog is a mammal.", "tip": "", "audio": "alist/rd-51-u01-07-w.mp3", "exAudio": "alist/rd-51-u01-07-e.mp3" },
-        { "en": "give birth to", "say": "give birth to babies", "ipa": "", "pos": "표현", "ko": "~을 낳다", "ex": "Mammals give birth to babies.", "tip": "", "audio": "alist/rd-51-u01-08-w.mp3", "exAudio": "alist/rd-51-u01-08-e.mp3" },
-        { "en": "live", "say": "live young", "ipa": "", "pos": "형용사", "ko": "살아 있는", "ex": "Some snakes give birth to live young.", "tip": "반대말: dead", "audio": "alist/rd-51-u01-09-w.mp3", "exAudio": "alist/rd-51-u01-09-e.mp3" },
+        { "en": "give birth to", "say": "give birth to", "ipa": "", "pos": "표현", "ko": "~을 낳다", "ex": "Mammals give birth to babies.", "tip": "", "audio": "alist/rd-51-u01-08-w.mp3", "exAudio": "alist/rd-51-u01-08-e.mp3" },
+        { "en": "live", "say": "live", "ipa": "", "pos": "형용사", "ko": "살아 있는", "ex": "Some snakes give birth to live young.", "tip": "반대말: dead", "audio": "alist/rd-51-u01-09-w.mp3", "exAudio": "alist/rd-51-u01-09-e.mp3" },
         { "en": "lay", "ipa": "", "pos": "동사", "ko": "(알을) 낳다", "ex": "Birds lay eggs.", "tip": "", "audio": "alist/rd-51-u01-10-w.mp3", "exAudio": "alist/rd-51-u01-10-e.mp3" },
         { "en": "hatch", "ipa": "", "pos": "동사", "ko": "부화하다", "ex": "The eggs hatch in the nest.", "tip": "", "audio": "alist/rd-51-u01-11-w.mp3", "exAudio": "alist/rd-51-u01-11-e.mp3" },
         { "en": "breathe", "ipa": "", "pos": "동사", "ko": "숨을 쉬다", "ex": "Whales breathe air.", "tip": "", "audio": "alist/rd-51-u01-12-w.mp3", "exAudio": "alist/rd-51-u01-12-e.mp3" },
-        { "en": "be covered with", "say": "be covered with scales", "ipa": "", "pos": "표현", "ko": "~으로 덮여 있다", "ex": "Fish are covered with scales.", "tip": "", "audio": "alist/rd-51-u01-13-w.mp3", "exAudio": "alist/rd-51-u01-13-e.mp3" }
+        { "en": "be covered with", "say": "be covered with", "ipa": "", "pos": "표현", "ko": "~으로 덮여 있다", "ex": "Fish are covered with scales.", "tip": "", "audio": "alist/rd-51-u01-13-w.mp3", "exAudio": "alist/rd-51-u01-13-e.mp3" }
       ]
     },
     {
@@ -36,8 +36,8 @@
       "note": "핵심 단어",
       "items": [
         { "en": "stage", "ipa": "", "pos": "명사", "ko": "단계, 시기", "ex": "A butterfly has four stages.", "tip": "", "audio": "alist/rd-51-u02-01-w.mp3", "exAudio": "alist/rd-51-u02-01-e.mp3" },
-        { "en": "caterpillar (= larva)", "say": "caterpillar", "ipa": "", "pos": "명사", "ko": "애벌레, 유충", "ex": "A caterpillar eats leaves.", "tip": "", "audio": "alist/rd-51-u02-02-w.mp3", "exAudio": "alist/rd-51-u02-02-e.mp3" },
-        { "en": "chrysalis (= pupa)", "say": "chrysalis", "ipa": "", "pos": "명사", "ko": "번데기", "ex": "The caterpillar becomes a chrysalis.", "tip": "", "audio": "alist/rd-51-u02-03-w.mp3", "exAudio": "alist/rd-51-u02-03-e.mp3" },
+        { "en": "caterpillar (= larva)", "say": "caterpillar, larva", "ipa": "", "pos": "명사", "ko": "애벌레, 유충", "ex": "A caterpillar eats leaves.", "tip": "", "audio": "alist/rd-51-u02-02-w.mp3", "exAudio": "alist/rd-51-u02-02-e.mp3" },
+        { "en": "chrysalis (= pupa)", "say": "chrysalis, pupa", "ipa": "", "pos": "명사", "ko": "번데기", "ex": "The caterpillar becomes a chrysalis.", "tip": "", "audio": "alist/rd-51-u02-03-w.mp3", "exAudio": "alist/rd-51-u02-03-e.mp3" },
         { "en": "reach", "ipa": "", "pos": "동사", "ko": "~에 이르다, 도달하다", "ex": "It reaches the last stage.", "tip": "", "audio": "alist/rd-51-u02-04-w.mp3", "exAudio": "alist/rd-51-u02-04-e.mp3" },
         { "en": "hang", "ipa": "", "pos": "동사", "ko": "매달리다", "ex": "The chrysalis hangs from a leaf.", "tip": "", "audio": "alist/rd-51-u02-05-w.mp3", "exAudio": "alist/rd-51-u02-05-e.mp3" },
         { "en": "split", "ipa": "", "pos": "동사", "ko": "찢어지다, 나뉘다", "ex": "The case splits open.", "tip": "", "audio": "alist/rd-51-u02-06-w.mp3", "exAudio": "alist/rd-51-u02-06-e.mp3" },
@@ -61,13 +61,13 @@
         { "en": "horn", "ipa": "", "pos": "명사", "ko": "뿔", "ex": "The dinosaur has a horn on its head.", "tip": "", "audio": "alist/rd-51-u03-04-w.mp3", "exAudio": "alist/rd-51-u03-04-e.mp3" },
         { "en": "bill", "ipa": "", "pos": "명사", "ko": "부리", "ex": "It has a bill like a duck.", "tip": "", "audio": "alist/rd-51-u03-05-w.mp3", "exAudio": "alist/rd-51-u03-05-e.mp3" },
         { "en": "crest", "ipa": "", "pos": "명사", "ko": "볏", "ex": "The dinosaur has a crest on its head.", "tip": "", "audio": "alist/rd-51-u03-06-w.mp3", "exAudio": "alist/rd-51-u03-06-e.mp3" },
-        { "en": "look like", "say": "look like a big bird", "ipa": "", "pos": "표현", "ko": "~처럼 생기다(보이다)", "ex": "It looks like a big bird.", "tip": "", "audio": "alist/rd-51-u03-07-w.mp3", "exAudio": "alist/rd-51-u03-07-e.mp3" },
-        { "en": "one of + the 최상급 + 복수명사", "say": "one of the longest dinosaurs", "ipa": "", "pos": "표현", "ko": "가장 ~한 것들 중 하나", "ex": "It is one of the longest dinosaurs.", "tip": "one of + the + 최상급 + 복수 명사", "audio": "alist/rd-51-u03-08-w.mp3", "exAudio": "alist/rd-51-u03-08-e.mp3" },
-        { "en": "the longest", "say": "the longest dinosaur", "ipa": "", "pos": "표현", "ko": "가장 긴", "ex": "This is the longest dinosaur.", "tip": "", "audio": "alist/rd-51-u03-09-w.mp3", "exAudio": "alist/rd-51-u03-09-e.mp3" },
+        { "en": "look like", "say": "look like", "ipa": "", "pos": "표현", "ko": "~처럼 생기다(보이다)", "ex": "It looks like a big bird.", "tip": "", "audio": "alist/rd-51-u03-07-w.mp3", "exAudio": "alist/rd-51-u03-07-e.mp3" },
+        { "en": "one of + the 최상급 + 복수명사", "say": "one of the", "ipa": "", "pos": "표현", "ko": "가장 ~한 것들 중 하나", "ex": "It is one of the longest dinosaurs.", "tip": "one of + the + 최상급 + 복수 명사", "audio": "alist/rd-51-u03-08-w.mp3", "exAudio": "alist/rd-51-u03-08-e.mp3" },
+        { "en": "the longest", "say": "the longest", "ipa": "", "pos": "표현", "ko": "가장 긴", "ex": "This is the longest dinosaur.", "tip": "", "audio": "alist/rd-51-u03-09-w.mp3", "exAudio": "alist/rd-51-u03-09-e.mp3" },
         { "en": "frill", "ipa": "", "pos": "명사", "ko": "주름", "ex": "The dinosaur has a big frill.", "tip": "", "audio": "alist/rd-51-u03-10-w.mp3", "exAudio": "alist/rd-51-u03-10-e.mp3" },
         { "en": "flat", "ipa": "", "pos": "형용사", "ko": "납작한, 평평한", "ex": "The plate is flat.", "tip": "", "audio": "alist/rd-51-u03-11-w.mp3", "exAudio": "alist/rd-51-u03-11-e.mp3" },
         { "en": "bony plate", "ipa": "", "pos": "표현", "ko": "골판", "ex": "It has bony plates on its back.", "tip": "", "audio": "alist/rd-51-u03-12-w.mp3", "exAudio": "alist/rd-51-u03-12-e.mp3" },
-        { "en": "be made of", "say": "be made of bone", "ipa": "", "pos": "표현", "ko": "~으로 되어 있다", "ex": "The plates are made of bone.", "tip": "", "audio": "alist/rd-51-u03-13-w.mp3", "exAudio": "alist/rd-51-u03-13-e.mp3" }
+        { "en": "be made of", "say": "be made of", "ipa": "", "pos": "표현", "ko": "~으로 되어 있다", "ex": "The plates are made of bone.", "tip": "", "audio": "alist/rd-51-u03-13-w.mp3", "exAudio": "alist/rd-51-u03-13-e.mp3" }
       ]
     },
     {
@@ -82,11 +82,11 @@
         { "en": "bury", "ipa": "", "pos": "동사", "ko": "(땅에) 묻다", "ex": "The bones are buried in the ground.", "tip": "", "audio": "alist/rd-51-u04-05-w.mp3", "exAudio": "alist/rd-51-u04-05-e.mp3" },
         { "en": "clue", "ipa": "", "pos": "명사", "ko": "단서, 실마리", "ex": "A fossil is a clue about the past.", "tip": "", "audio": "alist/rd-51-u04-06-w.mp3", "exAudio": "alist/rd-51-u04-06-e.mp3" },
         { "en": "completely", "ipa": "", "pos": "부사", "ko": "완전히", "ex": "The bones are completely covered.", "tip": "", "audio": "alist/rd-51-u04-07-w.mp3", "exAudio": "alist/rd-51-u04-07-e.mp3" },
-        { "en": "turn into", "say": "turn into fossils", "ipa": "", "pos": "표현", "ko": "~(으)로 변하다, ~이 되다", "ex": "The bones turn into fossils.", "tip": "", "audio": "alist/rd-51-u04-08-w.mp3", "exAudio": "alist/rd-51-u04-08-e.mp3" },
+        { "en": "turn into", "say": "turn into", "ipa": "", "pos": "표현", "ko": "~(으)로 변하다, ~이 되다", "ex": "The bones turn into fossils.", "tip": "", "audio": "alist/rd-51-u04-08-w.mp3", "exAudio": "alist/rd-51-u04-08-e.mp3" },
         { "en": "footprint", "ipa": "", "pos": "명사", "ko": "발자국", "ex": "We find a big footprint.", "tip": "", "audio": "alist/rd-51-u04-09-w.mp3", "exAudio": "alist/rd-51-u04-09-e.mp3" },
-        { "en": "search for", "say": "search for fossils", "ipa": "", "pos": "표현", "ko": "~을/를 찾다", "ex": "We search for fossils.", "tip": "", "audio": "alist/rd-51-u04-10-w.mp3", "exAudio": "alist/rd-51-u04-10-e.mp3" },
+        { "en": "search for", "say": "search for", "ipa": "", "pos": "표현", "ko": "~을/를 찾다", "ex": "We search for fossils.", "tip": "", "audio": "alist/rd-51-u04-10-w.mp3", "exAudio": "alist/rd-51-u04-10-e.mp3" },
         { "en": "piece", "ipa": "", "pos": "명사", "ko": "조각, 부분", "ex": "This is a piece of bone.", "tip": "a piece of ~", "audio": "alist/rd-51-u04-11-w.mp3", "exAudio": "alist/rd-51-u04-11-e.mp3" },
-        { "en": "put … together", "say": "put the bones together", "ipa": "", "pos": "표현", "ko": "…을 맞추다, 합치다", "ex": "We put the bones together.", "tip": "", "audio": "alist/rd-51-u04-12-w.mp3", "exAudio": "alist/rd-51-u04-12-e.mp3" },
+        { "en": "put … together", "say": "put together", "ipa": "", "pos": "표현", "ko": "…을 맞추다, 합치다", "ex": "We put the bones together.", "tip": "", "audio": "alist/rd-51-u04-12-w.mp3", "exAudio": "alist/rd-51-u04-12-e.mp3" },
         { "en": "tell", "ipa": "", "pos": "동사", "ko": "알려주다", "ex": "Fossils tell us about dinosaurs.", "tip": "", "audio": "alist/rd-51-u04-13-w.mp3", "exAudio": "alist/rd-51-u04-13-e.mp3" }
       ]
     },
@@ -106,8 +106,8 @@
         { "en": "smooth", "ipa": "", "pos": "형용사", "ko": "매끈한, 매끄러운", "ex": "The ride is very smooth.", "tip": "반대말: rough", "audio": "alist/rd-51-u05-09-w.mp3", "exAudio": "alist/rd-51-u05-09-e.mp3" },
         { "en": "turn", "ipa": "", "pos": "동사", "ko": "돌다, 돌리다", "ex": "The wheels turn fast.", "tip": "", "audio": "alist/rd-51-u05-10-w.mp3", "exAudio": "alist/rd-51-u05-10-e.mp3" },
         { "en": "engine", "ipa": "", "pos": "명사", "ko": "엔진", "ex": "The engine makes the train go.", "tip": "", "audio": "alist/rd-51-u05-11-w.mp3", "exAudio": "alist/rd-51-u05-11-e.mp3" },
-        { "en": "more than", "say": "more than 300 kilometers", "ipa": "", "pos": "표현", "ko": "~ 이상, ~보다 많이", "ex": "It goes more than 300 kilometers per hour.", "tip": "", "audio": "alist/rd-51-u05-12-w.mp3", "exAudio": "alist/rd-51-u05-12-e.mp3" },
-        { "en": "per", "say": "per hour", "ipa": "", "pos": "전치사", "ko": "~마다, 당", "ex": "It runs at 300 kilometers per hour.", "tip": "", "audio": "alist/rd-51-u05-13-w.mp3", "exAudio": "alist/rd-51-u05-13-e.mp3" }
+        { "en": "more than", "say": "more than", "ipa": "", "pos": "표현", "ko": "~ 이상, ~보다 많이", "ex": "It goes more than 300 kilometers per hour.", "tip": "", "audio": "alist/rd-51-u05-12-w.mp3", "exAudio": "alist/rd-51-u05-12-e.mp3" },
+        { "en": "per", "say": "per", "ipa": "", "pos": "전치사", "ko": "~마다, 당", "ex": "It runs at 300 kilometers per hour.", "tip": "", "audio": "alist/rd-51-u05-13-w.mp3", "exAudio": "alist/rd-51-u05-13-e.mp3" }
       ]
     },
     {
@@ -121,8 +121,8 @@
         { "en": "push", "ipa": "", "pos": "동사", "ko": "밀다", "ex": "People push the bike with their feet.", "tip": "", "audio": "alist/rd-51-u06-04-w.mp3", "exAudio": "alist/rd-51-u06-04-e.mp3" },
         { "en": "get hurt", "say": "get hurt", "ipa": "", "pos": "표현", "ko": "다치다", "ex": "People can get hurt on it.", "tip": "", "audio": "alist/rd-51-u06-05-w.mp3", "exAudio": "alist/rd-51-u06-05-e.mp3" },
         { "en": "connect", "ipa": "", "pos": "동사", "ko": "연결하다", "ex": "The pedals connect to the wheels.", "tip": "", "audio": "alist/rd-51-u06-06-w.mp3", "exAudio": "alist/rd-51-u06-06-e.mp3" },
-        { "en": "have changed", "say": "have changed a lot", "ipa": "", "pos": "표현", "ko": "(과거→현재) 변화해 왔다", "ex": "Bikes have changed a lot.", "tip": "현재완료: 계속 이어져 온 변화", "audio": "alist/rd-51-u06-07-w.mp3", "exAudio": "alist/rd-51-u06-07-e.mp3" },
-        { "en": "past", "say": "bikes of the past", "ipa": "", "pos": "형용사", "ko": "지난", "ex": "Let's look at bikes of the past.", "tip": "", "audio": "alist/rd-51-u06-08-w.mp3", "exAudio": "alist/rd-51-u06-08-e.mp3" },
+        { "en": "have changed", "say": "have changed", "ipa": "", "pos": "표현", "ko": "(과거→현재) 변화해 왔다", "ex": "Bikes have changed a lot.", "tip": "현재완료: 계속 이어져 온 변화", "audio": "alist/rd-51-u06-07-w.mp3", "exAudio": "alist/rd-51-u06-07-e.mp3" },
+        { "en": "past", "say": "past", "ipa": "", "pos": "형용사", "ko": "지난", "ex": "Let's look at bikes of the past.", "tip": "", "audio": "alist/rd-51-u06-08-w.mp3", "exAudio": "alist/rd-51-u06-08-e.mp3" },
         { "en": "inventor", "ipa": "", "pos": "명사", "ko": "발명가", "ex": "The inventor made a new bike.", "tip": "", "audio": "alist/rd-51-u06-09-w.mp3", "exAudio": "alist/rd-51-u06-09-e.mp3" },
         { "en": "pedal", "ipa": "", "pos": "명사", "ko": "페달", "ex": "The bike has two pedals.", "tip": "", "audio": "alist/rd-51-u06-10-w.mp3", "exAudio": "alist/rd-51-u06-10-e.mp3" },
         { "en": "safety", "ipa": "", "pos": "명사", "ko": "안전", "ex": "The new bike is about safety.", "tip": "", "audio": "alist/rd-51-u06-11-w.mp3", "exAudio": "alist/rd-51-u06-11-e.mp3" },
@@ -158,16 +158,16 @@
         { "en": "trunk", "ipa": "", "pos": "명사", "ko": "(코끼리의) 코, 나무 몸통", "ex": "An elephant has a long trunk.", "tip": "", "audio": "alist/rd-51-u08-01-w.mp3", "exAudio": "alist/rd-51-u08-01-e.mp3" },
         { "en": "greet", "ipa": "", "pos": "동사", "ko": "인사하다, 환영하다", "ex": "Elephants greet each other.", "tip": "", "audio": "alist/rd-51-u08-02-w.mp3", "exAudio": "alist/rd-51-u08-02-e.mp3" },
         { "en": "communicate", "ipa": "", "pos": "동사", "ko": "의사소통하다", "ex": "Elephants communicate with their trunks.", "tip": "", "audio": "alist/rd-51-u08-03-w.mp3", "exAudio": "alist/rd-51-u08-03-e.mp3" },
-        { "en": "call out", "say": "call out loudly", "ipa": "", "pos": "표현", "ko": "소리지르다, 외치다", "ex": "The elephant calls out loudly.", "tip": "", "audio": "alist/rd-51-u08-04-w.mp3", "exAudio": "alist/rd-51-u08-04-e.mp3" },
+        { "en": "call out", "say": "call out", "ipa": "", "pos": "표현", "ko": "소리지르다, 외치다", "ex": "The elephant calls out loudly.", "tip": "", "audio": "alist/rd-51-u08-04-w.mp3", "exAudio": "alist/rd-51-u08-04-e.mp3" },
         { "en": "express", "ipa": "", "pos": "동사", "ko": "표현하다", "ex": "Elephants express their feelings.", "tip": "", "audio": "alist/rd-51-u08-05-w.mp3", "exAudio": "alist/rd-51-u08-05-e.mp3" },
         { "en": "scared", "ipa": "", "pos": "형용사", "ko": "무서워하는, 겁먹은", "ex": "The baby elephant is scared.", "tip": "비슷한 말: afraid", "audio": "alist/rd-51-u08-06-w.mp3", "exAudio": "alist/rd-51-u08-06-e.mp3" },
         { "en": "twist", "ipa": "", "pos": "동사", "ko": "꼬다, 비틀다", "ex": "It can twist its trunk.", "tip": "", "audio": "alist/rd-51-u08-07-w.mp3", "exAudio": "alist/rd-51-u08-07-e.mp3" },
-        { "en": "like", "say": "like a hand", "ipa": "", "pos": "전치사", "ko": "~처럼, ~와 같이", "ex": "It uses its trunk like a hand.", "tip": "", "audio": "alist/rd-51-u08-08-w.mp3", "exAudio": "alist/rd-51-u08-08-e.mp3" },
-        { "en": "instead of", "say": "instead of hands", "ipa": "", "pos": "표현", "ko": "~ 대신에", "ex": "It uses the trunk instead of hands.", "tip": "", "audio": "alist/rd-51-u08-09-w.mp3", "exAudio": "alist/rd-51-u08-09-e.mp3" },
+        { "en": "like", "say": "like", "ipa": "", "pos": "전치사", "ko": "~처럼, ~와 같이", "ex": "It uses its trunk like a hand.", "tip": "", "audio": "alist/rd-51-u08-08-w.mp3", "exAudio": "alist/rd-51-u08-08-e.mp3" },
+        { "en": "instead of", "say": "instead of", "ipa": "", "pos": "표현", "ko": "~ 대신에", "ex": "It uses the trunk instead of hands.", "tip": "", "audio": "alist/rd-51-u08-09-w.mp3", "exAudio": "alist/rd-51-u08-09-e.mp3" },
         { "en": "important", "ipa": "", "pos": "형용사", "ko": "중요한", "ex": "The trunk is very important.", "tip": "", "audio": "alist/rd-51-u08-10-w.mp3", "exAudio": "alist/rd-51-u08-10-e.mp3" },
         { "en": "sense", "ipa": "", "pos": "동사", "ko": "감지하다, 느끼다", "ex": "Elephants sense water far away.", "tip": "", "audio": "alist/rd-51-u08-11-w.mp3", "exAudio": "alist/rd-51-u08-11-e.mp3" },
         { "en": "widen", "ipa": "", "pos": "동사", "ko": "넓히다, 키우다", "ex": "They widen their ears.", "tip": "", "audio": "alist/rd-51-u08-12-w.mp3", "exAudio": "alist/rd-51-u08-12-e.mp3" },
-        { "en": "so ~ that …", "say": "so strong that it can lift a tree", "ipa": "", "pos": "표현", "ko": "너무 ~해서 ...하다", "ex": "The trunk is so strong that it can lift a tree.", "tip": "so + 형용사 + that + 주어 + 동사", "audio": "alist/rd-51-u08-13-w.mp3", "exAudio": "alist/rd-51-u08-13-e.mp3" }
+        { "en": "so ~ that …", "say": "so that", "ipa": "", "pos": "표현", "ko": "너무 ~해서 ...하다", "ex": "The trunk is so strong that it can lift a tree.", "tip": "so + 형용사 + that + 주어 + 동사", "audio": "alist/rd-51-u08-13-w.mp3", "exAudio": "alist/rd-51-u08-13-e.mp3" }
       ]
     },
     {
@@ -177,17 +177,17 @@
       "items": [
         { "en": "object", "ipa": "", "pos": "명사", "ko": "사물, 물체", "ex": "Light bounces off the object.", "tip": "", "audio": "alist/rd-51-u09-01-w.mp3", "exAudio": "alist/rd-51-u09-01-e.mp3" },
         { "en": "straight line", "ipa": "", "pos": "명사", "ko": "직선", "ex": "Light travels in a straight line.", "tip": "", "audio": "alist/rd-51-u09-02-w.mp3", "exAudio": "alist/rd-51-u09-02-e.mp3" },
-        { "en": "bounce off", "say": "bounce off the mirror", "ipa": "", "pos": "표현", "ko": "튕기다, 튕겨 나가다", "ex": "The light bounces off the mirror.", "tip": "", "audio": "alist/rd-51-u09-03-w.mp3", "exAudio": "alist/rd-51-u09-03-e.mp3" },
+        { "en": "bounce off", "say": "bounce off", "ipa": "", "pos": "표현", "ko": "튕기다, 튕겨 나가다", "ex": "The light bounces off the mirror.", "tip": "", "audio": "alist/rd-51-u09-03-w.mp3", "exAudio": "alist/rd-51-u09-03-e.mp3" },
         { "en": "clear", "ipa": "", "pos": "형용사", "ko": "투명한, 깨끗한", "ex": "The glass is clear.", "tip": "", "audio": "alist/rd-51-u09-04-w.mp3", "exAudio": "alist/rd-51-u09-04-e.mp3" },
         { "en": "regular", "ipa": "", "pos": "형용사", "ko": "일반적인, 규칙적인", "ex": "A regular mirror is smooth.", "tip": "", "audio": "alist/rd-51-u09-05-w.mp3", "exAudio": "alist/rd-51-u09-05-e.mp3" },
         { "en": "block", "ipa": "", "pos": "동사", "ko": "막다, 차단하다", "ex": "The wall blocks the light.", "tip": "", "audio": "alist/rd-51-u09-06-w.mp3", "exAudio": "alist/rd-51-u09-06-e.mp3" },
-        { "en": "a kind of", "say": "a kind of energy", "ipa": "", "pos": "표현", "ko": "일종의", "ex": "Light is a kind of energy.", "tip": "", "audio": "alist/rd-51-u09-07-w.mp3", "exAudio": "alist/rd-51-u09-07-e.mp3" },
+        { "en": "a kind of", "say": "a kind of", "ipa": "", "pos": "표현", "ko": "일종의", "ex": "Light is a kind of energy.", "tip": "", "audio": "alist/rd-51-u09-07-w.mp3", "exAudio": "alist/rd-51-u09-07-e.mp3" },
         { "en": "energy", "ipa": "", "pos": "명사", "ko": "에너지, 힘", "ex": "Light is a kind of energy.", "tip": "", "audio": "alist/rd-51-u09-08-w.mp3", "exAudio": "alist/rd-51-u09-08-e.mp3" },
         { "en": "let", "ipa": "", "pos": "동사", "ko": "~하게 해 주다", "ex": "Clear glass lets light go through.", "tip": "let + 목적어 + 동사원형", "audio": "alist/rd-51-u09-09-w.mp3", "exAudio": "alist/rd-51-u09-09-e.mp3" },
-        { "en": "go into", "say": "go into your eyes", "ipa": "", "pos": "표현", "ko": "~에 들어가다", "ex": "The light goes into your eyes.", "tip": "", "audio": "alist/rd-51-u09-10-w.mp3", "exAudio": "alist/rd-51-u09-10-e.mp3" },
-        { "en": "pass through", "say": "pass through glass", "ipa": "", "pos": "표현", "ko": "~을 통과하다, 관통하다", "ex": "Light passes through glass.", "tip": "", "audio": "alist/rd-51-u09-11-w.mp3", "exAudio": "alist/rd-51-u09-11-e.mp3" },
+        { "en": "go into", "say": "go into", "ipa": "", "pos": "표현", "ko": "~에 들어가다", "ex": "The light goes into your eyes.", "tip": "", "audio": "alist/rd-51-u09-10-w.mp3", "exAudio": "alist/rd-51-u09-10-e.mp3" },
+        { "en": "pass through", "say": "pass through", "ipa": "", "pos": "표현", "ko": "~을 통과하다, 관통하다", "ex": "Light passes through glass.", "tip": "", "audio": "alist/rd-51-u09-11-w.mp3", "exAudio": "alist/rd-51-u09-11-e.mp3" },
         { "en": "shadow", "ipa": "", "pos": "명사", "ko": "그림자, 그늘", "ex": "The tree makes a shadow.", "tip": "", "audio": "alist/rd-51-u09-12-w.mp3", "exAudio": "alist/rd-51-u09-12-e.mp3" },
-        { "en": "allow A to B", "say": "allow light to pass through", "ipa": "", "pos": "표현", "ko": "A가 B하게 하다", "ex": "The glass allows light to pass through.", "tip": "allow + 목적어 + to + 동사원형", "audio": "alist/rd-51-u09-13-w.mp3", "exAudio": "alist/rd-51-u09-13-e.mp3" }
+        { "en": "allow A to B", "say": "allow A to B", "ipa": "", "pos": "표현", "ko": "A가 B하게 하다", "ex": "The glass allows light to pass through.", "tip": "allow + 목적어 + to + 동사원형", "audio": "alist/rd-51-u09-13-w.mp3", "exAudio": "alist/rd-51-u09-13-e.mp3" }
       ]
     },
     {
@@ -202,12 +202,12 @@
         { "en": "protect", "ipa": "", "pos": "동사", "ko": "보호하다", "ex": "Sunglasses protect your eyes.", "tip": "", "audio": "alist/rd-51-u10-05-w.mp3", "exAudio": "alist/rd-51-u10-05-e.mp3" },
         { "en": "become popular", "say": "become popular", "ipa": "", "pos": "표현", "ko": "인기를 얻게 되다", "ex": "They become popular.", "tip": "", "audio": "alist/rd-51-u10-06-w.mp3", "exAudio": "alist/rd-51-u10-06-e.mp3" },
         { "en": "lens", "ipa": "", "pos": "명사", "ko": "렌즈", "ex": "The lens is dark.", "tip": "", "audio": "alist/rd-51-u10-07-w.mp3", "exAudio": "alist/rd-51-u10-07-e.mp3" },
-        { "en": "look", "say": "look cool", "ipa": "", "pos": "동사", "ko": "~해 보이다", "ex": "You look cool in them.", "tip": "look + 형용사", "audio": "alist/rd-51-u10-08-w.mp3", "exAudio": "alist/rd-51-u10-08-e.mp3" },
+        { "en": "look", "say": "look", "ipa": "", "pos": "동사", "ko": "~해 보이다", "ex": "You look cool in them.", "tip": "look + 형용사", "audio": "alist/rd-51-u10-08-w.mp3", "exAudio": "alist/rd-51-u10-08-e.mp3" },
         { "en": "set", "ipa": "", "pos": "명사", "ko": "세트, 촬영장", "ex": "The glasses are used on the set.", "tip": "", "audio": "alist/rd-51-u10-09-w.mp3", "exAudio": "alist/rd-51-u10-09-e.mp3" },
         { "en": "be over", "say": "be over", "ipa": "", "pos": "표현", "ko": "끝나다", "ex": "The filming is over.", "tip": "", "audio": "alist/rd-51-u10-10-w.mp3", "exAudio": "alist/rd-51-u10-10-e.mp3" },
         { "en": "since then", "say": "since then", "ipa": "", "pos": "표현", "ko": "그때부터, 그 이후에", "ex": "Since then, many people wear them.", "tip": "", "audio": "alist/rd-51-u10-11-w.mp3", "exAudio": "alist/rd-51-u10-11-e.mp3" },
         { "en": "hit", "ipa": "", "pos": "명사", "ko": "히트, 인기", "ex": "The movie is a big hit.", "tip": "", "audio": "alist/rd-51-u10-12-w.mp3", "exAudio": "alist/rd-51-u10-12-e.mp3" },
-        { "en": "used to", "say": "used to wear", "ipa": "", "pos": "표현", "ko": "~하곤 했다", "ex": "People used to wear small glasses.", "tip": "used to + 동사원형", "audio": "alist/rd-51-u10-13-w.mp3", "exAudio": "alist/rd-51-u10-13-e.mp3" }
+        { "en": "used to", "say": "used to", "ipa": "", "pos": "표현", "ko": "~하곤 했다", "ex": "People used to wear small glasses.", "tip": "used to + 동사원형", "audio": "alist/rd-51-u10-13-w.mp3", "exAudio": "alist/rd-51-u10-13-e.mp3" }
       ]
     },
     {
@@ -220,10 +220,10 @@
         { "en": "fried", "ipa": "", "pos": "형용사", "ko": "튀긴", "ex": "French fries are fried potatoes.", "tip": "", "audio": "alist/rd-51-u11-03-w.mp3", "exAudio": "alist/rd-51-u11-03-e.mp3" },
         { "en": "frozen", "ipa": "", "pos": "형용사", "ko": "얼린, 냉동의", "ex": "Frozen fries are easy to cook.", "tip": "", "audio": "alist/rd-51-u11-04-w.mp3", "exAudio": "alist/rd-51-u11-04-e.mp3" },
         { "en": "conquer", "ipa": "", "pos": "동사", "ko": "정복하다", "ex": "The Spanish conquered the land.", "tip": "", "audio": "alist/rd-51-u11-05-w.mp3", "exAudio": "alist/rd-51-u11-05-e.mp3" },
-        { "en": "take A to B", "say": "take the potato to Europe", "ipa": "", "pos": "표현", "ko": "A를 B로 가져가다", "ex": "They took the potato to Europe.", "tip": "", "audio": "alist/rd-51-u11-06-w.mp3", "exAudio": "alist/rd-51-u11-06-e.mp3" },
+        { "en": "take A to B", "say": "take A to B", "ipa": "", "pos": "표현", "ko": "A를 B로 가져가다", "ex": "They took the potato to Europe.", "tip": "", "audio": "alist/rd-51-u11-06-w.mp3", "exAudio": "alist/rd-51-u11-06-e.mp3" },
         { "en": "originally", "ipa": "", "pos": "부사", "ko": "원래", "ex": "The potato was originally from South America.", "tip": "", "audio": "alist/rd-51-u11-07-w.mp3", "exAudio": "alist/rd-51-u11-07-e.mp3" },
         { "en": "the Incas", "ipa": "", "pos": "표현", "ko": "잉카 족", "ex": "The Incas grew potatoes.", "tip": "", "audio": "alist/rd-51-u11-08-w.mp3", "exAudio": "alist/rd-51-u11-08-e.mp3" },
-        { "en": "the first", "say": "the first to grow potatoes", "ipa": "", "pos": "표현", "ko": "최초의 사람들", "ex": "The Incas were the first to grow potatoes.", "tip": "", "audio": "alist/rd-51-u11-09-w.mp3", "exAudio": "alist/rd-51-u11-09-e.mp3" },
+        { "en": "the first", "say": "the first", "ipa": "", "pos": "표현", "ko": "최초의 사람들", "ex": "The Incas were the first to grow potatoes.", "tip": "", "audio": "alist/rd-51-u11-09-w.mp3", "exAudio": "alist/rd-51-u11-09-e.mp3" },
         { "en": "grow", "ipa": "", "pos": "동사", "ko": "재배하다", "ex": "Farmers grow potatoes.", "tip": "", "audio": "alist/rd-51-u11-10-w.mp3", "exAudio": "alist/rd-51-u11-10-e.mp3" },
         { "en": "the Spanish", "ipa": "", "pos": "표현", "ko": "스페인 사람들", "ex": "The Spanish took it to Europe.", "tip": "", "audio": "alist/rd-51-u11-11-w.mp3", "exAudio": "alist/rd-51-u11-11-e.mp3" },
         { "en": "empire", "ipa": "", "pos": "명사", "ko": "제국", "ex": "The Inca empire was big.", "tip": "", "audio": "alist/rd-51-u11-12-w.mp3", "exAudio": "alist/rd-51-u11-12-e.mp3" },
@@ -242,9 +242,9 @@
         { "en": "microwave", "ipa": "", "pos": "명사", "ko": "전자레인지", "ex": "We make popcorn in the microwave.", "tip": "", "audio": "alist/rd-51-u12-05-w.mp3", "exAudio": "alist/rd-51-u12-05-e.mp3" },
         { "en": "spread", "ipa": "", "pos": "동사", "ko": "퍼지다, 확산되다", "ex": "Popcorn spread around the world.", "tip": "", "audio": "alist/rd-51-u12-06-w.mp3", "exAudio": "alist/rd-51-u12-06-e.mp3" },
         { "en": "flavor", "ipa": "", "pos": "명사", "ko": "맛, 풍미", "ex": "Sweet flavor is popular.", "tip": "", "audio": "alist/rd-51-u12-07-w.mp3", "exAudio": "alist/rd-51-u12-07-e.mp3" },
-        { "en": "among", "say": "among children", "ipa": "", "pos": "전치사", "ko": "~ 가운데, 중에서", "ex": "It is popular among children.", "tip": "", "audio": "alist/rd-51-u12-08-w.mp3", "exAudio": "alist/rd-51-u12-08-e.mp3" },
+        { "en": "among", "say": "among", "ipa": "", "pos": "전치사", "ko": "~ 가운데, 중에서", "ex": "It is popular among children.", "tip": "", "audio": "alist/rd-51-u12-08-w.mp3", "exAudio": "alist/rd-51-u12-08-e.mp3" },
         { "en": "commonly", "ipa": "", "pos": "부사", "ko": "흔히, 보통", "ex": "Popcorn is commonly eaten at movies.", "tip": "", "audio": "alist/rd-51-u12-09-w.mp3", "exAudio": "alist/rd-51-u12-09-e.mp3" },
-        { "en": "throughout", "say": "throughout the world", "ipa": "", "pos": "전치사", "ko": "전역에서, 도처에", "ex": "Popcorn is eaten throughout the world.", "tip": "", "audio": "alist/rd-51-u12-10-w.mp3", "exAudio": "alist/rd-51-u12-10-e.mp3" },
+        { "en": "throughout", "say": "throughout", "ipa": "", "pos": "전치사", "ko": "전역에서, 도처에", "ex": "Popcorn is eaten throughout the world.", "tip": "", "audio": "alist/rd-51-u12-10-w.mp3", "exAudio": "alist/rd-51-u12-10-e.mp3" },
         { "en": "machine", "ipa": "", "pos": "명사", "ko": "기계", "ex": "The popcorn machine is loud.", "tip": "", "audio": "alist/rd-51-u12-11-w.mp3", "exAudio": "alist/rd-51-u12-11-e.mp3" },
         { "en": "invent", "ipa": "", "pos": "동사", "ko": "발명하다", "ex": "He invented the popcorn machine.", "tip": "", "audio": "alist/rd-51-u12-12-w.mp3", "exAudio": "alist/rd-51-u12-12-e.mp3" },
         { "en": "even", "ipa": "", "pos": "부사", "ko": "훨씬", "ex": "The popcorn is even better with butter.", "tip": "", "audio": "alist/rd-51-u12-13-w.mp3", "exAudio": "alist/rd-51-u12-13-e.mp3" }

@@ -36,7 +36,7 @@
         { "en": "hungry", "ipa": "", "pos": "형용사", "ko": "배고픈", "ex": "I am hungry.", "tip": "반대말: full", "audio": "alist/rd-13-u02-04-w.mp3", "exAudio": "alist/rd-13-u02-04-e.mp3" },
         { "en": "sleepy", "ipa": "", "pos": "형용사", "ko": "졸리는", "ex": "The cat is sleepy.", "tip": "", "audio": "alist/rd-13-u02-05-w.mp3", "exAudio": "alist/rd-13-u02-05-e.mp3" },
         { "en": "face", "ipa": "", "pos": "명사", "ko": "얼굴", "ex": "Make a happy face.", "tip": "", "audio": "alist/rd-13-u02-06-w.mp3", "exAudio": "alist/rd-13-u02-06-e.mp3" },
-        { "en": "look", "say": "look happy", "ipa": "", "pos": "동사", "ko": "~해 보이다", "ex": "You look happy.", "tip": "look + 형용사", "audio": "alist/rd-13-u02-07-w.mp3", "exAudio": "alist/rd-13-u02-07-e.mp3" },
+        { "en": "look", "say": "look", "ipa": "", "pos": "동사", "ko": "~해 보이다", "ex": "You look happy.", "tip": "look + 형용사", "audio": "alist/rd-13-u02-07-w.mp3", "exAudio": "alist/rd-13-u02-07-e.mp3" },
         { "en": "woof", "ipa": "", "pos": "감탄사", "ko": "멍멍", "ex": "Woof! Woof! says the dog.", "tip": "", "audio": "alist/rd-13-u02-08-w.mp3", "exAudio": "alist/rd-13-u02-08-e.mp3" }
       ]
     },
@@ -142,7 +142,7 @@
         { "en": "season", "ipa": "", "pos": "명사", "ko": "계절", "ex": "There are four seasons.", "tip": "", "audio": "alist/rd-13-u09-05-w.mp3", "exAudio": "alist/rd-13-u09-05-e.mp3" },
         { "en": "leaf", "ipa": "", "pos": "명사", "ko": "나뭇잎", "ex": "One leaf falls down.", "tip": "복수형: leaves", "audio": "alist/rd-13-u09-06-w.mp3", "exAudio": "alist/rd-13-u09-06-e.mp3" },
         { "en": "new", "ipa": "", "pos": "형용사", "ko": "새로운", "ex": "The tree has new leaves.", "tip": "반대말: old", "audio": "alist/rd-13-u09-07-w.mp3", "exAudio": "alist/rd-13-u09-07-e.mp3" },
-        { "en": "no", "say": "no leaves", "ipa": "", "pos": "형용사", "ko": "하나의 ~도 없는", "ex": "There are no leaves on the tree.", "tip": "no + 명사", "audio": "alist/rd-13-u09-08-w.mp3", "exAudio": "alist/rd-13-u09-08-e.mp3" }
+        { "en": "no", "say": "no", "ipa": "", "pos": "형용사", "ko": "하나의 ~도 없는", "ex": "There are no leaves on the tree.", "tip": "no + 명사", "audio": "alist/rd-13-u09-08-w.mp3", "exAudio": "alist/rd-13-u09-08-e.mp3" }
       ]
     },
     {

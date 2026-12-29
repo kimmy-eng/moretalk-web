@@ -19,7 +19,7 @@
         { "en": "sit", "ipa": "", "pos": "동사", "ko": "앉다", "ex": "Sit on the mat.", "tip": "", "audio": "alist/rd-12-u01-02-w.mp3", "exAudio": "alist/rd-12-u01-02-e.mp3" },
         { "en": "stand up", "say": "stand up", "ipa": "", "pos": "표현", "ko": "일어서다", "ex": "Please stand up.", "tip": "반대말: sit down", "audio": "alist/rd-12-u01-03-w.mp3", "exAudio": "alist/rd-12-u01-03-e.mp3" },
         { "en": "roll", "ipa": "", "pos": "동사", "ko": "구르다", "ex": "The dog can roll over.", "tip": "", "audio": "alist/rd-12-u01-04-w.mp3", "exAudio": "alist/rd-12-u01-04-e.mp3" },
-        { "en": "shake", "say": "shake hands", "ipa": "", "pos": "동사", "ko": "흔들다", "ex": "Shake hands with the dog.", "tip": "", "audio": "alist/rd-12-u01-05-w.mp3", "exAudio": "alist/rd-12-u01-05-e.mp3" },
+        { "en": "shake", "say": "shake", "ipa": "", "pos": "동사", "ko": "흔들다", "ex": "Shake hands with the dog.", "tip": "", "audio": "alist/rd-12-u01-05-w.mp3", "exAudio": "alist/rd-12-u01-05-e.mp3" },
         { "en": "hug", "ipa": "", "pos": "동사", "ko": "껴안다", "ex": "I hug my dog.", "tip": "", "audio": "alist/rd-12-u01-06-w.mp3", "exAudio": "alist/rd-12-u01-06-e.mp3" },
         { "en": "jump", "ipa": "", "pos": "동사", "ko": "뛰어오르다", "ex": "The dog can jump high.", "tip": "", "audio": "alist/rd-12-u01-07-w.mp3", "exAudio": "alist/rd-12-u01-07-e.mp3" },
         { "en": "good job", "ipa": "", "pos": "표현", "ko": "잘했어", "ex": "Good job, Max!", "tip": "칭찬할 때 쓰는 말", "audio": "alist/rd-12-u01-08-w.mp3", "exAudio": "alist/rd-12-u01-08-e.mp3" }
@@ -30,8 +30,8 @@
       "name": "어디에 있을까?",
       "note": "핵심 단어",
       "items": [
-        { "en": "in", "say": "in the box", "ipa": "", "pos": "전치사", "ko": "~ 안에", "ex": "The cat is in the box.", "tip": "반대말: out", "audio": "alist/rd-12-u02-01-w.mp3", "exAudio": "alist/rd-12-u02-01-e.mp3" },
-        { "en": "on", "say": "on the desk", "ipa": "", "pos": "전치사", "ko": "~ 위에", "ex": "The book is on the desk.", "tip": "", "audio": "alist/rd-12-u02-02-w.mp3", "exAudio": "alist/rd-12-u02-02-e.mp3" },
+        { "en": "in", "say": "in", "ipa": "", "pos": "전치사", "ko": "~ 안에", "ex": "The cat is in the box.", "tip": "반대말: out", "audio": "alist/rd-12-u02-01-w.mp3", "exAudio": "alist/rd-12-u02-01-e.mp3" },
+        { "en": "on", "say": "on", "ipa": "", "pos": "전치사", "ko": "~ 위에", "ex": "The book is on the desk.", "tip": "", "audio": "alist/rd-12-u02-02-w.mp3", "exAudio": "alist/rd-12-u02-02-e.mp3" },
         { "en": "mat", "ipa": "", "pos": "명사", "ko": "매트", "ex": "The dog sits on the mat.", "tip": "", "audio": "alist/rd-12-u02-03-w.mp3", "exAudio": "alist/rd-12-u02-03-e.mp3" },
         { "en": "bad", "ipa": "", "pos": "형용사", "ko": "나쁜", "ex": "The bad dog chewed my shoe.", "tip": "반대말: good", "audio": "alist/rd-12-u02-04-w.mp3", "exAudio": "alist/rd-12-u02-04-e.mp3" },
         { "en": "good", "ipa": "", "pos": "형용사", "ko": "착한, 좋은", "ex": "Jack is a good dog.", "tip": "반대말: bad", "audio": "alist/rd-12-u02-05-w.mp3", "exAudio": "alist/rd-12-u02-05-e.mp3" },
@@ -61,7 +61,7 @@
       "note": "핵심 단어",
       "items": [
         { "en": "eat", "ipa": "", "pos": "동사", "ko": "먹다", "ex": "I eat a cookie.", "tip": "", "audio": "alist/rd-12-u04-01-w.mp3", "exAudio": "alist/rd-12-u04-01-e.mp3" },
-        { "en": "brush", "say": "brush your teeth", "ipa": "", "pos": "동사", "ko": "닦다", "ex": "I brush my teeth every day.", "tip": "brush your teeth", "audio": "alist/rd-12-u04-02-w.mp3", "exAudio": "alist/rd-12-u04-02-e.mp3" },
+        { "en": "brush", "say": "brush", "ipa": "", "pos": "동사", "ko": "닦다", "ex": "I brush my teeth every day.", "tip": "brush your teeth", "audio": "alist/rd-12-u04-02-w.mp3", "exAudio": "alist/rd-12-u04-02-e.mp3" },
         { "en": "teeth", "ipa": "", "pos": "명사", "ko": "이, 치아", "ex": "My teeth are white and clean.", "tip": "tooth의 복수형", "audio": "alist/rd-12-u04-03-w.mp3", "exAudio": "alist/rd-12-u04-03-e.mp3" },
         { "en": "cookie", "ipa": "", "pos": "명사", "ko": "쿠키", "ex": "This cookie is sweet.", "tip": "", "audio": "alist/rd-12-u04-04-w.mp3", "exAudio": "alist/rd-12-u04-04-e.mp3" },
         { "en": "ice cream", "ipa": "", "pos": "명사", "ko": "아이스크림", "ex": "I eat ice cream in summer.", "tip": "", "audio": "alist/rd-12-u04-05-w.mp3", "exAudio": "alist/rd-12-u04-05-e.mp3" },
@@ -92,7 +92,7 @@
       "items": [
         { "en": "music", "ipa": "", "pos": "명사", "ko": "음악", "ex": "We listen to music in class.", "tip": "", "audio": "alist/rd-12-u06-01-w.mp3", "exAudio": "alist/rd-12-u06-01-e.mp3" },
         { "en": "art", "ipa": "", "pos": "명사", "ko": "미술", "ex": "Art is my favorite class.", "tip": "", "audio": "alist/rd-12-u06-02-w.mp3", "exAudio": "alist/rd-12-u06-02-e.mp3" },
-        { "en": "P.E.", "say": "P.E. class", "ipa": "", "pos": "명사", "ko": "체육", "ex": "We run in P.E. class.", "tip": "Physical Education의 줄임말", "audio": "alist/rd-12-u06-03-w.mp3", "exAudio": "alist/rd-12-u06-03-e.mp3" },
+        { "en": "P.E.", "say": "P.E.", "ipa": "", "pos": "명사", "ko": "체육", "ex": "We run in P.E. class.", "tip": "Physical Education의 줄임말", "audio": "alist/rd-12-u06-03-w.mp3", "exAudio": "alist/rd-12-u06-03-e.mp3" },
         { "en": "English", "ipa": "", "pos": "명사", "ko": "영어", "ex": "I speak English with my friend.", "tip": "", "audio": "alist/rd-12-u06-04-w.mp3", "exAudio": "alist/rd-12-u06-04-e.mp3" },
         { "en": "paint", "ipa": "", "pos": "동사", "ko": "(그림물감으로) 그리다", "ex": "We paint a big picture.", "tip": "", "audio": "alist/rd-12-u06-05-w.mp3", "exAudio": "alist/rd-12-u06-05-e.mp3" },
         { "en": "speak", "ipa": "", "pos": "동사", "ko": "말하다", "ex": "Please speak slowly.", "tip": "비슷한 말: talk", "audio": "alist/rd-12-u06-06-w.mp3", "exAudio": "alist/rd-12-u06-06-e.mp3" },
@@ -111,7 +111,7 @@
         { "en": "kickboard", "ipa": "", "pos": "명사", "ko": "킥보드", "ex": "I ride a kickboard at the park.", "tip": "", "audio": "alist/rd-12-u07-04-w.mp3", "exAudio": "alist/rd-12-u07-04-e.mp3" },
         { "en": "skateboard", "ipa": "", "pos": "명사", "ko": "스케이트보드", "ex": "He rides a skateboard.", "tip": "", "audio": "alist/rd-12-u07-05-w.mp3", "exAudio": "alist/rd-12-u07-05-e.mp3" },
         { "en": "watch out", "say": "watch out", "ipa": "", "pos": "표현", "ko": "조심하다", "ex": "Watch out for cars!", "tip": "비슷한 말: be careful", "audio": "alist/rd-12-u07-06-w.mp3", "exAudio": "alist/rd-12-u07-06-e.mp3" },
-        { "en": "look at", "say": "look at me", "ipa": "", "pos": "표현", "ko": "~을 보다", "ex": "Look at the big horse.", "tip": "", "audio": "alist/rd-12-u07-07-w.mp3", "exAudio": "alist/rd-12-u07-07-e.mp3" },
+        { "en": "look at", "say": "look at", "ipa": "", "pos": "표현", "ko": "~을 보다", "ex": "Look at the big horse.", "tip": "", "audio": "alist/rd-12-u07-07-w.mp3", "exAudio": "alist/rd-12-u07-07-e.mp3" },
         { "en": "me", "ipa": "", "pos": "대명사", "ko": "나를", "ex": "Look at me!", "tip": "", "audio": "alist/rd-12-u07-08-w.mp3", "exAudio": "alist/rd-12-u07-08-e.mp3" }
       ]
     },
@@ -126,7 +126,7 @@
         { "en": "hospital", "ipa": "", "pos": "명사", "ko": "병원", "ex": "My mom works at a hospital.", "tip": "", "audio": "alist/rd-12-u08-04-w.mp3", "exAudio": "alist/rd-12-u08-04-e.mp3" },
         { "en": "home", "ipa": "", "pos": "명사", "ko": "집", "ex": "I help at home.", "tip": "", "audio": "alist/rd-12-u08-05-w.mp3", "exAudio": "alist/rd-12-u08-05-e.mp3" },
         { "en": "help", "ipa": "", "pos": "동사", "ko": "돕다", "ex": "I help my mom.", "tip": "", "audio": "alist/rd-12-u08-06-w.mp3", "exAudio": "alist/rd-12-u08-06-e.mp3" },
-        { "en": "at", "say": "at school", "ipa": "", "pos": "전치사", "ko": "~에서", "ex": "I study at school.", "tip": "", "audio": "alist/rd-12-u08-07-w.mp3", "exAudio": "alist/rd-12-u08-07-e.mp3" },
+        { "en": "at", "say": "at", "ipa": "", "pos": "전치사", "ko": "~에서", "ex": "I study at school.", "tip": "", "audio": "alist/rd-12-u08-07-w.mp3", "exAudio": "alist/rd-12-u08-07-e.mp3" },
         { "en": "zoo", "ipa": "", "pos": "명사", "ko": "동물원", "ex": "We see lions at the zoo.", "tip": "", "audio": "alist/rd-12-u08-08-w.mp3", "exAudio": "alist/rd-12-u08-08-e.mp3" }
       ]
     },
@@ -187,7 +187,7 @@
         { "en": "kite", "ipa": "", "pos": "명사", "ko": "연", "ex": "The kite flies high.", "tip": "", "audio": "alist/rd-12-u12-05-w.mp3", "exAudio": "alist/rd-12-u12-05-e.mp3" },
         { "en": "crab", "ipa": "", "pos": "명사", "ko": "게", "ex": "A crab walks on the sand.", "tip": "", "audio": "alist/rd-12-u12-06-w.mp3", "exAudio": "alist/rd-12-u12-06-e.mp3" },
         { "en": "count", "ipa": "", "pos": "동사", "ko": "세다", "ex": "Let's count the crabs.", "tip": "", "audio": "alist/rd-12-u12-07-w.mp3", "exAudio": "alist/rd-12-u12-07-e.mp3" },
-        { "en": "lots of", "say": "lots of crabs", "ipa": "", "pos": "표현", "ko": "수많은", "ex": "We see lots of crabs.", "tip": "비슷한 말: many", "audio": "alist/rd-12-u12-08-w.mp3", "exAudio": "alist/rd-12-u12-08-e.mp3" }
+        { "en": "lots of", "say": "lots of", "ipa": "", "pos": "표현", "ko": "수많은", "ex": "We see lots of crabs.", "tip": "비슷한 말: many", "audio": "alist/rd-12-u12-08-w.mp3", "exAudio": "alist/rd-12-u12-08-e.mp3" }
       ]
     }
   ]

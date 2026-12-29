@@ -37,11 +37,11 @@
         { "en": "wish", "ipa": "", "pos": "명사", "ko": "소원", "ex": "Make a wish.", "tip": "" },
         { "en": "present", "ipa": "", "pos": "명사", "ko": "선물", "ex": "This present is for you.", "tip": "비슷한 말: gift" },
         { "en": "invite", "ipa": "", "pos": "동사", "ko": "초대하다", "ex": "I invite my friends.", "tip": "" },
-        { "en": "blow out", "say": "blow out the candles", "ipa": "", "pos": "표현", "ko": "~을 불어서 끄다", "ex": "Blow out the candles.", "tip": "" },
+        { "en": "blow out", "say": "blow out", "ipa": "", "pos": "표현", "ko": "~을 불어서 끄다", "ex": "Blow out the candles.", "tip": "" },
         { "en": "make a wish", "say": "make a wish", "ipa": "", "pos": "표현", "ko": "소원을 빌다", "ex": "Make a wish and blow out the candles.", "tip": "" },
         { "en": "get a present", "say": "get a present", "ipa": "", "pos": "표현", "ko": "선물을 받다", "ex": "I get a present from Mom.", "tip": "" },
         { "en": "tomorrow", "ipa": "", "pos": "부사", "ko": "내일", "ex": "Tomorrow is my birthday.", "tip": "반대말: yesterday" },
-        { "en": "lots of", "say": "lots of presents", "ipa": "", "pos": "표현", "ko": "많은", "ex": "There are lots of presents.", "tip": "비슷한 말: many" }
+        { "en": "lots of", "say": "lots of", "ipa": "", "pos": "표현", "ko": "많은", "ex": "There are lots of presents.", "tip": "비슷한 말: many" }
       ]
     },
     {
@@ -55,7 +55,7 @@
         { "en": "last", "ipa": "", "pos": "형용사", "ko": "마지막의; 마지막으로", "ex": "He is the last runner.", "tip": "" },
         { "en": "cheer", "ipa": "", "pos": "동사", "ko": "응원하다", "ex": "We cheer for our friends.", "tip": "" },
         { "en": "fall down", "say": "fall down", "ipa": "", "pos": "표현", "ko": "넘어지다", "ex": "Don't fall down!", "tip": "" },
-        { "en": "come in", "say": "come in first", "ipa": "", "pos": "표현", "ko": "(경주에서 몇 위로) 들어오다", "ex": "She comes in first.", "tip": "" },
+        { "en": "come in", "say": "come in", "ipa": "", "pos": "표현", "ko": "(경주에서 몇 위로) 들어오다", "ex": "She comes in first.", "tip": "" },
         { "en": "win", "ipa": "", "pos": "동사", "ko": "우승하다, 이기다", "ex": "I want to win.", "tip": "" },
         { "en": "race", "ipa": "", "pos": "명사", "ko": "경주, 경기", "ex": "Let's run in the race.", "tip": "" },
         { "en": "children", "ipa": "", "pos": "명사", "ko": "아이들 (child의 복수형)", "ex": "The children run fast.", "tip": "child의 복수형" }
@@ -141,7 +141,7 @@
         { "en": "rise", "ipa": "", "pos": "동사", "ko": "(해가) 뜨다", "ex": "The sun rises in the east.", "tip": "반대말: set" },
         { "en": "shine", "ipa": "", "pos": "동사", "ko": "빛나다", "ex": "The sun shines in the sky.", "tip": "" },
         { "en": "set", "ipa": "", "pos": "동사", "ko": "(해가) 지다", "ex": "The sun sets in the west.", "tip": "반대말: rise" },
-        { "en": "during", "say": "during the day", "ipa": "", "pos": "전치사", "ko": "~동안, ~(하는) 중에", "ex": "We play during the day.", "tip": "" },
+        { "en": "during", "say": "during", "ipa": "", "pos": "전치사", "ko": "~동안, ~(하는) 중에", "ex": "We play during the day.", "tip": "" },
         { "en": "special", "ipa": "", "pos": "형용사", "ko": "특별한", "ex": "The sun is special to us.", "tip": "" },
         { "en": "Earth", "ipa": "", "pos": "명사", "ko": "지구", "ex": "The Earth goes around the sun.", "tip": "" }
       ]
@@ -172,9 +172,9 @@
         { "en": "pumpkin", "ipa": "", "pos": "명사", "ko": "호박", "ex": "The pumpkin is big and orange.", "tip": "" },
         { "en": "sunlight", "ipa": "", "pos": "명사", "ko": "햇빛", "ex": "Plants need sunlight.", "tip": "" },
         { "en": "seed", "ipa": "", "pos": "명사", "ko": "씨앗", "ex": "Plant the seed in the ground.", "tip": "" },
-        { "en": "plant", "say": "plant the seeds", "ipa": "", "pos": "동사", "ko": "심다; 식물", "ex": "We plant the seeds in spring.", "tip": "" },
-        { "en": "water", "say": "water the plant", "ipa": "", "pos": "동사", "ko": "물을 주다; 물", "ex": "I water the plant every day.", "tip": "" },
-        { "en": "take care of", "say": "take care of the garden", "ipa": "", "pos": "표현", "ko": "~을 돌보다", "ex": "We take care of the garden.", "tip": "비슷한 말: look after" },
+        { "en": "plant", "say": "plant", "ipa": "", "pos": "동사", "ko": "심다; 식물", "ex": "We plant the seeds in spring.", "tip": "" },
+        { "en": "water", "say": "water", "ipa": "", "pos": "동사", "ko": "물을 주다; 물", "ex": "I water the plant every day.", "tip": "" },
+        { "en": "take care of", "say": "take care of", "ipa": "", "pos": "표현", "ko": "~을 돌보다", "ex": "We take care of the garden.", "tip": "비슷한 말: look after" },
         { "en": "pick", "ipa": "", "pos": "동사", "ko": "따다", "ex": "We pick the pumpkin.", "tip": "" },
         { "en": "grow", "ipa": "", "pos": "동사", "ko": "키우다, 자라다", "ex": "Pumpkins grow big.", "tip": "" },
         { "en": "finally", "ipa": "", "pos": "부사", "ko": "마침내", "ex": "Finally, the pumpkin is big!", "tip": "" }
@@ -209,7 +209,7 @@
         { "en": "before", "ipa": "", "pos": "부사", "ko": "전에", "ex": "It was a tadpole before.", "tip": "반대말: after" },
         { "en": "break", "ipa": "", "pos": "동사", "ko": "깨다", "ex": "The chick breaks the egg.", "tip": "" },
         { "en": "hatch", "ipa": "", "pos": "동사", "ko": "부화하다", "ex": "The eggs hatch in the nest.", "tip": "" },
-        { "en": "from", "say": "from an egg", "ipa": "", "pos": "전치사", "ko": "~에서, ~으로부터", "ex": "A chick comes from an egg.", "tip": "" },
+        { "en": "from", "say": "from", "ipa": "", "pos": "전치사", "ko": "~에서, ~으로부터", "ex": "A chick comes from an egg.", "tip": "" },
         { "en": "egg", "ipa": "", "pos": "명사", "ko": "알, 달걀", "ex": "The egg is white.", "tip": "" },
         { "en": "these", "ipa": "", "pos": "대명사", "ko": "이것들 (this의 복수형)", "ex": "These are duck eggs.", "tip": "this의 복수형" },
         { "en": "frog", "ipa": "", "pos": "명사", "ko": "개구리", "ex": "The frog can jump high.", "tip": "" }

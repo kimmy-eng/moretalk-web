@@ -124,7 +124,7 @@
         { "en": "crayon", "ipa": "", "pos": "명사", "ko": "크레용", "ex": "I draw with a red crayon.", "tip": "" },
         { "en": "scissors", "ipa": "", "pos": "명사", "ko": "가위", "ex": "Be careful with scissors.", "tip": "항상 복수형 scissors" },
         { "en": "mask", "ipa": "", "pos": "명사", "ko": "가면", "ex": "I wear a lion mask.", "tip": "" },
-        { "en": "color", "say": "color the apple", "ipa": "", "pos": "동사", "ko": "색칠하다", "ex": "Color the apple red.", "tip": "" },
+        { "en": "color", "say": "color", "ipa": "", "pos": "동사", "ko": "색칠하다", "ex": "Color the apple red.", "tip": "" },
         { "en": "cut", "ipa": "", "pos": "동사", "ko": "자르다", "ex": "Cut the paper with scissors.", "tip": "" },
         { "en": "have", "ipa": "", "pos": "동사", "ko": "가지고 있다", "ex": "I have a blue crayon.", "tip": "" },
         { "en": "ta-da", "ipa": "", "pos": "감탄사", "ko": "짠", "ex": "Ta-da! Here is my picture!", "tip": "" }

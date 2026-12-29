@@ -37,7 +37,7 @@
         { "en": "play ball", "say": "play ball", "ipa": "", "pos": "표현", "ko": "공놀이를 하다", "ex": "Let's play ball in the park.", "tip": "", "audio": "alist/rd-21-u02-04-w.mp3", "exAudio": "alist/rd-21-u02-04-e.mp3" },
         { "en": "go to bed", "say": "go to bed", "ipa": "", "pos": "표현", "ko": "잠자리에 들다", "ex": "I go to bed at nine.", "tip": "반대말: wake up", "audio": "alist/rd-21-u02-05-w.mp3", "exAudio": "alist/rd-21-u02-05-e.mp3" },
         { "en": "breakfast", "ipa": "", "pos": "명사", "ko": "아침 식사", "ex": "Breakfast is ready.", "tip": "", "audio": "alist/rd-21-u02-06-w.mp3", "exAudio": "alist/rd-21-u02-06-e.mp3" },
-        { "en": "with", "say": "with my pup", "ipa": "", "pos": "전치사", "ko": "~와 함께", "ex": "I play with my pup.", "tip": "", "audio": "alist/rd-21-u02-07-w.mp3", "exAudio": "alist/rd-21-u02-07-e.mp3" },
+        { "en": "with", "say": "with", "ipa": "", "pos": "전치사", "ko": "~와 함께", "ex": "I play with my pup.", "tip": "", "audio": "alist/rd-21-u02-07-w.mp3", "exAudio": "alist/rd-21-u02-07-e.mp3" },
         { "en": "song", "ipa": "", "pos": "명사", "ko": "노래", "ex": "This song is about a dog.", "tip": "", "audio": "alist/rd-21-u02-08-w.mp3", "exAudio": "alist/rd-21-u02-08-e.mp3" },
         { "en": "good night", "ipa": "", "pos": "표현", "ko": "잘 자", "ex": "Good night, Mom!", "tip": "", "audio": "alist/rd-21-u02-09-w.mp3", "exAudio": "alist/rd-21-u02-09-e.mp3" }
       ]
@@ -143,7 +143,7 @@
       "name": "변장 놀이",
       "note": "핵심 단어",
       "items": [
-        { "en": "put on", "say": "put on your mask", "ipa": "", "pos": "표현", "ko": "~을 입다[쓰다/끼다/걸치다]", "ex": "Put on your mask.", "tip": "", "audio": "alist/rd-21-u09-01-w.mp3", "exAudio": "alist/rd-21-u09-01-e.mp3" },
+        { "en": "put on", "say": "put on", "ipa": "", "pos": "표현", "ko": "~을 입다[쓰다/끼다/걸치다]", "ex": "Put on your mask.", "tip": "", "audio": "alist/rd-21-u09-01-w.mp3", "exAudio": "alist/rd-21-u09-01-e.mp3" },
         { "en": "cape", "ipa": "", "pos": "명사", "ko": "망토", "ex": "The witch has a black cape.", "tip": "", "audio": "alist/rd-21-u09-02-w.mp3", "exAudio": "alist/rd-21-u09-02-e.mp3" },
         { "en": "eye patch", "ipa": "", "pos": "명사", "ko": "안대", "ex": "The pirate has an eye patch.", "tip": "", "audio": "alist/rd-21-u09-03-w.mp3", "exAudio": "alist/rd-21-u09-03-e.mp3" },
         { "en": "witch", "ipa": "", "pos": "명사", "ko": "마녀", "ex": "The witch has a funny hat.", "tip": "", "audio": "alist/rd-21-u09-04-w.mp3", "exAudio": "alist/rd-21-u09-04-e.mp3" },
@@ -183,7 +183,7 @@
         { "en": "Korea", "ipa": "", "pos": "명사", "ko": "한국", "ex": "This hat is from Korea.", "tip": "", "audio": "alist/rd-21-u11-06-w.mp3", "exAudio": "alist/rd-21-u11-06-e.mp3" },
         { "en": "funny", "ipa": "", "pos": "형용사", "ko": "재미있는", "ex": "It is a funny hat.", "tip": "", "audio": "alist/rd-21-u11-07-w.mp3", "exAudio": "alist/rd-21-u11-07-e.mp3" },
         { "en": "hat", "ipa": "", "pos": "명사", "ko": "모자", "ex": "I like the big hat.", "tip": "", "audio": "alist/rd-21-u11-08-w.mp3", "exAudio": "alist/rd-21-u11-08-e.mp3" },
-        { "en": "from", "say": "from Korea", "ipa": "", "pos": "전치사", "ko": "~에서", "ex": "This hat is from Korea.", "tip": "", "audio": "alist/rd-21-u11-09-w.mp3", "exAudio": "alist/rd-21-u11-09-e.mp3" }
+        { "en": "from", "say": "from", "ipa": "", "pos": "전치사", "ko": "~에서", "ex": "This hat is from Korea.", "tip": "", "audio": "alist/rd-21-u11-09-w.mp3", "exAudio": "alist/rd-21-u11-09-e.mp3" }
       ]
     },
     {
@@ -198,7 +198,7 @@
         { "en": "ice", "ipa": "", "pos": "명사", "ko": "얼음", "ex": "The house is made of ice.", "tip": "", "audio": "alist/rd-21-u12-05-w.mp3", "exAudio": "alist/rd-21-u12-05-e.mp3" },
         { "en": "igloo", "ipa": "", "pos": "명사", "ko": "이글루", "ex": "An igloo is made of snow.", "tip": "", "audio": "alist/rd-21-u12-06-w.mp3", "exAudio": "alist/rd-21-u12-06-e.mp3" },
         { "en": "tree", "ipa": "", "pos": "명사", "ko": "나무", "ex": "The bird lives in the tree.", "tip": "", "audio": "alist/rd-21-u12-07-w.mp3", "exAudio": "alist/rd-21-u12-07-e.mp3" },
-        { "en": "made of", "say": "made of wood", "ipa": "", "pos": "표현", "ko": "~으로 만든", "ex": "The house is made of wood.", "tip": "be made of + 재료", "audio": "alist/rd-21-u12-08-w.mp3", "exAudio": "alist/rd-21-u12-08-e.mp3" },
+        { "en": "made of", "say": "made of", "ipa": "", "pos": "표현", "ko": "~으로 만든", "ex": "The house is made of wood.", "tip": "be made of + 재료", "audio": "alist/rd-21-u12-08-w.mp3", "exAudio": "alist/rd-21-u12-08-e.mp3" },
         { "en": "snow", "ipa": "", "pos": "명사", "ko": "눈", "ex": "The igloo is made of snow.", "tip": "", "audio": "alist/rd-21-u12-09-w.mp3", "exAudio": "alist/rd-21-u12-09-e.mp3" }
       ]
     }

@@ -22,7 +22,7 @@
         { "en": "clean", "ipa": "", "pos": "동사", "ko": "청소하다", "ex": "Let's clean the classroom.", "tip": "", "audio": "alist/rd-22-u01-05-w.mp3", "exAudio": "alist/rd-22-u01-05-e.mp3" },
         { "en": "dirty", "ipa": "", "pos": "형용사", "ko": "더러운", "ex": "My shoes are dirty.", "tip": "반대말: clean", "audio": "alist/rd-22-u01-06-w.mp3", "exAudio": "alist/rd-22-u01-06-e.mp3" },
         { "en": "day", "ipa": "", "pos": "명사", "ko": "날, 하루", "ex": "Today is a cleaning day.", "tip": "", "audio": "alist/rd-22-u01-07-w.mp3", "exAudio": "alist/rd-22-u01-07-e.mp3" },
-        { "en": "in", "say": "in the kitchen", "ipa": "", "pos": "전치사", "ko": "~에", "ex": "I am in the kitchen.", "tip": "", "audio": "alist/rd-22-u01-08-w.mp3", "exAudio": "alist/rd-22-u01-08-e.mp3" },
+        { "en": "in", "say": "in", "ipa": "", "pos": "전치사", "ko": "~에", "ex": "I am in the kitchen.", "tip": "", "audio": "alist/rd-22-u01-08-w.mp3", "exAudio": "alist/rd-22-u01-08-e.mp3" },
         { "en": "again", "ipa": "", "pos": "부사", "ko": "다시", "ex": "Let's clean it again.", "tip": "", "audio": "alist/rd-22-u01-09-w.mp3", "exAudio": "alist/rd-22-u01-09-e.mp3" }
       ]
     },
@@ -36,9 +36,9 @@
         { "en": "glasses", "ipa": "", "pos": "명사", "ko": "안경", "ex": "My glasses are on my head.", "tip": "", "audio": "alist/rd-22-u02-03-w.mp3", "exAudio": "alist/rd-22-u02-03-e.mp3" },
         { "en": "lamp", "ipa": "", "pos": "명사", "ko": "램프, 스탠드", "ex": "The lamp is next to the sofa.", "tip": "", "audio": "alist/rd-22-u02-04-w.mp3", "exAudio": "alist/rd-22-u02-04-e.mp3" },
         { "en": "head", "ipa": "", "pos": "명사", "ko": "머리", "ex": "My hat is on my head.", "tip": "", "audio": "alist/rd-22-u02-05-w.mp3", "exAudio": "alist/rd-22-u02-05-e.mp3" },
-        { "en": "next to", "say": "next to the sofa", "ipa": "", "pos": "표현", "ko": "~ 옆에", "ex": "The lamp is next to the sofa.", "tip": "비슷한 말: beside", "audio": "alist/rd-22-u02-06-w.mp3", "exAudio": "alist/rd-22-u02-06-e.mp3" },
+        { "en": "next to", "say": "next to", "ipa": "", "pos": "표현", "ko": "~ 옆에", "ex": "The lamp is next to the sofa.", "tip": "비슷한 말: beside", "audio": "alist/rd-22-u02-06-w.mp3", "exAudio": "alist/rd-22-u02-06-e.mp3" },
         { "en": "sofa", "ipa": "", "pos": "명사", "ko": "소파", "ex": "The cat is on the sofa.", "tip": "", "audio": "alist/rd-22-u02-07-w.mp3", "exAudio": "alist/rd-22-u02-07-e.mp3" },
-        { "en": "under", "say": "under the table", "ipa": "", "pos": "전치사", "ko": "~ 아래에", "ex": "The ball is under the table.", "tip": "반대말: on", "audio": "alist/rd-22-u02-08-w.mp3", "exAudio": "alist/rd-22-u02-08-e.mp3" },
+        { "en": "under", "say": "under", "ipa": "", "pos": "전치사", "ko": "~ 아래에", "ex": "The ball is under the table.", "tip": "반대말: on", "audio": "alist/rd-22-u02-08-w.mp3", "exAudio": "alist/rd-22-u02-08-e.mp3" },
         { "en": "table", "ipa": "", "pos": "명사", "ko": "탁자", "ex": "The key is on the table.", "tip": "", "audio": "alist/rd-22-u02-09-w.mp3", "exAudio": "alist/rd-22-u02-09-e.mp3" }
       ]
     },
@@ -160,12 +160,12 @@
       "note": "핵심 단어",
       "items": [
         { "en": "cut", "ipa": "", "pos": "동사", "ko": "자르다", "ex": "Cut the paper in half.", "tip": "", "audio": "alist/rd-22-u10-01-w.mp3", "exAudio": "alist/rd-22-u10-01-e.mp3" },
-        { "en": "glue", "say": "glue the picture", "ipa": "", "pos": "동사", "ko": "붙이다", "ex": "Glue the picture on the paper.", "tip": "", "audio": "alist/rd-22-u10-02-w.mp3", "exAudio": "alist/rd-22-u10-02-e.mp3" },
+        { "en": "glue", "say": "glue", "ipa": "", "pos": "동사", "ko": "붙이다", "ex": "Glue the picture on the paper.", "tip": "", "audio": "alist/rd-22-u10-02-w.mp3", "exAudio": "alist/rd-22-u10-02-e.mp3" },
         { "en": "paper", "ipa": "", "pos": "명사", "ko": "종이", "ex": "I need pink paper.", "tip": "", "audio": "alist/rd-22-u10-03-w.mp3", "exAudio": "alist/rd-22-u10-03-e.mp3" },
         { "en": "paintbrush", "ipa": "", "pos": "명사", "ko": "그림 붓", "ex": "This is my paintbrush.", "tip": "", "audio": "alist/rd-22-u10-04-w.mp3", "exAudio": "alist/rd-22-u10-04-e.mp3" },
         { "en": "scissors", "ipa": "", "pos": "명사", "ko": "가위", "ex": "I cut with scissors.", "tip": "항상 복수형 scissors", "audio": "alist/rd-22-u10-05-w.mp3", "exAudio": "alist/rd-22-u10-05-e.mp3" },
-        { "en": "glue", "say": "glue stick", "ipa": "", "pos": "명사", "ko": "풀", "ex": "I need glue for the paper.", "tip": "", "audio": "alist/rd-22-u10-06-w.mp3", "exAudio": "alist/rd-22-u10-06-e.mp3" },
-        { "en": "color", "say": "color the picture", "ipa": "", "pos": "동사", "ko": "색칠하다", "ex": "Color the picture.", "tip": "", "audio": "alist/rd-22-u10-07-w.mp3", "exAudio": "alist/rd-22-u10-07-e.mp3" },
+        { "en": "glue", "say": "glue", "ipa": "", "pos": "명사", "ko": "풀", "ex": "I need glue for the paper.", "tip": "", "audio": "alist/rd-22-u10-06-w.mp3", "exAudio": "alist/rd-22-u10-06-e.mp3" },
+        { "en": "color", "say": "color", "ipa": "", "pos": "동사", "ko": "색칠하다", "ex": "Color the picture.", "tip": "", "audio": "alist/rd-22-u10-07-w.mp3", "exAudio": "alist/rd-22-u10-07-e.mp3" },
         { "en": "picture", "ipa": "", "pos": "명사", "ko": "그림", "ex": "This picture is pretty.", "tip": "", "audio": "alist/rd-22-u10-08-w.mp3", "exAudio": "alist/rd-22-u10-08-e.mp3" },
         { "en": "paint", "ipa": "", "pos": "동사", "ko": "(그림물감으로) 그리다", "ex": "We paint a flower.", "tip": "", "audio": "alist/rd-22-u10-09-w.mp3", "exAudio": "alist/rd-22-u10-09-e.mp3" }
       ]
@@ -194,9 +194,9 @@
         { "en": "shout", "ipa": "", "pos": "동사", "ko": "소리 지르다", "ex": "Don't shout at the zoo.", "tip": "", "audio": "alist/rd-22-u12-01-w.mp3", "exAudio": "alist/rd-22-u12-01-e.mp3" },
         { "en": "touch", "ipa": "", "pos": "동사", "ko": "만지다", "ex": "Don't touch the animals.", "tip": "", "audio": "alist/rd-22-u12-02-w.mp3", "exAudio": "alist/rd-22-u12-02-e.mp3" },
         { "en": "feed", "ipa": "", "pos": "동사", "ko": "먹이를 주다", "ex": "Don't feed the lions.", "tip": "", "audio": "alist/rd-22-u12-03-w.mp3", "exAudio": "alist/rd-22-u12-03-e.mp3" },
-        { "en": "keep clean", "say": "keep the zoo clean", "ipa": "", "pos": "표현", "ko": "깨끗하게 유지하다", "ex": "Keep the zoo clean.", "tip": "keep + 형용사", "audio": "alist/rd-22-u12-04-w.mp3", "exAudio": "alist/rd-22-u12-04-e.mp3" },
+        { "en": "keep clean", "say": "keep clean", "ipa": "", "pos": "표현", "ko": "깨끗하게 유지하다", "ex": "Keep the zoo clean.", "tip": "keep + 형용사", "audio": "alist/rd-22-u12-04-w.mp3", "exAudio": "alist/rd-22-u12-04-e.mp3" },
         { "en": "rule", "ipa": "", "pos": "명사", "ko": "규칙", "ex": "Follow the zoo rules.", "tip": "", "audio": "alist/rd-22-u12-05-w.mp3", "exAudio": "alist/rd-22-u12-05-e.mp3" },
-        { "en": "follow", "say": "follow the rules", "ipa": "", "pos": "동사", "ko": "따르다", "ex": "Please follow the rules.", "tip": "", "audio": "alist/rd-22-u12-06-w.mp3", "exAudio": "alist/rd-22-u12-06-e.mp3" },
+        { "en": "follow", "say": "follow", "ipa": "", "pos": "동사", "ko": "따르다", "ex": "Please follow the rules.", "tip": "", "audio": "alist/rd-22-u12-06-w.mp3", "exAudio": "alist/rd-22-u12-06-e.mp3" },
         { "en": "class", "ipa": "", "pos": "명사", "ko": "반, 학급", "ex": "Our class goes to the zoo.", "tip": "", "audio": "alist/rd-22-u12-07-w.mp3", "exAudio": "alist/rd-22-u12-07-e.mp3" },
         { "en": "zoo", "ipa": "", "pos": "명사", "ko": "동물원", "ex": "We see monkeys at the zoo.", "tip": "", "audio": "alist/rd-22-u12-08-w.mp3", "exAudio": "alist/rd-22-u12-08-e.mp3" },
         { "en": "nice", "ipa": "", "pos": "형용사", "ko": "친절한, 다정한", "ex": "The zookeeper is nice.", "tip": "비슷한 말: kind", "audio": "alist/rd-22-u12-09-w.mp3", "exAudio": "alist/rd-22-u12-09-e.mp3" }

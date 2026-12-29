@@ -40,7 +40,7 @@
         { "en": "become fast", "say": "become fast", "ipa": "", "pos": "표현", "ko": "빨라지다", "ex": "This drone can become fast in the sky.", "tip": "become + 형용사 = ~하게 되다", "audio": "alist/rd-33-u02-06-w.mp3", "exAudio": "alist/rd-33-u02-06-e.mp3" },
         { "en": "airplane", "ipa": "", "pos": "명사", "ko": "비행기", "ex": "The airplane flies over the clouds.", "tip": "비슷한 말: plane", "audio": "alist/rd-33-u02-07-w.mp3", "exAudio": "alist/rd-33-u02-07-e.mp3" },
         { "en": "each", "ipa": "", "pos": "형용사", "ko": "각각의, 각자의", "ex": "Each student has a book.", "tip": "each + 단수 명사", "audio": "alist/rd-33-u02-08-w.mp3", "exAudio": "alist/rd-33-u02-08-e.mp3" },
-        { "en": "without", "say": "without water", "ipa": "", "pos": "전치사", "ko": "~ 없이", "ex": "I can't live without water.", "tip": "반대말: with", "audio": "alist/rd-33-u02-09-w.mp3", "exAudio": "alist/rd-33-u02-09-e.mp3" },
+        { "en": "without", "say": "without", "ipa": "", "pos": "전치사", "ko": "~ 없이", "ex": "I can't live without water.", "tip": "반대말: with", "audio": "alist/rd-33-u02-09-w.mp3", "exAudio": "alist/rd-33-u02-09-e.mp3" },
         { "en": "drone", "ipa": "", "pos": "명사", "ko": "드론, 무인 비행 물체", "ex": "A drone flies high in the sky.", "tip": "", "audio": "alist/rd-33-u02-10-w.mp3", "exAudio": "alist/rd-33-u02-10-e.mp3" }
       ]
     },
@@ -55,7 +55,7 @@
         { "en": "scary", "ipa": "", "pos": "형용사", "ko": "무서운", "ex": "The dark room is scary.", "tip": "", "audio": "alist/rd-33-u03-04-w.mp3", "exAudio": "alist/rd-33-u03-04-e.mp3" },
         { "en": "field trip", "ipa": "", "pos": "명사", "ko": "현장 학습", "ex": "We have a field trip every spring.", "tip": "", "audio": "alist/rd-33-u03-05-w.mp3", "exAudio": "alist/rd-33-u03-05-e.mp3" },
         { "en": "watch", "ipa": "", "pos": "동사", "ko": "관람하다", "ex": "Let's watch the dolphins jump.", "tip": "비슷한 말: look at", "audio": "alist/rd-33-u03-06-w.mp3", "exAudio": "alist/rd-33-u03-06-e.mp3" },
-        { "en": "look like", "say": "look like a fish", "ipa": "", "pos": "표현", "ko": "~처럼 보이다", "ex": "This cloud looks like a rabbit.", "tip": "look like + 명사", "audio": "alist/rd-33-u03-07-w.mp3", "exAudio": "alist/rd-33-u03-07-e.mp3" },
+        { "en": "look like", "say": "look like", "ipa": "", "pos": "표현", "ko": "~처럼 보이다", "ex": "This cloud looks like a rabbit.", "tip": "look like + 명사", "audio": "alist/rd-33-u03-07-w.mp3", "exAudio": "alist/rd-33-u03-07-e.mp3" },
         { "en": "go on a field trip", "say": "go on a field trip", "ipa": "", "pos": "표현", "ko": "현장 학습을 가다", "ex": "We will go on a field trip next week.", "tip": "", "audio": "alist/rd-33-u03-08-w.mp3", "exAudio": "alist/rd-33-u03-08-e.mp3" },
         { "en": "colorful", "ipa": "", "pos": "형용사", "ko": "알록달록한, 화려한", "ex": "The fish are very colorful.", "tip": "", "audio": "alist/rd-33-u03-09-w.mp3", "exAudio": "alist/rd-33-u03-09-e.mp3" },
         { "en": "dolphin", "ipa": "", "pos": "명사", "ko": "돌고래", "ex": "The dolphin jumps out of the water.", "tip": "", "audio": "alist/rd-33-u03-10-w.mp3", "exAudio": "alist/rd-33-u03-10-e.mp3" }
@@ -71,11 +71,11 @@
         { "en": "rule", "ipa": "", "pos": "명사", "ko": "규칙", "ex": "Every school has rules.", "tip": "", "audio": "alist/rd-33-u04-03-w.mp3", "exAudio": "alist/rd-33-u04-03-e.mp3" },
         { "en": "quietly", "ipa": "", "pos": "부사", "ko": "조용히", "ex": "Please walk quietly in the hall.", "tip": "반대말: loudly", "audio": "alist/rd-33-u04-04-w.mp3", "exAudio": "alist/rd-33-u04-04-e.mp3" },
         { "en": "keep quiet", "say": "keep quiet", "ipa": "", "pos": "표현", "ko": "조용히 하다", "ex": "Please keep quiet in the library.", "tip": "비슷한 말: be quiet", "audio": "alist/rd-33-u04-05-w.mp3", "exAudio": "alist/rd-33-u04-05-e.mp3" },
-        { "en": "raise", "say": "raise your hand", "ipa": "", "pos": "동사", "ko": "~을 (들어) 올리다", "ex": "Raise your hand to ask a question.", "tip": "", "audio": "alist/rd-33-u04-06-w.mp3", "exAudio": "alist/rd-33-u04-06-e.mp3" },
+        { "en": "raise", "say": "raise", "ipa": "", "pos": "동사", "ko": "~을 (들어) 올리다", "ex": "Raise your hand to ask a question.", "tip": "", "audio": "alist/rd-33-u04-06-w.mp3", "exAudio": "alist/rd-33-u04-06-e.mp3" },
         { "en": "fight", "ipa": "", "pos": "동사", "ko": "싸우다", "ex": "Friends should not fight.", "tip": "", "audio": "alist/rd-33-u04-07-w.mp3", "exAudio": "alist/rd-33-u04-07-e.mp3" },
         { "en": "wait in line", "say": "wait in line", "ipa": "", "pos": "표현", "ko": "줄을 서서 기다리다", "ex": "We wait in line for lunch.", "tip": "", "audio": "alist/rd-33-u04-08-w.mp3", "exAudio": "alist/rd-33-u04-08-e.mp3" },
         { "en": "shout", "ipa": "", "pos": "동사", "ko": "큰 소리로 말하다, 외치다", "ex": "Don't shout in the classroom.", "tip": "비슷한 말: yell", "audio": "alist/rd-33-u04-09-w.mp3", "exAudio": "alist/rd-33-u04-09-e.mp3" },
-        { "en": "follow", "say": "follow the rules", "ipa": "", "pos": "동사", "ko": "(규칙, 지시를) 따르다", "ex": "Follow the rules at school.", "tip": "", "audio": "alist/rd-33-u04-10-w.mp3", "exAudio": "alist/rd-33-u04-10-e.mp3" }
+        { "en": "follow", "say": "follow", "ipa": "", "pos": "동사", "ko": "(규칙, 지시를) 따르다", "ex": "Follow the rules at school.", "tip": "", "audio": "alist/rd-33-u04-10-w.mp3", "exAudio": "alist/rd-33-u04-10-e.mp3" }
       ]
     },
     {
@@ -90,8 +90,8 @@
         { "en": "miss", "ipa": "", "pos": "동사", "ko": "없다, 부족하다", "ex": "I miss one front tooth now.", "tip": "비슷한 말: not have", "audio": "alist/rd-33-u05-05-w.mp3", "exAudio": "alist/rd-33-u05-05-e.mp3" },
         { "en": "fall out", "say": "fall out", "ipa": "", "pos": "표현", "ko": "빠지다", "ex": "My baby tooth will fall out soon.", "tip": "비슷한 말: come out", "audio": "alist/rd-33-u05-06-w.mp3", "exAudio": "alist/rd-33-u05-06-e.mp3" },
         { "en": "chew", "ipa": "", "pos": "동사", "ko": "씹다", "ex": "Chew your food slowly.", "tip": "", "audio": "alist/rd-33-u05-07-w.mp3", "exAudio": "alist/rd-33-u05-07-e.mp3" },
-        { "en": "take care of", "say": "take care of your teeth", "ipa": "", "pos": "표현", "ko": "신경 쓰다, 돌보다", "ex": "Take care of your teeth every day.", "tip": "비슷한 말: look after", "audio": "alist/rd-33-u05-08-w.mp3", "exAudio": "alist/rd-33-u05-08-e.mp3" },
-        { "en": "about", "say": "about twenty", "ipa": "", "pos": "부사", "ko": "약, 대략", "ex": "I have about twenty teeth.", "tip": "숫자 앞에서 '약'의 뜻", "audio": "alist/rd-33-u05-09-w.mp3", "exAudio": "alist/rd-33-u05-09-e.mp3" },
+        { "en": "take care of", "say": "take care of", "ipa": "", "pos": "표현", "ko": "신경 쓰다, 돌보다", "ex": "Take care of your teeth every day.", "tip": "비슷한 말: look after", "audio": "alist/rd-33-u05-08-w.mp3", "exAudio": "alist/rd-33-u05-08-e.mp3" },
+        { "en": "about", "say": "about", "ipa": "", "pos": "부사", "ko": "약, 대략", "ex": "I have about twenty teeth.", "tip": "숫자 앞에서 '약'의 뜻", "audio": "alist/rd-33-u05-09-w.mp3", "exAudio": "alist/rd-33-u05-09-e.mp3" },
         { "en": "brush", "ipa": "", "pos": "동사", "ko": "칫솔질을 하다", "ex": "I brush my teeth after lunch.", "tip": "brush your teeth", "audio": "alist/rd-33-u05-10-w.mp3", "exAudio": "alist/rd-33-u05-10-e.mp3" }
       ]
     },
@@ -121,7 +121,7 @@
         { "en": "bone", "ipa": "", "pos": "명사", "ko": "뼈", "ex": "We found a dinosaur bone.", "tip": "", "audio": "alist/rd-33-u07-02-w.mp3", "exAudio": "alist/rd-33-u07-02-e.mp3" },
         { "en": "plant-eater", "ipa": "", "pos": "명사", "ko": "초식 동물", "ex": "A plant-eater eats leaves and grass.", "tip": "", "audio": "alist/rd-33-u07-03-w.mp3", "exAudio": "alist/rd-33-u07-03-e.mp3" },
         { "en": "meat-eater", "ipa": "", "pos": "명사", "ko": "육식 동물", "ex": "A meat-eater eats other animals.", "tip": "", "audio": "alist/rd-33-u07-04-w.mp3", "exAudio": "alist/rd-33-u07-04-e.mp3" },
-        { "en": "ago", "say": "long ago", "ipa": "", "pos": "부사", "ko": "~ 전에", "ex": "Long ago, dinosaurs lived on Earth.", "tip": "기간 + ago: two years ago", "audio": "alist/rd-33-u07-05-w.mp3", "exAudio": "alist/rd-33-u07-05-e.mp3" },
+        { "en": "ago", "say": "ago", "ipa": "", "pos": "부사", "ko": "~ 전에", "ex": "Long ago, dinosaurs lived on Earth.", "tip": "기간 + ago: two years ago", "audio": "alist/rd-33-u07-05-w.mp3", "exAudio": "alist/rd-33-u07-05-e.mp3" },
         { "en": "neck", "ipa": "", "pos": "명사", "ko": "목", "ex": "This dinosaur has a long neck.", "tip": "", "audio": "alist/rd-33-u07-06-w.mp3", "exAudio": "alist/rd-33-u07-06-e.mp3" },
         { "en": "tail", "ipa": "", "pos": "명사", "ko": "꼬리", "ex": "Its tail is long and strong.", "tip": "", "audio": "alist/rd-33-u07-07-w.mp3", "exAudio": "alist/rd-33-u07-07-e.mp3" },
         { "en": "hold", "ipa": "", "pos": "동사", "ko": "(손으로) 잡고 있다", "ex": "The boy holds a toy dinosaur.", "tip": "비슷한 말: have in your hand", "audio": "alist/rd-33-u07-08-w.mp3", "exAudio": "alist/rd-33-u07-08-e.mp3" },
@@ -139,8 +139,8 @@
         { "en": "leather", "ipa": "", "pos": "명사", "ko": "가죽", "ex": "This bag is made of leather.", "tip": "", "audio": "alist/rd-33-u08-03-w.mp3", "exAudio": "alist/rd-33-u08-03-e.mp3" },
         { "en": "skin", "ipa": "", "pos": "명사", "ko": "(동물의) 가죽, 피부", "ex": "A snake has dry skin.", "tip": "", "audio": "alist/rd-33-u08-04-w.mp3", "exAudio": "alist/rd-33-u08-04-e.mp3" },
         { "en": "give", "ipa": "", "pos": "동사", "ko": "주다", "ex": "Cows give us milk.", "tip": "give A B = give B to A", "audio": "alist/rd-33-u08-05-w.mp3", "exAudio": "alist/rd-33-u08-05-e.mp3" },
-        { "en": "hatch into", "say": "hatch into a chick", "ipa": "", "pos": "표현", "ko": "~로 부화하다", "ex": "The egg will hatch into a chick.", "tip": "", "audio": "alist/rd-33-u08-06-w.mp3", "exAudio": "alist/rd-33-u08-06-e.mp3" },
-        { "en": "come from", "say": "come from a sheep", "ipa": "", "pos": "표현", "ko": "~에서 오다", "ex": "Wool comes from sheep.", "tip": "비슷한 말: be from", "audio": "alist/rd-33-u08-07-w.mp3", "exAudio": "alist/rd-33-u08-07-e.mp3" },
+        { "en": "hatch into", "say": "hatch into", "ipa": "", "pos": "표현", "ko": "~로 부화하다", "ex": "The egg will hatch into a chick.", "tip": "", "audio": "alist/rd-33-u08-06-w.mp3", "exAudio": "alist/rd-33-u08-06-e.mp3" },
+        { "en": "come from", "say": "come from", "ipa": "", "pos": "표현", "ko": "~에서 오다", "ex": "Wool comes from sheep.", "tip": "비슷한 말: be from", "audio": "alist/rd-33-u08-07-w.mp3", "exAudio": "alist/rd-33-u08-07-e.mp3" },
         { "en": "hen", "ipa": "", "pos": "명사", "ko": "암탉", "ex": "The hen sits on her eggs.", "tip": "", "audio": "alist/rd-33-u08-08-w.mp3", "exAudio": "alist/rd-33-u08-08-e.mp3" },
         { "en": "glass", "ipa": "", "pos": "명사", "ko": "(유리로 된) 잔, 컵", "ex": "I drink milk from a glass.", "tip": "", "audio": "alist/rd-33-u08-09-w.mp3", "exAudio": "alist/rd-33-u08-09-e.mp3" },
         { "en": "sheep", "ipa": "", "pos": "명사", "ko": "양, 양들", "ex": "The sheep has soft wool.", "tip": "단수·복수 모양이 같음", "audio": "alist/rd-33-u08-10-w.mp3", "exAudio": "alist/rd-33-u08-10-e.mp3" }
@@ -157,7 +157,7 @@
         { "en": "compass rose", "ipa": "", "pos": "명사", "ko": "방위표 (동서남북을 나타내 주는 표)", "ex": "The compass rose shows north, south, east, and west.", "tip": "", "audio": "alist/rd-33-u09-04-w.mp3", "exAudio": "alist/rd-33-u09-04-e.mp3" },
         { "en": "show", "ipa": "", "pos": "동사", "ko": "보여 주다", "ex": "The map shows a big lake.", "tip": "", "audio": "alist/rd-33-u09-05-w.mp3", "exAudio": "alist/rd-33-u09-05-e.mp3" },
         { "en": "find", "ipa": "", "pos": "동사", "ko": "찾다", "ex": "I can find the park on the map.", "tip": "", "audio": "alist/rd-33-u09-06-w.mp3", "exAudio": "alist/rd-33-u09-06-e.mp3" },
-        { "en": "stand for", "say": "stand for a school", "ipa": "", "pos": "표현", "ko": "~을 나타내다, 상징하다", "ex": "The blue star stands for our school.", "tip": "비슷한 말: mean", "audio": "alist/rd-33-u09-07-w.mp3", "exAudio": "alist/rd-33-u09-07-e.mp3" },
+        { "en": "stand for", "say": "stand for", "ipa": "", "pos": "표현", "ko": "~을 나타내다, 상징하다", "ex": "The blue star stands for our school.", "tip": "비슷한 말: mean", "audio": "alist/rd-33-u09-07-w.mp3", "exAudio": "alist/rd-33-u09-07-e.mp3" },
         { "en": "north", "ipa": "", "pos": "명사", "ko": "북쪽", "ex": "The mountains are in the north.", "tip": "", "audio": "alist/rd-33-u09-08-w.mp3", "exAudio": "alist/rd-33-u09-08-e.mp3" },
         { "en": "south", "ipa": "", "pos": "명사", "ko": "남쪽", "ex": "Birds fly to the south in winter.", "tip": "", "audio": "alist/rd-33-u09-09-w.mp3", "exAudio": "alist/rd-33-u09-09-e.mp3" },
         { "en": "east", "ipa": "", "pos": "명사", "ko": "동쪽", "ex": "The sun comes up in the east.", "tip": "", "audio": "alist/rd-33-u09-10-w.mp3", "exAudio": "alist/rd-33-u09-10-e.mp3" },
@@ -173,12 +173,12 @@
         { "en": "ocean", "ipa": "", "pos": "명사", "ko": "대양, 바다", "ex": "Many fish live in the ocean.", "tip": "", "audio": "alist/rd-33-u10-02-w.mp3", "exAudio": "alist/rd-33-u10-02-e.mp3" },
         { "en": "large", "ipa": "", "pos": "형용사", "ko": "큰, 넓은", "ex": "Earth is large and round.", "tip": "비슷한 말: big", "audio": "alist/rd-33-u10-03-w.mp3", "exAudio": "alist/rd-33-u10-03-e.mp3" },
         { "en": "second", "ipa": "", "pos": "형용사", "ko": "두 번째로; 두 번째의", "ex": "Africa is the second largest continent.", "tip": "the second + 최상급", "audio": "alist/rd-33-u10-04-w.mp3", "exAudio": "alist/rd-33-u10-04-e.mp3" },
-        { "en": "make up", "say": "make up the land", "ipa": "", "pos": "표현", "ko": "구성하다", "ex": "Seven continents make up the land on Earth.", "tip": "비슷한 말: form", "audio": "alist/rd-33-u10-05-w.mp3", "exAudio": "alist/rd-33-u10-05-e.mp3" },
+        { "en": "make up", "say": "make up", "ipa": "", "pos": "표현", "ko": "구성하다", "ex": "Seven continents make up the land on Earth.", "tip": "비슷한 말: form", "audio": "alist/rd-33-u10-05-w.mp3", "exAudio": "alist/rd-33-u10-05-e.mp3" },
         { "en": "connect", "ipa": "", "pos": "동사", "ko": "연결하다", "ex": "This bridge connects two cities.", "tip": "비슷한 말: join", "audio": "alist/rd-33-u10-06-w.mp3", "exAudio": "alist/rd-33-u10-06-e.mp3" },
         { "en": "locate", "ipa": "", "pos": "동사", "ko": "위치하다", "ex": "We locate the ocean on the map.", "tip": "be located in ~", "audio": "alist/rd-33-u10-07-w.mp3", "exAudio": "alist/rd-33-u10-07-e.mp3" },
         { "en": "Earth", "ipa": "", "pos": "명사", "ko": "지구", "ex": "Earth is our home.", "tip": "", "audio": "alist/rd-33-u10-08-w.mp3", "exAudio": "alist/rd-33-u10-08-e.mp3" },
         { "en": "land", "ipa": "", "pos": "명사", "ko": "육지, 땅", "ex": "Dogs and cats live on land.", "tip": "반대말: water", "audio": "alist/rd-33-u10-09-w.mp3", "exAudio": "alist/rd-33-u10-09-e.mp3" },
-        { "en": "near", "say": "near my house", "ipa": "", "pos": "형용사", "ko": "(거리상으로) 가까운", "ex": "The beach is near my house.", "tip": "반대말: far", "audio": "alist/rd-33-u10-10-w.mp3", "exAudio": "alist/rd-33-u10-10-e.mp3" }
+        { "en": "near", "say": "near", "ipa": "", "pos": "형용사", "ko": "(거리상으로) 가까운", "ex": "The beach is near my house.", "tip": "반대말: far", "audio": "alist/rd-33-u10-10-w.mp3", "exAudio": "alist/rd-33-u10-10-e.mp3" }
       ]
     },
     {
