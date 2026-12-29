@@ -21,7 +21,9 @@
      "pos": "명사",
      "ko": "친구",
      "ex": "Amy and I are best friends.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-01-w.mp3",
+     "exAudio": "alist/lv-08-u01-01-e.mp3"
     },
     {
      "en": "together",
@@ -29,7 +31,9 @@
      "pos": "부사",
      "ko": "함께",
      "ex": "We jump rope together.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-02-w.mp3",
+     "exAudio": "alist/lv-08-u01-02-e.mp3"
     },
     {
      "en": "go swimming",
@@ -37,7 +41,9 @@
      "pos": "동사",
      "ko": "수영하러 가다",
      "ex": "We go swimming together.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-03-w.mp3",
+     "exAudio": "alist/lv-08-u01-03-e.mp3"
     },
     {
      "en": "jump rope",
@@ -45,7 +51,9 @@
      "pos": "동사",
      "ko": "줄넘기하다",
      "ex": "We jump rope together.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-04-w.mp3",
+     "exAudio": "alist/lv-08-u01-04-e.mp3"
     },
     {
      "en": "draw pictures",
@@ -53,7 +61,9 @@
      "pos": "동사",
      "ko": "그림을 그리다",
      "ex": "We draw pictures together.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-05-w.mp3",
+     "exAudio": "alist/lv-08-u01-05-e.mp3"
     },
     {
      "en": "miss",
@@ -61,7 +71,9 @@
      "pos": "동사",
      "ko": "그리워하다",
      "ex": "I miss her so much.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-06-w.mp3",
+     "exAudio": "alist/lv-08-u01-06-e.mp3"
     },
     {
      "en": "play soccer",
@@ -69,7 +81,9 @@
      "pos": "동사",
      "ko": "축구를 하다",
      "ex": "We play soccer on Saturdays.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-07-w.mp3",
+     "exAudio": "alist/lv-08-u01-07-e.mp3"
     },
     {
      "en": "play the piano",
@@ -77,7 +91,9 @@
      "pos": "동사",
      "ko": "피아노를 치다",
      "ex": "She plays the piano every day.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-08-w.mp3",
+     "exAudio": "alist/lv-08-u01-08-e.mp3"
     },
     {
      "en": "take a computer class",
@@ -85,7 +101,9 @@
      "pos": "동사",
      "ko": "컴퓨터 수업을 듣다",
      "ex": "I take a computer class on Fridays.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-09-w.mp3",
+     "exAudio": "alist/lv-08-u01-09-e.mp3"
     },
     {
      "en": "learn Chinese",
@@ -93,7 +111,9 @@
      "pos": "동사",
      "ko": "중국어를 배우다",
      "ex": "My sister learns Chinese at school.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u01-10-w.mp3",
+     "exAudio": "alist/lv-08-u01-10-e.mp3"
     }
    ]
   },
@@ -108,7 +128,9 @@
      "pos": "명사",
      "ko": "생일",
      "ex": "Today is my birthday.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-01-w.mp3",
+     "exAudio": "alist/lv-08-u02-01-e.mp3"
     },
     {
      "en": "excited",
@@ -116,7 +138,9 @@
      "pos": "형용사",
      "ko": "신이 난, 들뜬",
      "ex": "I am excited about the school trip.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-02-w.mp3",
+     "exAudio": "alist/lv-08-u02-02-e.mp3"
     },
     {
      "en": "sad",
@@ -124,7 +148,9 @@
      "pos": "형용사",
      "ko": "슬픈",
      "ex": "The story made me sad.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-03-w.mp3",
+     "exAudio": "alist/lv-08-u02-03-e.mp3"
     },
     {
      "en": "surprise party",
@@ -132,7 +158,9 @@
      "pos": "명사",
      "ko": "깜짝 파티",
      "ex": "My friends throw me a surprise party!",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-04-w.mp3",
+     "exAudio": "alist/lv-08-u02-04-e.mp3"
     },
     {
      "en": "blow out",
@@ -140,7 +168,9 @@
      "pos": "동사",
      "ko": "(불 등을 불어서) 끄다",
      "ex": "I blow out the candles.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-05-w.mp3",
+     "exAudio": "alist/lv-08-u02-05-e.mp3"
     },
     {
      "en": "candle",
@@ -148,7 +178,9 @@
      "pos": "명사",
      "ko": "양초",
      "ex": "I blow out the candles.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-06-w.mp3",
+     "exAudio": "alist/lv-08-u02-06-e.mp3"
     },
     {
      "en": "lonely",
@@ -156,7 +188,9 @@
      "pos": "형용사",
      "ko": "외로운",
      "ex": "The boy feels lonely at the new school.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-07-w.mp3",
+     "exAudio": "alist/lv-08-u02-07-e.mp3"
     },
     {
      "en": "scared",
@@ -164,7 +198,9 @@
      "pos": "형용사",
      "ko": "겁먹은, 무서워하는",
      "ex": "My little sister is scared of dogs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-08-w.mp3",
+     "exAudio": "alist/lv-08-u02-08-e.mp3"
     },
     {
      "en": "tired",
@@ -172,7 +208,9 @@
      "pos": "형용사",
      "ko": "피곤한",
      "ex": "I am tired after soccer practice.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-09-w.mp3",
+     "exAudio": "alist/lv-08-u02-09-e.mp3"
     },
     {
      "en": "angry",
@@ -180,7 +218,9 @@
      "pos": "형용사",
      "ko": "화난",
      "ex": "My mom was angry because I was late.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u02-10-w.mp3",
+     "exAudio": "alist/lv-08-u02-10-e.mp3"
     }
    ]
   },
@@ -195,7 +235,9 @@
      "pos": "형용사",
      "ko": "튼튼한, 강한",
      "ex": "They make your eyes strong.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-01-w.mp3",
+     "exAudio": "alist/lv-08-u03-01-e.mp3"
     },
     {
      "en": "walnut",
@@ -203,7 +245,9 @@
      "pos": "명사",
      "ko": "호두",
      "ex": "Do you like walnuts?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-02-w.mp3",
+     "exAudio": "alist/lv-08-u03-02-e.mp3"
     },
     {
      "en": "brain",
@@ -211,7 +255,9 @@
      "pos": "명사",
      "ko": "뇌",
      "ex": "They make your brain strong.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-03-w.mp3",
+     "exAudio": "alist/lv-08-u03-03-e.mp3"
     },
     {
      "en": "salmon",
@@ -219,7 +265,9 @@
      "pos": "명사",
      "ko": "연어",
      "ex": "Do you like salmon?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-04-w.mp3",
+     "exAudio": "alist/lv-08-u03-04-e.mp3"
     },
     {
      "en": "bone",
@@ -227,7 +275,9 @@
      "pos": "명사",
      "ko": "뼈",
      "ex": "It makes your bones strong.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-05-w.mp3",
+     "exAudio": "alist/lv-08-u03-05-e.mp3"
     },
     {
      "en": "grow up",
@@ -235,7 +285,9 @@
      "pos": "동사",
      "ko": "자라다, 성장하다",
      "ex": "You can grow up healthy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-06-w.mp3",
+     "exAudio": "alist/lv-08-u03-06-e.mp3"
     },
     {
      "en": "banana",
@@ -243,7 +295,9 @@
      "pos": "명사",
      "ko": "바나나",
      "ex": "I eat a banana every morning.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-07-w.mp3",
+     "exAudio": "alist/lv-08-u03-07-e.mp3"
     },
     {
      "en": "tomato",
@@ -251,7 +305,9 @@
      "pos": "명사",
      "ko": "토마토",
      "ex": "The tomato is red and round.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-08-w.mp3",
+     "exAudio": "alist/lv-08-u03-08-e.mp3"
     },
     {
      "en": "blueberry",
@@ -259,7 +315,9 @@
      "pos": "명사",
      "ko": "블루베리",
      "ex": "Do you like blueberries?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-09-w.mp3",
+     "exAudio": "alist/lv-08-u03-09-e.mp3"
     },
     {
      "en": "carrot",
@@ -267,7 +325,9 @@
      "pos": "명사",
      "ko": "당근",
      "ex": "Rabbits love carrots.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-10-w.mp3",
+     "exAudio": "alist/lv-08-u03-10-e.mp3"
     },
     {
      "en": "broccoli",
@@ -275,7 +335,9 @@
      "pos": "명사",
      "ko": "브로콜리",
      "ex": "My dad cooks broccoli for dinner.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-11-w.mp3",
+     "exAudio": "alist/lv-08-u03-11-e.mp3"
     },
     {
      "en": "spinach",
@@ -283,7 +345,9 @@
      "pos": "명사",
      "ko": "시금치",
      "ex": "Spinach is good for your body.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u03-12-w.mp3",
+     "exAudio": "alist/lv-08-u03-12-e.mp3"
     }
    ]
   },
@@ -298,7 +362,9 @@
      "pos": "명사",
      "ko": "감기",
      "ex": "What is the best food for a cold?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-01-w.mp3",
+     "exAudio": "alist/lv-08-u04-01-e.mp3"
     },
     {
      "en": "delicious",
@@ -306,7 +372,9 @@
      "pos": "형용사",
      "ko": "맛있는",
      "ex": "Chicken soup is delicious.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-02-w.mp3",
+     "exAudio": "alist/lv-08-u04-02-e.mp3"
     },
     {
      "en": "recipe",
@@ -314,7 +382,9 @@
      "pos": "명사",
      "ko": "조리법",
      "ex": "Here is the recipe.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-03-w.mp3",
+     "exAudio": "alist/lv-08-u04-03-e.mp3"
     },
     {
      "en": "pour",
@@ -322,7 +392,9 @@
      "pos": "동사",
      "ko": "붓다, 따르다",
      "ex": "Pour water into the pot.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-04-w.mp3",
+     "exAudio": "alist/lv-08-u04-04-e.mp3"
     },
     {
      "en": "boil",
@@ -330,7 +402,9 @@
      "pos": "동사",
      "ko": "끓이다",
      "ex": "Boil for 30 minutes.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-05-w.mp3",
+     "exAudio": "alist/lv-08-u04-05-e.mp3"
     },
     {
      "en": "add",
@@ -338,7 +412,9 @@
      "pos": "동사",
      "ko": "첨가하다",
      "ex": "Add salt and pepper.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-06-w.mp3",
+     "exAudio": "alist/lv-08-u04-06-e.mp3"
     },
     {
      "en": "put",
@@ -346,7 +422,9 @@
      "pos": "동사",
      "ko": "넣다",
      "ex": "Put the chicken and vegetables in a pot.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-07-w.mp3",
+     "exAudio": "alist/lv-08-u04-07-e.mp3"
     },
     {
      "en": "cut",
@@ -354,7 +432,9 @@
      "pos": "동사",
      "ko": "자르다",
      "ex": "Cut all the vegetables.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-08-w.mp3",
+     "exAudio": "alist/lv-08-u04-08-e.mp3"
     },
     {
      "en": "peel",
@@ -362,7 +442,9 @@
      "pos": "동사",
      "ko": "껍질을 벗기다",
      "ex": "Peel the banana before you eat it.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-09-w.mp3",
+     "exAudio": "alist/lv-08-u04-09-e.mp3"
     },
     {
      "en": "fry",
@@ -370,7 +452,9 @@
      "pos": "동사",
      "ko": "(기름에) 굽다, 튀기다",
      "ex": "My mom fries eggs in a pan.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-10-w.mp3",
+     "exAudio": "alist/lv-08-u04-10-e.mp3"
     },
     {
      "en": "chop",
@@ -378,7 +462,9 @@
      "pos": "동사",
      "ko": "썰다, 다지다",
      "ex": "Please chop the onions.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-11-w.mp3",
+     "exAudio": "alist/lv-08-u04-11-e.mp3"
     },
     {
      "en": "stir",
@@ -386,7 +472,9 @@
      "pos": "동사",
      "ko": "휘젓다",
      "ex": "Stir the soup slowly.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-12-w.mp3",
+     "exAudio": "alist/lv-08-u04-12-e.mp3"
     },
     {
      "en": "mix",
@@ -394,7 +482,9 @@
      "pos": "동사",
      "ko": "섞다, 혼합하다",
      "ex": "Mix the eggs and the milk.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u04-13-w.mp3",
+     "exAudio": "alist/lv-08-u04-13-e.mp3"
     }
    ]
   },
@@ -409,7 +499,9 @@
      "pos": "명사",
      "ko": "분실물 취급소",
      "ex": "Potter works at the Lost and Found.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-01-w.mp3",
+     "exAudio": "alist/lv-08-u05-01-e.mp3"
     },
     {
      "en": "naughty",
@@ -417,7 +509,9 @@
      "pos": "형용사",
      "ko": "개구쟁이인",
      "ex": "One day, naughty Jacob visits him.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-02-w.mp3",
+     "exAudio": "alist/lv-08-u05-02-e.mp3"
     },
     {
      "en": "visit",
@@ -425,7 +519,9 @@
      "pos": "동사",
      "ko": "방문하다",
      "ex": "One day, naughty Jacob visits him.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-03-w.mp3",
+     "exAudio": "alist/lv-08-u05-03-e.mp3"
     },
     {
      "en": "find",
@@ -433,7 +529,9 @@
      "pos": "동사",
      "ko": "찾다",
      "ex": "Can you find my backpack?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-04-w.mp3",
+     "exAudio": "alist/lv-08-u05-04-e.mp3"
     },
     {
      "en": "backpack",
@@ -441,7 +539,9 @@
      "pos": "명사",
      "ko": "책가방",
      "ex": "Is this your backpack?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-05-w.mp3",
+     "exAudio": "alist/lv-08-u05-05-e.mp3"
     },
     {
      "en": "scissors",
@@ -449,7 +549,9 @@
      "pos": "명사",
      "ko": "가위",
      "ex": "I don’t have scissors in my backpack.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-06-w.mp3",
+     "exAudio": "alist/lv-08-u05-06-e.mp3"
     },
     {
      "en": "glue stick",
@@ -457,7 +559,9 @@
      "pos": "명사",
      "ko": "딱풀",
      "ex": "I need a glue stick for art class.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-07-w.mp3",
+     "exAudio": "alist/lv-08-u05-07-e.mp3"
     },
     {
      "en": "notebook",
@@ -465,7 +569,9 @@
      "pos": "명사",
      "ko": "공책",
      "ex": "My notebook is on the desk.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-08-w.mp3",
+     "exAudio": "alist/lv-08-u05-08-e.mp3"
     },
     {
      "en": "eraser",
@@ -473,7 +579,9 @@
      "pos": "명사",
      "ko": "지우개",
      "ex": "Can I use your eraser?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-09-w.mp3",
+     "exAudio": "alist/lv-08-u05-09-e.mp3"
     },
     {
      "en": "crayon",
@@ -481,7 +589,9 @@
      "pos": "명사",
      "ko": "크레용",
      "ex": "I don’t have crayons in my backpack.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-10-w.mp3",
+     "exAudio": "alist/lv-08-u05-10-e.mp3"
     },
     {
      "en": "ruler",
@@ -489,7 +599,9 @@
      "pos": "명사",
      "ko": "자",
      "ex": "Draw a line with your ruler.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-11-w.mp3",
+     "exAudio": "alist/lv-08-u05-11-e.mp3"
     },
     {
      "en": "pen",
@@ -497,7 +609,9 @@
      "pos": "명사",
      "ko": "펜",
      "ex": "This blue pen is mine.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-12-w.mp3",
+     "exAudio": "alist/lv-08-u05-12-e.mp3"
     },
     {
      "en": "pencil case",
@@ -505,7 +619,9 @@
      "pos": "명사",
      "ko": "필통",
      "ex": "My pencils are in my pencil case.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-13-w.mp3",
+     "exAudio": "alist/lv-08-u05-13-e.mp3"
     },
     {
      "en": "pencil",
@@ -513,7 +629,9 @@
      "pos": "명사",
      "ko": "연필",
      "ex": "I write with a pencil.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u05-14-w.mp3",
+     "exAudio": "alist/lv-08-u05-14-e.mp3"
     }
    ]
   },
@@ -528,7 +646,9 @@
      "pos": "형용사",
      "ko": "바쁜",
      "ex": "We are busy at school.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-01-w.mp3",
+     "exAudio": "alist/lv-08-u06-01-e.mp3"
     },
     {
      "en": "classroom",
@@ -536,7 +656,9 @@
      "pos": "명사",
      "ko": "교실",
      "ex": "We are in the classroom.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-02-w.mp3",
+     "exAudio": "alist/lv-08-u06-02-e.mp3"
     },
     {
      "en": "math problem",
@@ -544,7 +666,9 @@
      "pos": "명사",
      "ko": "수학 문제",
      "ex": "We solve math problems.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-03-w.mp3",
+     "exAudio": "alist/lv-08-u06-03-e.mp3"
     },
     {
      "en": "gym",
@@ -552,7 +676,9 @@
      "pos": "명사",
      "ko": "체육관",
      "ex": "We are in the gym.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-04-w.mp3",
+     "exAudio": "alist/lv-08-u06-04-e.mp3"
     },
     {
      "en": "basketball",
@@ -560,7 +686,9 @@
      "pos": "명사",
      "ko": "농구",
      "ex": "We play basketball after school.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-05-w.mp3",
+     "exAudio": "alist/lv-08-u06-05-e.mp3"
     },
     {
      "en": "cafeteria",
@@ -568,7 +696,9 @@
      "pos": "명사",
      "ko": "구내식당",
      "ex": "We go to the cafeteria.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-06-w.mp3",
+     "exAudio": "alist/lv-08-u06-06-e.mp3"
     },
     {
      "en": "music room",
@@ -576,7 +706,9 @@
      "pos": "명사",
      "ko": "음악실",
      "ex": "We are in the music room.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-07-w.mp3",
+     "exAudio": "alist/lv-08-u06-07-e.mp3"
     },
     {
      "en": "computer room",
@@ -584,7 +716,9 @@
      "pos": "명사",
      "ko": "컴퓨터실",
      "ex": "The computer room is on the second floor.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-08-w.mp3",
+     "exAudio": "alist/lv-08-u06-08-e.mp3"
     },
     {
      "en": "art room",
@@ -592,7 +726,9 @@
      "pos": "명사",
      "ko": "미술실",
      "ex": "We draw pictures in the art room.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-09-w.mp3",
+     "exAudio": "alist/lv-08-u06-09-e.mp3"
     },
     {
      "en": "science lab",
@@ -600,7 +736,9 @@
      "pos": "명사",
      "ko": "과학 실험실",
      "ex": "We do experiments in the science lab.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-10-w.mp3",
+     "exAudio": "alist/lv-08-u06-10-e.mp3"
     },
     {
      "en": "restroom",
@@ -608,7 +746,9 @@
      "pos": "명사",
      "ko": "화장실",
      "ex": "The restroom is next to the library.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u06-11-w.mp3",
+     "exAudio": "alist/lv-08-u06-11-e.mp3"
     }
    ]
   },
@@ -623,7 +763,9 @@
      "pos": "형용사",
      "ko": "마음에 드는, 아주 좋아하는",
      "ex": "Tell me about your favorite bugs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-01-w.mp3",
+     "exAudio": "alist/lv-08-u07-01-e.mp3"
     },
     {
      "en": "wing",
@@ -631,7 +773,9 @@
      "pos": "명사",
      "ko": "날개",
      "ex": "They have big, colorful wings.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-02-w.mp3",
+     "exAudio": "alist/lv-08-u07-02-e.mp3"
     },
     {
      "en": "ladybug",
@@ -639,7 +783,9 @@
      "pos": "명사",
      "ko": "무당벌레",
      "ex": "A ladybug is red with black spots.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-03-w.mp3",
+     "exAudio": "alist/lv-08-u07-03-e.mp3"
     },
     {
      "en": "dot",
@@ -647,7 +793,9 @@
      "pos": "명사",
      "ko": "점",
      "ex": "They are red with cute black dots.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-04-w.mp3",
+     "exAudio": "alist/lv-08-u07-04-e.mp3"
     },
     {
      "en": "grasshopper",
@@ -655,7 +803,9 @@
      "pos": "명사",
      "ko": "메뚜기",
      "ex": "The grasshopper jumps very high.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-05-w.mp3",
+     "exAudio": "alist/lv-08-u07-05-e.mp3"
     },
     {
      "en": "jaw",
@@ -663,7 +813,9 @@
      "pos": "명사",
      "ko": "턱",
      "ex": "They have two strong jaws.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-06-w.mp3",
+     "exAudio": "alist/lv-08-u07-06-e.mp3"
     },
     {
      "en": "dragonfly",
@@ -671,7 +823,9 @@
      "pos": "명사",
      "ko": "잠자리",
      "ex": "A dragonfly flies near the pond.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-07-w.mp3",
+     "exAudio": "alist/lv-08-u07-07-e.mp3"
     },
     {
      "en": "spider",
@@ -679,7 +833,9 @@
      "pos": "명사",
      "ko": "거미",
      "ex": "A spider makes a web.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-08-w.mp3",
+     "exAudio": "alist/lv-08-u07-08-e.mp3"
     },
     {
      "en": "bee",
@@ -687,7 +843,9 @@
      "pos": "명사",
      "ko": "벌",
      "ex": "A bee makes honey.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-09-w.mp3",
+     "exAudio": "alist/lv-08-u07-09-e.mp3"
     },
     {
      "en": "mantis",
@@ -695,7 +853,9 @@
      "pos": "명사",
      "ko": "사마귀",
      "ex": "The mantis eats insects.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-10-w.mp3",
+     "exAudio": "alist/lv-08-u07-10-e.mp3"
     },
     {
      "en": "cricket",
@@ -703,7 +863,9 @@
      "pos": "명사",
      "ko": "귀뚜라미",
      "ex": "A cricket sings at night.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-11-w.mp3",
+     "exAudio": "alist/lv-08-u07-11-e.mp3"
     },
     {
      "en": "beetle",
@@ -711,7 +873,9 @@
      "pos": "명사",
      "ko": "딱정벌레",
      "ex": "The beetle is very small.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u07-12-w.mp3",
+     "exAudio": "alist/lv-08-u07-12-e.mp3"
     }
    ]
   },
@@ -726,7 +890,9 @@
      "pos": "형용사",
      "ko": "다른",
      "ex": "My family has different hobbies.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-01-w.mp3",
+     "exAudio": "alist/lv-08-u08-01-e.mp3"
     },
     {
      "en": "hobby",
@@ -734,7 +900,9 @@
      "pos": "명사",
      "ko": "취미",
      "ex": "My family has different hobbies.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-02-w.mp3",
+     "exAudio": "alist/lv-08-u08-02-e.mp3"
     },
     {
      "en": "collect rocks",
@@ -742,7 +910,9 @@
      "pos": "동사",
      "ko": "수석을 수집하다",
      "ex": "My dad likes collecting rocks.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-03-w.mp3",
+     "exAudio": "alist/lv-08-u08-03-e.mp3"
     },
     {
      "en": "garden",
@@ -750,7 +920,9 @@
      "pos": "동사",
      "ko": "정원 가꾸기를 하다",
      "ex": "My mom likes gardening.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-04-w.mp3",
+     "exAudio": "alist/lv-08-u08-04-e.mp3"
     },
     {
      "en": "ride a bicycle",
@@ -758,7 +930,9 @@
      "pos": "동사",
      "ko": "자전거를 타다",
      "ex": "I can ride a bicycle now.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-05-w.mp3",
+     "exAudio": "alist/lv-08-u08-05-e.mp3"
     },
     {
      "en": "take pictures",
@@ -766,7 +940,9 @@
      "pos": "동사",
      "ko": "사진을 찍다",
      "ex": "I take pictures of myself.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-06-w.mp3",
+     "exAudio": "alist/lv-08-u08-06-e.mp3"
     },
     {
      "en": "collect coins",
@@ -774,7 +950,9 @@
      "pos": "동사",
      "ko": "동전을 모으다",
      "ex": "My dad collects old coins.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-07-w.mp3",
+     "exAudio": "alist/lv-08-u08-07-e.mp3"
     },
     {
      "en": "read comic books",
@@ -782,7 +960,9 @@
      "pos": "동사",
      "ko": "만화책을 읽다",
      "ex": "I read comic books after school.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-08-w.mp3",
+     "exAudio": "alist/lv-08-u08-08-e.mp3"
     },
     {
      "en": "watch movies",
@@ -790,7 +970,9 @@
      "pos": "동사",
      "ko": "영화를 보다",
      "ex": "We watch movies on Sunday nights.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-09-w.mp3",
+     "exAudio": "alist/lv-08-u08-09-e.mp3"
     },
     {
      "en": "go camping",
@@ -798,7 +980,9 @@
      "pos": "동사",
      "ko": "캠핑을 가다",
      "ex": "We go camping every summer.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-10-w.mp3",
+     "exAudio": "alist/lv-08-u08-10-e.mp3"
     },
     {
      "en": "play board games",
@@ -806,7 +990,9 @@
      "pos": "동사",
      "ko": "보드게임을 하다",
      "ex": "My family plays board games together.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u08-11-w.mp3",
+     "exAudio": "alist/lv-08-u08-11-e.mp3"
     }
    ]
   },
@@ -821,7 +1007,9 @@
      "pos": "형용사",
      "ko": "아픈",
      "ex": "I feel sick today.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-01-w.mp3",
+     "exAudio": "alist/lv-08-u09-01-e.mp3"
     },
     {
      "en": "have a fever",
@@ -829,7 +1017,9 @@
      "pos": "동사",
      "ko": "열이 있다",
      "ex": "I have a fever.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-02-w.mp3",
+     "exAudio": "alist/lv-08-u09-02-e.mp3"
     },
     {
      "en": "have a cough",
@@ -837,7 +1027,9 @@
      "pos": "동사",
      "ko": "기침이 나다",
      "ex": "I have a cough, too.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-03-w.mp3",
+     "exAudio": "alist/lv-08-u09-03-e.mp3"
     },
     {
      "en": "see a doctor",
@@ -845,7 +1037,9 @@
      "pos": "동사",
      "ko": "병원에 가다, 진찰을 받다",
      "ex": "You should see a doctor today.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-04-w.mp3",
+     "exAudio": "alist/lv-08-u09-04-e.mp3"
     },
     {
      "en": "rest",
@@ -853,7 +1047,9 @@
      "pos": "동사",
      "ko": "쉬다, 휴식을 취하다",
      "ex": "I just want to rest in bed.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-05-w.mp3",
+     "exAudio": "alist/lv-08-u09-05-e.mp3"
     },
     {
      "en": "shot",
@@ -861,7 +1057,9 @@
      "pos": "명사",
      "ko": "주사",
      "ex": "You may need a shot.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-06-w.mp3",
+     "exAudio": "alist/lv-08-u09-06-e.mp3"
     },
     {
      "en": "toothache",
@@ -869,7 +1067,9 @@
      "pos": "명사",
      "ko": "치통",
      "ex": "I have a toothache.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-07-w.mp3",
+     "exAudio": "alist/lv-08-u09-07-e.mp3"
     },
     {
      "en": "stomachache",
@@ -877,7 +1077,9 @@
      "pos": "명사",
      "ko": "복통",
      "ex": "My stomachache started last night.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-08-w.mp3",
+     "exAudio": "alist/lv-08-u09-08-e.mp3"
     },
     {
      "en": "headache",
@@ -885,7 +1087,9 @@
      "pos": "명사",
      "ko": "두통",
      "ex": "She has a headache.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-09-w.mp3",
+     "exAudio": "alist/lv-08-u09-09-e.mp3"
     },
     {
      "en": "sore throat",
@@ -893,7 +1097,9 @@
      "pos": "명사",
      "ko": "인후염, 부어 오른 목",
      "ex": "I have a sore throat.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-10-w.mp3",
+     "exAudio": "alist/lv-08-u09-10-e.mp3"
     },
     {
      "en": "runny nose",
@@ -901,7 +1107,9 @@
      "pos": "명사",
      "ko": "콧물",
      "ex": "My little brother has a runny nose.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-11-w.mp3",
+     "exAudio": "alist/lv-08-u09-11-e.mp3"
     },
     {
      "en": "rash",
@@ -909,7 +1117,9 @@
      "pos": "명사",
      "ko": "발진",
      "ex": "The baby has a rash on his arm.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u09-12-w.mp3",
+     "exAudio": "alist/lv-08-u09-12-e.mp3"
     }
    ]
   },
@@ -924,7 +1134,9 @@
      "pos": "동사",
      "ko": "감기에 걸리다",
      "ex": "But I don’t catch a cold.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-01-w.mp3",
+     "exAudio": "alist/lv-08-u10-01-e.mp3"
     },
     {
      "en": "leggings",
@@ -932,7 +1144,9 @@
      "pos": "명사",
      "ko": "레깅스",
      "ex": "I wear my leggings under my pants.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-02-w.mp3",
+     "exAudio": "alist/lv-08-u10-02-e.mp3"
     },
     {
      "en": "hood",
@@ -940,7 +1154,9 @@
      "pos": "명사",
      "ko": "(외투 등에 달린) 모자",
      "ex": "Then, I wear my coat with a hood.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-03-w.mp3",
+     "exAudio": "alist/lv-08-u10-03-e.mp3"
     },
     {
      "en": "fur boots",
@@ -948,7 +1164,9 @@
      "pos": "명사",
      "ko": "털 부츠",
      "ex": "Look at my socks and fur boots.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-04-w.mp3",
+     "exAudio": "alist/lv-08-u10-04-e.mp3"
     },
     {
      "en": "mittens",
@@ -956,7 +1174,9 @@
      "pos": "명사",
      "ko": "벙어리 장갑",
      "ex": "Look at my scarf and mittens, too.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-05-w.mp3",
+     "exAudio": "alist/lv-08-u10-05-e.mp3"
     },
     {
      "en": "warm",
@@ -964,7 +1184,9 @@
      "pos": "형용사",
      "ko": "따뜻한",
      "ex": "Dress warm like me.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-06-w.mp3",
+     "exAudio": "alist/lv-08-u10-06-e.mp3"
     },
     {
      "en": "sweater",
@@ -972,7 +1194,9 @@
      "pos": "명사",
      "ko": "스웨터",
      "ex": "I wear my T-shirt under my sweater.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-07-w.mp3",
+     "exAudio": "alist/lv-08-u10-07-e.mp3"
     },
     {
      "en": "T-shirt",
@@ -980,7 +1204,9 @@
      "pos": "명사",
      "ko": "티셔츠",
      "ex": "I wear my T-shirt under my sweater.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-08-w.mp3",
+     "exAudio": "alist/lv-08-u10-08-e.mp3"
     },
     {
      "en": "jeans",
@@ -988,7 +1214,9 @@
      "pos": "명사",
      "ko": "청바지",
      "ex": "I wear jeans on weekends.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-09-w.mp3",
+     "exAudio": "alist/lv-08-u10-09-e.mp3"
     },
     {
      "en": "jacket",
@@ -996,7 +1224,9 @@
      "pos": "명사",
      "ko": "재킷, 외투",
      "ex": "Take your jacket. It is cold.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-10-w.mp3",
+     "exAudio": "alist/lv-08-u10-10-e.mp3"
     },
     {
      "en": "skirt",
@@ -1004,7 +1234,9 @@
      "pos": "명사",
      "ko": "치마",
      "ex": "Her skirt is pink.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-11-w.mp3",
+     "exAudio": "alist/lv-08-u10-11-e.mp3"
     },
     {
      "en": "shirt",
@@ -1012,7 +1244,9 @@
      "pos": "명사",
      "ko": "셔츠",
      "ex": "I wear my T-shirt under my sweater.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-12-w.mp3",
+     "exAudio": "alist/lv-08-u10-12-e.mp3"
     },
     {
      "en": "socks",
@@ -1020,7 +1254,9 @@
      "pos": "명사",
      "ko": "양말",
      "ex": "Look at my socks and fur boots.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-13-w.mp3",
+     "exAudio": "alist/lv-08-u10-13-e.mp3"
     },
     {
      "en": "sneakers",
@@ -1028,7 +1264,9 @@
      "pos": "명사",
      "ko": "운동화",
      "ex": "My sneakers are white.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-14-w.mp3",
+     "exAudio": "alist/lv-08-u10-14-e.mp3"
     },
     {
      "en": "hat",
@@ -1036,7 +1274,9 @@
      "pos": "명사",
      "ko": "모자",
      "ex": "He wears a hat in summer.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u10-15-w.mp3",
+     "exAudio": "alist/lv-08-u10-15-e.mp3"
     }
    ]
   },
@@ -1051,7 +1291,9 @@
      "pos": "명사",
      "ko": "뉴스, 소식",
      "ex": "Janie watches the news about Africa.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-01-w.mp3",
+     "exAudio": "alist/lv-08-u11-01-e.mp3"
     },
     {
      "en": "poor",
@@ -1059,7 +1301,9 @@
      "pos": "형용사",
      "ko": "가난한",
      "ex": "I can help the poor children.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-02-w.mp3",
+     "exAudio": "alist/lv-08-u11-02-e.mp3"
     },
     {
      "en": "lemonade stand",
@@ -1067,7 +1311,9 @@
      "pos": "명사",
      "ko": "레몬에이드 가판대",
      "ex": "Janie opens a lemonade stand.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-03-w.mp3",
+     "exAudio": "alist/lv-08-u11-03-e.mp3"
     },
     {
      "en": "sell",
@@ -1075,7 +1321,9 @@
      "pos": "동사",
      "ko": "팔다",
      "ex": "Janie sells all the food.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-04-w.mp3",
+     "exAudio": "alist/lv-08-u11-04-e.mp3"
     },
     {
      "en": "cupcake",
@@ -1083,7 +1331,9 @@
      "pos": "명사",
      "ko": "컵케이크",
      "ex": "Do you want some cupcakes?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-05-w.mp3",
+     "exAudio": "alist/lv-08-u11-05-e.mp3"
     },
     {
      "en": "send",
@@ -1091,7 +1341,9 @@
      "pos": "동사",
      "ko": "보내다, 발송하다",
      "ex": "I send a card to my grandma.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-06-w.mp3",
+     "exAudio": "alist/lv-08-u11-06-e.mp3"
     },
     {
      "en": "cookie",
@@ -1099,7 +1351,9 @@
      "pos": "명사",
      "ko": "쿠키",
      "ex": "Do you want some cookies?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-07-w.mp3",
+     "exAudio": "alist/lv-08-u11-07-e.mp3"
     },
     {
      "en": "doughnut",
@@ -1107,7 +1361,9 @@
      "pos": "명사",
      "ko": "도넛",
      "ex": "The doughnut is very sweet.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-08-w.mp3",
+     "exAudio": "alist/lv-08-u11-08-e.mp3"
     },
     {
      "en": "milk",
@@ -1115,7 +1371,9 @@
      "pos": "명사",
      "ko": "우유",
      "ex": "I drink milk every morning.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-09-w.mp3",
+     "exAudio": "alist/lv-08-u11-09-e.mp3"
     },
     {
      "en": "ice cream",
@@ -1123,7 +1381,9 @@
      "pos": "명사",
      "ko": "아이스크림",
      "ex": "We eat ice cream in summer.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-10-w.mp3",
+     "exAudio": "alist/lv-08-u11-10-e.mp3"
     },
     {
      "en": "lemonade",
@@ -1131,7 +1391,9 @@
      "pos": "명사",
      "ko": "레몬에이드",
      "ex": "Do you want some lemonade?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-11-w.mp3",
+     "exAudio": "alist/lv-08-u11-11-e.mp3"
     },
     {
      "en": "chocolate",
@@ -1139,7 +1401,9 @@
      "pos": "명사",
      "ko": "초콜릿",
      "ex": "This chocolate is delicious.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-12-w.mp3",
+     "exAudio": "alist/lv-08-u11-12-e.mp3"
     },
     {
      "en": "waffle",
@@ -1147,7 +1411,9 @@
      "pos": "명사",
      "ko": "와플",
      "ex": "My sister likes waffles with honey.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u11-13-w.mp3",
+     "exAudio": "alist/lv-08-u11-13-e.mp3"
     }
    ]
   },
@@ -1162,7 +1428,9 @@
      "pos": "명사",
      "ko": "부모님",
      "ex": "You make your parents happy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-01-w.mp3",
+     "exAudio": "alist/lv-08-u12-01-e.mp3"
     },
     {
      "en": "pick up",
@@ -1170,7 +1438,9 @@
      "pos": "동사",
      "ko": "~을 줍다",
      "ex": "You can pick up trash.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-02-w.mp3",
+     "exAudio": "alist/lv-08-u12-02-e.mp3"
     },
     {
      "en": "trash",
@@ -1178,7 +1448,9 @@
      "pos": "명사",
      "ko": "쓰레기",
      "ex": "You can pick up trash.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-03-w.mp3",
+     "exAudio": "alist/lv-08-u12-03-e.mp3"
     },
     {
      "en": "neighbor",
@@ -1186,7 +1458,9 @@
      "pos": "명사",
      "ko": "이웃",
      "ex": "You make your neighbors happy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-04-w.mp3",
+     "exAudio": "alist/lv-08-u12-04-e.mp3"
     },
     {
      "en": "donate",
@@ -1194,7 +1468,9 @@
      "pos": "동사",
      "ko": "기부하다",
      "ex": "You can donate your old clothes and books.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-05-w.mp3",
+     "exAudio": "alist/lv-08-u12-05-e.mp3"
     },
     {
      "en": "clothes",
@@ -1202,7 +1478,9 @@
      "pos": "명사",
      "ko": "옷, 의복",
      "ex": "You can donate your old clothes and books.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-06-w.mp3",
+     "exAudio": "alist/lv-08-u12-06-e.mp3"
     },
     {
      "en": "plant trees",
@@ -1210,7 +1488,9 @@
      "pos": "동사",
      "ko": "나무를 심다",
      "ex": "We plant trees in the park.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-07-w.mp3",
+     "exAudio": "alist/lv-08-u12-07-e.mp3"
     },
     {
      "en": "pick up trash",
@@ -1218,7 +1498,9 @@
      "pos": "동사",
      "ko": "쓰레기를 줍다",
      "ex": "You can pick up trash.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-08-w.mp3",
+     "exAudio": "alist/lv-08-u12-08-e.mp3"
     },
     {
      "en": "clean your room",
@@ -1226,7 +1508,9 @@
      "pos": "동사",
      "ko": "방 청소를 하다",
      "ex": "You can clean your room.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-09-w.mp3",
+     "exAudio": "alist/lv-08-u12-09-e.mp3"
     },
     {
      "en": "do the dishes",
@@ -1234,7 +1518,9 @@
      "pos": "동사",
      "ko": "설거지를 하다",
      "ex": "My brother and I do the dishes.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-10-w.mp3",
+     "exAudio": "alist/lv-08-u12-10-e.mp3"
     },
     {
      "en": "take care of your sister",
@@ -1242,7 +1528,9 @@
      "pos": "동사",
      "ko": "여동생을 돌보다",
      "ex": "Please take care of your sister.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-08-u12-11-w.mp3",
+     "exAudio": "alist/lv-08-u12-11-e.mp3"
     }
    ]
   }

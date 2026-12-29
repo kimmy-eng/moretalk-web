@@ -21,7 +21,9 @@
           "pos": "명사",
           "ko": "마을",
           "ex": "These villages are anything but ordinary.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-01-w.mp3",
+          "exAudio": "alist/grd-23-u01-01-e.mp3"
         },
         {
           "en": "ordinary",
@@ -29,7 +31,9 @@
           "pos": "형용사",
           "ko": "평범한",
           "ex": "These villages are anything but ordinary.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-02-w.mp3",
+          "exAudio": "alist/grd-23-u01-02-e.mp3"
         },
         {
           "en": "town hall",
@@ -37,7 +41,9 @@
           "pos": "명사",
           "ko": "시청",
           "ex": "Even the church and the town hall are blue!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-03-w.mp3",
+          "exAudio": "alist/grd-23-u01-03-e.mp3"
         },
         {
           "en": "bank",
@@ -45,7 +51,9 @@
           "pos": "명사",
           "ko": "은행",
           "ex": "The bank does have a door, but there are no locks.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-04-w.mp3",
+          "exAudio": "alist/grd-23-u01-04-e.mp3"
         },
         {
           "en": "lock",
@@ -53,7 +61,9 @@
           "pos": "명사",
           "ko": "자물쇠",
           "ex": "The bank does have a door, but there are no locks.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-05-w.mp3",
+          "exAudio": "alist/grd-23-u01-05-e.mp3"
         },
         {
           "en": "crime",
@@ -61,7 +71,9 @@
           "pos": "명사",
           "ko": "범죄",
           "ex": "There’s very little crime in the village.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-06-w.mp3",
+          "exAudio": "alist/grd-23-u01-06-e.mp3"
         },
         {
           "en": "canal",
@@ -69,7 +81,9 @@
           "pos": "명사",
           "ko": "운하",
           "ex": "This village only has canals, sidewalks, and bridges.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-07-w.mp3",
+          "exAudio": "alist/grd-23-u01-07-e.mp3"
         },
         {
           "en": "bridge",
@@ -77,7 +91,9 @@
           "pos": "명사",
           "ko": "다리",
           "ex": "This village only has canals, sidewalks, and bridges.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u01-08-w.mp3",
+          "exAudio": "alist/grd-23-u01-08-e.mp3"
         }
       ]
     },
@@ -92,7 +108,9 @@
           "pos": "명사",
           "ko": "발명가",
           "ex": "They were the inventors of the hot-air balloon.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-01-w.mp3",
+          "exAudio": "alist/grd-23-u02-01-e.mp3"
         },
         {
           "en": "hot-air balloon",
@@ -100,7 +118,9 @@
           "pos": "명사",
           "ko": "열기구",
           "ex": "They were the inventors of the hot-air balloon.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-02-w.mp3",
+          "exAudio": "alist/grd-23-u02-02-e.mp3"
         },
         {
           "en": "smoke",
@@ -108,7 +128,9 @@
           "pos": "명사",
           "ko": "연기",
           "ex": "They used smoke from a fire and filled a silk bag.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-03-w.mp3",
+          "exAudio": "alist/grd-23-u02-03-e.mp3"
         },
         {
           "en": "silk",
@@ -116,7 +138,9 @@
           "pos": "명사",
           "ko": "비단",
           "ex": "They used smoke from a fire and filled a silk bag.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-04-w.mp3",
+          "exAudio": "alist/grd-23-u02-04-e.mp3"
         },
         {
           "en": "tie",
@@ -124,7 +148,9 @@
           "pos": "동사",
           "ko": "묶다",
           "ex": "Then, they tied this bag to a basket.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-05-w.mp3",
+          "exAudio": "alist/grd-23-u02-05-e.mp3"
         },
         {
           "en": "basket",
@@ -132,7 +158,9 @@
           "pos": "명사",
           "ko": "바구니",
           "ex": "Then, they tied this bag to a basket.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-06-w.mp3",
+          "exAudio": "alist/grd-23-u02-06-e.mp3"
         },
         {
           "en": "flight",
@@ -140,7 +168,9 @@
           "pos": "명사",
           "ko": "비행",
           "ex": "The King of France watched this flight, too.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-07-w.mp3",
+          "exAudio": "alist/grd-23-u02-07-e.mp3"
         },
         {
           "en": "land",
@@ -148,7 +178,9 @@
           "pos": "동사",
           "ko": "착륙하다",
           "ex": "Then, it landed in a field.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u02-08-w.mp3",
+          "exAudio": "alist/grd-23-u02-08-e.mp3"
         }
       ]
     },
@@ -163,7 +195,9 @@
           "pos": "명사",
           "ko": "휴가",
           "ex": "Elsa, 10 (Mexico) We had a great vacation in Mexico last summer.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-01-w.mp3",
+          "exAudio": "alist/grd-23-u03-01-e.mp3"
         },
         {
           "en": "travel",
@@ -171,7 +205,9 @@
           "pos": "동사",
           "ko": "여행하다",
           "ex": "We traveled by car from our home in Texas, and we took our bikes with us!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-02-w.mp3",
+          "exAudio": "alist/grd-23-u03-02-e.mp3"
         },
         {
           "en": "cycling",
@@ -179,7 +215,9 @@
           "pos": "명사",
           "ko": "자전거 타기",
           "ex": "Every day, we went swimming and cycling.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-03-w.mp3",
+          "exAudio": "alist/grd-23-u03-03-e.mp3"
         },
         {
           "en": "temple",
@@ -187,7 +225,9 @@
           "pos": "명사",
           "ko": "사원",
           "ex": "We visited some very interesting museums and very old temples.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-04-w.mp3",
+          "exAudio": "alist/grd-23-u03-04-e.mp3"
         },
         {
           "en": "delicious",
@@ -195,7 +235,9 @@
           "pos": "형용사",
           "ko": "아주 맛있는",
           "ex": "Mexican food is delicious.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-05-w.mp3",
+          "exAudio": "alist/grd-23-u03-05-e.mp3"
         },
         {
           "en": "expensive",
@@ -203,7 +245,9 @@
           "pos": "형용사",
           "ko": "비싼",
           "ex": "The shops in New York are great, but some were very expensive!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-06-w.mp3",
+          "exAudio": "alist/grd-23-u03-06-e.mp3"
         },
         {
           "en": "cheap",
@@ -211,7 +255,9 @@
           "pos": "형용사",
           "ko": "싼",
           "ex": "They were cheap.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-07-w.mp3",
+          "exAudio": "alist/grd-23-u03-07-e.mp3"
         },
         {
           "en": "play",
@@ -219,7 +265,9 @@
           "pos": "명사",
           "ko": "연극, 희곡",
           "ex": "One evening, we saw a play at a theater on Broadway.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u03-08-w.mp3",
+          "exAudio": "alist/grd-23-u03-08-e.mp3"
         }
       ]
     },
@@ -234,7 +282,9 @@
           "pos": "명사",
           "ko": "영화 제작소",
           "ex": "It’s the largest film studio in Europe.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-01-w.mp3",
+          "exAudio": "alist/grd-23-u04-01-e.mp3"
         },
         {
           "en": "advertisement",
@@ -242,7 +292,9 @@
           "pos": "명사",
           "ko": "광고",
           "ex": "At Cinecittà, people make movies, TV shows, and advertisements.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-02-w.mp3",
+          "exAudio": "alist/grd-23-u04-02-e.mp3"
         },
         {
           "en": "stage",
@@ -250,7 +302,9 @@
           "pos": "명사",
           "ko": "무대",
           "ex": "It has 22 stages, 21 makeup rooms, and more than 300 dressing rooms!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-03-w.mp3",
+          "exAudio": "alist/grd-23-u04-03-e.mp3"
         },
         {
           "en": "makeup",
@@ -258,7 +312,9 @@
           "pos": "명사",
           "ko": "분장 도구",
           "ex": "It has 22 stages, 21 makeup rooms, and more than 300 dressing rooms!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-04-w.mp3",
+          "exAudio": "alist/grd-23-u04-04-e.mp3"
         },
         {
           "en": "director",
@@ -266,7 +322,9 @@
           "pos": "명사",
           "ko": "감독",
           "ex": "You may even see a famous actor or director during your visit.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-05-w.mp3",
+          "exAudio": "alist/grd-23-u04-05-e.mp3"
         },
         {
           "en": "refugee",
@@ -274,7 +332,9 @@
           "pos": "명사",
           "ko": "난민",
           "ex": "The refugee family found a new home.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-06-w.mp3",
+          "exAudio": "alist/grd-23-u04-06-e.mp3"
         },
         {
           "en": "set",
@@ -282,7 +342,9 @@
           "pos": "명사",
           "ko": "촬영장",
           "ex": "Today, you can visit the studios and walk around the sets.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-07-w.mp3",
+          "exAudio": "alist/grd-23-u04-07-e.mp3"
         },
         {
           "en": "autograph",
@@ -290,7 +352,9 @@
           "pos": "명사",
           "ko": "사인",
           "ex": "If you do, be sure to get an autograph!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u04-08-w.mp3",
+          "exAudio": "alist/grd-23-u04-08-e.mp3"
         }
       ]
     },
@@ -305,7 +369,9 @@
           "pos": "형용사",
           "ko": "만화 영화로 된",
           "ex": "Today, studios make more computer- animated movies.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-01-w.mp3",
+          "exAudio": "alist/grd-23-u05-01-e.mp3"
         },
         {
           "en": "company",
@@ -313,7 +379,9 @@
           "pos": "명사",
           "ko": "회사",
           "ex": "Studio Ghibli is a Japanese anime film company.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-02-w.mp3",
+          "exAudio": "alist/grd-23-u05-02-e.mp3"
         },
         {
           "en": "adventurous",
@@ -321,7 +389,9 @@
           "pos": "형용사",
           "ko": "모험심이 강한",
           "ex": "Anime movies often have adventurous characters and a lot of action.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-03-w.mp3",
+          "exAudio": "alist/grd-23-u05-03-e.mp3"
         },
         {
           "en": "character",
@@ -329,7 +399,9 @@
           "pos": "명사",
           "ko": "등장인물",
           "ex": "Artists draw anime characters by hand.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-04-w.mp3",
+          "exAudio": "alist/grd-23-u05-04-e.mp3"
         },
         {
           "en": "creative",
@@ -337,7 +409,9 @@
           "pos": "형용사",
           "ko": "창의적인",
           "ex": "They are so fantastic and creative!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-05-w.mp3",
+          "exAudio": "alist/grd-23-u05-05-e.mp3"
         },
         {
           "en": "cartoon",
@@ -345,7 +419,9 @@
           "pos": "명사",
           "ko": "만화 영화",
           "ex": "Anime is a style of Japanese cartoons.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-06-w.mp3",
+          "exAudio": "alist/grd-23-u05-06-e.mp3"
         },
         {
           "en": "award",
@@ -353,7 +429,9 @@
           "pos": "명사",
           "ko": "상",
           "ex": "More than 3,000 movies were filmed there, and 47 of them received an Academy Award.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-07-w.mp3",
+          "exAudio": "alist/grd-23-u05-07-e.mp3"
         },
         {
           "en": "artist",
@@ -361,7 +439,9 @@
           "pos": "명사",
           "ko": "화가, 예술가",
           "ex": "Artists draw anime characters by hand.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u05-08-w.mp3",
+          "exAudio": "alist/grd-23-u05-08-e.mp3"
         }
       ]
     },
@@ -376,7 +456,9 @@
           "pos": "명사",
           "ko": "가수",
           "ex": "I'm here with a famous singer and actor, Dina Cho.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-01-w.mp3",
+          "exAudio": "alist/grd-23-u06-01-e.mp3"
         },
         {
           "en": "actor",
@@ -384,7 +466,9 @@
           "pos": "명사",
           "ko": "배우",
           "ex": "I'm here with a famous singer and actor, Dina Cho.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-02-w.mp3",
+          "exAudio": "alist/grd-23-u06-02-e.mp3"
         },
         {
           "en": "drama school",
@@ -392,7 +476,9 @@
           "pos": "명사",
           "ko": "연극 학교",
           "ex": "Dina went to drama school several years ago.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-03-w.mp3",
+          "exAudio": "alist/grd-23-u06-03-e.mp3"
         },
         {
           "en": "audition",
@@ -400,7 +486,9 @@
           "pos": "명사",
           "ko": "오디션",
           "ex": "Did you have an audition?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-04-w.mp3",
+          "exAudio": "alist/grd-23-u06-04-e.mp3"
         },
         {
           "en": "nervous",
@@ -408,7 +496,9 @@
           "pos": "형용사",
           "ko": "긴장되는",
           "ex": "Were you nervous?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-05-w.mp3",
+          "exAudio": "alist/grd-23-u06-05-e.mp3"
         },
         {
           "en": "musical",
@@ -416,7 +506,9 @@
           "pos": "명사",
           "ko": "뮤지컬",
           "ex": "I sang several songs from my favorite musicals.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-06-w.mp3",
+          "exAudio": "alist/grd-23-u06-06-e.mp3"
         },
         {
           "en": "improve",
@@ -424,7 +516,9 @@
           "pos": "동사",
           "ko": "향상하다",
           "ex": "The teachers helped me improve my acting skills.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-07-w.mp3",
+          "exAudio": "alist/grd-23-u06-07-e.mp3"
         },
         {
           "en": "role",
@@ -432,7 +526,9 @@
           "pos": "명사",
           "ko": "역할",
           "ex": "Now, I have roles in several movies.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u06-08-w.mp3",
+          "exAudio": "alist/grd-23-u06-08-e.mp3"
         }
       ]
     },
@@ -447,7 +543,9 @@
           "pos": "동사",
           "ko": "(시간을) 보내다",
           "ex": "First, we spent two days in the Barra Honda National Park.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-01-w.mp3",
+          "exAudio": "alist/grd-23-u07-01-e.mp3"
         },
         {
           "en": "insect",
@@ -455,7 +553,9 @@
           "pos": "명사",
           "ko": "곤충",
           "ex": "Did you know that some bats can eat 1,000 insects in a single hour?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-02-w.mp3",
+          "exAudio": "alist/grd-23-u07-02-e.mp3"
         },
         {
           "en": "single",
@@ -463,7 +563,9 @@
           "pos": "형용사",
           "ko": "단 하나의",
           "ex": "Did you know that some bats can eat 1,000 insects in a single hour?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-03-w.mp3",
+          "exAudio": "alist/grd-23-u07-03-e.mp3"
         },
         {
           "en": "south",
@@ -471,7 +573,9 @@
           "pos": "명사",
           "ko": "남쪽",
           "ex": "After leaving Barra Honda, we traveled south to Corcovado National Park.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-04-w.mp3",
+          "exAudio": "alist/grd-23-u07-04-e.mp3"
         },
         {
           "en": "species",
@@ -479,7 +583,9 @@
           "pos": "명사",
           "ko": "종",
           "ex": "Corcovado has many different species of animals: 220 different types of butterflies, 400 different types of birds.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-05-w.mp3",
+          "exAudio": "alist/grd-23-u07-05-e.mp3"
         },
         {
           "en": "macaw",
@@ -487,7 +593,9 @@
           "pos": "명사",
           "ko": "마코앵무새",
           "ex": "I saw beautiful macaws flying in the park.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-06-w.mp3",
+          "exAudio": "alist/grd-23-u07-06-e.mp3"
         },
         {
           "en": "binoculars",
@@ -495,7 +603,9 @@
           "pos": "명사",
           "ko": "쌍안경",
           "ex": "I used my binoculars to see them better.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-07-w.mp3",
+          "exAudio": "alist/grd-23-u07-07-e.mp3"
         },
         {
           "en": "coatimundi",
@@ -503,7 +613,9 @@
           "pos": "명사",
           "ko": "코아티; 긴코너구리",
           "ex": "My favorite animal was the coatimundi!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u07-08-w.mp3",
+          "exAudio": "alist/grd-23-u07-08-e.mp3"
         }
       ]
     },
@@ -518,7 +630,9 @@
           "pos": "명사",
           "ko": "우정",
           "ex": "When people think of cats and dogs, they probably don't think of friendship.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-01-w.mp3",
+          "exAudio": "alist/grd-23-u08-01-e.mp3"
         },
         {
           "en": "cheetah",
@@ -526,7 +640,9 @@
           "pos": "명사",
           "ko": "치타",
           "ex": "Without a mother, the cheetah needs a friend to play with.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-02-w.mp3",
+          "exAudio": "alist/grd-23-u08-02-e.mp3"
         },
         {
           "en": "care for",
@@ -534,7 +650,9 @@
           "pos": "동사",
           "ko": "~을 돌보다",
           "ex": "Sometimes, a cheetah has a mother who can't or won't care for it.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-03-w.mp3",
+          "exAudio": "alist/grd-23-u08-03-e.mp3"
         },
         {
           "en": "puppy",
@@ -542,7 +660,9 @@
           "pos": "명사",
           "ko": "강아지",
           "ex": "In some zoos in the United States, this friend is a puppy.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-04-w.mp3",
+          "exAudio": "alist/grd-23-u08-04-e.mp3"
         },
         {
           "en": "cub",
@@ -550,7 +670,9 @@
           "pos": "명사",
           "ko": "(곰·사자·여우등의) 새끼",
           "ex": "Take the story of Dayo, a puppy, and Pancake, a cheetah cub.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-05-w.mp3",
+          "exAudio": "alist/grd-23-u08-05-e.mp3"
         },
         {
           "en": "at first sight",
@@ -558,7 +680,9 @@
           "pos": "명사",
           "ko": "첫눈에",
           "ex": "It was love at first sight!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-06-w.mp3",
+          "exAudio": "alist/grd-23-u08-06-e.mp3"
         },
         {
           "en": "unusual",
@@ -566,7 +690,9 @@
           "pos": "형용사",
           "ko": "특별한, 특이한",
           "ex": "It was unusual to see Kasi without Mtani.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-07-w.mp3",
+          "exAudio": "alist/grd-23-u08-07-e.mp3"
         },
         {
           "en": "relax",
@@ -574,7 +700,9 @@
           "pos": "동사",
           "ko": "안심하다",
           "ex": "When they play with cheetahs, they help them relax and have fun.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u08-08-w.mp3",
+          "exAudio": "alist/grd-23-u08-08-e.mp3"
         }
       ]
     },
@@ -589,7 +717,9 @@
           "pos": "동사",
           "ko": "(수를) 세다",
           "ex": "He can talk, and he can also count to five now.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-01-w.mp3",
+          "exAudio": "alist/grd-23-u09-01-e.mp3"
         },
         {
           "en": "shelter",
@@ -597,7 +727,9 @@
           "pos": "명사",
           "ko": "보호소",
           "ex": "My parents and I went to the shelter to get her.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-02-w.mp3",
+          "exAudio": "alist/grd-23-u09-02-e.mp3"
         },
         {
           "en": "understand",
@@ -605,7 +737,9 @@
           "pos": "동사",
           "ko": "이해하다",
           "ex": "Nelly can understand her name.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-03-w.mp3",
+          "exAudio": "alist/grd-23-u09-03-e.mp3"
         },
         {
           "en": "trick",
@@ -613,7 +747,9 @@
           "pos": "명사",
           "ko": "재주, 묘기",
           "ex": "He can do some clever tricks.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-04-w.mp3",
+          "exAudio": "alist/grd-23-u09-04-e.mp3"
         },
         {
           "en": "bark",
@@ -621,7 +757,9 @@
           "pos": "동사",
           "ko": "짖다",
           "ex": "He can bark on command, and he can play dead.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-05-w.mp3",
+          "exAudio": "alist/grd-23-u09-05-e.mp3"
         },
         {
           "en": "command",
@@ -629,7 +767,9 @@
           "pos": "명사",
           "ko": "명령",
           "ex": "He can bark on command, and he can play dead.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-06-w.mp3",
+          "exAudio": "alist/grd-23-u09-06-e.mp3"
         },
         {
           "en": "brilliant",
@@ -637,7 +777,9 @@
           "pos": "형용사",
           "ko": "뛰어난",
           "ex": "How brilliant!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-07-w.mp3",
+          "exAudio": "alist/grd-23-u09-07-e.mp3"
         },
         {
           "en": "chase",
@@ -645,7 +787,9 @@
           "pos": "동사",
           "ko": "뒤쫓다",
           "ex": "One day, he chased another dog in the park, and we lost him.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u09-08-w.mp3",
+          "exAudio": "alist/grd-23-u09-08-e.mp3"
         }
       ]
     },
@@ -660,7 +804,9 @@
           "pos": "동사",
           "ko": "찾다",
           "ex": "Well, it's like looking for treasure.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-01-w.mp3",
+          "exAudio": "alist/grd-23-u10-01-e.mp3"
         },
         {
           "en": "treasure",
@@ -668,7 +814,9 @@
           "pos": "명사",
           "ko": "보물",
           "ex": "It's not an actual treasure.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-02-w.mp3",
+          "exAudio": "alist/grd-23-u10-02-e.mp3"
         },
         {
           "en": "app",
@@ -676,7 +824,9 @@
           "pos": "명사",
           "ko": "응용 프로그램",
           "ex": "There's a smartphone app that shows you where the box is.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-03-w.mp3",
+          "exAudio": "alist/grd-23-u10-03-e.mp3"
         },
         {
           "en": "GPS",
@@ -684,7 +834,9 @@
           "pos": "명사",
           "ko": "위성 위치 확인 시스템",
           "ex": "Then, you use GPS to find it!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-04-w.mp3",
+          "exAudio": "alist/grd-23-u10-04-e.mp3"
         },
         {
           "en": "object",
@@ -692,7 +844,9 @@
           "pos": "명사",
           "ko": "물체",
           "ex": "It's just a notebook and some objects in a box.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-05-w.mp3",
+          "exAudio": "alist/grd-23-u10-05-e.mp3"
         },
         {
           "en": "near",
@@ -700,7 +854,9 @@
           "pos": "형용사",
           "ko": "가까운",
           "ex": "Are there geocaches near us?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-06-w.mp3",
+          "exAudio": "alist/grd-23-u10-06-e.mp3"
         },
         {
           "en": "hidden",
@@ -708,7 +864,9 @@
           "pos": "형용사",
           "ko": "숨겨진",
           "ex": "The app shows nine geocaches hidden in the forest near our house.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-07-w.mp3",
+          "exAudio": "alist/grd-23-u10-07-e.mp3"
         },
         {
           "en": "forest",
@@ -716,7 +874,9 @@
           "pos": "명사",
           "ko": "숲",
           "ex": "The app shows nine geocaches hidden in the forest near our house.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u10-08-w.mp3",
+          "exAudio": "alist/grd-23-u10-08-e.mp3"
         }
       ]
     },
@@ -731,7 +891,9 @@
           "pos": "명사",
           "ko": "열",
           "ex": "People can use this underground heat to make energy.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-01-w.mp3",
+          "exAudio": "alist/grd-23-u11-01-e.mp3"
         },
         {
           "en": "energy",
@@ -739,7 +901,9 @@
           "pos": "명사",
           "ko": "에너지",
           "ex": "It's called geothermal energy.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-02-w.mp3",
+          "exAudio": "alist/grd-23-u11-02-e.mp3"
         },
         {
           "en": "measure",
@@ -747,7 +911,9 @@
           "pos": "동사",
           "ko": "측정하다",
           "ex": "Andrés measured a water temperature of 99°C (210°F)!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-03-w.mp3",
+          "exAudio": "alist/grd-23-u11-03-e.mp3"
         },
         {
           "en": "temperature",
@@ -755,7 +921,9 @@
           "pos": "명사",
           "ko": "온도",
           "ex": "Andrés measured a water temperature of 99°C (210°F)!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-04-w.mp3",
+          "exAudio": "alist/grd-23-u11-04-e.mp3"
         },
         {
           "en": "survive",
@@ -763,7 +931,9 @@
           "pos": "동사",
           "ko": "살아남다",
           "ex": "Most animals that fall into the river do not survive.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-05-w.mp3",
+          "exAudio": "alist/grd-23-u11-05-e.mp3"
         },
         {
           "en": "cut down",
@@ -771,7 +941,9 @@
           "pos": "동사",
           "ko": "베어 쓰러뜨리다",
           "ex": "They don't want people to cut down trees and destroy the rain forest to make money.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-06-w.mp3",
+          "exAudio": "alist/grd-23-u11-06-e.mp3"
         },
         {
           "en": "destroy",
@@ -779,7 +951,9 @@
           "pos": "동사",
           "ko": "파괴하다",
           "ex": "They don't want people to cut down trees and destroy the rain forest to make money.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-07-w.mp3",
+          "exAudio": "alist/grd-23-u11-07-e.mp3"
         },
         {
           "en": "rain forest",
@@ -787,7 +961,9 @@
           "pos": "명사",
           "ko": "열대 우림",
           "ex": "They don't want people to cut down trees and destroy the rain forest to make money.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u11-08-w.mp3",
+          "exAudio": "alist/grd-23-u11-08-e.mp3"
         }
       ]
     },
@@ -802,7 +978,9 @@
           "pos": "명사",
           "ko": "취미",
           "ex": "Brett Jarvis has an unusual hobby: he likes watching tornadoes!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-01-w.mp3",
+          "exAudio": "alist/grd-23-u12-01-e.mp3"
         },
         {
           "en": "tornado",
@@ -810,7 +988,9 @@
           "pos": "명사",
           "ko": "토네이도",
           "ex": "What is a tornado?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-02-w.mp3",
+          "exAudio": "alist/grd-23-u12-02-e.mp3"
         },
         {
           "en": "rotate",
@@ -818,7 +998,9 @@
           "pos": "동사",
           "ko": "회전하다",
           "ex": "Very fast and powerful rotating winds reach from the sky down to the ground.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-03-w.mp3",
+          "exAudio": "alist/grd-23-u12-03-e.mp3"
         },
         {
           "en": "reach",
@@ -826,7 +1008,9 @@
           "pos": "동사",
           "ko": "닿다",
           "ex": "Very fast and powerful rotating winds reach from the sky down to the ground.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-04-w.mp3",
+          "exAudio": "alist/grd-23-u12-04-e.mp3"
         },
         {
           "en": "ground",
@@ -834,7 +1018,9 @@
           "pos": "명사",
           "ko": "땅",
           "ex": "Tornadoes can lift houses and cars off the ground!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-05-w.mp3",
+          "exAudio": "alist/grd-23-u12-05-e.mp3"
         },
         {
           "en": "lift",
@@ -842,7 +1028,9 @@
           "pos": "동사",
           "ko": "들어 올리다",
           "ex": "Tornadoes can lift houses and cars off the ground!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-06-w.mp3",
+          "exAudio": "alist/grd-23-u12-06-e.mp3"
         },
         {
           "en": "follow",
@@ -850,7 +1038,9 @@
           "pos": "동사",
           "ko": "따라가다",
           "ex": "Are you going to follow it?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-07-w.mp3",
+          "exAudio": "alist/grd-23-u12-07-e.mp3"
         },
         {
           "en": "careful",
@@ -858,7 +1048,9 @@
           "pos": "형용사",
           "ko": "조심하는",
           "ex": "I'll be careful!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-23-u12-08-w.mp3",
+          "exAudio": "alist/grd-23-u12-08-e.mp3"
         }
       ]
     }

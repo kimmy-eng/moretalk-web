@@ -21,7 +21,9 @@
      "pos": "형용사",
      "ko": "아주 작은",
      "ex": "Why are they tiny?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-01-w.mp3",
+     "exAudio": "alist/lv-15-u01-01-e.mp3"
     },
     {
      "en": "miniature",
@@ -29,7 +31,9 @@
      "pos": "명사",
      "ko": "미니어처, 축소 모형",
      "ex": "He builds miniature models of trains.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-02-w.mp3",
+     "exAudio": "alist/lv-15-u01-02-e.mp3"
     },
     {
      "en": "performer",
@@ -37,7 +41,9 @@
      "pos": "명사",
      "ko": "공연자",
      "ex": "It has tiny tents, performers, and animals.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-03-w.mp3",
+     "exAudio": "alist/lv-15-u01-03-e.mp3"
     },
     {
      "en": "photograph",
@@ -45,7 +51,9 @@
      "pos": "명사",
      "ko": "사진",
      "ex": "It was based on his collection of old circus photographs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-04-w.mp3",
+     "exAudio": "alist/lv-15-u01-04-e.mp3"
     },
     {
      "en": "observation",
@@ -53,7 +61,9 @@
      "pos": "명사",
      "ko": "관찰",
      "ex": "Climb up the observation tower to see the circus from above.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-05-w.mp3",
+     "exAudio": "alist/lv-15-u01-05-e.mp3"
     },
     {
      "en": "on display",
@@ -61,7 +71,9 @@
      "pos": "표현",
      "ko": "전시된, 진열된",
      "ex": "The circus is on display at the Ringling Museum.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-06-w.mp3",
+     "exAudio": "alist/lv-15-u01-06-e.mp3"
     },
     {
      "en": "be named for",
@@ -69,7 +81,9 @@
      "pos": "동사",
      "ko": "~의 이름을 따서 명명되다",
      "ex": "The Howard Brothers Circus is named for Howard Tibbals.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-07-w.mp3",
+     "exAudio": "alist/lv-15-u01-07-e.mp3"
     },
     {
      "en": "be based on",
@@ -77,7 +91,9 @@
      "pos": "동사",
      "ko": "~에 바탕을 두다",
      "ex": "It was based on his collection of old circus photographs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-08-w.mp3",
+     "exAudio": "alist/lv-15-u01-08-e.mp3"
     },
     {
      "en": "collection",
@@ -85,7 +101,9 @@
      "pos": "명사",
      "ko": "수집품",
      "ex": "It was based on his collection of old circus photographs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-09-w.mp3",
+     "exAudio": "alist/lv-15-u01-09-e.mp3"
     },
     {
      "en": "by hand",
@@ -93,7 +111,9 @@
      "pos": "부사",
      "ko": "사람 손으로",
      "ex": "He worked for more than 50 years to make nearly 1,000,000 circus pieces by hand.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u01-10-w.mp3",
+     "exAudio": "alist/lv-15-u01-10-e.mp3"
     }
    ]
   },
@@ -108,7 +128,9 @@
      "pos": "형용사",
      "ko": "이층으로 된; 이층 버스",
      "ex": "Emily was totally thrilled when she saw the red double-decker.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-01-w.mp3",
+     "exAudio": "alist/lv-15-u02-01-e.mp3"
     },
     {
      "en": "observatory",
@@ -116,7 +138,9 @@
      "pos": "명사",
      "ko": "전망대",
      "ex": "The city view from the observatory was amazing.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-02-w.mp3",
+     "exAudio": "alist/lv-15-u02-02-e.mp3"
     },
     {
      "en": "statue",
@@ -124,7 +148,9 @@
      "pos": "명사",
      "ko": "조각상",
      "ex": "The class went inside the statue, too.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-03-w.mp3",
+     "exAudio": "alist/lv-15-u02-03-e.mp3"
     },
     {
      "en": "torch",
@@ -132,7 +158,9 @@
      "pos": "명사",
      "ko": "횃불",
      "ex": "On the island, the Statue of Liberty was standing tall with a torch in her right hand.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-04-w.mp3",
+     "exAudio": "alist/lv-15-u02-04-e.mp3"
     },
     {
      "en": "thrilled",
@@ -140,7 +168,9 @@
      "pos": "형용사",
      "ko": "아주 흥분한",
      "ex": "Emily was totally thrilled when she saw the red double-decker.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-05-w.mp3",
+     "exAudio": "alist/lv-15-u02-05-e.mp3"
     },
     {
      "en": "stand tall",
@@ -148,7 +178,9 @@
      "pos": "동사",
      "ko": "우뚝 서 있다",
      "ex": "On the island, the Statue of Liberty was standing tall with a torch in her right hand.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-06-w.mp3",
+     "exAudio": "alist/lv-15-u02-06-e.mp3"
     },
     {
      "en": "go through",
@@ -156,7 +188,9 @@
      "pos": "동사",
      "ko": "~을 통과하다",
      "ex": "They went through Times Square and passed by Wall Street.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-07-w.mp3",
+     "exAudio": "alist/lv-15-u02-07-e.mp3"
     },
     {
      "en": "go on a trip",
@@ -164,7 +198,9 @@
      "pos": "동사",
      "ko": "여행을 가다",
      "ex": "They go on a trip every summer.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-08-w.mp3",
+     "exAudio": "alist/lv-15-u02-08-e.mp3"
     },
     {
      "en": "cruise",
@@ -172,7 +208,9 @@
      "pos": "동사",
      "ko": "유람선을 타고 다니다",
      "ex": "They cruised through New York Harbor.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-09-w.mp3",
+     "exAudio": "alist/lv-15-u02-09-e.mp3"
     },
     {
      "en": "tour",
@@ -180,7 +218,9 @@
      "pos": "동사",
      "ko": "관광하다",
      "ex": "On the first day, her class toured the city on a double-decker bus.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u02-10-w.mp3",
+     "exAudio": "alist/lv-15-u02-10-e.mp3"
     }
    ]
   },
@@ -195,7 +235,9 @@
      "pos": "형용사",
      "ko": "가벼운, (음식이) 담백한",
      "ex": "Some are light and fruity, and some are rich and chocolaty.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-01-w.mp3",
+     "exAudio": "alist/lv-15-u03-01-e.mp3"
     },
     {
      "en": "rich",
@@ -203,7 +245,9 @@
      "pos": "형용사",
      "ko": "(음식이) 기름진",
      "ex": "In Austria, people enjoy a rich chocolate cake called Sachertorte.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-02-w.mp3",
+     "exAudio": "alist/lv-15-u03-02-e.mp3"
     },
     {
      "en": "fruity",
@@ -211,7 +255,9 @@
      "pos": "형용사",
      "ko": "과일 맛[향]이 나는",
      "ex": "Some are light and fruity, and some are rich and chocolaty.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-03-w.mp3",
+     "exAudio": "alist/lv-15-u03-03-e.mp3"
     },
     {
      "en": "common",
@@ -219,7 +265,9 @@
      "pos": "형용사",
      "ko": "흔한",
      "ex": "In the United States, apple pie is a common dessert.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-04-w.mp3",
+     "exAudio": "alist/lv-15-u03-04-e.mp3"
     },
     {
      "en": "popular",
@@ -227,7 +275,9 @@
      "pos": "형용사",
      "ko": "인기 있는",
      "ex": "As the name suggests, Belgian waffles are a popular snack in Belgium.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-05-w.mp3",
+     "exAudio": "alist/lv-15-u03-05-e.mp3"
     },
     {
      "en": "powdered",
@@ -235,7 +285,9 @@
      "pos": "형용사",
      "ko": "가루로 된",
      "ex": "The waffles taste good when you put powdered sugar on top.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-06-w.mp3",
+     "exAudio": "alist/lv-15-u03-06-e.mp3"
     },
     {
      "en": "differ",
@@ -243,7 +295,9 @@
      "pos": "동사",
      "ko": "다르다",
      "ex": "Desserts differ from country to country.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-07-w.mp3",
+     "exAudio": "alist/lv-15-u03-07-e.mp3"
     },
     {
      "en": "suggest",
@@ -251,7 +305,9 @@
      "pos": "동사",
      "ko": "암시하다",
      "ex": "As the name suggests, Belgian waffles are a popular snack in Belgium.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-08-w.mp3",
+     "exAudio": "alist/lv-15-u03-08-e.mp3"
     },
     {
      "en": "chocolaty",
@@ -259,7 +315,9 @@
      "pos": "형용사",
      "ko": "초콜릿 같은, 초콜릿 맛이 나는",
      "ex": "Some are light and fruity, and some are rich and chocolaty.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-09-w.mp3",
+     "exAudio": "alist/lv-15-u03-09-e.mp3"
     },
     {
      "en": "miss",
@@ -267,7 +325,9 @@
      "pos": "동사",
      "ko": "놓치다",
      "ex": "When you go to Italy, don’t miss tiramisu.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u03-10-w.mp3",
+     "exAudio": "alist/lv-15-u03-10-e.mp3"
     }
    ]
   },
@@ -282,7 +342,9 @@
      "pos": "형용사",
      "ko": "보통의, 일반적인",
      "ex": "The average American eats about 5.5 kilograms of chocolate per year.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-01-w.mp3",
+     "exAudio": "alist/lv-15-u04-01-e.mp3"
     },
     {
      "en": "treat",
@@ -290,7 +352,9 @@
      "pos": "명사",
      "ko": "단것, 단 음식",
      "ex": "Did you know that this popular treat comes from trees?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-02-w.mp3",
+     "exAudio": "alist/lv-15-u04-02-e.mp3"
     },
     {
      "en": "tropical",
@@ -298,7 +362,9 @@
      "pos": "형용사",
      "ko": "열대의, 열대 지방의",
      "ex": "Cacao trees grow in tropical countries, such as Ghana and Brazil.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-03-w.mp3",
+     "exAudio": "alist/lv-15-u04-03-e.mp3"
     },
     {
      "en": "liquid",
@@ -306,7 +372,9 @@
      "pos": "형용사",
      "ko": "액체 형태의",
      "ex": "At the factories, cacao beans are roasted and ground into liquid chocolate.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-04-w.mp3",
+     "exAudio": "alist/lv-15-u04-04-e.mp3"
     },
     {
      "en": "ferment",
@@ -314,7 +382,9 @@
      "pos": "동사",
      "ko": "발효시키다",
      "ex": "Then, they ferment and dry the beans.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-05-w.mp3",
+     "exAudio": "alist/lv-15-u04-05-e.mp3"
     },
     {
      "en": "grind",
@@ -322,7 +392,9 @@
      "pos": "동사",
      "ko": "갈다, 빻다",
      "ex": "People grind the beans into powder.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-06-w.mp3",
+     "exAudio": "alist/lv-15-u04-06-e.mp3"
     },
     {
      "en": "pour",
@@ -330,7 +402,9 @@
      "pos": "동사",
      "ko": "붓다, 따르다",
      "ex": "Then, it is poured into molds and shaped into bars.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-07-w.mp3",
+     "exAudio": "alist/lv-15-u04-07-e.mp3"
     },
     {
      "en": "take out",
@@ -338,7 +412,9 @@
      "pos": "동사",
      "ko": "꺼내다",
      "ex": "They take out the beans inside the pods.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-08-w.mp3",
+     "exAudio": "alist/lv-15-u04-08-e.mp3"
     },
     {
      "en": "pick",
@@ -346,7 +422,9 @@
      "pos": "동사",
      "ko": "(과일 등을) 따다",
      "ex": "First, farmers pick cacao pods from cacao trees.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-09-w.mp3",
+     "exAudio": "alist/lv-15-u04-09-e.mp3"
     },
     {
      "en": "roast",
@@ -354,7 +432,9 @@
      "pos": "동사",
      "ko": "(콩 등을) 볶다",
      "ex": "At the factories, cacao beans are roasted and ground into liquid chocolate.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u04-10-w.mp3",
+     "exAudio": "alist/lv-15-u04-10-e.mp3"
     }
    ]
   },
@@ -369,7 +449,9 @@
      "pos": "명사",
      "ko": "축약형",
      "ex": "Why do people use abbreviations?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-01-w.mp3",
+     "exAudio": "alist/lv-15-u05-01-e.mp3"
     },
     {
      "en": "nowadays",
@@ -377,7 +459,9 @@
      "pos": "부사",
      "ko": "요즘",
      "ex": "Nowadays, many people send emails and text messages from their phones.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-02-w.mp3",
+     "exAudio": "alist/lv-15-u05-02-e.mp3"
     },
     {
      "en": "secret code",
@@ -385,7 +469,9 @@
      "pos": "명사",
      "ko": "암호",
      "ex": "In some ways, they are like a secret code.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-03-w.mp3",
+     "exAudio": "alist/lv-15-u05-03-e.mp3"
     },
     {
      "en": "convenient",
@@ -393,7 +479,9 @@
      "pos": "형용사",
      "ko": "편리한",
      "ex": "Using abbreviations is more convenient.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-04-w.mp3",
+     "exAudio": "alist/lv-15-u05-04-e.mp3"
     },
     {
      "en": "chat",
@@ -401,7 +489,9 @@
      "pos": "동사",
      "ko": "수다 떨다, 채팅하다",
      "ex": "You would love to chat, but your fingers cannot type as fast as your mouth can talk.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-05-w.mp3",
+     "exAudio": "alist/lv-15-u05-05-e.mp3"
     },
     {
      "en": "complete",
@@ -409,7 +499,9 @@
      "pos": "형용사",
      "ko": "완전한",
      "ex": "They are easier to write than complete phrases and sentences.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-06-w.mp3",
+     "exAudio": "alist/lv-15-u05-06-e.mp3"
     },
     {
      "en": "stand for",
@@ -417,7 +509,9 @@
      "pos": "표현",
      "ko": "~을 나타내다[의미하다]",
      "ex": "Internet abbreviations are letters or numbers used together to stand for special meanings.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-07-w.mp3",
+     "exAudio": "alist/lv-15-u05-07-e.mp3"
     },
     {
      "en": "out loud",
@@ -425,7 +519,9 @@
      "pos": "부사",
      "ko": "소리 내어, 큰 소리로",
      "ex": "Read the sentence out loud.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-08-w.mp3",
+     "exAudio": "alist/lv-15-u05-08-e.mp3"
     },
     {
      "en": "type",
@@ -433,7 +529,9 @@
      "pos": "동사",
      "ko": "타이핑하다",
      "ex": "But it is not easy to type on phones.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-09-w.mp3",
+     "exAudio": "alist/lv-15-u05-09-e.mp3"
     },
     {
      "en": "phrase",
@@ -441,7 +539,9 @@
      "pos": "명사",
      "ko": "어구, 구절",
      "ex": "They are easier to write than complete phrases and sentences.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u05-10-w.mp3",
+     "exAudio": "alist/lv-15-u05-10-e.mp3"
     }
    ]
   },
@@ -456,7 +556,9 @@
      "pos": "명사",
      "ko": "등장인물, 캐릭터",
      "ex": "He especially likes characters from Star Wars.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-01-w.mp3",
+     "exAudio": "alist/lv-15-u06-01-e.mp3"
     },
     {
      "en": "sci-fi",
@@ -464,7 +566,9 @@
      "pos": "명사",
      "ko": "공상과학 소설[영화]",
      "ex": "He collects action figures of superheroes, robots, and characters from sci-fi movies.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-02-w.mp3",
+     "exAudio": "alist/lv-15-u06-02-e.mp3"
     },
     {
      "en": "action figure",
@@ -472,7 +576,9 @@
      "pos": "명사",
      "ko": "영웅이나 캐릭터 인형, 액션 피규어",
      "ex": "He collects action figures of superheroes, robots, and characters from sci-fi movies.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-03-w.mp3",
+     "exAudio": "alist/lv-15-u06-03-e.mp3"
     },
     {
      "en": "combination",
@@ -480,7 +586,9 @@
      "pos": "명사",
      "ko": "조합(물), 결합(물)",
      "ex": "This dish is a combination of sweet and sour.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-04-w.mp3",
+     "exAudio": "alist/lv-15-u06-04-e.mp3"
     },
     {
      "en": "childish",
@@ -488,7 +596,9 @@
      "pos": "형용사",
      "ko": "어린애 같은, 유치한",
      "ex": "His joke sounded a little childish.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-05-w.mp3",
+     "exAudio": "alist/lv-15-u06-05-e.mp3"
     },
     {
      "en": "childhood",
@@ -496,7 +606,9 @@
      "pos": "명사",
      "ko": "어린 시절",
      "ex": "Maybe they want to go back to their childhood.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-06-w.mp3",
+     "exAudio": "alist/lv-15-u06-06-e.mp3"
     },
     {
      "en": "collect",
@@ -504,7 +616,9 @@
      "pos": "동사",
      "ko": "모으다, 수집하다",
      "ex": "But he still collects toys!",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-07-w.mp3",
+     "exAudio": "alist/lv-15-u06-07-e.mp3"
     },
     {
      "en": "increase",
@@ -512,7 +626,9 @@
      "pos": "동사",
      "ko": "증가하다",
      "ex": "The price of milk increases every year.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-08-w.mp3",
+     "exAudio": "alist/lv-15-u06-08-e.mp3"
     },
     {
      "en": "suitable for",
@@ -520,7 +636,9 @@
      "pos": "형용사",
      "ko": "~에 적합한[어울리는]",
      "ex": "They like doing or buying things that are suitable for children.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-09-w.mp3",
+     "exAudio": "alist/lv-15-u06-09-e.mp3"
     },
     {
      "en": "rapidly",
@@ -528,7 +646,9 @@
      "pos": "부사",
      "ko": "급속히",
      "ex": "According to a news report, sales of toys to adults are increasing rapidly all around the world.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u06-10-w.mp3",
+     "exAudio": "alist/lv-15-u06-10-e.mp3"
     }
    ]
   },
@@ -543,7 +663,9 @@
      "pos": "형용사",
      "ko": "십대의",
      "ex": "One day in September 1940, four teenage boys were hiking in the woods in southern France.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-01-w.mp3",
+     "exAudio": "alist/lv-15-u07-01-e.mp3"
     },
     {
      "en": "cave",
@@ -551,7 +673,9 @@
      "pos": "명사",
      "ko": "동굴",
      "ex": "The cave walls were covered with paintings.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-02-w.mp3",
+     "exAudio": "alist/lv-15-u07-02-e.mp3"
     },
     {
      "en": "painting",
@@ -559,7 +683,9 @@
      "pos": "명사",
      "ko": "그림",
      "ex": "Were the paintings art or a way to communicate?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-03-w.mp3",
+     "exAudio": "alist/lv-15-u07-03-e.mp3"
     },
     {
      "en": "discover",
@@ -567,7 +693,9 @@
      "pos": "동사",
      "ko": "발견하다",
      "ex": "There, they discovered something amazing.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-04-w.mp3",
+     "exAudio": "alist/lv-15-u07-04-e.mp3"
     },
     {
      "en": "communicate",
@@ -575,7 +703,9 @@
      "pos": "동사",
      "ko": "의사소통을 하다",
      "ex": "Were the paintings art or a way to communicate?",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-05-w.mp3",
+     "exAudio": "alist/lv-15-u07-05-e.mp3"
     },
     {
      "en": "wonder",
@@ -583,7 +713,9 @@
      "pos": "동사",
      "ko": "궁금해하다",
      "ex": "Scientists still wonder today.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-06-w.mp3",
+     "exAudio": "alist/lv-15-u07-06-e.mp3"
     },
     {
      "en": "the public",
@@ -591,7 +723,9 @@
      "pos": "명사",
      "ko": "대중",
      "ex": "The cave was opened to the public in 1948.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-07-w.mp3",
+     "exAudio": "alist/lv-15-u07-07-e.mp3"
     },
     {
      "en": "have an effect on",
@@ -599,7 +733,9 @@
      "pos": "동사",
      "ko": "~에 영향을 끼치다",
      "ex": "The many visitors and lights had an effect on the paintings.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-08-w.mp3",
+     "exAudio": "alist/lv-15-u07-08-e.mp3"
     },
     {
      "en": "curiosity",
@@ -607,7 +743,9 @@
      "pos": "명사",
      "ko": "호기심",
      "ex": "Out of curiosity, they went down into it.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-09-w.mp3",
+     "exAudio": "alist/lv-15-u07-09-e.mp3"
     },
     {
      "en": "be covered with",
@@ -615,7 +753,9 @@
      "pos": "표현",
      "ko": "~으로 뒤덮이다",
      "ex": "The cave walls were covered with paintings.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u07-10-w.mp3",
+     "exAudio": "alist/lv-15-u07-10-e.mp3"
     }
    ]
   },
@@ -630,7 +770,9 @@
      "pos": "명사",
      "ko": "미신",
      "ex": "People often believe in superstitions.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-01-w.mp3",
+     "exAudio": "alist/lv-15-u08-01-e.mp3"
     },
     {
      "en": "the Devil",
@@ -638,7 +780,9 @@
      "pos": "명사",
      "ko": "악마",
      "ex": "In Russia, people think that whistling inside a house will attract the Devil.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-02-w.mp3",
+     "exAudio": "alist/lv-15-u08-02-e.mp3"
     },
     {
      "en": "death",
@@ -646,7 +790,9 @@
      "pos": "명사",
      "ko": "죽음",
      "ex": "The word “four” sounds like the word for death.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-03-w.mp3",
+     "exAudio": "alist/lv-15-u08-03-e.mp3"
     },
     {
      "en": "labeled",
@@ -654,7 +800,9 @@
      "pos": "형용사",
      "ko": "(~의) 표를 붙인",
      "ex": "So many buildings do not have floors labeled with that unlucky number.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-04-w.mp3",
+     "exAudio": "alist/lv-15-u08-04-e.mp3"
     },
     {
      "en": "whistle",
@@ -662,7 +810,9 @@
      "pos": "동사",
      "ko": "휘파람을 불다",
      "ex": "He whistles a happy song.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-05-w.mp3",
+     "exAudio": "alist/lv-15-u08-05-e.mp3"
     },
     {
      "en": "attract",
@@ -670,7 +820,9 @@
      "pos": "동사",
      "ko": "끌어들이다",
      "ex": "In Russia, people think that whistling inside a house will attract the Devil.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-06-w.mp3",
+     "exAudio": "alist/lv-15-u08-06-e.mp3"
     },
     {
      "en": "be considered",
@@ -678,7 +830,9 @@
      "pos": "동사",
      "ko": "(~로) 여겨지다",
      "ex": "But the number 13 is considered an unlucky number.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-07-w.mp3",
+     "exAudio": "alist/lv-15-u08-07-e.mp3"
     },
     {
      "en": "be related to",
@@ -686,7 +840,9 @@
      "pos": "동사",
      "ko": "~와 관계가 있다",
      "ex": "Many superstitions are related to good luck or bad luck.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-08-w.mp3",
+     "exAudio": "alist/lv-15-u08-08-e.mp3"
     },
     {
      "en": "sound like",
@@ -694,7 +850,9 @@
      "pos": "동사",
      "ko": "~처럼 들리다",
      "ex": "The word “four” sounds like the word for death.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-09-w.mp3",
+     "exAudio": "alist/lv-15-u08-09-e.mp3"
     },
     {
      "en": "probably",
@@ -702,7 +860,9 @@
      "pos": "부사",
      "ko": "아마",
      "ex": "You would probably feel lucky.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u08-10-w.mp3",
+     "exAudio": "alist/lv-15-u08-10-e.mp3"
     }
    ]
   },
@@ -717,7 +877,9 @@
      "pos": "형용사",
      "ko": "별이 총총한",
      "ex": "It is so much fun to look at the starry night sky.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-01-w.mp3",
+     "exAudio": "alist/lv-15-u09-01-e.mp3"
     },
     {
      "en": "constellation",
@@ -725,7 +887,9 @@
      "pos": "명사",
      "ko": "별자리",
      "ex": "It is called a constellation.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-02-w.mp3",
+     "exAudio": "alist/lv-15-u09-02-e.mp3"
     },
     {
      "en": "form",
@@ -733,7 +897,9 @@
      "pos": "동사",
      "ko": "이루다, 형성하다",
      "ex": "A group of stars forms a pattern and looks like a picture.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-03-w.mp3",
+     "exAudio": "alist/lv-15-u09-03-e.mp3"
     },
     {
      "en": "shining",
@@ -741,7 +907,9 @@
      "pos": "형용사",
      "ko": "빛나는",
      "ex": "It has seven shining stars, so it is easy to find.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-04-w.mp3",
+     "exAudio": "alist/lv-15-u09-04-e.mp3"
     },
     {
      "en": "faint",
@@ -749,7 +917,9 @@
      "pos": "형용사",
      "ko": "희미한",
      "ex": "Its stars are faint, so she looks for Polaris first.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-05-w.mp3",
+     "exAudio": "alist/lv-15-u09-05-e.mp3"
     },
     {
      "en": "look for",
@@ -757,7 +927,9 @@
      "pos": "동사",
      "ko": "~을 찾다",
      "ex": "Its stars are faint, so she looks for Polaris first.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-06-w.mp3",
+     "exAudio": "alist/lv-15-u09-06-e.mp3"
     },
     {
      "en": "be located",
@@ -765,7 +937,9 @@
      "pos": "동사",
      "ko": "(~에) 위치해 있다",
      "ex": "The castle is located on a hill.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-07-w.mp3",
+     "exAudio": "alist/lv-15-u09-07-e.mp3"
     },
     {
      "en": "in a row",
@@ -773,7 +947,9 @@
      "pos": "부사",
      "ko": "일렬로, 한 줄로",
      "ex": "Jenny finds three bright stars in a row.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-08-w.mp3",
+     "exAudio": "alist/lv-15-u09-08-e.mp3"
     },
     {
      "en": "lie down",
@@ -781,7 +957,9 @@
      "pos": "동사",
      "ko": "눕다, 누워 있다",
      "ex": "She lies down on the grass and looks up at the sky.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-09-w.mp3",
+     "exAudio": "alist/lv-15-u09-09-e.mp3"
     },
     {
      "en": "look up at",
@@ -789,7 +967,9 @@
      "pos": "동사",
      "ko": "~을 올려다보다",
      "ex": "She lies down on the grass and looks up at the sky.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u09-10-w.mp3",
+     "exAudio": "alist/lv-15-u09-10-e.mp3"
     }
    ]
   },
@@ -804,7 +984,9 @@
      "pos": "명사",
      "ko": "지구",
      "ex": "The sun lights Earth during the day.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-01-w.mp3",
+     "exAudio": "alist/lv-15-u10-01-e.mp3"
     },
     {
      "en": "daytime",
@@ -812,7 +994,9 @@
      "pos": "명사",
      "ko": "낮, 낮 시간",
      "ex": "In the daytime, sunlight is so bright that we cannot see other stars.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-02-w.mp3",
+     "exAudio": "alist/lv-15-u10-02-e.mp3"
     },
     {
      "en": "bright",
@@ -820,7 +1004,9 @@
      "pos": "형용사",
      "ko": "밝은",
      "ex": "But it looks bigger and brighter than the other stars because it is the closest to Earth.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-03-w.mp3",
+     "exAudio": "alist/lv-15-u10-03-e.mp3"
     },
     {
      "en": "medium-sized",
@@ -828,7 +1014,9 @@
      "pos": "형용사",
      "ko": "중간 크기의",
      "ex": "In fact, the sun is a medium-sized star.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-04-w.mp3",
+     "exAudio": "alist/lv-15-u10-04-e.mp3"
     },
     {
      "en": "life",
@@ -836,7 +1024,9 @@
      "pos": "명사",
      "ko": "생물(체)",
      "ex": "The sun’s energy keeps Earth warm enough for life to live here.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-05-w.mp3",
+     "exAudio": "alist/lv-15-u10-05-e.mp3"
     },
     {
      "en": "light",
@@ -844,7 +1034,9 @@
      "pos": "동사",
      "ko": "(빛을) 비추다",
      "ex": "The hot gases give off light and heat.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-06-w.mp3",
+     "exAudio": "alist/lv-15-u10-06-e.mp3"
     },
     {
      "en": "give off",
@@ -852,7 +1044,9 @@
      "pos": "동사",
      "ko": "방출하다",
      "ex": "The hot gases give off light and heat.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-07-w.mp3",
+     "exAudio": "alist/lv-15-u10-07-e.mp3"
     },
     {
      "en": "keep warm",
@@ -860,7 +1054,9 @@
      "pos": "동사",
      "ko": "따뜻하게 해 주다",
      "ex": "This coat keeps you warm in winter.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-08-w.mp3",
+     "exAudio": "alist/lv-15-u10-08-e.mp3"
     },
     {
      "en": "in the form of",
@@ -868,7 +1064,9 @@
      "pos": "표현",
      "ko": "~의 형태로",
      "ex": "It makes energy in the form of heat and light.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-09-w.mp3",
+     "exAudio": "alist/lv-15-u10-09-e.mp3"
     },
     {
      "en": "energy",
@@ -876,7 +1074,9 @@
      "pos": "명사",
      "ko": "에너지",
      "ex": "It makes energy in the form of heat and light.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u10-10-w.mp3",
+     "exAudio": "alist/lv-15-u10-10-e.mp3"
     }
    ]
   },
@@ -891,7 +1091,9 @@
      "pos": "명사",
      "ko": "연구",
      "ex": "However, a new study has found that birds are much smarter than we thought.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-01-w.mp3",
+     "exAudio": "alist/lv-15-u11-01-e.mp3"
     },
     {
      "en": "intelligent",
@@ -899,7 +1101,9 @@
      "pos": "형용사",
      "ko": "총명한, (동물 등이) 지능이 있는",
      "ex": "Scientists believe that they are about as intelligent as a five-year-old child.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-02-w.mp3",
+     "exAudio": "alist/lv-15-u11-02-e.mp3"
     },
     {
      "en": "memory",
@@ -907,7 +1111,9 @@
      "pos": "명사",
      "ko": "기억(력)",
      "ex": "They have excellent memories.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-03-w.mp3",
+     "exAudio": "alist/lv-15-u11-03-e.mp3"
     },
     {
      "en": "ancient",
@@ -915,7 +1121,9 @@
      "pos": "형용사",
      "ko": "고대의",
      "ex": "Since the time of ancient Egypt, humans have used them to send messages.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-04-w.mp3",
+     "exAudio": "alist/lv-15-u11-04-e.mp3"
     },
     {
      "en": "unique",
@@ -923,7 +1131,9 @@
      "pos": "형용사",
      "ko": "독특한",
      "ex": "They save their food for winter in a unique way.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-05-w.mp3",
+     "exAudio": "alist/lv-15-u11-05-e.mp3"
     },
     {
      "en": "solve",
@@ -931,7 +1141,9 @@
      "pos": "동사",
      "ko": "풀다, 해결하다",
      "ex": "They can also solve puzzles to get food.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-06-w.mp3",
+     "exAudio": "alist/lv-15-u11-06-e.mp3"
     },
     {
      "en": "hide",
@@ -939,7 +1151,9 @@
      "pos": "동사",
      "ko": "숨기다",
      "ex": "They hide seeds in the ground.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-07-w.mp3",
+     "exAudio": "alist/lv-15-u11-07-e.mp3"
     },
     {
      "en": "bury",
@@ -947,7 +1161,9 @@
      "pos": "동사",
      "ko": "(땅에) 묻다, 파묻다",
      "ex": "Some bury seeds in thousands of places.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-08-w.mp3",
+     "exAudio": "alist/lv-15-u11-08-e.mp3"
     },
     {
      "en": "stupid",
@@ -955,7 +1171,9 @@
      "pos": "형용사",
      "ko": "어리석은",
      "ex": "Calling someone a “birdbrain” meant a “stupid person” for a long time.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-09-w.mp3",
+     "exAudio": "alist/lv-15-u11-09-e.mp3"
     },
     {
      "en": "find one’s way",
@@ -964,7 +1182,9 @@
      "pos": "동사",
      "ko": "길을 찾아가다",
      "ex": "The ants find their way home.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u11-10-w.mp3",
+     "exAudio": "alist/lv-15-u11-10-e.mp3"
     }
    ]
   },
@@ -979,7 +1199,9 @@
      "pos": "명사",
      "ko": "소방서",
      "ex": "Since then, Dalmatians have served as firehouse mascots.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-01-w.mp3",
+     "exAudio": "alist/lv-15-u12-01-e.mp3"
     },
     {
      "en": "horse-drawn wagon",
@@ -987,7 +1209,9 @@
      "pos": "명사",
      "ko": "말이 끄는 짐마차",
      "ex": "Instead, firefighters rode on horse-drawn wagons.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-02-w.mp3",
+     "exAudio": "alist/lv-15-u12-02-e.mp3"
     },
     {
      "en": "notice",
@@ -995,7 +1219,9 @@
      "pos": "동사",
      "ko": "알아차리다",
      "ex": "But in the 1700s, people noticed something about Dalmatians.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-03-w.mp3",
+     "exAudio": "alist/lv-15-u12-03-e.mp3"
     },
     {
      "en": "bark",
@@ -1003,7 +1229,9 @@
      "pos": "동사",
      "ko": "(개가) 짖다",
      "ex": "First, when a fire alarm rang, the Dalmatians ran out of the station and barked.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-04-w.mp3",
+     "exAudio": "alist/lv-15-u12-04-e.mp3"
     },
     {
      "en": "guard",
@@ -1011,7 +1239,9 @@
      "pos": "동사",
      "ko": "지키다, 보호하다",
      "ex": "They also guarded the wagon so that nobody could steal anything from it.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-05-w.mp3",
+     "exAudio": "alist/lv-15-u12-05-e.mp3"
     },
     {
      "en": "be afraid of",
@@ -1019,7 +1249,9 @@
      "pos": "동사",
      "ko": "~을 무서워하다",
      "ex": "Horses are afraid of fire.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-06-w.mp3",
+     "exAudio": "alist/lv-15-u12-06-e.mp3"
     },
     {
      "en": "calm down",
@@ -1027,7 +1259,9 @@
      "pos": "동사",
      "ko": "진정시키다",
      "ex": "Take a deep breath and calm down.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-07-w.mp3",
+     "exAudio": "alist/lv-15-u12-07-e.mp3"
     },
     {
      "en": "serve as",
@@ -1035,7 +1269,9 @@
      "pos": "동사",
      "ko": "~의 역할을 하다",
      "ex": "Since then, Dalmatians have served as firehouse mascots.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-08-w.mp3",
+     "exAudio": "alist/lv-15-u12-08-e.mp3"
     },
     {
      "en": "ring",
@@ -1043,7 +1279,9 @@
      "pos": "동사",
      "ko": "(종 등이) 울리다",
      "ex": "The bell rings at noon.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-09-w.mp3",
+     "exAudio": "alist/lv-15-u12-09-e.mp3"
     },
     {
      "en": "steal",
@@ -1051,7 +1289,9 @@
      "pos": "동사",
      "ko": "훔치다, 도둑질하다",
      "ex": "They also guarded the wagon so that nobody could steal anything from it.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u12-10-w.mp3",
+     "exAudio": "alist/lv-15-u12-10-e.mp3"
     }
    ]
   },
@@ -1066,7 +1306,9 @@
      "pos": "명사",
      "ko": "점",
      "ex": "Each group of dots was one letter.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-01-w.mp3",
+     "exAudio": "alist/lv-15-u13-01-e.mp3"
     },
     {
      "en": "button",
@@ -1074,7 +1316,9 @@
      "pos": "명사",
      "ko": "버튼, 단추",
      "ex": "You may see his dots on the buttons!",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-02-w.mp3",
+     "exAudio": "alist/lv-15-u13-02-e.mp3"
     },
     {
      "en": "raised",
@@ -1082,7 +1326,9 @@
      "pos": "형용사",
      "ko": "볼록 튀어나온",
      "ex": "One day, Louis tried raised dots instead of letters.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-03-w.mp3",
+     "exAudio": "alist/lv-15-u13-03-e.mp3"
     },
     {
      "en": "blind",
@@ -1090,7 +1336,9 @@
      "pos": "형용사",
      "ko": "눈이 먼, 시각 장애인의",
      "ex": "Although he was blind, Louis did not stop learning.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-04-w.mp3",
+     "exAudio": "alist/lv-15-u13-04-e.mp3"
     },
     {
      "en": "stab",
@@ -1098,7 +1346,9 @@
      "pos": "동사",
      "ko": "찌르다",
      "ex": "When he was three, Louis accidentally stabbed his eye with a sharp tool.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-05-w.mp3",
+     "exAudio": "alist/lv-15-u13-05-e.mp3"
     },
     {
      "en": "invent",
@@ -1106,7 +1356,9 @@
      "pos": "동사",
      "ko": "발명하다",
      "ex": "It took him three years, but he finally invented a system of dots for the blind.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-06-w.mp3",
+     "exAudio": "alist/lv-15-u13-06-e.mp3"
     },
     {
      "en": "search for",
@@ -1114,7 +1366,9 @@
      "pos": "동사",
      "ko": "~을 찾다",
      "ex": "Louis constantly searched for a new way for blind people to read.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-07-w.mp3",
+     "exAudio": "alist/lv-15-u13-07-e.mp3"
     },
     {
      "en": "lose one’s sight",
@@ -1123,7 +1377,9 @@
      "pos": "동사",
      "ko": "시력을 잃다, 실명하다",
      "ex": "He lost his sight as a baby.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-08-w.mp3",
+     "exAudio": "alist/lv-15-u13-08-e.mp3"
     },
     {
      "en": "attend",
@@ -1131,7 +1387,9 @@
      "pos": "동사",
      "ko": "참석하다, 다니다",
      "ex": "He attended a special school with other blind kids.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-09-w.mp3",
+     "exAudio": "alist/lv-15-u13-09-e.mp3"
     },
     {
      "en": "be born",
@@ -1139,7 +1397,9 @@
      "pos": "동사",
      "ko": "태어나다",
      "ex": "Louis Braille was born in France in 1809.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u13-10-w.mp3",
+     "exAudio": "alist/lv-15-u13-10-e.mp3"
     }
    ]
   },
@@ -1154,7 +1414,9 @@
      "pos": "명사",
      "ko": "송화구",
      "ex": "On March 10, 1876, Alexander Graham Bell spoke those words into a mouthpiece to his assistant, Thomas Watson.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-01-w.mp3",
+     "exAudio": "alist/lv-15-u14-01-e.mp3"
     },
     {
      "en": "operator",
@@ -1162,7 +1424,9 @@
      "pos": "명사",
      "ko": "전화 교환원",
      "ex": "At first, an operator had to dial phone numbers to connect people.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-02-w.mp3",
+     "exAudio": "alist/lv-15-u14-02-e.mp3"
     },
     {
      "en": "experiment",
@@ -1170,7 +1434,9 @@
      "pos": "명사",
      "ko": "실험",
      "ex": "So he did many experiments on sound.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-03-w.mp3",
+     "exAudio": "alist/lv-15-u14-03-e.mp3"
     },
     {
      "en": "deaf",
@@ -1178,7 +1444,9 @@
      "pos": "형용사",
      "ko": "귀가 먹은, 청각 장애가 있는",
      "ex": "His mother and wife were both deaf.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-04-w.mp3",
+     "exAudio": "alist/lv-15-u14-04-e.mp3"
     },
     {
      "en": "wire",
@@ -1186,7 +1454,9 @@
      "pos": "명사",
      "ko": "철사, 전선",
      "ex": "Over time, he learned to send voice signals by wire.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-05-w.mp3",
+     "exAudio": "alist/lv-15-u14-05-e.mp3"
     },
     {
      "en": "cell phone",
@@ -1194,7 +1464,9 @@
      "pos": "명사",
      "ko": "휴대폰",
      "ex": "Today, many people use cell phones.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-06-w.mp3",
+     "exAudio": "alist/lv-15-u14-06-e.mp3"
     },
     {
      "en": "connect",
@@ -1202,7 +1474,9 @@
      "pos": "동사",
      "ko": "연결하다",
      "ex": "At first, an operator had to dial phone numbers to connect people.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-07-w.mp3",
+     "exAudio": "alist/lv-15-u14-07-e.mp3"
     },
     {
      "en": "be interested in",
@@ -1210,7 +1484,9 @@
      "pos": "동사",
      "ko": "~에 관심이 있다",
      "ex": "She is interested in art.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-08-w.mp3",
+     "exAudio": "alist/lv-15-u14-08-e.mp3"
     },
     {
      "en": "assistant",
@@ -1218,7 +1494,9 @@
      "pos": "명사",
      "ko": "조수, 보조원",
      "ex": "On March 10, 1876, Alexander Graham Bell spoke those words into a mouthpiece to his assistant, Thomas Watson.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-09-w.mp3",
+     "exAudio": "alist/lv-15-u14-09-e.mp3"
     },
     {
      "en": "directly",
@@ -1226,7 +1504,9 @@
      "pos": "부사",
      "ko": "직접",
      "ex": "Then, people were able to dial numbers directly from their telephones.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u14-10-w.mp3",
+     "exAudio": "alist/lv-15-u14-10-e.mp3"
     }
    ]
   },
@@ -1241,7 +1521,9 @@
      "pos": "형용사",
      "ko": "나이가 지긋한, 연세 드신",
      "ex": "The elderly population is growing faster and faster.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-01-w.mp3",
+     "exAudio": "alist/lv-15-u15-01-e.mp3"
     },
     {
      "en": "patient",
@@ -1249,7 +1531,9 @@
      "pos": "명사",
      "ko": "환자",
      "ex": "This bear-shaped robot is designed to care for the elderly and patients.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-02-w.mp3",
+     "exAudio": "alist/lv-15-u15-02-e.mp3"
     },
     {
      "en": "the latter",
@@ -1257,7 +1541,9 @@
      "pos": "명사",
      "ko": "후자",
      "ex": "The latter task can be very hard work for care workers.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-03-w.mp3",
+     "exAudio": "alist/lv-15-u15-03-e.mp3"
     },
     {
      "en": "care worker",
@@ -1265,7 +1551,9 @@
      "pos": "명사",
      "ko": "간병인, 간호인",
      "ex": "The latter task can be very hard work for care workers.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-04-w.mp3",
+     "exAudio": "alist/lv-15-u15-04-e.mp3"
     },
     {
      "en": "nursing home",
@@ -1273,7 +1561,9 @@
      "pos": "명사",
      "ko": "양로원",
      "ex": "So robots like Robear can be very helpful at hospitals and nursing homes.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-05-w.mp3",
+     "exAudio": "alist/lv-15-u15-05-e.mp3"
     },
     {
      "en": "aging population",
@@ -1281,7 +1571,9 @@
      "pos": "명사",
      "ko": "노령화 인구",
      "ex": "The aging population is one of the biggest problems in Japan.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-06-w.mp3",
+     "exAudio": "alist/lv-15-u15-06-e.mp3"
     },
     {
      "en": "care for",
@@ -1289,7 +1581,9 @@
      "pos": "동사",
      "ko": "~을 돌보다",
      "ex": "This bear-shaped robot is designed to care for the elderly and patients.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-07-w.mp3",
+     "exAudio": "alist/lv-15-u15-07-e.mp3"
     },
     {
      "en": "be designed to",
@@ -1297,7 +1591,9 @@
      "pos": "동사",
      "ko": "~하도록 고안되다",
      "ex": "This bear-shaped robot is designed to care for the elderly and patients.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-08-w.mp3",
+     "exAudio": "alist/lv-15-u15-08-e.mp3"
     },
     {
      "en": "lift",
@@ -1305,7 +1601,9 @@
      "pos": "동사",
      "ko": "들어 올리다",
      "ex": "It can help patients stand up or lift them from beds into wheelchairs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-09-w.mp3",
+     "exAudio": "alist/lv-15-u15-09-e.mp3"
     },
     {
      "en": "solution",
@@ -1313,7 +1611,9 @@
      "pos": "명사",
      "ko": "해결(책)",
      "ex": "Many scientists hope to find a solution through technology.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u15-10-w.mp3",
+     "exAudio": "alist/lv-15-u15-10-e.mp3"
     }
    ]
   },
@@ -1328,7 +1628,9 @@
      "pos": "명사",
      "ko": "재료, 구성 물질",
      "ex": "3D printers make things by adding material layer by layer.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-01-w.mp3",
+     "exAudio": "alist/lv-15-u16-01-e.mp3"
     },
     {
      "en": "layer",
@@ -1336,7 +1638,9 @@
      "pos": "명사",
      "ko": "겹, 층",
      "ex": "3D printers make things by adding material layer by layer.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-02-w.mp3",
+     "exAudio": "alist/lv-15-u16-02-e.mp3"
     },
     {
      "en": "ingredient",
@@ -1344,7 +1648,9 @@
      "pos": "명사",
      "ko": "(요리의) 재료, 성분",
      "ex": "They can print with all sorts of materials, such as plastics, metals, concrete, and even food ingredients.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-03-w.mp3",
+     "exAudio": "alist/lv-15-u16-03-e.mp3"
     },
     {
      "en": "object",
@@ -1352,7 +1658,9 @@
      "pos": "명사",
      "ko": "물체, 물건",
      "ex": "In addition, they are not only used for small things but can also make huge objects like houses.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-04-w.mp3",
+     "exAudio": "alist/lv-15-u16-04-e.mp3"
     },
     {
      "en": "residential",
@@ -1360,7 +1668,9 @@
      "pos": "형용사",
      "ko": "주거의, 거주의",
      "ex": "It was the first residential building made with a printer.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-05-w.mp3",
+     "exAudio": "alist/lv-15-u16-05-e.mp3"
     },
     {
      "en": "provide",
@@ -1368,7 +1678,9 @@
      "pos": "동사",
      "ko": "제공하다",
      "ex": "Then, provide your size.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-06-w.mp3",
+     "exAudio": "alist/lv-15-u16-06-e.mp3"
     },
     {
      "en": "cost",
@@ -1376,7 +1688,9 @@
      "pos": "동사",
      "ko": "(비용이) ~들다",
      "ex": "It only cost $10,134.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-07-w.mp3",
+     "exAudio": "alist/lv-15-u16-07-e.mp3"
     },
     {
      "en": "be familiar with",
@@ -1384,7 +1698,9 @@
      "pos": "동사",
      "ko": "~에 익숙하다",
      "ex": "Most people are familiar with regular printers.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-08-w.mp3",
+     "exAudio": "alist/lv-15-u16-08-e.mp3"
     },
     {
      "en": "select",
@@ -1392,7 +1708,9 @@
      "pos": "동사",
      "ko": "선택하다",
      "ex": "First, select the style and color you want.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-09-w.mp3",
+     "exAudio": "alist/lv-15-u16-09-e.mp3"
     },
     {
      "en": "regular",
@@ -1400,7 +1718,9 @@
      "pos": "형용사",
      "ko": "보통의, 일반적인",
      "ex": "Most people are familiar with regular printers.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-15-u16-10-w.mp3",
+     "exAudio": "alist/lv-15-u16-10-e.mp3"
     }
    ]
   }

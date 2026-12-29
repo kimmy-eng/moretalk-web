@@ -21,7 +21,9 @@
           "pos": "동사",
           "ko": "울리다",
           "ex": "First, don't talk to friends after the bell rings.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-01-w.mp3",
+          "exAudio": "alist/grd-25-u01-01-e.mp3"
         },
         {
           "en": "sweatshirt",
@@ -29,7 +31,9 @@
           "pos": "명사",
           "ko": "맨투맨 티셔츠",
           "ex": "She told me that I can't wear a sweatshirt over my uniform.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-02-w.mp3",
+          "exAudio": "alist/grd-25-u01-02-e.mp3"
         },
         {
           "en": "uniform",
@@ -37,7 +41,9 @@
           "pos": "명사",
           "ko": "교복, 유니폼",
           "ex": "She told me that I can't wear a sweatshirt over my uniform.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-03-w.mp3",
+          "exAudio": "alist/grd-25-u01-03-e.mp3"
         },
         {
           "en": "lonely",
@@ -45,7 +51,9 @@
           "pos": "형용사",
           "ko": "외로운",
           "ex": "Lonely Lea Dear Lonely Lea, Congratulations!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-04-w.mp3",
+          "exAudio": "alist/grd-25-u01-04-e.mp3"
         },
         {
           "en": "magazine",
@@ -53,7 +61,9 @@
           "pos": "명사",
           "ko": "잡지",
           "ex": "Writing a letter to the school magazine is a great thing to do.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-05-w.mp3",
+          "exAudio": "alist/grd-25-u01-05-e.mp3"
         },
         {
           "en": "cafeteria",
@@ -61,7 +71,9 @@
           "pos": "명사",
           "ko": "구내식당",
           "ex": "Instead, ask to sit with classmates in the cafeteria at lunch.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-06-w.mp3",
+          "exAudio": "alist/grd-25-u01-06-e.mp3"
         },
         {
           "en": "chat",
@@ -69,7 +81,9 @@
           "pos": "동사",
           "ko": "수다를 떨다",
           "ex": "You'll have more time to chat.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-07-w.mp3",
+          "exAudio": "alist/grd-25-u01-07-e.mp3"
         },
         {
           "en": "recess",
@@ -77,7 +91,9 @@
           "pos": "명사",
           "ko": "휴식 시간",
           "ex": "Go out to the playground during recess.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u01-08-w.mp3",
+          "exAudio": "alist/grd-25-u01-08-e.mp3"
         }
       ]
     },
@@ -92,7 +108,9 @@
           "pos": "명사",
           "ko": "현장 학습",
           "ex": "Have you ever taken a field trip to a nature reserve?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-01-w.mp3",
+          "exAudio": "alist/grd-25-u02-01-e.mp3"
         },
         {
           "en": "nature reserve",
@@ -100,7 +118,9 @@
           "pos": "명사",
           "ko": "자연 보호구역",
           "ex": "Have you ever taken a field trip to a nature reserve?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-02-w.mp3",
+          "exAudio": "alist/grd-25-u02-02-e.mp3"
         },
         {
           "en": "protected",
@@ -108,7 +128,9 @@
           "pos": "형용사",
           "ko": "보호되는",
           "ex": "A nature reserve is a protected area for plants, animals, or other geological features in nature.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-03-w.mp3",
+          "exAudio": "alist/grd-25-u02-03-e.mp3"
         },
         {
           "en": "wildlife",
@@ -116,7 +138,9 @@
           "pos": "명사",
           "ko": "야생 동물",
           "ex": "The school is surrounded with many different types of wildlife, including wild boars.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-04-w.mp3",
+          "exAudio": "alist/grd-25-u02-04-e.mp3"
         },
         {
           "en": "wild boar",
@@ -124,7 +148,9 @@
           "pos": "명사",
           "ko": "멧돼지",
           "ex": "The school is surrounded with many different types of wildlife, including wild boars.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-05-w.mp3",
+          "exAudio": "alist/grd-25-u02-05-e.mp3"
         },
         {
           "en": "path",
@@ -132,7 +158,9 @@
           "pos": "명사",
           "ko": "길",
           "ex": "To get to school, Southern Cross students must walk on a path that is also used by animals.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-06-w.mp3",
+          "exAudio": "alist/grd-25-u02-06-e.mp3"
         },
         {
           "en": "wildebeest",
@@ -140,7 +168,9 @@
           "pos": "명사",
           "ko": "누(영양의 일종)",
           "ex": "Imagine saying \"Good morning!\" to a passing wildebeest on the way to your morning class!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-07-w.mp3",
+          "exAudio": "alist/grd-25-u02-07-e.mp3"
         },
         {
           "en": "discuss",
@@ -148,7 +178,9 @@
           "pos": "동사",
           "ko": "논의하다",
           "ex": "In language classes, students discuss problems the plants and animals face on the reserve.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u02-08-w.mp3",
+          "exAudio": "alist/grd-25-u02-08-e.mp3"
         }
       ]
     },
@@ -163,7 +195,9 @@
           "pos": "동사",
           "ko": "인터뷰를 하다",
           "ex": "This interview will be published in our next school newspaper issue.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-01-w.mp3",
+          "exAudio": "alist/grd-25-u03-01-e.mp3"
         },
         {
           "en": "French",
@@ -171,7 +205,9 @@
           "pos": "명사",
           "ko": "프랑스어",
           "ex": "Romero, the new French teacher.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-02-w.mp3",
+          "exAudio": "alist/grd-25-u03-02-e.mp3"
         },
         {
           "en": "apply for",
@@ -179,7 +215,9 @@
           "pos": "동사",
           "ko": "~에 지원하다",
           "ex": "I applied for the position and here I am!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-03-w.mp3",
+          "exAudio": "alist/grd-25-u03-03-e.mp3"
         },
         {
           "en": "position",
@@ -187,7 +225,9 @@
           "pos": "명사",
           "ko": "일자리",
           "ex": "I applied for the position and here I am!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-04-w.mp3",
+          "exAudio": "alist/grd-25-u03-04-e.mp3"
         },
         {
           "en": "neighbor",
@@ -195,7 +235,9 @@
           "pos": "명사",
           "ko": "이웃",
           "ex": "I have known my neighbors for a long time.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-05-w.mp3",
+          "exAudio": "alist/grd-25-u03-05-e.mp3"
         },
         {
           "en": "publish",
@@ -203,7 +245,9 @@
           "pos": "동사",
           "ko": "게재하다",
           "ex": "This interview will be published in our next school newspaper issue.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-06-w.mp3",
+          "exAudio": "alist/grd-25-u03-06-e.mp3"
         },
         {
           "en": "issue",
@@ -211,7 +255,9 @@
           "pos": "명사",
           "ko": "(출판물의)호",
           "ex": "This interview will be published in our next school newspaper issue.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-07-w.mp3",
+          "exAudio": "alist/grd-25-u03-07-e.mp3"
         },
         {
           "en": "assignment",
@@ -219,7 +265,9 @@
           "pos": "명사",
           "ko": "과제",
           "ex": "I hope you don’t give us too many assignments!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u03-08-w.mp3",
+          "exAudio": "alist/grd-25-u03-08-e.mp3"
         }
       ]
     },
@@ -234,7 +282,9 @@
           "pos": "동사",
           "ko": "재채기하다",
           "ex": "You’re sneezing.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-01-w.mp3",
+          "exAudio": "alist/grd-25-u04-01-e.mp3"
         },
         {
           "en": "symptom",
@@ -242,7 +292,9 @@
           "pos": "명사",
           "ko": "증상",
           "ex": "Common symptoms of colds are a cough, a runny nose, a sore throat, and a mild headache.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-02-w.mp3",
+          "exAudio": "alist/grd-25-u04-02-e.mp3"
         },
         {
           "en": "sore throat",
@@ -250,7 +302,9 @@
           "pos": "명사",
           "ko": "인후염",
           "ex": "Common symptoms of colds are a cough, a runny nose, a sore throat, and a mild headache.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-03-w.mp3",
+          "exAudio": "alist/grd-25-u04-03-e.mp3"
         },
         {
           "en": "mild",
@@ -258,7 +312,9 @@
           "pos": "형용사",
           "ko": "가벼운",
           "ex": "Common symptoms of colds are a cough, a runny nose, a sore throat, and a mild headache.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-04-w.mp3",
+          "exAudio": "alist/grd-25-u04-04-e.mp3"
         },
         {
           "en": "rest",
@@ -266,7 +322,9 @@
           "pos": "동사",
           "ko": "휴식을 취하다",
           "ex": "Rest during this time, and drink lots of water.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-05-w.mp3",
+          "exAudio": "alist/grd-25-u04-05-e.mp3"
         },
         {
           "en": "cinnamon",
@@ -274,7 +332,9 @@
           "pos": "명사",
           "ko": "계피",
           "ex": "In some countries, like France, people drink wine with cinnamon and orange as medicine.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-06-w.mp3",
+          "exAudio": "alist/grd-25-u04-06-e.mp3"
         },
         {
           "en": "medicine",
@@ -282,7 +342,9 @@
           "pos": "명사",
           "ko": "약",
           "ex": "In some countries, like France, people drink wine with cinnamon and orange as medicine.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-07-w.mp3",
+          "exAudio": "alist/grd-25-u04-07-e.mp3"
         },
         {
           "en": "thermometer",
@@ -290,7 +352,9 @@
           "pos": "명사",
           "ko": "체온계",
           "ex": "If you have aches all over your body, get a thermometer and check your temperature.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u04-08-w.mp3",
+          "exAudio": "alist/grd-25-u04-08-e.mp3"
         }
       ]
     },
@@ -305,7 +369,9 @@
           "pos": "명사",
           "ko": "발견",
           "ex": "In 1991, two hikers made an amazing discovery.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-01-w.mp3",
+          "exAudio": "alist/grd-25-u05-01-e.mp3"
         },
         {
           "en": "mummy",
@@ -313,7 +379,9 @@
           "pos": "명사",
           "ko": "미라",
           "ex": "It was a 5,300-year-old mummy.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-02-w.mp3",
+          "exAudio": "alist/grd-25-u05-02-e.mp3"
         },
         {
           "en": "preserve",
@@ -321,7 +389,9 @@
           "pos": "동사",
           "ko": "보존하다",
           "ex": "It was preserved well in ice.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-03-w.mp3",
+          "exAudio": "alist/grd-25-u05-03-e.mp3"
         },
         {
           "en": "ancient",
@@ -329,7 +399,9 @@
           "pos": "형용사",
           "ko": "오래된",
           "ex": "That is why scientists have been able to learn a lot from Ötzi’s ancient body.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-04-w.mp3",
+          "exAudio": "alist/grd-25-u05-04-e.mp3"
         },
         {
           "en": "lung",
@@ -337,7 +409,9 @@
           "pos": "명사",
           "ko": "폐",
           "ex": "His lungs were black, and he had worm eggs inside his stomach, which probably made him ill.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-05-w.mp3",
+          "exAudio": "alist/grd-25-u05-05-e.mp3"
         },
         {
           "en": "arrowhead",
@@ -345,7 +419,9 @@
           "pos": "명사",
           "ko": "화살촉",
           "ex": "They found an arrowhead in his left shoulder that caused bleeding.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-06-w.mp3",
+          "exAudio": "alist/grd-25-u05-06-e.mp3"
         },
         {
           "en": "bleeding",
@@ -353,7 +429,9 @@
           "pos": "명사",
           "ko": "출혈",
           "ex": "They found an arrowhead in his left shoulder that caused bleeding.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-07-w.mp3",
+          "exAudio": "alist/grd-25-u05-07-e.mp3"
         },
         {
           "en": "injury",
@@ -361,7 +439,9 @@
           "pos": "명사",
           "ko": "부상",
           "ex": "He also had a head injury.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u05-08-w.mp3",
+          "exAudio": "alist/grd-25-u05-08-e.mp3"
         }
       ]
     },
@@ -376,7 +456,9 @@
           "pos": "동사",
           "ko": "스트레칭을 하다",
           "ex": "Before you exercise, make sure you stretch.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-01-w.mp3",
+          "exAudio": "alist/grd-25-u06-01-e.mp3"
         },
         {
           "en": "wrist",
@@ -384,7 +466,9 @@
           "pos": "명사",
           "ko": "손목",
           "ex": "If your ankles, knees, or wrists are weak, you can injure them easily.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-02-w.mp3",
+          "exAudio": "alist/grd-25-u06-02-e.mp3"
         },
         {
           "en": "strengthen",
@@ -392,7 +476,9 @@
           "pos": "동사",
           "ko": "강화하다",
           "ex": "Healthy sleep strengthens your immune system.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-03-w.mp3",
+          "exAudio": "alist/grd-25-u06-03-e.mp3"
         },
         {
           "en": "immune system",
@@ -400,7 +486,9 @@
           "pos": "명사",
           "ko": "면역 체계",
           "ex": "Healthy sleep strengthens your immune system.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-04-w.mp3",
+          "exAudio": "alist/grd-25-u06-04-e.mp3"
         },
         {
           "en": "infection",
@@ -408,7 +496,9 @@
           "pos": "명사",
           "ko": "전염병",
           "ex": "It helps you fight off infections and keeps you healthy.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-05-w.mp3",
+          "exAudio": "alist/grd-25-u06-05-e.mp3"
         },
         {
           "en": "hydrated",
@@ -416,7 +506,9 @@
           "pos": "형용사",
           "ko": "수분이 있는",
           "ex": "Drink lots of water to keep your body hydrated, especially when you’re exercising or outside in the sun!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-06-w.mp3",
+          "exAudio": "alist/grd-25-u06-06-e.mp3"
         },
         {
           "en": "backache",
@@ -424,7 +516,9 @@
           "pos": "명사",
           "ko": "요통, 등 통증",
           "ex": "Too many books can give you a backache.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-07-w.mp3",
+          "exAudio": "alist/grd-25-u06-07-e.mp3"
         },
         {
           "en": "checkup",
@@ -432,7 +526,9 @@
           "pos": "명사",
           "ko": "건강 진단",
           "ex": "Make sure you get a medical checkup every year.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u06-08-w.mp3",
+          "exAudio": "alist/grd-25-u06-08-e.mp3"
         }
       ]
     },
@@ -447,7 +543,9 @@
           "pos": "형용사",
           "ko": "아주 흥분한",
           "ex": "Bruno, I’m so thrilled!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-01-w.mp3",
+          "exAudio": "alist/grd-25-u07-01-e.mp3"
         },
         {
           "en": "jungle",
@@ -455,7 +553,9 @@
           "pos": "명사",
           "ko": "밀림, 정글",
           "ex": "I’ve always wanted to go to a jungle.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-02-w.mp3",
+          "exAudio": "alist/grd-25-u07-02-e.mp3"
         },
         {
           "en": "jealous",
@@ -463,7 +563,9 @@
           "pos": "형용사",
           "ko": "질투하는, 부러워하는",
           "ex": "I’m jealous!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-03-w.mp3",
+          "exAudio": "alist/grd-25-u07-03-e.mp3"
         },
         {
           "en": "iguana",
@@ -471,7 +573,9 @@
           "pos": "명사",
           "ko": "이구아나",
           "ex": "There’s amazing wildlife there, like the red-eyed tree frog and the green iguana.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-04-w.mp3",
+          "exAudio": "alist/grd-25-u07-04-e.mp3"
         },
         {
           "en": "crocodile",
@@ -479,7 +583,9 @@
           "pos": "명사",
           "ko": "악어",
           "ex": "I’m sure we’ll see monkeys and crocodiles.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-05-w.mp3",
+          "exAudio": "alist/grd-25-u07-05-e.mp3"
         },
         {
           "en": "active volcano",
@@ -487,7 +593,9 @@
           "pos": "명사",
           "ko": "활화산",
           "ex": "It’s one of the most active volcanoes on Earth!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-06-w.mp3",
+          "exAudio": "alist/grd-25-u07-06-e.mp3"
         },
         {
           "en": "erupt",
@@ -495,7 +603,9 @@
           "pos": "동사",
           "ko": "분출하다",
           "ex": "They’re not going to take us if it’s erupting.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-07-w.mp3",
+          "exAudio": "alist/grd-25-u07-07-e.mp3"
         },
         {
           "en": "lay",
@@ -503,7 +613,9 @@
           "pos": "동사",
           "ko": "낳다",
           "ex": "We’re going to visit the beach to see where the turtles lay their eggs.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u07-08-w.mp3",
+          "exAudio": "alist/grd-25-u07-08-e.mp3"
         }
       ]
     },
@@ -518,7 +630,9 @@
           "pos": "명사",
           "ko": "영양분",
           "ex": "This soil can’t give them enough nutrients, so they’ve found another way to get it: eating insects and other small creatures.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-01-w.mp3",
+          "exAudio": "alist/grd-25-u08-01-e.mp3"
         },
         {
           "en": "humid",
@@ -526,7 +640,9 @@
           "pos": "형용사",
           "ko": "습한",
           "ex": "It grows in very humid climates with lots of insects.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-02-w.mp3",
+          "exAudio": "alist/grd-25-u08-02-e.mp3"
         },
         {
           "en": "climate",
@@ -534,7 +650,9 @@
           "pos": "명사",
           "ko": "기후",
           "ex": "It grows in very humid climates with lots of insects.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-03-w.mp3",
+          "exAudio": "alist/grd-25-u08-03-e.mp3"
         },
         {
           "en": "trap",
@@ -542,7 +660,9 @@
           "pos": "동사",
           "ko": "가두다, 잡다",
           "ex": "When the insect lands, the leaves close together and trap it inside.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-04-w.mp3",
+          "exAudio": "alist/grd-25-u08-04-e.mp3"
         },
         {
           "en": "respond",
@@ -550,7 +670,9 @@
           "pos": "동사",
           "ko": "반응하다",
           "ex": "They respond to the insects’ movement.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-05-w.mp3",
+          "exAudio": "alist/grd-25-u08-05-e.mp3"
         },
         {
           "en": "stem",
@@ -558,7 +680,9 @@
           "pos": "명사",
           "ko": "줄기",
           "ex": "Some of them can become very big with stems that grow up to 6 meters long.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-06-w.mp3",
+          "exAudio": "alist/grd-25-u08-06-e.mp3"
         },
         {
           "en": "sticky",
@@ -566,7 +690,9 @@
           "pos": "형용사",
           "ko": "끈적끈적한",
           "ex": "They can hold up to two liters of sweet, sticky liquid.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-07-w.mp3",
+          "exAudio": "alist/grd-25-u08-07-e.mp3"
         },
         {
           "en": "liquid",
@@ -574,7 +700,9 @@
           "pos": "명사",
           "ko": "액체",
           "ex": "They can hold up to two liters of sweet, sticky liquid.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u08-08-w.mp3",
+          "exAudio": "alist/grd-25-u08-08-e.mp3"
         }
       ]
     },
@@ -589,7 +717,9 @@
           "pos": "명사",
           "ko": "종",
           "ex": "Now, nearly 70 percent of turtle species are endangered.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-01-w.mp3",
+          "exAudio": "alist/grd-25-u09-01-e.mp3"
         },
         {
           "en": "endangered",
@@ -597,7 +727,9 @@
           "pos": "형용사",
           "ko": "멸종 위기에 처한",
           "ex": "Some of the reasons that turtles are endangered include: .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-02-w.mp3",
+          "exAudio": "alist/grd-25-u09-02-e.mp3"
         },
         {
           "en": "decrease",
@@ -605,7 +737,9 @@
           "pos": "명사",
           "ko": "감소",
           "ex": "This causes a decrease in population. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-03-w.mp3",
+          "exAudio": "alist/grd-25-u09-03-e.mp3"
         },
         {
           "en": "population",
@@ -613,7 +747,9 @@
           "pos": "명사",
           "ko": "개체 수",
           "ex": "This causes a decrease in population. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-04-w.mp3",
+          "exAudio": "alist/grd-25-u09-04-e.mp3"
         },
         {
           "en": "ocean",
@@ -621,7 +757,9 @@
           "pos": "명사",
           "ko": "바다, 대양",
           "ex": "Hungry turtles are eating plastic in the ocean.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-05-w.mp3",
+          "exAudio": "alist/grd-25-u09-05-e.mp3"
         },
         {
           "en": "sanctuary",
@@ -629,7 +767,9 @@
           "pos": "명사",
           "ko": "보호구역",
           "ex": "The sanctuary is a success, and it’s growing.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-06-w.mp3",
+          "exAudio": "alist/grd-25-u09-06-e.mp3"
         },
         {
           "en": "wounded",
@@ -637,7 +777,9 @@
           "pos": "형용사",
           "ko": "부상을 입은",
           "ex": "In 2000, a tourist at the hotel Le Méridien brought a wounded turtle to the hotel.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-07-w.mp3",
+          "exAudio": "alist/grd-25-u09-07-e.mp3"
         },
         {
           "en": "treat",
@@ -645,7 +787,9 @@
           "pos": "동사",
           "ko": "치료하다",
           "ex": "It works to help turtles protect their babies, treat injured turtles, and teach hotel visitors about the danger turtles are in.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u09-08-w.mp3",
+          "exAudio": "alist/grd-25-u09-08-e.mp3"
         }
       ]
     },
@@ -660,7 +804,9 @@
           "pos": "명사",
           "ko": "오락",
           "ex": "The Sai Tso Wan Recreation Ground was once a landfill.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-01-w.mp3",
+          "exAudio": "alist/grd-25-u10-01-e.mp3"
         },
         {
           "en": "landfill",
@@ -668,7 +814,9 @@
           "pos": "명사",
           "ko": "쓰레기 매립지",
           "ex": "This land was the Sai Tso Wan Landfill. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-02-w.mp3",
+          "exAudio": "alist/grd-25-u10-02-e.mp3"
         },
         {
           "en": "dump",
@@ -676,7 +824,9 @@
           "pos": "동사",
           "ko": "버리다",
           "ex": "Hong Kong dumped 1.6 million tons of trash here. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-03-w.mp3",
+          "exAudio": "alist/grd-25-u10-03-e.mp3"
         },
         {
           "en": "field",
@@ -684,7 +834,9 @@
           "pos": "명사",
           "ko": "경기장",
           "ex": "It was twice as big as a football field. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-04-w.mp3",
+          "exAudio": "alist/grd-25-u10-04-e.mp3"
         },
         {
           "en": "area",
@@ -692,7 +844,9 @@
           "pos": "명사",
           "ko": "구역, 지역",
           "ex": "This area used to smell really bad!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-05-w.mp3",
+          "exAudio": "alist/grd-25-u10-05-e.mp3"
         },
         {
           "en": "rubber",
@@ -700,7 +854,9 @@
           "pos": "명사",
           "ko": "고무",
           "ex": "There is a huge playground with a rubber floor. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-06-w.mp3",
+          "exAudio": "alist/grd-25-u10-06-e.mp3"
         },
         {
           "en": "official",
@@ -708,7 +864,9 @@
           "pos": "형용사",
           "ko": "공식적인",
           "ex": "In fact, the park is the official training site for the Hong Kong national baseball team. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-07-w.mp3",
+          "exAudio": "alist/grd-25-u10-07-e.mp3"
         },
         {
           "en": "handle",
@@ -716,7 +874,9 @@
           "pos": "동사",
           "ko": "처리하다",
           "ex": "There is an environmental center to teach visitors about how Hong Kong handles trash.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u10-08-w.mp3",
+          "exAudio": "alist/grd-25-u10-08-e.mp3"
         }
       ]
     },
@@ -731,7 +891,9 @@
           "pos": "명사",
           "ko": "수돗물",
           "ex": "Some think it’s cleaner than tap water.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-01-w.mp3",
+          "exAudio": "alist/grd-25-u11-01-e.mp3"
         },
         {
           "en": "carry",
@@ -739,7 +901,9 @@
           "pos": "동사",
           "ko": "휴대하다",
           "ex": "Others think it’s easier to carry.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-02-w.mp3",
+          "exAudio": "alist/grd-25-u11-02-e.mp3"
         },
         {
           "en": "fill",
@@ -747,7 +911,9 @@
           "pos": "동사",
           "ko": "채우다",
           "ex": "In fact, the oil we use for a year’s worth of water bottles could fill the tanks of 1 million cars. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-03-w.mp3",
+          "exAudio": "alist/grd-25-u11-03-e.mp3"
         },
         {
           "en": "tank",
@@ -755,7 +921,9 @@
           "pos": "명사",
           "ko": "탱크",
           "ex": "In fact, the oil we use for a year’s worth of water bottles could fill the tanks of 1 million cars. .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-04-w.mp3",
+          "exAudio": "alist/grd-25-u11-04-e.mp3"
         },
         {
           "en": "pollute",
@@ -763,7 +931,9 @@
           "pos": "동사",
           "ko": "오염시키다",
           "ex": "Second, plastic bottles pollute the environment.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-05-w.mp3",
+          "exAudio": "alist/grd-25-u11-05-e.mp3"
         },
         {
           "en": "ecosystem",
@@ -771,7 +941,9 @@
           "pos": "명사",
           "ko": "생태계",
           "ex": "Plastic is destroying the ocean’s ecosystem by making seabirds and animals sick.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-06-w.mp3",
+          "exAudio": "alist/grd-25-u11-06-e.mp3"
         },
         {
           "en": "seabird",
@@ -779,7 +951,9 @@
           "pos": "명사",
           "ko": "바닷새",
           "ex": "Seabirds often eat plastic from the ocean by mistake.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-07-w.mp3",
+          "exAudio": "alist/grd-25-u11-07-e.mp3"
         },
         {
           "en": "cost",
@@ -787,7 +961,9 @@
           "pos": "동사",
           "ko": "(값·비용이) 들다",
           "ex": "Third, let’s think about cost.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u11-08-w.mp3",
+          "exAudio": "alist/grd-25-u11-08-e.mp3"
         }
       ]
     },
@@ -802,7 +978,9 @@
           "pos": "명사",
           "ko": "재활용품 통",
           "ex": "Always use a recycling bin or a trash can.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-01-w.mp3",
+          "exAudio": "alist/grd-25-u12-01-e.mp3"
         },
         {
           "en": "exotic",
@@ -810,7 +988,9 @@
           "pos": "형용사",
           "ko": "진귀한, 이국적인",
           "ex": "There are so many exotic creatures living on our island!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-02-w.mp3",
+          "exAudio": "alist/grd-25-u12-02-e.mp3"
         },
         {
           "en": "shade",
@@ -818,7 +998,9 @@
           "pos": "명사",
           "ko": "그늘",
           "ex": "Sofia, 12, Lisbon If you plant a tree near your house, the shade will keep your home cool in the summer.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-03-w.mp3",
+          "exAudio": "alist/grd-25-u12-03-e.mp3"
         },
         {
           "en": "beneficial",
@@ -826,7 +1008,9 @@
           "pos": "형용사",
           "ko": "유익한",
           "ex": "Trees are also beneficial because they make oxygen.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-04-w.mp3",
+          "exAudio": "alist/grd-25-u12-04-e.mp3"
         },
         {
           "en": "oxygen",
@@ -834,7 +1018,9 @@
           "pos": "명사",
           "ko": "산소",
           "ex": "We breathe in oxygen, so we can’t live without it!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-05-w.mp3",
+          "exAudio": "alist/grd-25-u12-05-e.mp3"
         },
         {
           "en": "breathe",
@@ -842,7 +1028,9 @@
           "pos": "동사",
           "ko": "숨을 쉬다",
           "ex": "We breathe in oxygen, so we can’t live without it!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-06-w.mp3",
+          "exAudio": "alist/grd-25-u12-06-e.mp3"
         },
         {
           "en": "drip",
@@ -850,7 +1038,9 @@
           "pos": "동사",
           "ko": "뚝뚝 떨어지다",
           "ex": "If a tap drips, you will waste a lot of water.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-07-w.mp3",
+          "exAudio": "alist/grd-25-u12-07-e.mp3"
         },
         {
           "en": "drop",
@@ -858,7 +1048,9 @@
           "pos": "명사",
           "ko": "방울",
           "ex": "One drop of water each second is over 10,000 liters of water a year!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-25-u12-08-w.mp3",
+          "exAudio": "alist/grd-25-u12-08-e.mp3"
         }
       ]
     }

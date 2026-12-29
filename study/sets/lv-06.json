@@ -21,7 +21,9 @@
      "pos": "명사",
      "ko": "수영",
      "ex": "There is a swimming pool.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u01-01-w.mp3",
+     "exAudio": "alist/lv-06-u01-01-e.mp3"
     },
     {
      "en": "fishing",
@@ -29,7 +31,9 @@
      "pos": "명사",
      "ko": "낚시",
      "ex": "We can go fishing there.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u01-02-w.mp3",
+     "exAudio": "alist/lv-06-u01-02-e.mp3"
     },
     {
      "en": "hiking",
@@ -37,7 +41,9 @@
      "pos": "명사",
      "ko": "하이킹, 도보여행",
      "ex": "We can go hiking there.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u01-03-w.mp3",
+     "exAudio": "alist/lv-06-u01-03-e.mp3"
     },
     {
      "en": "swimming pool",
@@ -45,7 +51,9 @@
      "pos": "명사",
      "ko": "수영장",
      "ex": "There is a swimming pool.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u01-04-w.mp3",
+     "exAudio": "alist/lv-06-u01-04-e.mp3"
     },
     {
      "en": "woods",
@@ -53,7 +61,9 @@
      "pos": "명사",
      "ko": "숲",
      "ex": "There are beautiful woods.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u01-05-w.mp3",
+     "exAudio": "alist/lv-06-u01-05-e.mp3"
     },
     {
      "en": "campfire",
@@ -61,7 +71,9 @@
      "pos": "명사",
      "ko": "캠프파이어, (야영장의) 모닥불",
      "ex": "At night, we have a campfire.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u01-06-w.mp3",
+     "exAudio": "alist/lv-06-u01-06-e.mp3"
     }
    ]
   },
@@ -76,7 +88,9 @@
      "pos": "명사",
      "ko": "보물",
      "ex": "It’s a treasure map!",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u02-01-w.mp3",
+     "exAudio": "alist/lv-06-u02-01-e.mp3"
     },
     {
      "en": "treasure map",
@@ -84,7 +98,9 @@
      "pos": "명사",
      "ko": "보물 지도",
      "ex": "It’s a treasure map!",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u02-02-w.mp3",
+     "exAudio": "alist/lv-06-u02-02-e.mp3"
     },
     {
      "en": "palm tree",
@@ -92,7 +108,9 @@
      "pos": "명사",
      "ko": "야자수",
      "ex": "Go to the palm tree.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u02-03-w.mp3",
+     "exAudio": "alist/lv-06-u02-03-e.mp3"
     },
     {
      "en": "gold coin",
@@ -100,7 +118,9 @@
      "pos": "명사",
      "ko": "금화",
      "ex": "They are not gold coins.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u02-04-w.mp3",
+     "exAudio": "alist/lv-06-u02-04-e.mp3"
     },
     {
      "en": "dig",
@@ -108,7 +128,9 @@
      "pos": "동사",
      "ko": "파다, 파내다",
      "ex": "Let’s dig under the rock.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u02-05-w.mp3",
+     "exAudio": "alist/lv-06-u02-05-e.mp3"
     },
     {
      "en": "find",
@@ -116,7 +138,9 @@
      "pos": "동사",
      "ko": "찾다, 발견하다",
      "ex": "Let’s find the treasure.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u02-06-w.mp3",
+     "exAudio": "alist/lv-06-u02-06-e.mp3"
     }
    ]
   },
@@ -131,7 +155,9 @@
      "pos": "명사",
      "ko": "마술사",
      "ex": "This is Harry the magician.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u03-01-w.mp3",
+     "exAudio": "alist/lv-06-u03-01-e.mp3"
     },
     {
      "en": "wand",
@@ -139,7 +165,9 @@
      "pos": "명사",
      "ko": "(마술사의) 지팡이, 봉",
      "ex": "He has a magic wand.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u03-02-w.mp3",
+     "exAudio": "alist/lv-06-u03-02-e.mp3"
     },
     {
      "en": "wave",
@@ -147,7 +175,9 @@
      "pos": "동사",
      "ko": "(손에 들고) 흔들다",
      "ex": "Harry waves his magic wand once.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u03-03-w.mp3",
+     "exAudio": "alist/lv-06-u03-03-e.mp3"
     },
     {
      "en": "once",
@@ -155,7 +185,9 @@
      "pos": "부사",
      "ko": "한 번",
      "ex": "Harry waves his magic wand once.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u03-04-w.mp3",
+     "exAudio": "alist/lv-06-u03-04-e.mp3"
     },
     {
      "en": "twice",
@@ -163,7 +195,9 @@
      "pos": "부사",
      "ko": "두 번",
      "ex": "Harry waves his magic wand twice.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u03-05-w.mp3",
+     "exAudio": "alist/lv-06-u03-05-e.mp3"
     },
     {
      "en": "three times",
@@ -171,7 +205,9 @@
      "pos": "수사",
      "ko": "세 번",
      "ex": "Harry waves his magic wand three times.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u03-06-w.mp3",
+     "exAudio": "alist/lv-06-u03-06-e.mp3"
     }
    ]
   },
@@ -186,7 +222,9 @@
      "pos": "명사",
      "ko": "얼음",
      "ex": "Welcome to the Ice Hotel.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u04-01-w.mp3",
+     "exAudio": "alist/lv-06-u04-01-e.mp3"
     },
     {
      "en": "sleeping bag",
@@ -194,7 +232,9 @@
      "pos": "명사",
      "ko": "침낭",
      "ex": "There are warm sleeping bags on the beds.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u04-02-w.mp3",
+     "exAudio": "alist/lv-06-u04-02-e.mp3"
     },
     {
      "en": "worry",
@@ -202,7 +242,9 @@
      "pos": "동사",
      "ko": "걱정하다",
      "ex": "Do not worry about the test.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u04-03-w.mp3",
+     "exAudio": "alist/lv-06-u04-03-e.mp3"
     },
     {
      "en": "make",
@@ -210,7 +252,9 @@
      "pos": "동사",
      "ko": "만들다",
      "ex": "The hotel is made of ice.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u04-04-w.mp3",
+     "exAudio": "alist/lv-06-u04-04-e.mp3"
     },
     {
      "en": "be made of",
@@ -218,7 +262,9 @@
      "pos": "동사",
      "ko": "~으로 만들어지다",
      "ex": "The beds are made of ice.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u04-05-w.mp3",
+     "exAudio": "alist/lv-06-u04-05-e.mp3"
     },
     {
      "en": "melt",
@@ -226,7 +272,9 @@
      "pos": "동사",
      "ko": "녹다",
      "ex": "The ice melts in the sun.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u04-06-w.mp3",
+     "exAudio": "alist/lv-06-u04-06-e.mp3"
     }
    ]
   },
@@ -241,7 +289,9 @@
      "pos": "명사",
      "ko": "새끼 오리",
      "ex": "A duckling will be a duck.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u05-01-w.mp3",
+     "exAudio": "alist/lv-06-u05-01-e.mp3"
     },
     {
      "en": "chick",
@@ -249,7 +299,9 @@
      "pos": "명사",
      "ko": "병아리",
      "ex": "A chick will be a chicken.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u05-02-w.mp3",
+     "exAudio": "alist/lv-06-u05-02-e.mp3"
     },
     {
      "en": "kitten",
@@ -257,7 +309,9 @@
      "pos": "명사",
      "ko": "새끼 고양이",
      "ex": "A kitten will be a cat.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u05-03-w.mp3",
+     "exAudio": "alist/lv-06-u05-03-e.mp3"
     },
     {
      "en": "caterpillar",
@@ -265,7 +319,9 @@
      "pos": "명사",
      "ko": "애벌레",
      "ex": "Look at this caterpillar.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u05-04-w.mp3",
+     "exAudio": "alist/lv-06-u05-04-e.mp3"
     },
     {
      "en": "butterfly",
@@ -273,7 +329,9 @@
      "pos": "명사",
      "ko": "나비",
      "ex": "It will be a beautiful butterfly.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u05-05-w.mp3",
+     "exAudio": "alist/lv-06-u05-05-e.mp3"
     },
     {
      "en": "grow up",
@@ -281,7 +339,9 @@
      "pos": "동사",
      "ko": "자라다, 성장하다",
      "ex": "It will grow up, too.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u05-06-w.mp3",
+     "exAudio": "alist/lv-06-u05-06-e.mp3"
     }
    ]
   },
@@ -296,7 +356,9 @@
      "pos": "동사",
      "ko": "~을 돌보다, ~을 보살피다",
      "ex": "Sally takes care of Pepper every day.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u06-01-w.mp3",
+     "exAudio": "alist/lv-06-u06-01-e.mp3"
     },
     {
      "en": "walk",
@@ -304,7 +366,9 @@
      "pos": "동사",
      "ko": "걷다; 걷게 하다, 산책시키다",
      "ex": "She walks Pepper once a day.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u06-02-w.mp3",
+     "exAudio": "alist/lv-06-u06-02-e.mp3"
     },
     {
      "en": "feed",
@@ -312,7 +376,9 @@
      "pos": "동사",
      "ko": "먹이를 주다",
      "ex": "She feeds Pepper twice a day.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u06-03-w.mp3",
+     "exAudio": "alist/lv-06-u06-03-e.mp3"
     },
     {
      "en": "give",
@@ -320,7 +386,9 @@
      "pos": "동사",
      "ko": "주다",
      "ex": "Sally gives Pepper a hug.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u06-04-w.mp3",
+     "exAudio": "alist/lv-06-u06-04-e.mp3"
     },
     {
      "en": "hug",
@@ -328,7 +396,9 @@
      "pos": "동사",
      "ko": "껴안다, 포옹하다; 껴안기, 포옹",
      "ex": "Sally gives Pepper a hug.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u06-05-w.mp3",
+     "exAudio": "alist/lv-06-u06-05-e.mp3"
     },
     {
      "en": "kiss",
@@ -336,7 +406,9 @@
      "pos": "동사",
      "ko": "키스하다, 입을 맞추다; 키스, 입맞춤",
      "ex": "Pepper gives her a big kiss!",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u06-06-w.mp3",
+     "exAudio": "alist/lv-06-u06-06-e.mp3"
     }
    ]
   },
@@ -351,7 +423,9 @@
      "pos": "명사",
      "ko": "(인형극에 쓰는) 인형, 꼭두각시",
      "ex": "They make nice puppets.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u07-01-w.mp3",
+     "exAudio": "alist/lv-06-u07-01-e.mp3"
     },
     {
      "en": "button",
@@ -359,7 +433,9 @@
      "pos": "명사",
      "ko": "단추",
      "ex": "Jenny adds buttons for eyes.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u07-02-w.mp3",
+     "exAudio": "alist/lv-06-u07-02-e.mp3"
     },
     {
      "en": "string",
@@ -367,7 +443,9 @@
      "pos": "명사",
      "ko": "끈, 줄",
      "ex": "Tommy adds string for hair.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u07-03-w.mp3",
+     "exAudio": "alist/lv-06-u07-03-e.mp3"
     },
     {
      "en": "look for",
@@ -375,7 +453,9 @@
      "pos": "동사",
      "ko": "~을 찾다",
      "ex": "They look for socks.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u07-04-w.mp3",
+     "exAudio": "alist/lv-06-u07-04-e.mp3"
     },
     {
      "en": "add",
@@ -383,7 +463,9 @@
      "pos": "동사",
      "ko": "더하다, 덧붙이다",
      "ex": "Tommy adds string for hair.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u07-05-w.mp3",
+     "exAudio": "alist/lv-06-u07-05-e.mp3"
     },
     {
      "en": "put on",
@@ -391,7 +473,9 @@
      "pos": "동사",
      "ko": "(~을) 끼다, 입다, 신다",
      "ex": "Put on your warm coat.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u07-06-w.mp3",
+     "exAudio": "alist/lv-06-u07-06-e.mp3"
     }
    ]
   },
@@ -406,7 +490,9 @@
      "pos": "형용사",
      "ko": "헐거워진, 흔들리는",
      "ex": "My tooth is loose.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u08-01-w.mp3",
+     "exAudio": "alist/lv-06-u08-01-e.mp3"
     },
     {
      "en": "brush",
@@ -414,7 +500,9 @@
      "pos": "동사",
      "ko": "칫솔질을 하다, (이를) 닦다",
      "ex": "Jack brushes his teeth.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u08-02-w.mp3",
+     "exAudio": "alist/lv-06-u08-02-e.mp3"
     },
     {
      "en": "come out",
@@ -422,7 +510,9 @@
      "pos": "동사",
      "ko": "나오다, 빠지다",
      "ex": "The tooth comes out.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u08-03-w.mp3",
+     "exAudio": "alist/lv-06-u08-03-e.mp3"
     },
     {
      "en": "put",
@@ -430,7 +520,9 @@
      "pos": "동사",
      "ko": "놓다",
      "ex": "He puts the tooth under his pillow.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u08-04-w.mp3",
+     "exAudio": "alist/lv-06-u08-04-e.mp3"
     },
     {
      "en": "dream",
@@ -438,7 +530,9 @@
      "pos": "동사",
      "ko": "꿈을 꾸다",
      "ex": "He dreams of the tooth fairy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u08-05-w.mp3",
+     "exAudio": "alist/lv-06-u08-05-e.mp3"
     },
     {
      "en": "tooth fairy",
@@ -446,7 +540,9 @@
      "pos": "명사",
      "ko": "이의 요정",
      "ex": "He dreams of the tooth fairy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u08-06-w.mp3",
+     "exAudio": "alist/lv-06-u08-06-e.mp3"
     }
    ]
   },
@@ -461,7 +557,9 @@
      "pos": "명사",
      "ko": "표지판, 간판",
      "ex": "Look at the signs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u09-01-w.mp3",
+     "exAudio": "alist/lv-06-u09-01-e.mp3"
     },
     {
      "en": "word",
@@ -469,7 +567,9 @@
      "pos": "명사",
      "ko": "단어, 낱말",
      "ex": "Signs use words or pictures.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u09-02-w.mp3",
+     "exAudio": "alist/lv-06-u09-02-e.mp3"
     },
     {
      "en": "picture",
@@ -477,7 +577,9 @@
      "pos": "명사",
      "ko": "그림",
      "ex": "Read the picture signs.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u09-03-w.mp3",
+     "exAudio": "alist/lv-06-u09-03-e.mp3"
     },
     {
      "en": "ride",
@@ -485,7 +587,9 @@
      "pos": "동사",
      "ko": "(탈것을) 타다",
      "ex": "I ride the bus to school.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u09-04-w.mp3",
+     "exAudio": "alist/lv-06-u09-04-e.mp3"
     },
     {
      "en": "take",
@@ -493,7 +597,9 @@
      "pos": "동사",
      "ko": "(사진을) 찍다",
      "ex": "Please take a picture of us.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u09-05-w.mp3",
+     "exAudio": "alist/lv-06-u09-05-e.mp3"
     },
     {
      "en": "stay safe",
@@ -501,7 +607,9 @@
      "pos": "동사",
      "ko": "안전하게 지내다",
      "ex": "Signs help us stay safe.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u09-06-w.mp3",
+     "exAudio": "alist/lv-06-u09-06-e.mp3"
     }
    ]
   },
@@ -516,7 +624,9 @@
      "pos": "명사",
      "ko": "규칙",
      "ex": "We have rules at school.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u10-01-w.mp3",
+     "exAudio": "alist/lv-06-u10-01-e.mp3"
     },
     {
      "en": "quiet",
@@ -524,7 +634,9 @@
      "pos": "형용사",
      "ko": "조용한",
      "ex": "You should be quiet in the classroom.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u10-02-w.mp3",
+     "exAudio": "alist/lv-06-u10-02-e.mp3"
     },
     {
      "en": "noisy",
@@ -532,7 +644,9 @@
      "pos": "형용사",
      "ko": "시끄러운",
      "ex": "You should not be noisy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u10-03-w.mp3",
+     "exAudio": "alist/lv-06-u10-03-e.mp3"
     },
     {
      "en": "listen",
@@ -540,7 +654,9 @@
      "pos": "동사",
      "ko": "듣다, 귀 기울이다",
      "ex": "You should listen to your teacher.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u10-04-w.mp3",
+     "exAudio": "alist/lv-06-u10-04-e.mp3"
     },
     {
      "en": "talk",
@@ -548,7 +664,9 @@
      "pos": "동사",
      "ko": "말하다, 이야기하다",
      "ex": "You should not talk in class.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u10-05-w.mp3",
+     "exAudio": "alist/lv-06-u10-05-e.mp3"
     },
     {
      "en": "fight",
@@ -556,7 +674,9 @@
      "pos": "동사",
      "ko": "싸우다",
      "ex": "You should not fight with your friends.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u10-06-w.mp3",
+     "exAudio": "alist/lv-06-u10-06-e.mp3"
     }
    ]
   },
@@ -571,7 +691,9 @@
      "pos": "형용사",
      "ko": "바쁜",
      "ex": "Yesterday, I was busy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u11-01-w.mp3",
+     "exAudio": "alist/lv-06-u11-01-e.mp3"
     },
     {
      "en": "market",
@@ -579,7 +701,9 @@
      "pos": "명사",
      "ko": "시장",
      "ex": "In the evening, I went to the market.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u11-02-w.mp3",
+     "exAudio": "alist/lv-06-u11-02-e.mp3"
     },
     {
      "en": "pajama party",
@@ -587,7 +711,9 @@
      "pos": "명사",
      "ko": "파자마 파티",
      "ex": "At night, I went to a pajama party.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u11-03-w.mp3",
+     "exAudio": "alist/lv-06-u11-03-e.mp3"
     },
     {
      "en": "yesterday",
@@ -595,7 +721,9 @@
      "pos": "부사",
      "ko": "어제",
      "ex": "Yesterday, I was busy.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u11-04-w.mp3",
+     "exAudio": "alist/lv-06-u11-04-e.mp3"
     },
     {
      "en": "go - went",
@@ -604,7 +732,9 @@
      "pos": "동사",
      "ko": "가다 - 갔다",
      "ex": "I go to the park every Sunday.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u11-05-w.mp3",
+     "exAudio": "alist/lv-06-u11-05-e.mp3"
     },
     {
      "en": "come - came",
@@ -613,7 +743,9 @@
      "pos": "동사",
      "ko": "오다 - 왔다",
      "ex": "Come here, please.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u11-06-w.mp3",
+     "exAudio": "alist/lv-06-u11-06-e.mp3"
     }
    ]
   },
@@ -628,7 +760,9 @@
      "pos": "명사",
      "ko": "애완동물 가게",
      "ex": "We went to the pet shop.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u12-01-w.mp3",
+     "exAudio": "alist/lv-06-u12-01-e.mp3"
     },
     {
      "en": "want – wanted",
@@ -637,7 +771,9 @@
      "pos": "동사",
      "ko": "원하다 – 원했다",
      "ex": "I want a new bike.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u12-02-w.mp3",
+     "exAudio": "alist/lv-06-u12-02-e.mp3"
     },
     {
      "en": "like – liked",
@@ -646,7 +782,9 @@
      "pos": "동사",
      "ko": "좋아하다 – 좋아했다",
      "ex": "I like apples very much.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u12-03-w.mp3",
+     "exAudio": "alist/lv-06-u12-03-e.mp3"
     },
     {
      "en": "too big",
@@ -654,7 +792,9 @@
      "pos": "형용사",
      "ko": "너무 큰",
      "ex": "It was too big.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u12-04-w.mp3",
+     "exAudio": "alist/lv-06-u12-04-e.mp3"
     },
     {
      "en": "too little",
@@ -662,7 +802,9 @@
      "pos": "형용사",
      "ko": "너무 작은",
      "ex": "It was too little.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u12-05-w.mp3",
+     "exAudio": "alist/lv-06-u12-05-e.mp3"
     },
     {
      "en": "just right",
@@ -670,7 +812,9 @@
      "pos": "형용사",
      "ko": "딱 알맞은",
      "ex": "It was just right.",
-     "tip": ""
+     "tip": "",
+     "audio": "alist/lv-06-u12-06-w.mp3",
+     "exAudio": "alist/lv-06-u12-06-e.mp3"
     }
    ]
   }
