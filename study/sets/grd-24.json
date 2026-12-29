@@ -21,7 +21,9 @@
           "pos": "동사",
           "ko": "늦잠 자다",
           "ex": "It’s nice to sleep in.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-01-w.mp3",
+          "exAudio": "alist/grd-24-u01-01-e.mp3"
         },
         {
           "en": "wool",
@@ -29,7 +31,9 @@
           "pos": "명사",
           "ko": "양털",
           "ex": "It’s great to be with my uncle’s family, and my uncle shows me how to cut off the sheep’s wool.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-02-w.mp3",
+          "exAudio": "alist/grd-24-u01-02-e.mp3"
         },
         {
           "en": "sheepdog",
@@ -37,7 +41,9 @@
           "pos": "명사",
           "ko": "양치기 개",
           "ex": "Sometimes, I feed the sheep, take care of the sheepdogs, and clean the barn.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-03-w.mp3",
+          "exAudio": "alist/grd-24-u01-03-e.mp3"
         },
         {
           "en": "barn",
@@ -45,7 +51,9 @@
           "pos": "명사",
           "ko": "헛간",
           "ex": "Sometimes, I feed the sheep, take care of the sheepdogs, and clean the barn.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-04-w.mp3",
+          "exAudio": "alist/grd-24-u01-04-e.mp3"
         },
         {
           "en": "challenging",
@@ -53,7 +61,9 @@
           "pos": "형용사",
           "ko": "힘든, 간단하지 않은",
           "ex": "It’s challenging, but it’s fun.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-05-w.mp3",
+          "exAudio": "alist/grd-24-u01-05-e.mp3"
         },
         {
           "en": "waste",
@@ -61,7 +71,9 @@
           "pos": "동사",
           "ko": "낭비하다",
           "ex": "We can’t waste any time being lazy.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-06-w.mp3",
+          "exAudio": "alist/grd-24-u01-06-e.mp3"
         },
         {
           "en": "lazy",
@@ -69,7 +81,9 @@
           "pos": "형용사",
           "ko": "게으른",
           "ex": "We can’t waste any time being lazy.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-07-w.mp3",
+          "exAudio": "alist/grd-24-u01-07-e.mp3"
         },
         {
           "en": "bored",
@@ -77,7 +91,9 @@
           "pos": "형용사",
           "ko": "지루한",
           "ex": "You won’t be bored at all.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u01-08-w.mp3",
+          "exAudio": "alist/grd-24-u01-08-e.mp3"
         }
       ]
     },
@@ -92,7 +108,9 @@
           "pos": "명사",
           "ko": "육식 동물",
           "ex": "These big cats are carnivores.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-01-w.mp3",
+          "exAudio": "alist/grd-24-u02-01-e.mp3"
         },
         {
           "en": "starve",
@@ -100,7 +118,9 @@
           "pos": "동사",
           "ko": "굶주리다",
           "ex": "They are starving to death.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-02-w.mp3",
+          "exAudio": "alist/grd-24-u02-02-e.mp3"
         },
         {
           "en": "livestock",
@@ -108,7 +128,9 @@
           "pos": "명사",
           "ko": "가축",
           "ex": "In some places, hungry cats hunt livestock, like cows and goats.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-03-w.mp3",
+          "exAudio": "alist/grd-24-u02-03-e.mp3"
         },
         {
           "en": "conservationist",
@@ -116,7 +138,9 @@
           "pos": "명사",
           "ko": "환경 보호 활동가",
           "ex": "Dereck and Beverly Joubert are conservationists.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-04-w.mp3",
+          "exAudio": "alist/grd-24-u02-04-e.mp3"
         },
         {
           "en": "initiative",
@@ -124,7 +148,9 @@
           "pos": "명사",
           "ko": "(특정한 문제 해결·목적 달성을 위한 새로운) 계획",
           "ex": "The Big Cats Initiative works hard for both big cats and farmers.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-05-w.mp3",
+          "exAudio": "alist/grd-24-u02-05-e.mp3"
         },
         {
           "en": "fence",
@@ -132,7 +158,9 @@
           "pos": "명사",
           "ko": "울타리",
           "ex": "They are helping farmers build high, strong fences.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-06-w.mp3",
+          "exAudio": "alist/grd-24-u02-06-e.mp3"
         },
         {
           "en": "spread",
@@ -140,7 +168,9 @@
           "pos": "동사",
           "ko": "퍼뜨리다",
           "ex": "They want to spread information about big cats.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-07-w.mp3",
+          "exAudio": "alist/grd-24-u02-07-e.mp3"
         },
         {
           "en": "peacefully",
@@ -148,7 +178,9 @@
           "pos": "부사",
           "ko": "평화롭게",
           "ex": "They hope big cats and people can live near each other peacefully.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u02-08-w.mp3",
+          "exAudio": "alist/grd-24-u02-08-e.mp3"
         }
       ]
     },
@@ -163,7 +195,9 @@
           "pos": "명사",
           "ko": "여가 시간",
           "ex": "When I have spare time, I play the flute.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-01-w.mp3",
+          "exAudio": "alist/grd-24-u03-01-e.mp3"
         },
         {
           "en": "flute",
@@ -171,7 +205,9 @@
           "pos": "명사",
           "ko": "플루트",
           "ex": "I have flute lessons every Saturday.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-02-w.mp3",
+          "exAudio": "alist/grd-24-u03-02-e.mp3"
         },
         {
           "en": "awesome",
@@ -179,7 +215,9 @@
           "pos": "형용사",
           "ko": "멋진, 좋은",
           "ex": "It’s awesome!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-03-w.mp3",
+          "exAudio": "alist/grd-24-u03-03-e.mp3"
         },
         {
           "en": "graduation",
@@ -187,7 +225,9 @@
           "pos": "명사",
           "ko": "졸업",
           "ex": "Next week, I’m going to play the flute at my cousin’s graduation party.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-04-w.mp3",
+          "exAudio": "alist/grd-24-u03-04-e.mp3"
         },
         {
           "en": "beanie",
@@ -195,7 +235,9 @@
           "pos": "명사",
           "ko": "비니",
           "ex": "I’m sitting on the grass with my beanie on.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-05-w.mp3",
+          "exAudio": "alist/grd-24-u03-05-e.mp3"
         },
         {
           "en": "tease",
@@ -203,7 +245,9 @@
           "pos": "동사",
           "ko": "놀리다",
           "ex": "He’s a good brother, but he sometimes teases me!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-06-w.mp3",
+          "exAudio": "alist/grd-24-u03-06-e.mp3"
         },
         {
           "en": "miss",
@@ -211,7 +255,9 @@
           "pos": "동사",
           "ko": "그리워하다",
           "ex": "I miss him so much.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-07-w.mp3",
+          "exAudio": "alist/grd-24-u03-07-e.mp3"
         },
         {
           "en": "diving",
@@ -219,7 +265,9 @@
           "pos": "명사",
           "ko": "잠수",
           "ex": "She really loves swimming and diving.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u03-08-w.mp3",
+          "exAudio": "alist/grd-24-u03-08-e.mp3"
         }
       ]
     },
@@ -234,7 +282,9 @@
           "pos": "형용사",
           "ko": "끔찍한",
           "ex": "It was so awful before!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-01-w.mp3",
+          "exAudio": "alist/grd-24-u04-01-e.mp3"
         },
         {
           "en": "allow",
@@ -242,7 +292,9 @@
           "pos": "동사",
           "ko": "허락하다",
           "ex": "For many years, my parents didn’t allow me to repaint the room.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-02-w.mp3",
+          "exAudio": "alist/grd-24-u04-02-e.mp3"
         },
         {
           "en": "allowance",
@@ -250,7 +302,9 @@
           "pos": "명사",
           "ko": "용돈",
           "ex": "Why don’t you save your allowance for six months?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-03-w.mp3",
+          "exAudio": "alist/grd-24-u04-03-e.mp3"
         },
         {
           "en": "plan",
@@ -258,7 +312,9 @@
           "pos": "동사",
           "ko": "계획하다",
           "ex": "I planned how to decorate the room first.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-04-w.mp3",
+          "exAudio": "alist/grd-24-u04-04-e.mp3"
         },
         {
           "en": "decorate",
@@ -266,7 +322,9 @@
           "pos": "동사",
           "ko": "장식하다",
           "ex": "Look at my newly decorated bedroom.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-05-w.mp3",
+          "exAudio": "alist/grd-24-u04-05-e.mp3"
         },
         {
           "en": "save money",
@@ -274,7 +332,9 @@
           "pos": "동사",
           "ko": "돈을 모으다",
           "ex": "I saved money for paint and a new rug.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-06-w.mp3",
+          "exAudio": "alist/grd-24-u04-06-e.mp3"
         },
         {
           "en": "rug",
@@ -282,7 +342,9 @@
           "pos": "명사",
           "ko": "양탄자",
           "ex": "I saved money for paint and a new rug.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-07-w.mp3",
+          "exAudio": "alist/grd-24-u04-07-e.mp3"
         },
         {
           "en": "write",
@@ -290,7 +352,9 @@
           "pos": "동사",
           "ko": "(곡을) 쓰다",
           "ex": "One wall is a chalkboard, so I can write on it.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u04-08-w.mp3",
+          "exAudio": "alist/grd-24-u04-08-e.mp3"
         }
       ]
     },
@@ -305,7 +369,9 @@
           "pos": "동사",
           "ko": "재활용하다",
           "ex": "Recycle it?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-01-w.mp3",
+          "exAudio": "alist/grd-24-u05-01-e.mp3"
         },
         {
           "en": "impressive",
@@ -313,7 +379,9 @@
           "pos": "형용사",
           "ko": "인상적인",
           "ex": "Some people are reusing bottles in a very impressive way.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-02-w.mp3",
+          "exAudio": "alist/grd-24-u05-02-e.mp3"
         },
         {
           "en": "construct",
@@ -321,7 +389,9 @@
           "pos": "동사",
           "ko": "건설하다",
           "ex": "They construct houses out of them.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-03-w.mp3",
+          "exAudio": "alist/grd-24-u05-03-e.mp3"
         },
         {
           "en": "ecological",
@@ -329,7 +399,9 @@
           "pos": "형용사",
           "ko": "환경 친화적인",
           "ex": "In Puerto Iguazú, Argentina, an artist named Alfredo Santa Cruz and his family built the Ecological Bottle House.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-04-w.mp3",
+          "exAudio": "alist/grd-24-u05-04-e.mp3"
         },
         {
           "en": "decide",
@@ -337,7 +409,9 @@
           "pos": "동사",
           "ko": "결심하다",
           "ex": "Seventy-two- year-old María decided to build a new house.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-05-w.mp3",
+          "exAudio": "alist/grd-24-u05-05-e.mp3"
         },
         {
           "en": "complete",
@@ -345,7 +419,9 @@
           "pos": "동사",
           "ko": "완료하다",
           "ex": "It took her four years to complete the house.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-06-w.mp3",
+          "exAudio": "alist/grd-24-u05-06-e.mp3"
         },
         {
           "en": "discard",
@@ -353,7 +429,9 @@
           "pos": "동사",
           "ko": "버리다",
           "ex": "She made it out of discarded garbage!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-07-w.mp3",
+          "exAudio": "alist/grd-24-u05-07-e.mp3"
         },
         {
           "en": "bottle cap",
@@ -361,7 +439,9 @@
           "pos": "명사",
           "ko": "병마개",
           "ex": "The walls and roof are plastic bottles, and the floor is made from bottle caps.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u05-08-w.mp3",
+          "exAudio": "alist/grd-24-u05-08-e.mp3"
         }
       ]
     },
@@ -376,7 +456,9 @@
           "pos": "명사",
           "ko": "선상 가옥",
           "ex": "Myla, 10 My family and I live in a houseboat.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-01-w.mp3",
+          "exAudio": "alist/grd-24-u06-01-e.mp3"
         },
         {
           "en": "stove",
@@ -384,7 +466,9 @@
           "pos": "명사",
           "ko": "(요리용) 레인지",
           "ex": "There’s also a stove for cooking.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-02-w.mp3",
+          "exAudio": "alist/grd-24-u06-02-e.mp3"
         },
         {
           "en": "washing machine",
@@ -392,7 +476,9 @@
           "pos": "명사",
           "ko": "세탁기",
           "ex": "It even has a washing machine.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-03-w.mp3",
+          "exAudio": "alist/grd-24-u06-03-e.mp3"
         },
         {
           "en": "modern",
@@ -400,7 +486,9 @@
           "pos": "형용사",
           "ko": "현대적인",
           "ex": "So, last year, we moved into a small, modern house with a garage.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-04-w.mp3",
+          "exAudio": "alist/grd-24-u06-04-e.mp3"
         },
         {
           "en": "garage",
@@ -408,7 +496,9 @@
           "pos": "명사",
           "ko": "차고",
           "ex": "So, last year, we moved into a small, modern house with a garage.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-05-w.mp3",
+          "exAudio": "alist/grd-24-u06-05-e.mp3"
         },
         {
           "en": "cozy",
@@ -416,7 +506,9 @@
           "pos": "형용사",
           "ko": "아늑한",
           "ex": "It’s cozy!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-06-w.mp3",
+          "exAudio": "alist/grd-24-u06-06-e.mp3"
         },
         {
           "en": "attic",
@@ -424,7 +516,9 @@
           "pos": "명사",
           "ko": "다락방",
           "ex": "It has seven bedrooms, three bathrooms, two living rooms, and one attic.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-07-w.mp3",
+          "exAudio": "alist/grd-24-u06-07-e.mp3"
         },
         {
           "en": "only child",
@@ -432,7 +526,9 @@
           "pos": "명사",
           "ko": "외동",
           "ex": "I’m an only child, so we don’t use all the rooms.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u06-08-w.mp3",
+          "exAudio": "alist/grd-24-u06-08-e.mp3"
         }
       ]
     },
@@ -447,7 +543,9 @@
           "pos": "동사",
           "ko": "탐험하다",
           "ex": "Are you ready to explore the sea?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-01-w.mp3",
+          "exAudio": "alist/grd-24-u07-01-e.mp3"
         },
         {
           "en": "underwater",
@@ -455,7 +553,9 @@
           "pos": "형용사",
           "ko": "수중의",
           "ex": "You see beautiful underwater plants and animals up close.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-02-w.mp3",
+          "exAudio": "alist/grd-24-u07-02-e.mp3"
         },
         {
           "en": "equipment",
@@ -463,7 +563,9 @@
           "pos": "명사",
           "ko": "장비",
           "ex": "The divers checked their equipment before the dive.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-03-w.mp3",
+          "exAudio": "alist/grd-24-u07-03-e.mp3"
         },
         {
           "en": "wreck",
@@ -471,7 +573,9 @@
           "pos": "명사",
           "ko": "난파선",
           "ex": "The wreck of the ship lies under the sea.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-04-w.mp3",
+          "exAudio": "alist/grd-24-u07-04-e.mp3"
         },
         {
           "en": "navigation",
@@ -479,7 +583,9 @@
           "pos": "명사",
           "ko": "항해",
           "ex": "The sailors used the stars for navigation.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-05-w.mp3",
+          "exAudio": "alist/grd-24-u07-05-e.mp3"
         },
         {
           "en": "comfortable",
@@ -487,7 +593,9 @@
           "pos": "형용사",
           "ko": "편안한",
           "ex": "If you are not comfortable with a deep water environment, just ask for some assistance.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-06-w.mp3",
+          "exAudio": "alist/grd-24-u07-06-e.mp3"
         },
         {
           "en": "assistance",
@@ -495,7 +603,9 @@
           "pos": "명사",
           "ko": "도움",
           "ex": "If you are not comfortable with a deep water environment, just ask for some assistance.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-07-w.mp3",
+          "exAudio": "alist/grd-24-u07-07-e.mp3"
         },
         {
           "en": "wondrous",
@@ -503,7 +613,9 @@
           "pos": "형용사",
           "ko": "경이로운",
           "ex": "Call Midtown Scuba today and dive into the wondrous sea! 1-555-SCUBA-NOW.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u07-08-w.mp3",
+          "exAudio": "alist/grd-24-u07-08-e.mp3"
         }
       ]
     },
@@ -518,7 +630,9 @@
           "pos": "동사",
           "ko": "미끄러지다",
           "ex": "Snowboarders slide down a hill just like skiers do.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-01-w.mp3",
+          "exAudio": "alist/grd-24-u08-01-e.mp3"
         },
         {
           "en": "hill",
@@ -526,7 +640,9 @@
           "pos": "명사",
           "ko": "언덕",
           "ex": "Snowboarders slide down a hill just like skiers do.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-02-w.mp3",
+          "exAudio": "alist/grd-24-u08-02-e.mp3"
         },
         {
           "en": "pull",
@@ -534,7 +650,9 @@
           "pos": "동사",
           "ko": "끌다, 당기다",
           "ex": "Then, he pulled them with a rope.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-03-w.mp3",
+          "exAudio": "alist/grd-24-u08-03-e.mp3"
         },
         {
           "en": "rope",
@@ -542,7 +660,9 @@
           "pos": "명사",
           "ko": "밧줄",
           "ex": "Then, he pulled them with a rope.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-04-w.mp3",
+          "exAudio": "alist/grd-24-u08-04-e.mp3"
         },
         {
           "en": "combine",
@@ -550,7 +670,9 @@
           "pos": "동사",
           "ko": "결합하다",
           "ex": "His wife called the new activity snurfing, combining the words snow and surfing.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-05-w.mp3",
+          "exAudio": "alist/grd-24-u08-05-e.mp3"
         },
         {
           "en": "surfing",
@@ -558,7 +680,9 @@
           "pos": "명사",
           "ko": "서핑",
           "ex": "His wife called the new activity snurfing, combining the words snow and surfing.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-06-w.mp3",
+          "exAudio": "alist/grd-24-u08-06-e.mp3"
         },
         {
           "en": "trick",
@@ -566,7 +690,9 @@
           "pos": "명사",
           "ko": "묘기",
           "ex": "Shaun can do many cool snowboard tricks.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-07-w.mp3",
+          "exAudio": "alist/grd-24-u08-07-e.mp3"
         },
         {
           "en": "goggles",
@@ -574,7 +700,9 @@
           "pos": "명사",
           "ko": "고글",
           "ex": "With a helmet, goggles, a board, a big hill.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u08-08-w.mp3",
+          "exAudio": "alist/grd-24-u08-08-e.mp3"
         }
       ]
     },
@@ -589,7 +717,9 @@
           "pos": "동사",
           "ko": "블로그를 기록하다",
           "ex": "Now, I blog all the time.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-01-w.mp3",
+          "exAudio": "alist/grd-24-u09-01-e.mp3"
         },
         {
           "en": "board game",
@@ -597,7 +727,9 @@
           "pos": "명사",
           "ko": "보드 게임",
           "ex": "I used to play with my toys and play board games with my friends.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-02-w.mp3",
+          "exAudio": "alist/grd-24-u09-02-e.mp3"
         },
         {
           "en": "code",
@@ -605,7 +737,9 @@
           "pos": "동사",
           "ko": "(프로그램을) 코드화하다",
           "ex": "Now, I know how to code.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-03-w.mp3",
+          "exAudio": "alist/grd-24-u09-03-e.mp3"
         },
         {
           "en": "post",
@@ -613,7 +747,9 @@
           "pos": "동사",
           "ko": "(웹사이트에 정보·사진을) 올리다",
           "ex": "COMMENTS Ron Great post, Jimin!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-04-w.mp3",
+          "exAudio": "alist/grd-24-u09-04-e.mp3"
         },
         {
           "en": "link",
@@ -621,7 +757,9 @@
           "pos": "명사",
           "ko": "링크",
           "ex": "Next week, I’m going to post a link for you to try out my game Robot Round-Up.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-05-w.mp3",
+          "exAudio": "alist/grd-24-u09-05-e.mp3"
         },
         {
           "en": "ice skating",
@@ -629,7 +767,9 @@
           "pos": "명사",
           "ko": "빙상 스케이트",
           "ex": "For example, I used to go ice skating, and I still do.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-06-w.mp3",
+          "exAudio": "alist/grd-24-u09-06-e.mp3"
         },
         {
           "en": "comment",
@@ -637,7 +777,9 @@
           "pos": "명사",
           "ko": "의견; 댓글",
           "ex": "Write your comments below.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-07-w.mp3",
+          "exAudio": "alist/grd-24-u09-07-e.mp3"
         },
         {
           "en": "below",
@@ -645,7 +787,9 @@
           "pos": "명사",
           "ko": "아래에",
           "ex": "Write your comments below.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u09-08-w.mp3",
+          "exAudio": "alist/grd-24-u09-08-e.mp3"
         }
       ]
     },
@@ -660,7 +804,9 @@
           "pos": "명사",
           "ko": "뷔페",
           "ex": "The hotel restaurant has a huge breakfast buffet.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-01-w.mp3",
+          "exAudio": "alist/grd-24-u10-01-e.mp3"
         },
         {
           "en": "hang on",
@@ -668,7 +814,9 @@
           "pos": "동사",
           "ko": "잠깐 (기다려)",
           "ex": "Hang on!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-02-w.mp3",
+          "exAudio": "alist/grd-24-u10-02-e.mp3"
         },
         {
           "en": "unbelievable",
@@ -676,7 +824,9 @@
           "pos": "형용사",
           "ko": "믿기 어려울 정도로 좋은",
           "ex": "It’s unbelievable!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-03-w.mp3",
+          "exAudio": "alist/grd-24-u10-03-e.mp3"
         },
         {
           "en": "sauce",
@@ -684,7 +834,9 @@
           "pos": "명사",
           "ko": "소스",
           "ex": "Those eggs with tomato sauce look great.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-04-w.mp3",
+          "exAudio": "alist/grd-24-u10-04-e.mp3"
         },
         {
           "en": "tortilla",
@@ -692,7 +844,9 @@
           "pos": "명사",
           "ko": "토르티야",
           "ex": "I’m having some tortillas with my eggs.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-05-w.mp3",
+          "exAudio": "alist/grd-24-u10-05-e.mp3"
         },
         {
           "en": "full",
@@ -700,7 +854,9 @@
           "pos": "형용사",
           "ko": "배부른",
           "ex": "You’ll be full before you eat other food.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-06-w.mp3",
+          "exAudio": "alist/grd-24-u10-06-e.mp3"
         },
         {
           "en": "smoothie",
@@ -708,7 +864,9 @@
           "pos": "명사",
           "ko": "스무디",
           "ex": "I’ll have a mango smoothie.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-07-w.mp3",
+          "exAudio": "alist/grd-24-u10-07-e.mp3"
         },
         {
           "en": "squeeze",
@@ -716,7 +874,9 @@
           "pos": "동사",
           "ko": "짜내다",
           "ex": "I’ll have freshly squeezed orange juice.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u10-08-w.mp3",
+          "exAudio": "alist/grd-24-u10-08-e.mp3"
         }
       ]
     },
@@ -731,7 +891,9 @@
           "pos": "형용사",
           "ko": "전통적인",
           "ex": "To really enjoy traditional Chinese food, you must travel to China.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-01-w.mp3",
+          "exAudio": "alist/grd-24-u11-01-e.mp3"
         },
         {
           "en": "hot pot",
@@ -739,7 +901,9 @@
           "pos": "명사",
           "ko": "핫팟",
           "ex": "Hot pot is delicious, healthy, and fun to make.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-02-w.mp3",
+          "exAudio": "alist/grd-24-u11-02-e.mp3"
         },
         {
           "en": "raw",
@@ -747,7 +911,9 @@
           "pos": "형용사",
           "ko": "날것의",
           "ex": "At a hot pot restaurant, the food comes out raw.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-03-w.mp3",
+          "exAudio": "alist/grd-24-u11-03-e.mp3"
         },
         {
           "en": "boil",
@@ -755,7 +921,9 @@
           "pos": "동사",
           "ko": "끓다",
           "ex": "You add these ingredients to a pot of boiling soup one at a time to cook.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-04-w.mp3",
+          "exAudio": "alist/grd-24-u11-04-e.mp3"
         },
         {
           "en": "seafood",
@@ -763,7 +931,9 @@
           "pos": "명사",
           "ko": "해산물",
           "ex": "You get a large bowl of boiling soup, noodles, vegetables, and raw meat or seafood.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-05-w.mp3",
+          "exAudio": "alist/grd-24-u11-05-e.mp3"
         },
         {
           "en": "ingredient",
@@ -771,7 +941,9 @@
           "pos": "명사",
           "ko": "재료",
           "ex": "You add these ingredients to a pot of boiling soup one at a time to cook.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-06-w.mp3",
+          "exAudio": "alist/grd-24-u11-06-e.mp3"
         },
         {
           "en": "dip",
@@ -779,7 +951,9 @@
           "pos": "동사",
           "ko": "살짝 담그다",
           "ex": "When the food is cooked, you dip it in any of the sauces you have on the table.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-07-w.mp3",
+          "exAudio": "alist/grd-24-u11-07-e.mp3"
         },
         {
           "en": "healthy",
@@ -787,7 +961,9 @@
           "pos": "형용사",
           "ko": "건강에 좋은",
           "ex": "Hot pot is delicious, healthy, and fun to make.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u11-08-w.mp3",
+          "exAudio": "alist/grd-24-u11-08-e.mp3"
         }
       ]
     },
@@ -802,7 +978,9 @@
           "pos": "명사",
           "ko": "요리법",
           "ex": "This isn’t the ordinary sweet hot chocolate recipe.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-01-w.mp3",
+          "exAudio": "alist/grd-24-u12-01-e.mp3"
         },
         {
           "en": "grown-up",
@@ -810,7 +988,9 @@
           "pos": "명사",
           "ko": "어른",
           "ex": "This is for grown-ups.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-02-w.mp3",
+          "exAudio": "alist/grd-24-u12-02-e.mp3"
         },
         {
           "en": "chili",
@@ -818,7 +998,9 @@
           "pos": "명사",
           "ko": "고추",
           "ex": "Put the sugar, cocoa powder, and chili powder in a pan. 2.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-03-w.mp3",
+          "exAudio": "alist/grd-24-u12-03-e.mp3"
         },
         {
           "en": "sliced",
@@ -826,7 +1008,9 @@
           "pos": "형용사",
           "ko": "얇게 썬",
           "ex": "With a touch of chili powder and sliced pepper, this distinctive recipe gives you tangy and absolutely tasty hot chocolate.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-04-w.mp3",
+          "exAudio": "alist/grd-24-u12-04-e.mp3"
         },
         {
           "en": "distinctive",
@@ -834,7 +1018,9 @@
           "pos": "형용사",
           "ko": "독특한",
           "ex": "With a touch of chili powder and sliced pepper, this distinctive recipe gives you tangy and absolutely tasty hot chocolate.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-05-w.mp3",
+          "exAudio": "alist/grd-24-u12-05-e.mp3"
         },
         {
           "en": "tangy",
@@ -842,7 +1028,9 @@
           "pos": "형용사",
           "ko": "풍미가 강한",
           "ex": "With a touch of chili powder and sliced pepper, this distinctive recipe gives you tangy and absolutely tasty hot chocolate.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-06-w.mp3",
+          "exAudio": "alist/grd-24-u12-06-e.mp3"
         },
         {
           "en": "thinly",
@@ -850,7 +1038,9 @@
           "pos": "부사",
           "ko": "얇게",
           "ex": "Cut the bread thinly.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-07-w.mp3",
+          "exAudio": "alist/grd-24-u12-07-e.mp3"
         },
         {
           "en": "pour",
@@ -858,7 +1048,9 @@
           "pos": "동사",
           "ko": "붓다",
           "ex": "Pour into mugs and serve.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-24-u12-08-w.mp3",
+          "exAudio": "alist/grd-24-u12-08-e.mp3"
         }
       ]
     }

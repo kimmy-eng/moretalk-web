@@ -21,7 +21,9 @@
           "pos": "동사",
           "ko": "달성하다, 성취하다",
           "ex": "It’s hard to achieve success.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-01-w.mp3",
+          "exAudio": "alist/grd-34-u01-01-e.mp3"
         },
         {
           "en": "struggle",
@@ -29,7 +31,9 @@
           "pos": "동사",
           "ko": "크게 노력하다, 애쓰다",
           "ex": "The young Albert Einstein struggled to do well on his French exams.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-02-w.mp3",
+          "exAudio": "alist/grd-34-u01-02-e.mp3"
         },
         {
           "en": "concentrate",
@@ -37,7 +41,9 @@
           "pos": "동사",
           "ko": "집중하다, 전념하다",
           "ex": "Fortunately, he concentrated on his scientific studies and became a Nobel Prize-winning physicist.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-03-w.mp3",
+          "exAudio": "alist/grd-34-u01-03-e.mp3"
         },
         {
           "en": "ultimate",
@@ -45,7 +51,9 @@
           "pos": "형용사",
           "ko": "궁극적인",
           "ex": "When you’re dreaming of your ultimate goal, think about someone who has achieved something similar.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-04-w.mp3",
+          "exAudio": "alist/grd-34-u01-04-e.mp3"
         },
         {
           "en": "enthusiastic",
@@ -53,7 +61,9 @@
           "pos": "형용사",
           "ko": "열정적인, 열렬한",
           "ex": "You want to stay enthusiastic about your goals.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-05-w.mp3",
+          "exAudio": "alist/grd-34-u01-05-e.mp3"
         },
         {
           "en": "avoid",
@@ -61,7 +71,9 @@
           "pos": "동사",
           "ko": "피하다, 막다",
           "ex": "Build these into your daily routine to avoid health problems.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-06-w.mp3",
+          "exAudio": "alist/grd-34-u01-06-e.mp3"
         },
         {
           "en": "lose sight of",
@@ -69,7 +81,9 @@
           "pos": "동사",
           "ko": "~을 잊어버리다",
           "ex": "Don’t forget that stress can lower your energy levels and make you lose sight of your aims.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-07-w.mp3",
+          "exAudio": "alist/grd-34-u01-07-e.mp3"
         },
         {
           "en": "disappointed",
@@ -77,7 +91,9 @@
           "pos": "형용사",
           "ko": "실망한",
           "ex": "Don’t be disappointed if this happens to you.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-08-w.mp3",
+          "exAudio": "alist/grd-34-u01-08-e.mp3"
         },
         {
           "en": "milestone",
@@ -85,7 +101,9 @@
           "pos": "명사",
           "ko": "중요한 단계",
           "ex": "Divide your goals into smaller steps, and as you reach each milestone, reward yourself.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-09-w.mp3",
+          "exAudio": "alist/grd-34-u01-09-e.mp3"
         },
         {
           "en": "reward",
@@ -93,7 +111,9 @@
           "pos": "동사",
           "ko": "상을 주다, 보상하다",
           "ex": "Divide your goals into smaller steps, and as you reach each milestone, reward yourself.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-10-w.mp3",
+          "exAudio": "alist/grd-34-u01-10-e.mp3"
         },
         {
           "en": "excellence",
@@ -101,7 +121,9 @@
           "pos": "명사",
           "ko": "뛰어남, 탁월함",
           "ex": "Are you working toward excellence, whether in sports, music, or an academic subject?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-11-w.mp3",
+          "exAudio": "alist/grd-34-u01-11-e.mp3"
         },
         {
           "en": "hopeless",
@@ -109,7 +131,9 @@
           "pos": "형용사",
           "ko": "형편없는, 서툰",
           "ex": "If you’re getting great grades in science, but you’re hopeless at art, then don’t try to be a painter.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-12-w.mp3",
+          "exAudio": "alist/grd-34-u01-12-e.mp3"
         },
         {
           "en": "physicist",
@@ -117,7 +141,9 @@
           "pos": "명사",
           "ko": "물리학자",
           "ex": "Fortunately, he concentrated on his scientific studies and became a Nobel Prize-winning physicist.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-13-w.mp3",
+          "exAudio": "alist/grd-34-u01-13-e.mp3"
         },
         {
           "en": "failure",
@@ -125,7 +151,9 @@
           "pos": "명사",
           "ko": "실패",
           "ex": "“It’s not a failure!” he explains.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u01-14-w.mp3",
+          "exAudio": "alist/grd-34-u01-14-e.mp3"
         }
       ]
     },
@@ -140,7 +168,9 @@
           "pos": "명사",
           "ko": "자선 단체",
           "ex": "She had followed her brother, Brian, to a children’s sports charity in Kampala.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-01-w.mp3",
+          "exAudio": "alist/grd-34-u02-01-e.mp3"
         },
         {
           "en": "silent",
@@ -148,7 +178,9 @@
           "pos": "형용사",
           "ko": "조용한",
           "ex": "Silent?’ Charity worker Robert Katende noticed the barefoot nine-year-old in a grubby skirt hanging around.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-02-w.mp3",
+          "exAudio": "alist/grd-34-u02-02-e.mp3"
         },
         {
           "en": "barefoot",
@@ -156,7 +188,9 @@
           "pos": "형용사",
           "ko": "맨발의",
           "ex": "Silent?’ Charity worker Robert Katende noticed the barefoot nine-year-old in a grubby skirt hanging around.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-03-w.mp3",
+          "exAudio": "alist/grd-34-u02-03-e.mp3"
         },
         {
           "en": "grubby",
@@ -164,7 +198,9 @@
           "pos": "형용사",
           "ko": "더러운, 지저분한",
           "ex": "Silent?’ Charity worker Robert Katende noticed the barefoot nine-year-old in a grubby skirt hanging around.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-04-w.mp3",
+          "exAudio": "alist/grd-34-u02-04-e.mp3"
         },
         {
           "en": "rare",
@@ -172,7 +208,9 @@
           "pos": "형용사",
           "ko": "보기 드문",
           "ex": "It was soon clear that Phiona had a rare talent for chess.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-05-w.mp3",
+          "exAudio": "alist/grd-34-u02-05-e.mp3"
         },
         {
           "en": "beat",
@@ -180,7 +218,9 @@
           "pos": "동사",
           "ko": "이기다",
           "ex": "Our team beat theirs by two goals.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-06-w.mp3",
+          "exAudio": "alist/grd-34-u02-06-e.mp3"
         },
         {
           "en": "prodigy",
@@ -188,7 +228,9 @@
           "pos": "명사",
           "ko": "영재",
           "ex": "He became coach to the young prodigy, and she went from strength to strength.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-07-w.mp3",
+          "exAudio": "alist/grd-34-u02-07-e.mp3"
         },
         {
           "en": "championship",
@@ -196,7 +238,9 @@
           "pos": "명사",
           "ko": "우승, 선수권",
           "ex": "In 2007, she won the Uganda women’s junior championship and went on to win the same title twice more.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-08-w.mp3",
+          "exAudio": "alist/grd-34-u02-08-e.mp3"
         },
         {
           "en": "remarkable",
@@ -204,7 +248,9 @@
           "pos": "형용사",
           "ko": "놀라운",
           "ex": "She has also represented her country at four Women’s Chess Olympiads, and her remarkable story has inspired a film and a book.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-09-w.mp3",
+          "exAudio": "alist/grd-34-u02-09-e.mp3"
         },
         {
           "en": "slum",
@@ -212,7 +258,9 @@
           "pos": "명사",
           "ko": "빈민가",
           "ex": "Thanks to Phiona’s success, her family has now moved out of the slums and into a house.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-10-w.mp3",
+          "exAudio": "alist/grd-34-u02-10-e.mp3"
         },
         {
           "en": "unknown",
@@ -220,7 +268,9 @@
           "pos": "형용사",
           "ko": "알려지지 않은",
           "ex": "Shortly after, her older sister died of unknown causes.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-11-w.mp3",
+          "exAudio": "alist/grd-34-u02-11-e.mp3"
         },
         {
           "en": "afford",
@@ -228,7 +278,9 @@
           "pos": "동사",
           "ko": "형편이 되다",
           "ex": "Phiona had to leave school for some time because her family could no longer afford to send her to school.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-12-w.mp3",
+          "exAudio": "alist/grd-34-u02-12-e.mp3"
         },
         {
           "en": "impressed",
@@ -236,7 +288,9 @@
           "pos": "형용사",
           "ko": "감명을 받은, 인상 깊게 생각하는",
           "ex": "Robert Katende was impressed.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-13-w.mp3",
+          "exAudio": "alist/grd-34-u02-13-e.mp3"
         },
         {
           "en": "totally",
@@ -244,7 +298,9 @@
           "pos": "부사",
           "ko": "완전히, 전적으로",
           "ex": "It’s easy to believe her when she says, Chess has totally changed my life.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u02-14-w.mp3",
+          "exAudio": "alist/grd-34-u02-14-e.mp3"
         }
       ]
     },
@@ -259,7 +315,9 @@
           "pos": "명사",
           "ko": "역경",
           "ex": "Queen of Katwe is based on the true story of a girl who succeeds against the odds.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-01-w.mp3",
+          "exAudio": "alist/grd-34-u03-01-e.mp3"
         },
         {
           "en": "predictable",
@@ -267,7 +325,9 @@
           "pos": "형용사",
           "ko": "예측할 수 있는, 너무 뻔한",
           "ex": "The story sometimes feels rather predictable, and the script didn’t always work.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-02-w.mp3",
+          "exAudio": "alist/grd-34-u03-02-e.mp3"
         },
         {
           "en": "critic",
@@ -275,7 +335,9 @@
           "pos": "명사",
           "ko": "비평가, 평론가",
           "ex": "Critics will say that this plot has been done before.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-03-w.mp3",
+          "exAudio": "alist/grd-34-u03-03-e.mp3"
         },
         {
           "en": "plot",
@@ -283,7 +345,9 @@
           "pos": "명사",
           "ko": "줄거리, 구성",
           "ex": "Critics will say that this plot has been done before.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-04-w.mp3",
+          "exAudio": "alist/grd-34-u03-04-e.mp3"
         },
         {
           "en": "audience",
@@ -291,7 +355,9 @@
           "pos": "명사",
           "ko": "시청자, 관객",
           "ex": "Although this is her first movie, she charms audiences with her moving performance.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-05-w.mp3",
+          "exAudio": "alist/grd-34-u03-05-e.mp3"
         },
         {
           "en": "overcome",
@@ -299,7 +365,9 @@
           "pos": "동사",
           "ko": "극복하다",
           "ex": "They overcome many challenges.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-06-w.mp3",
+          "exAudio": "alist/grd-34-u03-06-e.mp3"
         },
         {
           "en": "challenge",
@@ -307,7 +375,9 @@
           "pos": "명사",
           "ko": "과제, 난제",
           "ex": "They overcome many challenges.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-07-w.mp3",
+          "exAudio": "alist/grd-34-u03-07-e.mp3"
         },
         {
           "en": "ambition",
@@ -315,7 +385,9 @@
           "pos": "명사",
           "ko": "포부, 야망",
           "ex": "They achieve their ambition.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-08-w.mp3",
+          "exAudio": "alist/grd-34-u03-08-e.mp3"
         },
         {
           "en": "debut",
@@ -323,7 +395,9 @@
           "pos": "명사",
           "ko": "데뷔, 첫 출연",
           "ex": "Madina Nalwanga makes her film debut playing Phiona.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-09-w.mp3",
+          "exAudio": "alist/grd-34-u03-09-e.mp3"
         },
         {
           "en": "limelight",
@@ -331,7 +405,9 @@
           "pos": "명사",
           "ko": "각광, 주목",
           "ex": "These young actors often steal the limelight from the more experienced actors.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-10-w.mp3",
+          "exAudio": "alist/grd-34-u03-10-e.mp3"
         },
         {
           "en": "hit",
@@ -339,7 +415,9 @@
           "pos": "명사",
           "ko": "히트, 인기 작품",
           "ex": "It might not be a huge hit, but you will love this film’s real-life story.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-11-w.mp3",
+          "exAudio": "alist/grd-34-u03-11-e.mp3"
         },
         {
           "en": "gift",
@@ -347,7 +425,9 @@
           "pos": "명사",
           "ko": "재능",
           "ex": "She found success through her amazing gift for playing the game of chess.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-12-w.mp3",
+          "exAudio": "alist/grd-34-u03-12-e.mp3"
         },
         {
           "en": "judge",
@@ -355,7 +435,9 @@
           "pos": "명사",
           "ko": "심사위원",
           "ex": "The judge gave the film first prize.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-13-w.mp3",
+          "exAudio": "alist/grd-34-u03-13-e.mp3"
         },
         {
           "en": "award",
@@ -363,7 +445,9 @@
           "pos": "명사",
           "ko": "상",
           "ex": "She won an award for her photography.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u03-14-w.mp3",
+          "exAudio": "alist/grd-34-u03-14-e.mp3"
         }
       ]
     },
@@ -378,7 +462,9 @@
           "pos": "형용사",
           "ko": "이전의",
           "ex": "Most people are aware of some information about the previous generations in their family: who their grandparents.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-01-w.mp3",
+          "exAudio": "alist/grd-34-u04-01-e.mp3"
         },
         {
           "en": "generation",
@@ -386,7 +472,9 @@
           "pos": "명사",
           "ko": "세대, 대",
           "ex": "The first one tells you about recent generations.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-02-w.mp3",
+          "exAudio": "alist/grd-34-u04-02-e.mp3"
         },
         {
           "en": "trace",
@@ -394,7 +482,9 @@
           "pos": "동사",
           "ko": "찾아내다, 추적하다",
           "ex": "So, what are the reasons that people start on the long journey of tracing their past?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-03-w.mp3",
+          "exAudio": "alist/grd-34-u04-03-e.mp3"
         },
         {
           "en": "related",
@@ -402,7 +492,9 @@
           "pos": "형용사",
           "ko": "친척의",
           "ex": "Am I related to anyone famous?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-04-w.mp3",
+          "exAudio": "alist/grd-34-u04-04-e.mp3"
         },
         {
           "en": "analysis",
@@ -410,7 +502,9 @@
           "pos": "명사",
           "ko": "분석",
           "ex": "Typically, you submit a DNA sample to a DNA testing company for analysis.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-05-w.mp3",
+          "exAudio": "alist/grd-34-u04-05-e.mp3"
         },
         {
           "en": "ancestry",
@@ -418,7 +512,9 @@
           "pos": "명사",
           "ko": "가계, 혈통",
           "ex": "The second way to research your ancestry is by DNA testing.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-06-w.mp3",
+          "exAudio": "alist/grd-34-u04-06-e.mp3"
         },
         {
           "en": "submit",
@@ -426,7 +522,9 @@
           "pos": "동사",
           "ko": "제출하다",
           "ex": "Typically, you submit a DNA sample to a DNA testing company for analysis.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-07-w.mp3",
+          "exAudio": "alist/grd-34-u04-07-e.mp3"
         },
         {
           "en": "reveal",
@@ -434,7 +532,9 @@
           "pos": "동사",
           "ko": "드러내다, 밝혀내다",
           "ex": "The DNA test can reveal information that records cannot.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-08-w.mp3",
+          "exAudio": "alist/grd-34-u04-08-e.mp3"
         },
         {
           "en": "distant",
@@ -442,7 +542,9 @@
           "pos": "형용사",
           "ko": "먼 (친척 관계인)",
           "ex": "He is a distant cousin of mine.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-09-w.mp3",
+          "exAudio": "alist/grd-34-u04-09-e.mp3"
         },
         {
           "en": "populate",
@@ -450,7 +552,9 @@
           "pos": "동사",
           "ko": "살다, 거주하다",
           "ex": "People have populated this valley for hundreds of years.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-10-w.mp3",
+          "exAudio": "alist/grd-34-u04-10-e.mp3"
         },
         {
           "en": "family tree",
@@ -458,7 +562,9 @@
           "pos": "명사",
           "ko": "가계도, 족보",
           "ex": "A ten-generation family tree could show more than 2,000 people!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-11-w.mp3",
+          "exAudio": "alist/grd-34-u04-11-e.mp3"
         },
         {
           "en": "accomplishment",
@@ -466,7 +572,9 @@
           "pos": "명사",
           "ko": "업적, 공적",
           "ex": "What are their accomplishments? .",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-12-w.mp3",
+          "exAudio": "alist/grd-34-u04-12-e.mp3"
         },
         {
           "en": "research",
@@ -474,7 +582,9 @@
           "pos": "동사",
           "ko": "연구하다, 조사하다",
           "ex": "Many people also do internet research.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-13-w.mp3",
+          "exAudio": "alist/grd-34-u04-13-e.mp3"
         },
         {
           "en": "seek",
@@ -482,7 +592,9 @@
           "pos": "동사",
           "ko": "청하다, 구하다",
           "ex": "Some people seek the help of a professional genealogist, whose job is to help people trace their family history.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u04-14-w.mp3",
+          "exAudio": "alist/grd-34-u04-14-e.mp3"
         }
       ]
     },
@@ -497,7 +609,9 @@
           "pos": "명사",
           "ko": "고고학자",
           "ex": "The use of new technologies allows archaeologists to build a better understanding of the past.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-01-w.mp3",
+          "exAudio": "alist/grd-34-u05-01-e.mp3"
         },
         {
           "en": "remove",
@@ -505,7 +619,9 @@
           "pos": "동사",
           "ko": "제거하다, 없애다",
           "ex": "Scientists would use only these tools at a dig site to carefully remove the soil surrounding ancient remains.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-02-w.mp3",
+          "exAudio": "alist/grd-34-u05-02-e.mp3"
         },
         {
           "en": "surround",
@@ -513,7 +629,9 @@
           "pos": "동사",
           "ko": "둘러싸다",
           "ex": "Scientists would use only these tools at a dig site to carefully remove the soil surrounding ancient remains.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-03-w.mp3",
+          "exAudio": "alist/grd-34-u05-03-e.mp3"
         },
         {
           "en": "prehistoric",
@@ -521,7 +639,9 @@
           "pos": "형용사",
           "ko": "선사 시대의",
           "ex": "They hope to discover more about this prehistoric monument.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-04-w.mp3",
+          "exAudio": "alist/grd-34-u05-04-e.mp3"
         },
         {
           "en": "remote",
@@ -529,7 +649,9 @@
           "pos": "형용사",
           "ko": "원격의, 먼",
           "ex": "The new remote sensing techniques can scan the ground to a depth of about three meters.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-05-w.mp3",
+          "exAudio": "alist/grd-34-u05-05-e.mp3"
         },
         {
           "en": "invisible",
@@ -537,7 +659,9 @@
           "pos": "형용사",
           "ko": "보이지 않는",
           "ex": "These scans can reveal objects below the surface that are invisible to the naked eye.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-06-w.mp3",
+          "exAudio": "alist/grd-34-u05-06-e.mp3"
         },
         {
           "en": "satellite",
@@ -545,7 +669,9 @@
           "pos": "명사",
           "ko": "위성",
           "ex": "They also used satellite imaging and aerial photography to complete their research.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-07-w.mp3",
+          "exAudio": "alist/grd-34-u05-07-e.mp3"
         },
         {
           "en": "estimate",
@@ -553,7 +679,9 @@
           "pos": "동사",
           "ko": "추정하다, 어림잡다",
           "ex": "The team estimates that they have found evidence of up to 100 previously unknown standing stones.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-08-w.mp3",
+          "exAudio": "alist/grd-34-u05-08-e.mp3"
         },
         {
           "en": "bury",
@@ -561,7 +689,9 @@
           "pos": "동사",
           "ko": "묻다, 숨기다",
           "ex": "Thirty or forty of them are still buried beneath the surface.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-09-w.mp3",
+          "exAudio": "alist/grd-34-u05-09-e.mp3"
         },
         {
           "en": "enclosure",
@@ -569,7 +699,9 @@
           "pos": "명사",
           "ko": "담으로 둘러싸인 땅",
           "ex": "It seems to form part of a circular enclosure around the part of Stonehenge that we knew of.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-10-w.mp3",
+          "exAudio": "alist/grd-34-u05-10-e.mp3"
         },
         {
           "en": "civilization",
@@ -577,7 +709,9 @@
           "pos": "명사",
           "ko": "문명, 문명사회",
           "ex": "The ancient civilization built huge stone cities.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-11-w.mp3",
+          "exAudio": "alist/grd-34-u05-11-e.mp3"
         },
         {
           "en": "naked",
@@ -585,7 +719,9 @@
           "pos": "형용사",
           "ko": "육안의, 맨눈의",
           "ex": "These scans can reveal objects below the surface that are invisible to the naked eye.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-12-w.mp3",
+          "exAudio": "alist/grd-34-u05-12-e.mp3"
         },
         {
           "en": "aerial",
@@ -593,7 +729,9 @@
           "pos": "형용사",
           "ko": "항공기의, 항공기에 의한",
           "ex": "They also used satellite imaging and aerial photography to complete their research.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-13-w.mp3",
+          "exAudio": "alist/grd-34-u05-13-e.mp3"
         },
         {
           "en": "deliberately",
@@ -601,7 +739,9 @@
           "pos": "부사",
           "ko": "고의로, 의도적으로",
           "ex": "Archaeologists believe that these 4.5-meter-tall stones were pushed over deliberately and covered with soil.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u05-14-w.mp3",
+          "exAudio": "alist/grd-34-u05-14-e.mp3"
         }
       ]
     },
@@ -616,7 +756,9 @@
           "pos": "명사",
           "ko": "정부",
           "ex": "These days, governments spend large sums of money on archaeological digs and on preserving archaeological finds.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-01-w.mp3",
+          "exAudio": "alist/grd-34-u06-01-e.mp3"
         },
         {
           "en": "preserve",
@@ -624,7 +766,9 @@
           "pos": "동사",
           "ko": "보존하다, 보관하다",
           "ex": "The question is, should we preserve all finds?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-02-w.mp3",
+          "exAudio": "alist/grd-34-u06-02-e.mp3"
         },
         {
           "en": "argue",
@@ -632,7 +776,9 @@
           "pos": "동사",
           "ko": "주장하다, 논증하다",
           "ex": "Many people argue that ancient objects are important.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-03-w.mp3",
+          "exAudio": "alist/grd-34-u06-03-e.mp3"
         },
         {
           "en": "impossible",
@@ -640,7 +786,9 @@
           "pos": "형용사",
           "ko": "불가능한",
           "ex": "However, it is impossible to decide which objects are not important.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-04-w.mp3",
+          "exAudio": "alist/grd-34-u06-04-e.mp3"
         },
         {
           "en": "basement",
@@ -648,7 +796,9 @@
           "pos": "명사",
           "ko": "지하층, 지하실",
           "ex": "The basements of many museums and universities are already packed full of ancient objects.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-05-w.mp3",
+          "exAudio": "alist/grd-34-u06-05-e.mp3"
         },
         {
           "en": "storage",
@@ -656,7 +806,9 @@
           "pos": "명사",
           "ko": "저장, 보관",
           "ex": "Some organizations have even had to create large storage centers just for archaeological finds.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-06-w.mp3",
+          "exAudio": "alist/grd-34-u06-06-e.mp3"
         },
         {
           "en": "valuable",
@@ -664,7 +816,9 @@
           "pos": "형용사",
           "ko": "가치가 큰, 귀중한",
           "ex": "If all museums have a vast collection of ancient objects, the pieces that make up the collection may seem less valuable.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-07-w.mp3",
+          "exAudio": "alist/grd-34-u06-07-e.mp3"
         },
         {
           "en": "significant",
@@ -672,7 +826,9 @@
           "pos": "형용사",
           "ko": "중요한",
           "ex": "Moreover, archaeologists might not immediately realize how significant an object is.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-08-w.mp3",
+          "exAudio": "alist/grd-34-u06-08-e.mp3"
         },
         {
           "en": "clue",
@@ -680,7 +836,9 @@
           "pos": "명사",
           "ko": "단서, 실마리",
           "ex": "Archaeological finds, no matter how insignificant they may seem, are sometimes the only clues we have.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-09-w.mp3",
+          "exAudio": "alist/grd-34-u06-09-e.mp3"
         },
         {
           "en": "apply",
@@ -688,7 +846,9 @@
           "pos": "동사",
           "ko": "적용하다",
           "ex": "In addition, newly developed technologies and techniques can be applied to preserved remains.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-10-w.mp3",
+          "exAudio": "alist/grd-34-u06-10-e.mp3"
         },
         {
           "en": "costly",
@@ -696,7 +856,9 @@
           "pos": "형용사",
           "ko": "많은 비용이 드는",
           "ex": "Others say that preserving ancient artifacts is costly and time- consuming.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-11-w.mp3",
+          "exAudio": "alist/grd-34-u06-11-e.mp3"
         },
         {
           "en": "time-consuming",
@@ -704,7 +866,9 @@
           "pos": "형용사",
           "ko": "시간이 걸리는",
           "ex": "Making bread at home is time-consuming.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-12-w.mp3",
+          "exAudio": "alist/grd-34-u06-12-e.mp3"
         },
         {
           "en": "vast",
@@ -712,7 +876,9 @@
           "pos": "형용사",
           "ko": "방대한, 막대한",
           "ex": "If all museums have a vast collection of ancient objects, the pieces that make up the collection may seem less valuable.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-13-w.mp3",
+          "exAudio": "alist/grd-34-u06-13-e.mp3"
         },
         {
           "en": "overwhelm",
@@ -720,7 +886,9 @@
           "pos": "동사",
           "ko": "(너무 많은 일 등으로) 어쩔 줄 모르게 만들다",
           "ex": "The more ancient objects we are overwhelmed with, the less significant each one becomes.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u06-14-w.mp3",
+          "exAudio": "alist/grd-34-u06-14-e.mp3"
         }
       ]
     },
@@ -735,7 +903,9 @@
           "pos": "형용사",
           "ko": "격렬한, 힘이 많이 드는",
           "ex": "Strenuous team sport that improves your physical fitness.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-01-w.mp3",
+          "exAudio": "alist/grd-34-u07-01-e.mp3"
         },
         {
           "en": "compete",
@@ -743,7 +913,9 @@
           "pos": "동사",
           "ko": "~와 겨루다, (시합 등에) 참가하다",
           "ex": "Since the team has been competing against other clubs, we’ve won the local competition three times.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-02-w.mp3",
+          "exAudio": "alist/grd-34-u07-02-e.mp3"
         },
         {
           "en": "show off",
@@ -751,7 +923,9 @@
           "pos": "동사",
           "ko": "~를 자랑하다, 으스대다",
           "ex": "I don’t want to show off too much.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-03-w.mp3",
+          "exAudio": "alist/grd-34-u07-03-e.mp3"
         },
         {
           "en": "fundraising",
@@ -759,7 +933,9 @@
           "pos": "명사",
           "ko": "모금",
           "ex": "Does anyone have any fundraising ideas?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-04-w.mp3",
+          "exAudio": "alist/grd-34-u07-04-e.mp3"
         },
         {
           "en": "accommodations",
@@ -767,7 +943,9 @@
           "pos": "명사",
           "ko": "숙박 시설",
           "ex": "The bad news is we still need to find money for accommodations and our meals while we’re there.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-05-w.mp3",
+          "exAudio": "alist/grd-34-u07-05-e.mp3"
         },
         {
           "en": "sponsor",
@@ -775,7 +953,9 @@
           "pos": "동사",
           "ko": "후원하다",
           "ex": "Please sponsor them.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-06-w.mp3",
+          "exAudio": "alist/grd-34-u07-06-e.mp3"
         },
         {
           "en": "refreshments",
@@ -783,7 +963,9 @@
           "pos": "명사",
           "ko": "다과, 음식물",
           "ex": "There will be drinks and refreshments.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-07-w.mp3",
+          "exAudio": "alist/grd-34-u07-07-e.mp3"
         },
         {
           "en": "demonstration",
@@ -791,7 +973,9 @@
           "pos": "명사",
           "ko": "시범",
           "ex": "This evening, there is a demonstration game from the national adult team players with a lot of spectators.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-08-w.mp3",
+          "exAudio": "alist/grd-34-u07-08-e.mp3"
         },
         {
           "en": "spectator",
@@ -799,7 +983,9 @@
           "pos": "명사",
           "ko": "관중",
           "ex": "This evening, there is a demonstration game from the national adult team players with a lot of spectators.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-09-w.mp3",
+          "exAudio": "alist/grd-34-u07-09-e.mp3"
         },
         {
           "en": "progress",
@@ -807,7 +993,9 @@
           "pos": "명사",
           "ko": "진전, 경과",
           "ex": "Watch this space for an update on our progress!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-10-w.mp3",
+          "exAudio": "alist/grd-34-u07-10-e.mp3"
         },
         {
           "en": "balance",
@@ -815,7 +1003,9 @@
           "pos": "명사",
           "ko": "균형",
           "ex": "Improves your sense of balance.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-11-w.mp3",
+          "exAudio": "alist/grd-34-u07-11-e.mp3"
         },
         {
           "en": "teamwork",
@@ -823,7 +1013,9 @@
           "pos": "명사",
           "ko": "팀워크, 협동 작업",
           "ex": "To play volleyball well, you need good teamwork, and I’ve made some really good friends here.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-12-w.mp3",
+          "exAudio": "alist/grd-34-u07-12-e.mp3"
         },
         {
           "en": "organize",
@@ -831,7 +1023,9 @@
           "pos": "동사",
           "ko": "준비하다, 조직하다",
           "ex": "We’ve been working really hard to organize fundraising events for our team trip to Hungary.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-13-w.mp3",
+          "exAudio": "alist/grd-34-u07-13-e.mp3"
         },
         {
           "en": "look forward to",
@@ -839,7 +1033,9 @@
           "pos": "동사",
           "ko": "~을 기대하다",
           "ex": "We’ve been looking forward to that so much.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u07-14-w.mp3",
+          "exAudio": "alist/grd-34-u07-14-e.mp3"
         }
       ]
     },
@@ -854,7 +1050,9 @@
           "pos": "형용사",
           "ko": "위치해 있는",
           "ex": "The resort town, which is situated on New Zealand’s South Island, is truly a capital of adventure.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-01-w.mp3",
+          "exAudio": "alist/grd-34-u08-01-e.mp3"
         },
         {
           "en": "attach",
@@ -862,7 +1060,9 @@
           "pos": "동사",
           "ko": "붙들어 매다",
           "ex": "Bungee jumping—jumping from a bridge attached only by a long rope—was first developed here.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-02-w.mp3",
+          "exAudio": "alist/grd-34-u08-02-e.mp3"
         },
         {
           "en": "risky",
@@ -870,7 +1070,9 @@
           "pos": "형용사",
           "ko": "위험한",
           "ex": "If bungee jumping is a little too risky for you, there are plenty of other exciting activities to choose from.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-03-w.mp3",
+          "exAudio": "alist/grd-34-u08-03-e.mp3"
         },
         {
           "en": "reckless",
@@ -878,7 +1080,9 @@
           "pos": "형용사",
           "ko": "무모한",
           "ex": "SUMMER If you don’t mind being a little reckless, paragliding could be for you!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-04-w.mp3",
+          "exAudio": "alist/grd-34-u08-04-e.mp3"
         },
         {
           "en": "private",
@@ -886,7 +1090,9 @@
           "pos": "형용사",
           "ko": "사유의, 개인 소유의",
           "ex": "WINTER Do you want to go skiing on your own private slope?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-05-w.mp3",
+          "exAudio": "alist/grd-34-u08-05-e.mp3"
         },
         {
           "en": "breathtaking",
@@ -894,7 +1100,9 @@
           "pos": "형용사",
           "ko": "숨이 막히는, 깜짝 놀랄 만한",
           "ex": "Ski down at your own speed, and enjoy the breathtaking views as you go.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-06-w.mp3",
+          "exAudio": "alist/grd-34-u08-06-e.mp3"
         },
         {
           "en": "scenery",
@@ -902,7 +1110,9 @@
           "pos": "명사",
           "ko": "경치, 풍경",
           "ex": "DRY Off-road tours take you deep into the country, where you can experience some of the most impressive scenery in New Zealand.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-07-w.mp3",
+          "exAudio": "alist/grd-34-u08-07-e.mp3"
         },
         {
           "en": "exhilarating",
@@ -910,7 +1120,9 @@
           "pos": "형용사",
           "ko": "아주 신나는",
           "ex": "One exhilarating way to explore off-road is on a quad bike.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-08-w.mp3",
+          "exAudio": "alist/grd-34-u08-08-e.mp3"
         },
         {
           "en": "whirlpool",
@@ -918,7 +1130,9 @@
           "pos": "명사",
           "ko": "소용돌이",
           "ex": "There are waves and whirlpools to carry you along, so you’ll need to be bold.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-09-w.mp3",
+          "exAudio": "alist/grd-34-u08-09-e.mp3"
         },
         {
           "en": "soak",
@@ -926,7 +1140,9 @@
           "pos": "동사",
           "ko": "담그다, 흠뻑 적시다",
           "ex": "You can soak your feet in warm water.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-10-w.mp3",
+          "exAudio": "alist/grd-34-u08-10-e.mp3"
         },
         {
           "en": "hemisphere",
@@ -934,7 +1150,9 @@
           "pos": "명사",
           "ko": "(지구의) 반구",
           "ex": "Queenstown is home to a huge bungee jump, which is now the highest in the southern hemisphere.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-11-w.mp3",
+          "exAudio": "alist/grd-34-u08-11-e.mp3"
         },
         {
           "en": "off-road",
@@ -942,7 +1160,9 @@
           "pos": "형용사",
           "ko": "오프로드의, 공공 도로에서가 아닌",
           "ex": "One exhilarating way to explore off-road is on a quad bike.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-12-w.mp3",
+          "exAudio": "alist/grd-34-u08-12-e.mp3"
         },
         {
           "en": "quad bike",
@@ -950,7 +1170,9 @@
           "pos": "명사",
           "ko": "4륜 오토바이",
           "ex": "One exhilarating way to explore off-road is on a quad bike.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-13-w.mp3",
+          "exAudio": "alist/grd-34-u08-13-e.mp3"
         },
         {
           "en": "bodyboard",
@@ -958,7 +1180,9 @@
           "pos": "명사",
           "ko": "보디보드",
           "ex": "Climb on your bodyboard and surf along 12 km of the Kawarau River.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u08-14-w.mp3",
+          "exAudio": "alist/grd-34-u08-14-e.mp3"
         }
       ]
     },
@@ -973,7 +1197,9 @@
           "pos": "전치사",
           "ko": "~를 제외하고는",
           "ex": "I’ve been too busy to do anything except camp activities.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-01-w.mp3",
+          "exAudio": "alist/grd-34-u09-01-e.mp3"
         },
         {
           "en": "take part in",
@@ -981,7 +1207,9 @@
           "pos": "동사",
           "ko": "~에 참여하다",
           "ex": "I’ve been here for two weeks now, and I’ve taken part in lots of activities.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-02-w.mp3",
+          "exAudio": "alist/grd-34-u09-02-e.mp3"
         },
         {
           "en": "typical",
@@ -989,7 +1217,9 @@
           "pos": "형용사",
           "ko": "보통의, 전형적인",
           "ex": "Since I was looking forward to doing typical summer activities, I was a bit upset about it at first.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-03-w.mp3",
+          "exAudio": "alist/grd-34-u09-03-e.mp3"
         },
         {
           "en": "atmosphere",
@@ -997,7 +1227,9 @@
           "pos": "명사",
           "ko": "분위기",
           "ex": "The atmosphere here makes me feel really comfortable.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-04-w.mp3",
+          "exAudio": "alist/grd-34-u09-04-e.mp3"
         },
         {
           "en": "supportive",
@@ -1005,7 +1237,9 @@
           "pos": "형용사",
           "ko": "도와주는, 힘을 주는",
           "ex": "Everyone is kind and supportive, so I’m able to work up the courage to do things that I was too nervous to do in the past.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-05-w.mp3",
+          "exAudio": "alist/grd-34-u09-05-e.mp3"
         },
         {
           "en": "courage",
@@ -1013,7 +1247,9 @@
           "pos": "명사",
           "ko": "용기",
           "ex": "Everyone is kind and supportive, so I’m able to work up the courage to do things that I was too nervous to do in the past.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-06-w.mp3",
+          "exAudio": "alist/grd-34-u09-06-e.mp3"
         },
         {
           "en": "performance",
@@ -1021,7 +1257,9 @@
           "pos": "명사",
           "ko": "공연",
           "ex": "Shall I send you tickets for the performance?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-07-w.mp3",
+          "exAudio": "alist/grd-34-u09-07-e.mp3"
         },
         {
           "en": "wildlife",
@@ -1029,7 +1267,9 @@
           "pos": "명사",
           "ko": "야생 동물",
           "ex": "I’ve seen so much wildlife that I wouldn’t have seen otherwise.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-08-w.mp3",
+          "exAudio": "alist/grd-34-u09-08-e.mp3"
         },
         {
           "en": "fit",
@@ -1037,7 +1277,9 @@
           "pos": "형용사",
           "ko": "건강한",
           "ex": "I’ve become quite fit.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-09-w.mp3",
+          "exAudio": "alist/grd-34-u09-09-e.mp3"
         },
         {
           "en": "pleased",
@@ -1045,7 +1287,9 @@
           "pos": "형용사",
           "ko": "기쁜, 만족해하는",
           "ex": "I would be so pleased if you came and watched it.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-10-w.mp3",
+          "exAudio": "alist/grd-34-u09-10-e.mp3"
         },
         {
           "en": "canoeing",
@@ -1053,7 +1297,9 @@
           "pos": "명사",
           "ko": "카누 타기",
           "ex": "The weather hasn’t really been good enough for things like canoeing.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-11-w.mp3",
+          "exAudio": "alist/grd-34-u09-11-e.mp3"
         },
         {
           "en": "otherwise",
@@ -1061,7 +1307,9 @@
           "pos": "부사",
           "ko": "그렇지 않았다면",
           "ex": "I’ve seen so much wildlife that I wouldn’t have seen otherwise.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-12-w.mp3",
+          "exAudio": "alist/grd-34-u09-12-e.mp3"
         },
         {
           "en": "so far",
@@ -1069,7 +1317,9 @@
           "pos": "명사",
           "ko": "지금까지",
           "ex": "So far, we have visited three countries.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-13-w.mp3",
+          "exAudio": "alist/grd-34-u09-13-e.mp3"
         },
         {
           "en": "shame",
@@ -1077,7 +1327,9 @@
           "pos": "명사",
           "ko": "애석한 일, 아쉬운 일",
           "ex": "It’s just a shame there isn’t enough time to do everything I would like to try!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u09-14-w.mp3",
+          "exAudio": "alist/grd-34-u09-14-e.mp3"
         }
       ]
     },
@@ -1092,7 +1344,9 @@
           "pos": "형용사",
           "ko": "그림 같은, 아름다운",
           "ex": "It’s a picturesque village high up in the Sierra de Ancares mountains in Spain.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-01-w.mp3",
+          "exAudio": "alist/grd-34-u10-01-e.mp3"
         },
         {
           "en": "dirt road",
@@ -1100,7 +1354,9 @@
           "pos": "명사",
           "ko": "흙길, 비포장도로",
           "ex": "Matavenero is very remote; there are no roads leading there, only a dirt road.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-02-w.mp3",
+          "exAudio": "alist/grd-34-u10-02-e.mp3"
         },
         {
           "en": "self-sufficient",
@@ -1108,7 +1364,9 @@
           "pos": "형용사",
           "ko": "자급자족할 수 있는",
           "ex": "Lotte Because it’s far from other places, it has to be self-sufficient.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-03-w.mp3",
+          "exAudio": "alist/grd-34-u10-03-e.mp3"
         },
         {
           "en": "recycle",
@@ -1116,7 +1374,9 @@
           "pos": "동사",
           "ko": "재활용하다",
           "ex": "People grow their own food, build their own houses, and recycle their own garbage.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-04-w.mp3",
+          "exAudio": "alist/grd-34-u10-04-e.mp3"
         },
         {
           "en": "necessary",
@@ -1124,7 +1384,9 @@
           "pos": "형용사",
           "ko": "필요한",
           "ex": "Money is not necessary there.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-05-w.mp3",
+          "exAudio": "alist/grd-34-u10-05-e.mp3"
         },
         {
           "en": "inhabitant",
@@ -1132,7 +1394,9 @@
           "pos": "명사",
           "ko": "주민",
           "ex": "The eco-village that exists today has about 60 inhabitants.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-06-w.mp3",
+          "exAudio": "alist/grd-34-u10-06-e.mp3"
         },
         {
           "en": "miner",
@@ -1140,7 +1404,9 @@
           "pos": "명사",
           "ko": "광부",
           "ex": "The village’s original inhabitants were miners, but the village was abandoned in the 1960s when life became too difficult.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-07-w.mp3",
+          "exAudio": "alist/grd-34-u10-07-e.mp3"
         },
         {
           "en": "lifestyle",
@@ -1148,7 +1414,9 @@
           "pos": "명사",
           "ko": "생활 방식",
           "ex": "They moved to the country for a quieter lifestyle.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-08-w.mp3",
+          "exAudio": "alist/grd-34-u10-08-e.mp3"
         },
         {
           "en": "privilege",
@@ -1156,7 +1424,9 @@
           "pos": "명사",
           "ko": "특권, 영광",
           "ex": "It was a privilege to experience a totally different way of living, but there are drawbacks.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-09-w.mp3",
+          "exAudio": "alist/grd-34-u10-09-e.mp3"
         },
         {
           "en": "drawback",
@@ -1164,7 +1434,9 @@
           "pos": "명사",
           "ko": "결점, 문제점",
           "ex": "It was a privilege to experience a totally different way of living, but there are drawbacks.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-10-w.mp3",
+          "exAudio": "alist/grd-34-u10-10-e.mp3"
         },
         {
           "en": "remote",
@@ -1172,7 +1444,9 @@
           "pos": "형용사",
           "ko": "외진, 외딴",
           "ex": "Matavenero is very remote; there are no roads leading there, only a dirt road.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-11-w.mp3",
+          "exAudio": "alist/grd-34-u10-11-e.mp3"
         },
         {
           "en": "spectacular",
@@ -1180,7 +1454,9 @@
           "pos": "형용사",
           "ko": "장관의, 굉장한",
           "ex": "It was a long way, but the view was spectacular.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-12-w.mp3",
+          "exAudio": "alist/grd-34-u10-12-e.mp3"
         },
         {
           "en": "garbage",
@@ -1188,7 +1464,9 @@
           "pos": "명사",
           "ko": "쓰레기",
           "ex": "People grow their own food, build their own houses, and recycle their own garbage.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-13-w.mp3",
+          "exAudio": "alist/grd-34-u10-13-e.mp3"
         },
         {
           "en": "vision",
@@ -1196,7 +1474,9 @@
           "pos": "명사",
           "ko": "미래상, 비전",
           "ex": "They were joined by an international mix of others who shared the same vision.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u10-14-w.mp3",
+          "exAudio": "alist/grd-34-u10-14-e.mp3"
         }
       ]
     },
@@ -1211,7 +1491,9 @@
           "pos": "형용사",
           "ko": "도시의",
           "ex": "With a population of approximately 6.7 million people, it is one of the largest urban areas in South America.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-01-w.mp3",
+          "exAudio": "alist/grd-34-u11-01-e.mp3"
         },
         {
           "en": "chaos",
@@ -1219,7 +1501,9 @@
           "pos": "명사",
           "ko": "혼돈, 혼란",
           "ex": "How can these tiny, shy monkeys survive in all the noise and chaos of the city?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-02-w.mp3",
+          "exAudio": "alist/grd-34-u11-02-e.mp3"
         },
         {
           "en": "adaptable",
@@ -1227,7 +1511,9 @@
           "pos": "형용사",
           "ko": "적응할 수 있는",
           "ex": "However, they are very adaptable and have learned to survive in the suburbs and in the city itself.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-03-w.mp3",
+          "exAudio": "alist/grd-34-u11-03-e.mp3"
         },
         {
           "en": "suburb",
@@ -1235,7 +1521,9 @@
           "pos": "명사",
           "ko": "교외",
           "ex": "However, they are very adaptable and have learned to survive in the suburbs and in the city itself.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-04-w.mp3",
+          "exAudio": "alist/grd-34-u11-04-e.mp3"
         },
         {
           "en": "sensitive",
@@ -1243,7 +1531,9 @@
           "pos": "형용사",
           "ko": "(감각이) 예민한",
           "ex": "They have very sensitive noses, and they can tell if fruit is ripe by smell alone.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-05-w.mp3",
+          "exAudio": "alist/grd-34-u11-05-e.mp3"
         },
         {
           "en": "ripe",
@@ -1251,7 +1541,9 @@
           "pos": "형용사",
           "ko": "익은",
           "ex": "They have very sensitive noses, and they can tell if fruit is ripe by smell alone.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-06-w.mp3",
+          "exAudio": "alist/grd-34-u11-06-e.mp3"
         },
         {
           "en": "consume",
@@ -1259,7 +1551,9 @@
           "pos": "동사",
           "ko": "먹다, 마시다",
           "ex": "In the city, they are happy to consume food left behind by people.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-07-w.mp3",
+          "exAudio": "alist/grd-34-u11-07-e.mp3"
         },
         {
           "en": "warn",
@@ -1267,7 +1561,9 @@
           "pos": "동사",
           "ko": "경고하다, 주의를 주다",
           "ex": "They work together in teams to search for food and look out for predators, giving a special alarm call to warn each other of danger.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-08-w.mp3",
+          "exAudio": "alist/grd-34-u11-08-e.mp3"
         },
         {
           "en": "leap",
@@ -1275,7 +1571,9 @@
           "pos": "동사",
           "ko": "뛰다, 뛰어오르다",
           "ex": "Leap a long way from one tree to another.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-09-w.mp3",
+          "exAudio": "alist/grd-34-u11-09-e.mp3"
         },
         {
           "en": "illegal",
@@ -1283,7 +1581,9 @@
           "pos": "형용사",
           "ko": "불법적인",
           "ex": "People had been capturing wild marmosets and selling them as pets for many years before this was made illegal.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-10-w.mp3",
+          "exAudio": "alist/grd-34-u11-10-e.mp3"
         },
         {
           "en": "rain forest",
@@ -1291,7 +1591,9 @@
           "pos": "명사",
           "ko": "(열대) 우림",
           "ex": "Their natural home is in the rain forest.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-11-w.mp3",
+          "exAudio": "alist/grd-34-u11-11-e.mp3"
         },
         {
           "en": "varied",
@@ -1299,7 +1601,9 @@
           "pos": "형용사",
           "ko": "다양한, 다채로운",
           "ex": "In the wild, they eat a varied diet of anything from insects and frogs to seeds, eggs, fruit, flowers, and fungi.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-12-w.mp3",
+          "exAudio": "alist/grd-34-u11-12-e.mp3"
         },
         {
           "en": "fungus",
@@ -1307,7 +1611,9 @@
           "pos": "명사",
           "ko": "균류, 곰팡이류",
           "ex": "This fungus grows on old trees in wet weather.",
-          "tip": "복수형: fungi"
+          "tip": "복수형: fungi",
+          "audio": "alist/grd-34-u11-13-w.mp3",
+          "exAudio": "alist/grd-34-u11-13-e.mp3"
         },
         {
           "en": "attractive",
@@ -1315,7 +1621,9 @@
           "pos": "형용사",
           "ko": "매력적인",
           "ex": "Are happy to help protect these clever, attractive creatures.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u11-14-w.mp3",
+          "exAudio": "alist/grd-34-u11-14-e.mp3"
         }
       ]
     },
@@ -1330,7 +1638,9 @@
           "pos": "형용사",
           "ko": "겁 없는, 두려움을 모르는",
           "ex": "Jody was normally a fearless cat, so this was definitely not a usual situation.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-01-w.mp3",
+          "exAudio": "alist/grd-34-u12-01-e.mp3"
         },
         {
           "en": "comfort",
@@ -1338,7 +1648,9 @@
           "pos": "동사",
           "ko": "위로하다, 안심시키다",
           "ex": "I was bending down to comfort her when I realized why she was afraid.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-02-w.mp3",
+          "exAudio": "alist/grd-34-u12-02-e.mp3"
         },
         {
           "en": "wander",
@@ -1346,7 +1658,9 @@
           "pos": "동사",
           "ko": "거닐다, 돌아다니다",
           "ex": "A visitor had wandered in from the woods.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-03-w.mp3",
+          "exAudio": "alist/grd-34-u12-03-e.mp3"
         },
         {
           "en": "stare",
@@ -1354,7 +1668,9 @@
           "pos": "동사",
           "ko": "응시하다, 빤히 쳐다보다",
           "ex": "For a moment, I stared into the unexpected visitor’s eyes, unable to move.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-04-w.mp3",
+          "exAudio": "alist/grd-34-u12-04-e.mp3"
         },
         {
           "en": "still",
@@ -1362,7 +1678,9 @@
           "pos": "형용사",
           "ko": "가만히 있는",
           "ex": "I stood as still as a statue, unsure of what to do.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-05-w.mp3",
+          "exAudio": "alist/grd-34-u12-05-e.mp3"
         },
         {
           "en": "statue",
@@ -1370,7 +1688,9 @@
           "pos": "명사",
           "ko": "조각상",
           "ex": "I stood as still as a statue, unsure of what to do.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-06-w.mp3",
+          "exAudio": "alist/grd-34-u12-06-e.mp3"
         },
         {
           "en": "edible",
@@ -1378,7 +1698,9 @@
           "pos": "형용사",
           "ko": "먹을 수 있는",
           "ex": "The contents of the trash can were spread out across the yard, and the bear was quickly eating anything edible.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-07-w.mp3",
+          "exAudio": "alist/grd-34-u12-07-e.mp3"
         },
         {
           "en": "terrified",
@@ -1386,7 +1708,9 @@
           "pos": "형용사",
           "ko": "무서워하는, 겁이 난",
           "ex": "Mom was terrified, and I was too, although I tried not to show my fear.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-08-w.mp3",
+          "exAudio": "alist/grd-34-u12-08-e.mp3"
         },
         {
           "en": "residential",
@@ -1394,7 +1718,9 @@
           "pos": "형용사",
           "ko": "주거의, 주택지의",
           "ex": "I remembered that Dad had been reading an article on wild animals showing up in residential areas.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-09-w.mp3",
+          "exAudio": "alist/grd-34-u12-09-e.mp3"
         },
         {
           "en": "advise",
@@ -1402,7 +1728,9 @@
           "pos": "동사",
           "ko": "조언하다, 충고하다",
           "ex": "It advised us to stay inside and call for professional help.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-10-w.mp3",
+          "exAudio": "alist/grd-34-u12-10-e.mp3"
         },
         {
           "en": "stretch",
@@ -1410,7 +1738,9 @@
           "pos": "동사",
           "ko": "~을 펴다, 뻗다",
           "ex": "After eating lunch at home, I decided to go outside to do some stretching in the yard.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-11-w.mp3",
+          "exAudio": "alist/grd-34-u12-11-e.mp3"
         },
         {
           "en": "doorstep",
@@ -1418,7 +1748,9 @@
           "pos": "명사",
           "ko": "현관 계단, 문간",
           "ex": "My cat, Jody, was shaking with fear on the doorstep.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-12-w.mp3",
+          "exAudio": "alist/grd-34-u12-12-e.mp3"
         },
         {
           "en": "bend",
@@ -1426,7 +1758,9 @@
           "pos": "동사",
           "ko": "굽히다, 숙이다",
           "ex": "I was bending down to comfort her when I realized why she was afraid.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-13-w.mp3",
+          "exAudio": "alist/grd-34-u12-13-e.mp3"
         },
         {
           "en": "contents",
@@ -1434,7 +1768,9 @@
           "pos": "명사",
           "ko": "속에 든 것들, 내용물",
           "ex": "The contents of the trash can were spread out across the yard, and the bear was quickly eating anything edible.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-34-u12-14-w.mp3",
+          "exAudio": "alist/grd-34-u12-14-e.mp3"
         }
       ]
     }
