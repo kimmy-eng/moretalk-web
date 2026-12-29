@@ -1069,6 +1069,7 @@
             <span class="chip-static" id="setMeta">Day 1 · 11개 · 약 5분</span>
           </div>
 
+          <!-- 본문 노란 소리 안내 상자 — 상단 바(#speechBar)와 같은 조건(MP3 없는 세트/회차 + 카톡 인앱·음성 미지원)일 때만 JS가 표시 -->
           <p class="speech-note" id="speechNote" hidden></p>
 
           <section class="exam-prep" id="examPrep" hidden aria-label="어학시험 질문지와 내 키워드 메모"></section>
@@ -24697,26 +24698,51 @@
     return false;
   }
 
-  /* 화면이 바뀔 때(show)와 회차가 바뀔 때(applyDay) 불러 안내 바 표시를 맞춥니다 */
+  /* 현재 화면(세트·회차)에 AI 음성 MP3 가 하나라도 있는지 —
+     상단 바(#speechBar)·본문 노란 안내 상자(#speechNote)가 함께 쓰는 단일 조건 */
+  function currentViewHasMp3() {
+    return dayHasMp3(state.set, state.day);
+  }
+
+  /* 본문 노란 안내 상자(#speechNote) 표시 여부 — 상단 바와 같은 조건으로 맞춥니다.
+     · scrLearn 밖(홈·묶음·테스트·완료)에서는 숨김
+     · AI 음성 MP3 가 있는 세트/회차에서는 카톡 인앱이어도 숨김 (MP3 재생 실패가 확인된 경우만 예외)
+     · MP3 없이 기기 TTS(speechSynthesis)만 쓰는 화면에서 카톡 인앱(IS_KAKAO) 또는
+       TTS 미지원 브라우저(!SPEECH_OK)일 때만 표시 */
+  function syncSpeechNote(visible) {
+    var n = $("#speechNote");
+    if (!n) return;
+    if (!visible || (!IS_KAKAO && SPEECH_OK)) { n.hidden = true; return; }
+    showSpeechNote();
+  }
+
+  /* 화면이 바뀔 때(show)와 회차가 바뀔 때(applyDay) 불러 안내 바·노란 상자 표시를 맞춥니다 */
   function syncSpeechBar(screenId) {
     var bar = $("#speechBar");
     if (!bar) return;
-    if (!IS_KAKAO && SPEECH_OK) { bar.hidden = true; return; }
     var id = screenId;
     if (!id) {
       var act = document.querySelector(".screen.active");
       id = act ? act.id : "";
     }
     var onLesson = (id === "scrLearn" || id === "scrQuiz" || id === "scrDone");
-    if (!onLesson) { bar.hidden = true; return; }
-    if (!speechBarForced && dayHasMp3(state.set, state.day)) { bar.hidden = true; return; }
+    var supported = IS_KAKAO || !SPEECH_OK;   /* 카톡 인앱은 TTS 불가, 일반 미지원 브라우저도 안내 대상 */
+    var showNotice = supported && onLesson && (speechBarForced || !currentViewHasMp3());
+    if (!showNotice) {
+      bar.hidden = true;
+      syncSpeechNote(false);
+      return;
+    }
     applySpeechBarVisible();
+    syncSpeechNote(id === "scrLearn");   /* 노란 상자는 학습(scrLearn) 화면 안에만 있음 */
   }
 
-  /* MP3 재생 실패(그리고 TTS 도 불가한 카톡 인앱/미지원 환경) — 상단 바를 즉시 표시 */
+  /* MP3 재생 실패(그리고 TTS 도 불가한 카톡 인앱/미지원 환경) — 상단 바·노란 상자를 즉시 표시 */
   function revealSpeechBar() {
     speechBarForced = true;
     applySpeechBarVisible();
+    var act = document.querySelector(".screen.active");
+    syncSpeechNote(!act || act.id === "scrLearn");
   }
 
   function refreshVoices() {
@@ -24795,19 +24821,18 @@
     if (!n) return;
     n.hidden = false;
     n.textContent = IS_KAKAO
-      ? "카카오톡 창에서는 영어 음성이 재생되지 않아요. 위 [브라우저로 열기 ↗]를 누르면 크롬·기본 브라우저에서 원어민 발음을 들을 수 있어요. 소리 없이도 발음기호와 예문으로 학습할 수 있고, 테스트·스탬프는 정상 작동합니다."
-      : "이 브라우저에서는 영어 음성을 재생할 수 없어요. 소리는 나지 않지만 발음기호와 예문으로 학습은 그대로 진행할 수 있고, 테스트도 정상 작동합니다. (Chrome·Safari 최신 버전에서 가장 잘 들려요)";
+      ? "소리가 안 들리면 위 [브라우저로 열기 ↗]를 눌러 주세요. 크롬·기본 브라우저에서 원어민 발음을 들을 수 있어요. 소리 없이도 발음기호와 예문으로 학습할 수 있고, 테스트·스탬프는 정상 작동합니다."
+      : "소리가 안 들리면 Chrome·Safari에서 열어 주세요. 소리 없이도 발음기호와 예문으로 학습할 수 있고, 테스트·스탬프는 정상 작동합니다.";
   }
 
-  /* 원어민 듣기 등 음성 버튼을 눌렀는데 지원하지 않을 때: 친절한 안내 + 상단 바 강조 */
+  /* 원어민 듣기 등 음성 버튼을 눌렀는데 지원하지 않을 때: 친절한 안내 + 상단 바·노란 상자 강조 */
   function speechBlockedNotice() {
-    showSpeechNote();
-    if (IS_KAKAO) {
-      toast("카톡 창에서는 음성이 막혀 있어요. 위 [브라우저로 열기]를 눌러 주세요!");
-    } else {
-      toast("이 브라우저에서는 음성 재생을 지원하지 않아요. Chrome·Safari에서 열면 들려요");
-    }
     revealSpeechBar();
+    if (IS_KAKAO) {
+      toast("소리가 안 들리면 위 [브라우저로 열기]를 눌러 주세요!");
+    } else {
+      toast("소리가 안 들리면 Chrome·Safari에서 열면 들려요");
+    }
     highlightSpeechBar();
   }
 
@@ -26855,8 +26880,8 @@
 
   initSpeechBar();
   if (!SPEECH_OK) {
-    /* 음성 미지원 브라우저: 첫 화면부터 안내 */
-    showSpeechNote();
+    /* 음성 미지원 브라우저 — 노란 안내 상자도 상단 바와 같은 조건(MP3 없는 학습 화면)일 때만 표시 (초기 홈은 숨김) */
+    syncSpeechBar();
   }
 
   /* 묶음 화면 헤더도 홈과 같은 워드마크 로고를 쓴다 (base64 중복 없이 복사) */
