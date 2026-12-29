@@ -960,9 +960,9 @@
 <body>
 <div class="phone">
 
-  <!-- 카카오톡 인앱 등 음성 미지원 시 상단 안내 바 (JS가 표시) -->
-  <div class="speech-bar" id="speechBar" hidden role="region" aria-label="원어민 발음 안내">
-    <span class="sb-txt" id="speechBarTxt">🔊 원어민 발음은 기본 브라우저에서 들려요</span>
+  <!-- MP3 없이 기기 TTS만 쓰는 화면 + 카톡 인앱/음성 미지원 브라우저일 때만 상단 안내 바 (JS가 표시) -->
+  <div class="speech-bar" id="speechBar" hidden role="region" aria-label="소리 안내">
+    <span class="sb-txt" id="speechBarTxt">🔊 소리가 안 들리면 기본 브라우저로 열어 주세요</span>
     <a class="sb-btn" id="speechBarBtn" href="#" rel="noopener">브라우저로 열기 ↗</a>
   </div>
 
@@ -24656,19 +24656,71 @@
     highlightSpeechBar._t = setTimeout(function () { bar.classList.remove("flash"); }, 1800);
   }
 
+  /* 상단 소리 안내 바(#speechBar) — 처음엔 숨김.
+     · 홈·기사 묶음 등(세트 진입 전)에는 띄우지 않습니다.
+     · 현재 연 세트/회차에 AI 음성 MP3(audio·exAudio·프리토크·어학시험·성인 대화)가
+       하나라도 있으면 카톡 인앱이어도 띄우지 않습니다.
+     · MP3 없이 기기 TTS(speechSynthesis)만 쓰는 화면에서 카톡 인앱(IS_KAKAO) 또는
+       TTS 미지원 브라우저(!SPEECH_OK)일 때만 띄웁니다.
+     · MP3 재생이 실제로 실패해 TTS 로도 넘어갈 수 없을 때는 즉시 띄웁니다. */
+  var speechBarForced = false;   /* MP3 재생 실패로 강제 표시됨 */
+
   function initSpeechBar() {
+    /* 초기 로드(홈/세트 진입 전)에는 숨김 — 표시 여부는 syncSpeechBar() 가 결정 */
+    var bar = $("#speechBar");
+    if (bar) bar.hidden = true;
+  }
+
+  function applySpeechBarVisible() {
     var bar = $("#speechBar"), btn = $("#speechBarBtn"), txt = $("#speechBarTxt");
     if (!bar) return;
     if (!IS_KAKAO && SPEECH_OK) { bar.hidden = true; return; }
     bar.hidden = false;
     if (IS_KAKAO) {
-      txt.textContent = "🔊 원어민 발음은 기본 브라우저에서 들려요";
+      txt.textContent = "🔊 소리가 안 들리면 기본 브라우저로 열어 주세요";
       btn.hidden = false;
       btn.setAttribute("href", externalBrowserUrl());
     } else {
-      txt.textContent = "🔊 이 브라우저에서는 원어민 발음이 안 들려요 (Chrome·Safari 권장)";
+      txt.textContent = "🔊 소리가 안 들리면 Chrome·Safari에서 열어 주세요";
       btn.hidden = true;
     }
+  }
+
+  /* 현재 세트·회차(화면)에 AI 음성 MP3 가 하나라도 있는지 */
+  function dayHasMp3(set, dayIdx) {
+    if (!set || !set.days) return false;
+    var d = set.days[dayIdx];
+    if (!d) return false;
+    var items = d.items || [];
+    for (var i = 0; i < items.length; i++) {
+      if (items[i] && (items[i].audio || items[i].exAudio)) return true;
+    }
+    if (d.freetalk && d.freetalk.audioPrefix) return true;   /* freetalk/tNN-warmup·e1..e5.mp3 */
+    if (d.examPrep) return true;                             /* exam/* · exam-q/*.mp3 */
+    if (adultAudioRel(set.id, dayIdx)) return true;          /* adult/<setId>-dNN.mp3 (6줄 대화) */
+    return false;
+  }
+
+  /* 화면이 바뀔 때(show)와 회차가 바뀔 때(applyDay) 불러 안내 바 표시를 맞춥니다 */
+  function syncSpeechBar(screenId) {
+    var bar = $("#speechBar");
+    if (!bar) return;
+    if (!IS_KAKAO && SPEECH_OK) { bar.hidden = true; return; }
+    var id = screenId;
+    if (!id) {
+      var act = document.querySelector(".screen.active");
+      id = act ? act.id : "";
+    }
+    var onLesson = (id === "scrLearn" || id === "scrQuiz" || id === "scrDone");
+    if (!onLesson) { bar.hidden = true; return; }
+    if (!speechBarForced && dayHasMp3(state.set, state.day)) { bar.hidden = true; return; }
+    applySpeechBarVisible();
+  }
+
+  /* MP3 재생 실패(그리고 TTS 도 불가한 카톡 인앱/미지원 환경) — 상단 바를 즉시 표시 */
+  function revealSpeechBar() {
+    speechBarForced = true;
+    applySpeechBarVisible();
   }
 
   function refreshVoices() {
@@ -24759,6 +24811,7 @@
     } else {
       toast("이 브라우저에서는 음성 재생을 지원하지 않아요. Chrome·Safari에서 열면 들려요");
     }
+    revealSpeechBar();
     highlightSpeechBar();
   }
 
@@ -24853,6 +24906,7 @@
     var sc = active ? active.querySelector(".scroll") : null;
     if (sc) sc.scrollTop = 0;
     window.scrollTo(0, 0);
+    syncSpeechBar(id);
   }
 
   var toastTimer = null;
@@ -25009,6 +25063,7 @@
 
   function applyDay() {
     stopMp3();
+    speechBarForced = false;
     var set = state.set;
     var d = set.days[state.day];
     var isExam = !!(d && d.examPrep);
@@ -25085,6 +25140,7 @@
     renderDialogue(d);
     renderRefNotes(d);
     updateBar();
+    syncSpeechBar();
   }
 
   function findSet(id) {
@@ -25467,6 +25523,14 @@
       if (b) b.setAttribute("data-source", "tts");
       toast("MP3를 못 불러와 기본 음성으로 재생해요 (" + errName + ")");
       if (txt) { if (SPEECH_OK) speak(txt, b); else speechBlockedNotice(); }
+      /* MP3 재생 실패 — TTS 폴백도 불가한 카톡 인앱·미지원 환경이면 안내 바를 즉시 띄운다 */
+      if (IS_KAKAO && SPEECH_OK) {
+        revealSpeechBar();
+        toast("소리가 안 들리면 위 [브라우저로 열기 ↗]를 눌러 주세요");
+        highlightSpeechBar();
+      } else if (!SPEECH_OK && !txt) {
+        speechBlockedNotice();
+      }
     };
 
     mp3.onerror = function () { fallback(); };
