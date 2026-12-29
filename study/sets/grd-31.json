@@ -21,7 +21,9 @@
           "pos": "명사",
           "ko": "(건물·동상 등의) 기념물, 기념비",
           "ex": "We’ll also see the monument honoring José de San Martín, a national hero of Peru.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-01-w.mp3",
+          "exAudio": "alist/grd-31-u01-01-e.mp3"
         },
         {
           "en": "honor",
@@ -29,7 +31,9 @@
           "pos": "동사",
           "ko": "존경하다, 예우하다",
           "ex": "We’ll also see the monument honoring José de San Martín, a national hero of Peru.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-02-w.mp3",
+          "exAudio": "alist/grd-31-u01-02-e.mp3"
         },
         {
           "en": "continent",
@@ -37,7 +41,9 @@
           "pos": "명사",
           "ko": "대륙",
           "ex": "Sunday, July 12 Today, we’re going to Cusco, the oldest city on the continent.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-03-w.mp3",
+          "exAudio": "alist/grd-31-u01-03-e.mp3"
         },
         {
           "en": "ruin",
@@ -45,7 +51,9 @@
           "pos": "명사",
           "ko": "유적, 폐허",
           "ex": "This is a city of Incan ruins, found high in the Andes Mountains.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-04-w.mp3",
+          "exAudio": "alist/grd-31-u01-04-e.mp3"
         },
         {
           "en": "destination",
@@ -53,7 +61,9 @@
           "pos": "명사",
           "ko": "목적지, 도착지",
           "ex": "Sunday, July 19 Unfortunately, our next destination is Lima’s airport.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-05-w.mp3",
+          "exAudio": "alist/grd-31-u01-05-e.mp3"
         },
         {
           "en": "historic",
@@ -61,7 +71,9 @@
           "pos": "형용사",
           "ko": "역사적인",
           "ex": "This historic fort is made from huge 50-ton stones.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-06-w.mp3",
+          "exAudio": "alist/grd-31-u01-06-e.mp3"
         },
         {
           "en": "fort",
@@ -69,7 +81,9 @@
           "pos": "명사",
           "ko": "요새",
           "ex": "This historic fort is made from huge 50-ton stones.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-07-w.mp3",
+          "exAudio": "alist/grd-31-u01-07-e.mp3"
         },
         {
           "en": "fascinating",
@@ -77,7 +91,9 @@
           "pos": "형용사",
           "ko": "대단히 흥미로운, 매력적인",
           "ex": "What’s fascinating is that the blocks came from an area over 5 km away.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-08-w.mp3",
+          "exAudio": "alist/grd-31-u01-08-e.mp3"
         },
         {
           "en": "border",
@@ -85,7 +101,9 @@
           "pos": "명사",
           "ko": "국경",
           "ex": "Friday, July 17 Today, we’re in Puno, a small town near the Bolivian border.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-09-w.mp3",
+          "exAudio": "alist/grd-31-u01-09-e.mp3"
         },
         {
           "en": "modern",
@@ -93,7 +111,9 @@
           "pos": "형용사",
           "ko": "현대의, 근대의",
           "ex": "Some of the straw houses are simple, but others are quite modern: they even have satellite TV and Wi-Fi!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-10-w.mp3",
+          "exAudio": "alist/grd-31-u01-10-e.mp3"
         },
         {
           "en": "stop",
@@ -101,7 +121,9 @@
           "pos": "명사",
           "ko": "머무르기, 정거장",
           "ex": "Our first stop is the capital, Lima.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-11-w.mp3",
+          "exAudio": "alist/grd-31-u01-11-e.mp3"
         },
         {
           "en": "capital",
@@ -109,7 +131,9 @@
           "pos": "명사",
           "ko": "수도",
           "ex": "Our first stop is the capital, Lima.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-12-w.mp3",
+          "exAudio": "alist/grd-31-u01-12-e.mp3"
         },
         {
           "en": "dish",
@@ -117,7 +141,9 @@
           "pos": "명사",
           "ko": "요리",
           "ex": "We’re also eating some Peruvian dishes, including ceviche, which is raw fish in lime juice.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-13-w.mp3",
+          "exAudio": "alist/grd-31-u01-13-e.mp3"
         },
         {
           "en": "straw",
@@ -125,7 +151,9 @@
           "pos": "명사",
           "ko": "짚, 밀짚",
           "ex": "People live in straw houses on these floating islands.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u01-14-w.mp3",
+          "exAudio": "alist/grd-31-u01-14-e.mp3"
         }
       ]
     },
@@ -140,7 +168,9 @@
           "pos": "형용사",
           "ko": "거대한",
           "ex": "A massive rock fell onto the road.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-01-w.mp3",
+          "exAudio": "alist/grd-31-u02-01-e.mp3"
         },
         {
           "en": "gorge",
@@ -148,7 +178,9 @@
           "pos": "명사",
           "ko": "협곡",
           "ex": "Scientists think the Colorado River, which still runs through the canyon, has created the gorge slowly over the past six million years.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-02-w.mp3",
+          "exAudio": "alist/grd-31-u02-02-e.mp3"
         },
         {
           "en": "suggest",
@@ -156,7 +188,9 @@
           "pos": "동사",
           "ko": "시사하다, 암시하다",
           "ex": "However, new research suggests that this started happening as far back as 70 million years ago.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-03-w.mp3",
+          "exAudio": "alist/grd-31-u02-03-e.mp3"
         },
         {
           "en": "point",
@@ -164,7 +198,9 @@
           "pos": "명사",
           "ko": "지점, 장소",
           "ex": "Today, the canyon is 446 km long, up to 29 km wide, and nearly 1.6 km deep at certain points.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-04-w.mp3",
+          "exAudio": "alist/grd-31-u02-04-e.mp3"
         },
         {
           "en": "mule",
@@ -172,7 +208,9 @@
           "pos": "명사",
           "ko": "당나귀",
           "ex": "No roads go in or out of the village, so people travel mainly by mule.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-05-w.mp3",
+          "exAudio": "alist/grd-31-u02-05-e.mp3"
         },
         {
           "en": "rocky",
@@ -180,7 +218,9 @@
           "pos": "형용사",
           "ko": "바위가 많은",
           "ex": "The paths can be rocky, steep, and narrow.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-06-w.mp3",
+          "exAudio": "alist/grd-31-u02-06-e.mp3"
         },
         {
           "en": "steep",
@@ -188,7 +228,9 @@
           "pos": "명사",
           "ko": "가파른, 비탈진",
           "ex": "The paths can be rocky, steep, and narrow.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-07-w.mp3",
+          "exAudio": "alist/grd-31-u02-07-e.mp3"
         },
         {
           "en": "rafting",
@@ -196,7 +238,9 @@
           "pos": "명사",
           "ko": "래프팅",
           "ex": "Lots of visitors go rafting on the Colorado River.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-08-w.mp3",
+          "exAudio": "alist/grd-31-u02-08-e.mp3"
         },
         {
           "en": "shade",
@@ -204,7 +248,9 @@
           "pos": "명사",
           "ko": "그늘",
           "ex": "It can get as hot as 47°C in the summer, and there’s little shade.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-09-w.mp3",
+          "exAudio": "alist/grd-31-u02-09-e.mp3"
         },
         {
           "en": "prepared",
@@ -212,7 +258,9 @@
           "pos": "형용사",
           "ko": "준비가 된",
           "ex": "It’s easier to stay safe if you’re prepared.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-10-w.mp3",
+          "exAudio": "alist/grd-31-u02-10-e.mp3"
         },
         {
           "en": "locate",
@@ -220,7 +268,9 @@
           "pos": "동사",
           "ko": "~에 위치하다",
           "ex": "The hotel is located near the beach.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-11-w.mp3",
+          "exAudio": "alist/grd-31-u02-11-e.mp3"
         },
         {
           "en": "wonder",
@@ -228,7 +278,9 @@
           "pos": "명사",
           "ko": "경이로운 것, 불가사의",
           "ex": "People have always wondered if life exists beyond Earth.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-12-w.mp3",
+          "exAudio": "alist/grd-31-u02-12-e.mp3"
         },
         {
           "en": "tourist",
@@ -236,7 +288,9 @@
           "pos": "명사",
           "ko": "관광객",
           "ex": "In fact, the Grand Canyon received over six million tourists in 2016, the most it’s ever seen.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-13-w.mp3",
+          "exAudio": "alist/grd-31-u02-13-e.mp3"
         },
         {
           "en": "prefer",
@@ -244,7 +298,9 @@
           "pos": "동사",
           "ko": "~을 더 좋아하다, 선호하다",
           "ex": "Some visitors love to hike through it, while others prefer to explore the canyon on a mule.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u02-14-w.mp3",
+          "exAudio": "alist/grd-31-u02-14-e.mp3"
         }
       ]
     },
@@ -259,7 +315,9 @@
           "pos": "명사",
           "ko": "철로, 철도",
           "ex": "There’s a special train which uses a railway called the “Toy Train” because it’s so small.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-01-w.mp3",
+          "exAudio": "alist/grd-31-u03-01-e.mp3"
         },
         {
           "en": "journey",
@@ -267,7 +325,9 @@
           "pos": "명사",
           "ko": "여행, 여정",
           "ex": "The 88 km journey can take up to 10 hours, but the views are really impressive!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-02-w.mp3",
+          "exAudio": "alist/grd-31-u03-02-e.mp3"
         },
         {
           "en": "route",
@@ -275,7 +335,9 @@
           "pos": "명사",
           "ko": "길, 경로",
           "ex": "The journey to the town of Darjeeling is very slow because the route through the mountains is steep and narrow.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-03-w.mp3",
+          "exAudio": "alist/grd-31-u03-03-e.mp3"
         },
         {
           "en": "view",
@@ -283,7 +345,9 @@
           "pos": "명사",
           "ko": "경관, 전망",
           "ex": "The 88 km journey can take up to 10 hours, but the views are really impressive!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-04-w.mp3",
+          "exAudio": "alist/grd-31-u03-04-e.mp3"
         },
         {
           "en": "impressive",
@@ -291,7 +355,9 @@
           "pos": "형용사",
           "ko": "인상적인, 장엄한",
           "ex": "The 88 km journey can take up to 10 hours, but the views are really impressive!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-05-w.mp3",
+          "exAudio": "alist/grd-31-u03-05-e.mp3"
         },
         {
           "en": "expect",
@@ -299,7 +365,9 @@
           "pos": "동사",
           "ko": "예상하다, 기대하다",
           "ex": "Tina, 16, New Zealand Norway is the place where you expect to find fjords, but we have our own “Fiordland” in New Zealand!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-06-w.mp3",
+          "exAudio": "alist/grd-31-u03-06-e.mp3"
         },
         {
           "en": "trilogy",
@@ -307,7 +375,9 @@
           "pos": "명사",
           "ko": "(책·영화 등의) 3부작",
           "ex": "Parts of the Lord of the Rings film trilogy were filmed in Fiordland, so now it’s popular with tourists who love these films.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-07-w.mp3",
+          "exAudio": "alist/grd-31-u03-07-e.mp3"
         },
         {
           "en": "film",
@@ -315,7 +385,9 @@
           "pos": "동사",
           "ko": "촬영하다, 찍다",
           "ex": "Parts of the Lord of the Rings film trilogy were filmed in Fiordland, so now it’s popular with tourists who love these films.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-08-w.mp3",
+          "exAudio": "alist/grd-31-u03-08-e.mp3"
         },
         {
           "en": "ancient",
@@ -323,7 +395,9 @@
           "pos": "형용사",
           "ko": "고대의, 아주 오래된",
           "ex": "Petros, 13, Greece is famous for its ancient monuments and sandy beaches, but did you know about its mountains, gorges, and rivers?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-09-w.mp3",
+          "exAudio": "alist/grd-31-u03-09-e.mp3"
         },
         {
           "en": "sandy",
@@ -331,7 +405,9 @@
           "pos": "형용사",
           "ko": "모래로 뒤덮인",
           "ex": "Petros, 13, Greece is famous for its ancient monuments and sandy beaches, but did you know about its mountains, gorges, and rivers?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-10-w.mp3",
+          "exAudio": "alist/grd-31-u03-10-e.mp3"
         },
         {
           "en": "narrow",
@@ -339,7 +415,9 @@
           "pos": "형용사",
           "ko": "좁은",
           "ex": "Some of the fjords, which are narrow, deep lakes between high mountains, are over 200 m deep!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-11-w.mp3",
+          "exAudio": "alist/grd-31-u03-11-e.mp3"
         },
         {
           "en": "popular",
@@ -347,7 +425,9 @@
           "pos": "형용사",
           "ko": "인기 있는",
           "ex": "Parts of the Lord of the Rings film trilogy were filmed in Fiordland, so now it’s popular with tourists who love these films.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-12-w.mp3",
+          "exAudio": "alist/grd-31-u03-12-e.mp3"
         },
         {
           "en": "area",
@@ -355,7 +435,9 @@
           "pos": "명사",
           "ko": "지역",
           "ex": "Zagori, in Epirus, is a fantastic mountain area in the north of Greece.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-13-w.mp3",
+          "exAudio": "alist/grd-31-u03-13-e.mp3"
         },
         {
           "en": "top",
@@ -363,7 +445,9 @@
           "pos": "명사",
           "ko": "정상, 꼭대기",
           "ex": "There are other paths which you can take to walk to the tops of the mountains.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u03-14-w.mp3",
+          "exAudio": "alist/grd-31-u03-14-e.mp3"
         }
       ]
     },
@@ -378,7 +462,9 @@
           "pos": "동사",
           "ko": "만들어내다, 창조하다",
           "ex": "They then use that light to create electricity.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-01-w.mp3",
+          "exAudio": "alist/grd-31-u04-01-e.mp3"
         },
         {
           "en": "absorb",
@@ -386,7 +472,9 @@
           "pos": "동사",
           "ko": "흡수하다",
           "ex": "These panels absorb light from the sun’s rays.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-02-w.mp3",
+          "exAudio": "alist/grd-31-u04-02-e.mp3"
         },
         {
           "en": "ray",
@@ -394,7 +482,9 @@
           "pos": "명사",
           "ko": "광선",
           "ex": "These panels absorb light from the sun’s rays.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-03-w.mp3",
+          "exAudio": "alist/grd-31-u04-03-e.mp3"
         },
         {
           "en": "electricity",
@@ -402,7 +492,9 @@
           "pos": "명사",
           "ko": "전기, 전력",
           "ex": "They then use that light to create electricity.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-04-w.mp3",
+          "exAudio": "alist/grd-31-u04-04-e.mp3"
         },
         {
           "en": "power",
@@ -410,7 +502,9 @@
           "pos": "동사",
           "ko": "동력을 공급하다",
           "ex": "In its first year, this short path was creating enough energy to power one house for a whole year!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-05-w.mp3",
+          "exAudio": "alist/grd-31-u04-05-e.mp3"
         },
         {
           "en": "smooth",
@@ -418,7 +512,9 @@
           "pos": "형용사",
           "ko": "매끈한, 매끄러운",
           "ex": "They must also make sure the path isn’t too smooth because that could get slippery.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-06-w.mp3",
+          "exAudio": "alist/grd-31-u04-06-e.mp3"
         },
         {
           "en": "slippery",
@@ -426,7 +522,9 @@
           "pos": "형용사",
           "ko": "미끄러운",
           "ex": "They must also make sure the path isn’t too smooth because that could get slippery.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-07-w.mp3",
+          "exAudio": "alist/grd-31-u04-07-e.mp3"
         },
         {
           "en": "cyclist",
@@ -434,7 +532,9 @@
           "pos": "명사",
           "ko": "자전거 타는 사람, 사이클리스트",
           "ex": "It could cause cyclists to fall.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-08-w.mp3",
+          "exAudio": "alist/grd-31-u04-08-e.mp3"
         },
         {
           "en": "combine",
@@ -442,7 +542,9 @@
           "pos": "동사",
           "ko": "결합하다",
           "ex": "From above, these lights combine to look like the famous painting The Starry Night by Dutch artist Vincent van Gogh.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-09-w.mp3",
+          "exAudio": "alist/grd-31-u04-09-e.mp3"
         },
         {
           "en": "attract",
@@ -450,7 +552,9 @@
           "pos": "동사",
           "ko": "끌어들이다, 끌어 모으다",
           "ex": "It’s a beautiful and creative way of using the power of the sun, and the path now attracts many visitors.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-10-w.mp3",
+          "exAudio": "alist/grd-31-u04-10-e.mp3"
         },
         {
           "en": "decide",
@@ -458,7 +562,9 @@
           "pos": "동사",
           "ko": "결정하다, 결심하다",
           "ex": "In fact, in the Netherlands, one company decided to build a bike path that can create energy using the sun.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-11-w.mp3",
+          "exAudio": "alist/grd-31-u04-11-e.mp3"
         },
         {
           "en": "solar",
@@ -466,7 +572,9 @@
           "pos": "형용사",
           "ko": "태양의, 태양열을 이용한",
           "ex": "In the town of Krommenie, there’s a 70 m bike path with solar panels built into it.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-12-w.mp3",
+          "exAudio": "alist/grd-31-u04-12-e.mp3"
         },
         {
           "en": "tiny",
@@ -474,7 +582,9 @@
           "pos": "형용사",
           "ko": "아주 작은",
           "ex": "The path, which opened in 2014, is made up of thousands of tiny lights.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-13-w.mp3",
+          "exAudio": "alist/grd-31-u04-13-e.mp3"
         },
         {
           "en": "glow",
@@ -482,7 +592,9 @@
           "pos": "동사",
           "ko": "빛나다, 빛을 내다",
           "ex": "The lights absorb the sun during the day and glow at night.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u04-14-w.mp3",
+          "exAudio": "alist/grd-31-u04-14-e.mp3"
         }
       ]
     },
@@ -497,7 +609,9 @@
           "pos": "동사",
           "ko": "존재하다",
           "ex": "People have always wondered if life exists beyond Earth.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-01-w.mp3",
+          "exAudio": "alist/grd-31-u05-01-e.mp3"
         },
         {
           "en": "discover",
@@ -505,7 +619,9 @@
           "pos": "동사",
           "ko": "발견하다",
           "ex": "Today, scientists are hoping to discover some life forms in outer space.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-02-w.mp3",
+          "exAudio": "alist/grd-31-u05-02-e.mp3"
         },
         {
           "en": "outer space",
@@ -513,7 +629,9 @@
           "pos": "명사",
           "ko": "우주 공간",
           "ex": "Today, scientists are hoping to discover some life forms in outer space.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-03-w.mp3",
+          "exAudio": "alist/grd-31-u05-03-e.mp3"
         },
         {
           "en": "microscopic",
@@ -521,7 +639,9 @@
           "pos": "형용사",
           "ko": "미세한, 극미의",
           "ex": "They are looking for microscopic life forms that might be found in water, not creatures from science fiction films.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-04-w.mp3",
+          "exAudio": "alist/grd-31-u05-04-e.mp3"
         },
         {
           "en": "surface",
@@ -529,7 +649,9 @@
           "pos": "명사",
           "ko": "표면, 지면",
           "ex": "Both moons have icy surfaces with water underneath.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-05-w.mp3",
+          "exAudio": "alist/grd-31-u05-05-e.mp3"
         },
         {
           "en": "billion",
@@ -537,7 +659,9 @@
           "pos": "명사",
           "ko": "10억",
           "ex": "Europa is billions of years older than Enceladus.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-06-w.mp3",
+          "exAudio": "alist/grd-31-u05-06-e.mp3"
         },
         {
           "en": "investigate",
@@ -545,7 +669,9 @@
           "pos": "동사",
           "ko": "조사하다, 연구하다",
           "ex": "Today, researchers continue to investigate whether the planet has ever been able to support life.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-07-w.mp3",
+          "exAudio": "alist/grd-31-u05-07-e.mp3"
         },
         {
           "en": "support",
@@ -553,7 +679,9 @@
           "pos": "동사",
           "ko": "(필요한 것을 제공하여) 존재하게 하다",
           "ex": "Today, researchers continue to investigate whether the planet has ever been able to support life.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-08-w.mp3",
+          "exAudio": "alist/grd-31-u05-08-e.mp3"
         },
         {
           "en": "possible",
@@ -561,7 +689,9 @@
           "pos": "형용사",
           "ko": "가능한, 있을 수 있는",
           "ex": "Two moons are also showing signs that life in space could be possible.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-09-w.mp3",
+          "exAudio": "alist/grd-31-u05-09-e.mp3"
         },
         {
           "en": "orbit",
@@ -569,7 +699,9 @@
           "pos": "동사",
           "ko": "궤도를 돌다",
           "ex": "There’s a planet orbiting Proxima Centauri, the next closest star to Earth after the Sun.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-10-w.mp3",
+          "exAudio": "alist/grd-31-u05-10-e.mp3"
         },
         {
           "en": "creature",
@@ -577,7 +709,9 @@
           "pos": "명사",
           "ko": "생물",
           "ex": "They are looking for microscopic life forms that might be found in water, not creatures from science fiction films.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-11-w.mp3",
+          "exAudio": "alist/grd-31-u05-11-e.mp3"
         },
         {
           "en": "underneath",
@@ -585,7 +719,9 @@
           "pos": "전치사",
           "ko": "~의 밑에, 아래에",
           "ex": "Both moons have icy surfaces with water underneath.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-12-w.mp3",
+          "exAudio": "alist/grd-31-u05-12-e.mp3"
         },
         {
           "en": "possibility",
@@ -593,7 +729,9 @@
           "pos": "명사",
           "ko": "가능성",
           "ex": "Scientists have also started studying the possibility of life on a planet outside our solar system.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-13-w.mp3",
+          "exAudio": "alist/grd-31-u05-13-e.mp3"
         },
         {
           "en": "universe",
@@ -601,7 +739,9 @@
           "pos": "명사",
           "ko": "은하계, 우주",
           "ex": "Scientists want to know if we are alone in the universe.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u05-14-w.mp3",
+          "exAudio": "alist/grd-31-u05-14-e.mp3"
         }
       ]
     },
@@ -616,7 +756,9 @@
           "pos": "명사",
           "ko": "도구, 장치",
           "ex": "These gadgets have since changed how we do almost everything! *BCE: Before the Common Era.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-01-w.mp3",
+          "exAudio": "alist/grd-31-u06-01-e.mp3"
         },
         {
           "en": "define",
@@ -624,7 +766,9 @@
           "pos": "동사",
           "ko": "정의하다",
           "ex": "Technology is defined as the use of science to make new things and solve problems.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-02-w.mp3",
+          "exAudio": "alist/grd-31-u06-02-e.mp3"
         },
         {
           "en": "ancestor",
@@ -632,7 +776,9 @@
           "pos": "명사",
           "ko": "조상, 선조",
           "ex": "Around 2.6 million years ago Our ancestors began using simple stone tools as hammers and knives.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-03-w.mp3",
+          "exAudio": "alist/grd-31-u06-03-e.mp3"
         },
         {
           "en": "needle",
@@ -640,7 +786,9 @@
           "pos": "명사",
           "ko": "바늘",
           "ex": "Around 25,000 years ago The sewing needle was invented.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-04-w.mp3",
+          "exAudio": "alist/grd-31-u06-04-e.mp3"
         },
         {
           "en": "potter",
@@ -648,7 +796,9 @@
           "pos": "명사",
           "ko": "도예가, 도공",
           "ex": "This technology was originally developed for potters.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-05-w.mp3",
+          "exAudio": "alist/grd-31-u06-05-e.mp3"
         },
         {
           "en": "transport",
@@ -656,7 +806,9 @@
           "pos": "명사",
           "ko": "이동 방법, 운송 수단",
           "ex": "It took 300 years for the wheel to be used for transport.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-06-w.mp3",
+          "exAudio": "alist/grd-31-u06-06-e.mp3"
         },
         {
           "en": "printing press",
@@ -664,7 +816,9 @@
           "pos": "명사",
           "ko": "인쇄기",
           "ex": "Around 600 years ago In 1439, Johannes Gutenberg demonstrated the printing press.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-07-w.mp3",
+          "exAudio": "alist/grd-31-u06-07-e.mp3"
         },
         {
           "en": "automobile",
@@ -672,7 +826,9 @@
           "pos": "명사",
           "ko": "자동차",
           "ex": "Karl Friedrich Benz created the first automobile powered by gasoline.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-08-w.mp3",
+          "exAudio": "alist/grd-31-u06-08-e.mp3"
         },
         {
           "en": "televise",
@@ -680,7 +836,9 @@
           "pos": "동사",
           "ko": "방송하다, 방영하다",
           "ex": "Around 100 years ago On March 25, 1925, John Logie Baird showed the first televised images in motion at a London department store.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-09-w.mp3",
+          "exAudio": "alist/grd-31-u06-09-e.mp3"
         },
         {
           "en": "common",
@@ -688,7 +846,9 @@
           "pos": "형용사",
           "ko": "흔한, 흔히 있는",
           "ex": "These gadgets have since changed how we do almost everything! *BCE: Before the Common Era.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-10-w.mp3",
+          "exAudio": "alist/grd-31-u06-10-e.mp3"
         },
         {
           "en": "tool",
@@ -696,7 +856,9 @@
           "pos": "명사",
           "ko": "도구",
           "ex": "Around 2.6 million years ago Our ancestors began using simple stone tools as hammers and knives.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-11-w.mp3",
+          "exAudio": "alist/grd-31-u06-11-e.mp3"
         },
         {
           "en": "wheel",
@@ -704,7 +866,9 @@
           "pos": "명사",
           "ko": "바퀴",
           "ex": "It took 300 years for the wheel to be used for transport.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-12-w.mp3",
+          "exAudio": "alist/grd-31-u06-12-e.mp3"
         },
         {
           "en": "demonstrate",
@@ -712,7 +876,9 @@
           "pos": "동사",
           "ko": "보여주다",
           "ex": "Around 600 years ago In 1439, Johannes Gutenberg demonstrated the printing press.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-13-w.mp3",
+          "exAudio": "alist/grd-31-u06-13-e.mp3"
         },
         {
           "en": "take place",
@@ -720,7 +886,9 @@
           "pos": "동사",
           "ko": "발생하다, 일어나다",
           "ex": "Since the 1970s The first mobile telephone call took place in 1973, and mobile phones became more common by the mid-1980s.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u06-14-w.mp3",
+          "exAudio": "alist/grd-31-u06-14-e.mp3"
         }
       ]
     },
@@ -735,7 +903,9 @@
           "pos": "동사",
           "ko": "불에 타다",
           "ex": "More and more wildfires have been burning recently.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-01-w.mp3",
+          "exAudio": "alist/grd-31-u07-01-e.mp3"
         },
         {
           "en": "occur",
@@ -743,7 +913,9 @@
           "pos": "동사",
           "ko": "발생하다, 일어나다",
           "ex": "Wildfires occur most often in the western US, but they can happen anywhere.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-02-w.mp3",
+          "exAudio": "alist/grd-31-u07-02-e.mp3"
         },
         {
           "en": "cause",
@@ -751,7 +923,9 @@
           "pos": "명사",
           "ko": "원인",
           "ex": "Wildfires are dangerous and can cause a lot of damage.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-03-w.mp3",
+          "exAudio": "alist/grd-31-u07-03-e.mp3"
         },
         {
           "en": "prevent",
@@ -759,7 +933,9 @@
           "pos": "동사",
           "ko": "방지하다, 예방하다",
           "ex": "So, what should you do to prevent a wildfire?",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-04-w.mp3",
+          "exAudio": "alist/grd-31-u07-04-e.mp3"
         },
         {
           "en": "public",
@@ -767,7 +943,9 @@
           "pos": "형용사",
           "ko": "공공의",
           "ex": "Follow fire safety rules in parks and public areas, especially when camping.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-05-w.mp3",
+          "exAudio": "alist/grd-31-u07-05-e.mp3"
         },
         {
           "en": "put out",
@@ -775,7 +953,9 @@
           "pos": "동사",
           "ko": "(불을) 끄다",
           "ex": "Firefighters put out the fire in ten minutes.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-06-w.mp3",
+          "exAudio": "alist/grd-31-u07-06-e.mp3"
         },
         {
           "en": "alert",
@@ -783,7 +963,9 @@
           "pos": "명사",
           "ko": "경계경보",
           "ex": "If one starts in your area, check TV, radio, and smartphone emergency alerts to learn what to do.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-07-w.mp3",
+          "exAudio": "alist/grd-31-u07-07-e.mp3"
         },
         {
           "en": "harmful",
@@ -791,7 +973,9 @@
           "pos": "형용사",
           "ko": "해로운, 유해한",
           "ex": "Fire kills sick plants and harmful insects that have been living in the forest’s ecosystem.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-08-w.mp3",
+          "exAudio": "alist/grd-31-u07-08-e.mp3"
         },
         {
           "en": "habitat",
@@ -799,7 +983,9 @@
           "pos": "명사",
           "ko": "서식지",
           "ex": "Certain animals do better in the burned-out habitat that fires create.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-09-w.mp3",
+          "exAudio": "alist/grd-31-u07-09-e.mp3"
         },
         {
           "en": "destruction",
@@ -807,7 +993,9 @@
           "pos": "명사",
           "ko": "파괴",
           "ex": "So, we can’t simply view them as destruction: we can also think of them as nature making room for new beginnings.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-10-w.mp3",
+          "exAudio": "alist/grd-31-u07-10-e.mp3"
         },
         {
           "en": "wildfire",
@@ -815,7 +1003,9 @@
           "pos": "명사",
           "ko": "들불, 산불",
           "ex": "Take wildfires, for example.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-11-w.mp3",
+          "exAudio": "alist/grd-31-u07-11-e.mp3"
         },
         {
           "en": "lightning",
@@ -823,7 +1013,9 @@
           "pos": "명사",
           "ko": "번개",
           "ex": "Natural causes like lightning and hot sunlight have caused wildfires, but four out of five wildfires are started by humans.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-12-w.mp3",
+          "exAudio": "alist/grd-31-u07-12-e.mp3"
         },
         {
           "en": "instruction",
@@ -831,7 +1023,9 @@
           "pos": "명사",
           "ko": "지시, 설명",
           "ex": "Always follow their instructions.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-13-w.mp3",
+          "exAudio": "alist/grd-31-u07-13-e.mp3"
         },
         {
           "en": "seedling",
@@ -839,7 +1033,9 @@
           "pos": "명사",
           "ko": "묘목",
           "ex": "Light can reach seedlings.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u07-14-w.mp3",
+          "exAudio": "alist/grd-31-u07-14-e.mp3"
         }
       ]
     },
@@ -854,7 +1050,9 @@
           "pos": "형용사",
           "ko": "특이한, 흔치 않은",
           "ex": "Here are three unusual creatures found in nature.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-01-w.mp3",
+          "exAudio": "alist/grd-31-u08-01-e.mp3"
         },
         {
           "en": "nurse",
@@ -862,7 +1060,9 @@
           "pos": "동사",
           "ko": "젖을 먹이다, 돌보다",
           "ex": "The platypus is a mammal—mothers nurse their babies for about four months.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-02-w.mp3",
+          "exAudio": "alist/grd-31-u08-02-e.mp3"
         },
         {
           "en": "scale",
@@ -870,7 +1070,9 @@
           "pos": "명사",
           "ko": "비늘",
           "ex": "It has horns on its head and back, and a body covered in scales.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-03-w.mp3",
+          "exAudio": "alist/grd-31-u08-03-e.mp3"
         },
         {
           "en": "reptile",
@@ -878,7 +1080,9 @@
           "pos": "명사",
           "ko": "파충류",
           "ex": "What makes the short-horned lizard different from other reptiles is how it defends itself.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-04-w.mp3",
+          "exAudio": "alist/grd-31-u08-04-e.mp3"
         },
         {
           "en": "defend",
@@ -886,7 +1090,9 @@
           "pos": "동사",
           "ko": "방어하다",
           "ex": "What makes the short-horned lizard different from other reptiles is how it defends itself.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-05-w.mp3",
+          "exAudio": "alist/grd-31-u08-05-e.mp3"
         },
         {
           "en": "predator",
@@ -894,7 +1100,9 @@
           "pos": "명사",
           "ko": "포식자",
           "ex": "If that doesn’t work, it shoots blood from its eyes to trick predators.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-06-w.mp3",
+          "exAudio": "alist/grd-31-u08-06-e.mp3"
         },
         {
           "en": "appearance",
@@ -902,7 +1110,9 @@
           "pos": "명사",
           "ko": "겉모습, 외모",
           "ex": "King Vulture Don’t judge this bird by its colorful appearance.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-07-w.mp3",
+          "exAudio": "alist/grd-31-u08-07-e.mp3"
         },
         {
           "en": "disgusting",
@@ -910,7 +1120,9 @@
           "pos": "형용사",
           "ko": "혐오스러운",
           "ex": "Although it looks bright and cheerful, the king vulture has a pretty disgusting job: it eats dead animals.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-08-w.mp3",
+          "exAudio": "alist/grd-31-u08-08-e.mp3"
         },
         {
           "en": "disease",
@@ -918,7 +1130,9 @@
           "pos": "명사",
           "ko": "질병, 병",
           "ex": "This helps prevent the spread of disease.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-09-w.mp3",
+          "exAudio": "alist/grd-31-u08-09-e.mp3"
         },
         {
           "en": "lack",
@@ -926,7 +1140,9 @@
           "pos": "명사",
           "ko": "부족, 결여",
           "ex": "The vulture’s brightly colored head is bald, and this lack of feathers helps it stay clean while it eats.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-10-w.mp3",
+          "exAudio": "alist/grd-31-u08-10-e.mp3"
         },
         {
           "en": "species",
@@ -934,7 +1150,9 @@
           "pos": "명사",
           "ko": "종",
           "ex": "This island is home to many rare species.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-11-w.mp3",
+          "exAudio": "alist/grd-31-u08-11-e.mp3"
         },
         {
           "en": "webbed",
@@ -942,7 +1160,9 @@
           "pos": "형용사",
           "ko": "물갈퀴가 달린",
           "ex": "Its webbed feet change when it’s on land to help it run.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-12-w.mp3",
+          "exAudio": "alist/grd-31-u08-12-e.mp3"
         },
         {
           "en": "mammal",
@@ -950,7 +1170,9 @@
           "pos": "명사",
           "ko": "포유동물",
           "ex": "What’s unusual about this mammal is that it lays eggs!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-13-w.mp3",
+          "exAudio": "alist/grd-31-u08-13-e.mp3"
         },
         {
           "en": "beak",
@@ -958,7 +1180,9 @@
           "pos": "명사",
           "ko": "(새의) 부리",
           "ex": "Plus, it has a very strong beak and claws, which are also useful at mealtimes.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u08-14-w.mp3",
+          "exAudio": "alist/grd-31-u08-14-e.mp3"
         }
       ]
     },
@@ -973,7 +1197,9 @@
           "pos": "명사",
           "ko": "해안",
           "ex": "This morning, we got on a bus to the southern coast to see some of Iceland’s natural beauty.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-01-w.mp3",
+          "exAudio": "alist/grd-31-u09-01-e.mp3"
         },
         {
           "en": "clear",
@@ -981,7 +1207,9 @@
           "pos": "형용사",
           "ko": "투명한, 맑은",
           "ex": "They call it the “Crystal Cave” because the ice is as clear as crystal.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-02-w.mp3",
+          "exAudio": "alist/grd-31-u09-02-e.mp3"
         },
         {
           "en": "comfortable",
@@ -989,7 +1217,9 @@
           "pos": "형용사",
           "ko": "편한, 편안한",
           "ex": "We had to wear special boots—the least comfortable boots I’ve ever worn—but it was worth it.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-03-w.mp3",
+          "exAudio": "alist/grd-31-u09-03-e.mp3"
         },
         {
           "en": "worth",
@@ -997,7 +1227,9 @@
           "pos": "형용사",
           "ko": "~의 가치가 있는",
           "ex": "We had to wear special boots—the least comfortable boots I’ve ever worn—but it was worth it.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-04-w.mp3",
+          "exAudio": "alist/grd-31-u09-04-e.mp3"
         },
         {
           "en": "lagoon",
@@ -1005,7 +1237,9 @@
           "pos": "명사",
           "ko": "석호",
           "ex": "January 3 Today we explored the Jökulsárlón Glacier Lagoon.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-05-w.mp3",
+          "exAudio": "alist/grd-31-u09-05-e.mp3"
         },
         {
           "en": "melt",
@@ -1013,7 +1247,9 @@
           "pos": "동사",
           "ko": "녹다, 녹이다",
           "ex": "It’s a large lake made from melted glaciers, and the coldest lake I’ve ever visited!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-06-w.mp3",
+          "exAudio": "alist/grd-31-u09-06-e.mp3"
         },
         {
           "en": "glacier",
@@ -1021,7 +1257,9 @@
           "pos": "명사",
           "ko": "빙하",
           "ex": "January 3 Today we explored the Jökulsárlón Glacier Lagoon.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-07-w.mp3",
+          "exAudio": "alist/grd-31-u09-07-e.mp3"
         },
         {
           "en": "atmosphere",
@@ -1029,7 +1267,9 @@
           "pos": "명사",
           "ko": "대기",
           "ex": "They occur when the Sun meets certain gases in Earth’s atmosphere.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-08-w.mp3",
+          "exAudio": "alist/grd-31-u09-08-e.mp3"
         },
         {
           "en": "appear",
@@ -1037,7 +1277,9 @@
           "pos": "동사",
           "ko": "나타나다, 발생하다",
           "ex": "It’s hard to know when they’ll appear.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-09-w.mp3",
+          "exAudio": "alist/grd-31-u09-09-e.mp3"
         },
         {
           "en": "incredible",
@@ -1045,7 +1287,9 @@
           "pos": "형용사",
           "ko": "굉장한, 놀라운",
           "ex": "It was incredible—a light show put on by nature.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-10-w.mp3",
+          "exAudio": "alist/grd-31-u09-10-e.mp3"
         },
         {
           "en": "sight",
@@ -1053,7 +1297,9 @@
           "pos": "명사",
           "ko": "명소, 관광지",
           "ex": "Even if we don’t see them, we’ve already seen some of the most amazing sights on the journey.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-11-w.mp3",
+          "exAudio": "alist/grd-31-u09-11-e.mp3"
         },
         {
           "en": "guide",
@@ -1061,7 +1307,9 @@
           "pos": "명사",
           "ko": "안내인, 가이드",
           "ex": "Exploring ice caves can be dangerous, so we went with a guide.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-12-w.mp3",
+          "exAudio": "alist/grd-31-u09-12-e.mp3"
         },
         {
           "en": "waterfall",
@@ -1069,7 +1317,9 @@
           "pos": "명사",
           "ko": "폭포",
           "ex": "We also saw waterfalls and a black sand beach.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-13-w.mp3",
+          "exAudio": "alist/grd-31-u09-13-e.mp3"
         },
         {
           "en": "shine",
@@ -1077,7 +1327,9 @@
           "pos": "동사",
           "ko": "빛나다, 반짝이다",
           "ex": "The guide said it was called “Diamond Beach” because the black sand shines like diamonds.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u09-14-w.mp3",
+          "exAudio": "alist/grd-31-u09-14-e.mp3"
         }
       ]
     },
@@ -1092,7 +1344,9 @@
           "pos": "동사",
           "ko": "실종되다, 사라지다",
           "ex": "They thought planes and boats passing through here were likely to disappear.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-01-w.mp3",
+          "exAudio": "alist/grd-31-u10-01-e.mp3"
         },
         {
           "en": "mystery",
@@ -1100,7 +1354,9 @@
           "pos": "명사",
           "ko": "수수께끼, 미스터리",
           "ex": "The name stuck, and so did the mystery.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-02-w.mp3",
+          "exAudio": "alist/grd-31-u10-02-e.mp3"
         },
         {
           "en": "theory",
@@ -1108,7 +1364,9 @@
           "pos": "명사",
           "ko": "이론, 추측",
           "ex": "After they disappeared into the Bermuda Triangle, theories had begun to spread that the area was a danger zone.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-03-w.mp3",
+          "exAudio": "alist/grd-31-u10-03-e.mp3"
         },
         {
           "en": "zone",
@@ -1116,7 +1374,9 @@
           "pos": "명사",
           "ko": "지역, 구역",
           "ex": "After they disappeared into the Bermuda Triangle, theories had begun to spread that the area was a danger zone.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-04-w.mp3",
+          "exAudio": "alist/grd-31-u10-04-e.mp3"
         },
         {
           "en": "responsible",
@@ -1124,7 +1384,9 @@
           "pos": "형용사",
           "ko": "~의 원인이 되는",
           "ex": "Some people even believed that a giant octopus was responsible!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-05-w.mp3",
+          "exAudio": "alist/grd-31-u10-05-e.mp3"
         },
         {
           "en": "shipwreck",
@@ -1132,7 +1394,9 @@
           "pos": "명사",
           "ko": "난파, 조난 사고",
           "ex": "Divers explored the shipwreck in deep water.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-06-w.mp3",
+          "exAudio": "alist/grd-31-u10-06-e.mp3"
         },
         {
           "en": "crash",
@@ -1140,7 +1404,9 @@
           "pos": "명사",
           "ko": "(자동차 충돌·항공기 추락) 사고",
           "ex": "Some think Fred and Amelia got lost, ran out of fuel, and crashed into the sea.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-07-w.mp3",
+          "exAudio": "alist/grd-31-u10-07-e.mp3"
         },
         {
           "en": "traffic",
@@ -1148,7 +1414,9 @@
           "pos": "명사",
           "ko": "교통량",
           "ex": "It just seems to happen more in the Bermuda Triangle because there’s more traffic.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-08-w.mp3",
+          "exAudio": "alist/grd-31-u10-08-e.mp3"
         },
         {
           "en": "remains",
@@ -1156,7 +1424,9 @@
           "pos": "명사",
           "ko": "잔여물, 잔해",
           "ex": "So, remains are hard to find, which makes the disappearances seem even more mysterious.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-09-w.mp3",
+          "exAudio": "alist/grd-31-u10-09-e.mp3"
         },
         {
           "en": "evidence",
@@ -1164,7 +1434,9 @@
           "pos": "명사",
           "ko": "증거",
           "ex": "There is no evidence that the old house is dangerous.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-10-w.mp3",
+          "exAudio": "alist/grd-31-u10-10-e.mp3"
         },
         {
           "en": "navy",
@@ -1172,7 +1444,9 @@
           "pos": "명사",
           "ko": "해군",
           "ex": "In 1945, five US Navy planes, called “Flight 19,” took off from Florida and never came back.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-11-w.mp3",
+          "exAudio": "alist/grd-31-u10-11-e.mp3"
         },
         {
           "en": "take off",
@@ -1180,7 +1454,9 @@
           "pos": "동사",
           "ko": "이륙하다",
           "ex": "In 1945, five US Navy planes, called “Flight 19,” took off from Florida and never came back.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-12-w.mp3",
+          "exAudio": "alist/grd-31-u10-12-e.mp3"
         },
         {
           "en": "octopus",
@@ -1188,7 +1464,9 @@
           "pos": "명사",
           "ko": "문어",
           "ex": "Some people even believed that a giant octopus was responsible!",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-13-w.mp3",
+          "exAudio": "alist/grd-31-u10-13-e.mp3"
         },
         {
           "en": "tsunami",
@@ -1196,7 +1474,9 @@
           "pos": "명사",
           "ko": "쓰나미, 해일",
           "ex": "A huge tsunami hit the coast after the earthquake.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u10-14-w.mp3",
+          "exAudio": "alist/grd-31-u10-14-e.mp3"
         }
       ]
     },
@@ -1211,7 +1491,9 @@
           "pos": "동사",
           "ko": "착륙하다",
           "ex": "Others think they landed on another island and got stuck there.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-01-w.mp3",
+          "exAudio": "alist/grd-31-u11-01-e.mp3"
         },
         {
           "en": "rusty",
@@ -1219,7 +1501,9 @@
           "pos": "형용사",
           "ko": "녹슨, 녹투성이의",
           "ex": "She said, It was a thing of rusty wire and wood and looked not at all interesting.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-02-w.mp3",
+          "exAudio": "alist/grd-31-u11-02-e.mp3"
         },
         {
           "en": "passenger",
@@ -1227,7 +1511,9 @@
           "pos": "명사",
           "ko": "승객",
           "ex": "About 10 years later, however, she took her first plane ride as a passenger, flying over Los Angeles for 10 minutes.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-03-w.mp3",
+          "exAudio": "alist/grd-31-u11-03-e.mp3"
         },
         {
           "en": "record",
@@ -1235,7 +1521,9 @@
           "pos": "명사",
           "ko": "기록",
           "ex": "In 2014, another pilot named Amelia Earhart (no relation) made a record-breaking flight.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-04-w.mp3",
+          "exAudio": "alist/grd-31-u11-04-e.mp3"
         },
         {
           "en": "navigator",
@@ -1243,7 +1531,9 @@
           "pos": "명사",
           "ko": "조종사, 항해사",
           "ex": "In June 1937, she began her flight from Miami, Florida, with her navigator, Fred Noonan.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-05-w.mp3",
+          "exAudio": "alist/grd-31-u11-05-e.mp3"
         },
         {
           "en": "continue",
@@ -1251,7 +1541,9 @@
           "pos": "동사",
           "ko": "계속하다",
           "ex": "They continued their journey across Africa, Asia, and Australia.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-06-w.mp3",
+          "exAudio": "alist/grd-31-u11-06-e.mp3"
         },
         {
           "en": "head for",
@@ -1259,7 +1551,9 @@
           "pos": "동사",
           "ko": "~으로 향하다",
           "ex": "On July 2, they took off from New Guinea and headed for Howland Island, but the plane never arrived.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-07-w.mp3",
+          "exAudio": "alist/grd-31-u11-07-e.mp3"
         },
         {
           "en": "search",
@@ -1267,7 +1561,9 @@
           "pos": "동사",
           "ko": "찾아보다, 수색하다",
           "ex": "People searched for Earhart and Noonan for weeks but didn’t find them.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-08-w.mp3",
+          "exAudio": "alist/grd-31-u11-08-e.mp3"
         },
         {
           "en": "fuel",
@@ -1275,7 +1571,9 @@
           "pos": "명사",
           "ko": "연료",
           "ex": "Some think Fred and Amelia got lost, ran out of fuel, and crashed into the sea.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-09-w.mp3",
+          "exAudio": "alist/grd-31-u11-09-e.mp3"
         },
         {
           "en": "legend",
@@ -1283,7 +1581,9 @@
           "pos": "명사",
           "ko": "전설, 전설적인 인물",
           "ex": "One thing is certain: Amelia Earhart will always be a legend.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-10-w.mp3",
+          "exAudio": "alist/grd-31-u11-10-e.mp3"
         },
         {
           "en": "due",
@@ -1291,7 +1591,9 @@
           "pos": "형용사",
           "ko": "~하기로 되어 있는, 예정된",
           "ex": "On the morning of July 2, 1937, Amelia Earhart was due to land her plane on the tiny island of Howland in the Pacific Ocean.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-11-w.mp3",
+          "exAudio": "alist/grd-31-u11-11-e.mp3"
         },
         {
           "en": "wire",
@@ -1299,7 +1601,9 @@
           "pos": "명사",
           "ko": "철사",
           "ex": "She said, It was a thing of rusty wire and wood and looked not at all interesting.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-12-w.mp3",
+          "exAudio": "alist/grd-31-u11-12-e.mp3"
         },
         {
           "en": "stuck",
@@ -1307,7 +1611,9 @@
           "pos": "형용사",
           "ko": "~에 갇힌",
           "ex": "Others think they landed on another island and got stuck there.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-13-w.mp3",
+          "exAudio": "alist/grd-31-u11-13-e.mp3"
         },
         {
           "en": "spy",
@@ -1315,7 +1621,9 @@
           "pos": "명사",
           "ko": "스파이, 첩자",
           "ex": "Some people even think that Amelia had been working as a spy and was captured.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u11-14-w.mp3",
+          "exAudio": "alist/grd-31-u11-14-e.mp3"
         }
       ]
     },
@@ -1330,7 +1638,9 @@
           "pos": "명사",
           "ko": "지혜, 슬기",
           "ex": "Take back your wisdom! he said.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-01-w.mp3",
+          "exAudio": "alist/grd-31-u12-01-e.mp3"
         },
         {
           "en": "laugh at",
@@ -1338,7 +1648,9 @@
           "pos": "동사",
           "ko": "~을 비웃다",
           "ex": "The people laughed at Anansi because they knew that of all the creatures, he needed wisdom the most.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-02-w.mp3",
+          "exAudio": "alist/grd-31-u12-02-e.mp3"
         },
         {
           "en": "luck",
@@ -1346,7 +1658,9 @@
           "pos": "형용사",
           "ko": "행운, 운",
           "ex": "So, each person put a bit in his basket and wished him good luck with his search.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-03-w.mp3",
+          "exAudio": "alist/grd-31-u12-03-e.mp3"
         },
         {
           "en": "jealous",
@@ -1354,7 +1668,9 @@
           "pos": "형용사",
           "ko": "질투하는, 시기하는",
           "ex": "Soon his basket was full, but Anansi was worried that someone might be jealous of his wisdom and take it from him.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-04-w.mp3",
+          "exAudio": "alist/grd-31-u12-04-e.mp3"
         },
         {
           "en": "hide",
@@ -1362,7 +1678,9 @@
           "pos": "동사",
           "ko": "숨기다",
           "ex": "He decided to hide it at the top of a tall tree.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-05-w.mp3",
+          "exAudio": "alist/grd-31-u12-05-e.mp3"
         },
         {
           "en": "tie",
@@ -1370,7 +1688,9 @@
           "pos": "동사",
           "ko": "묶다",
           "ex": "Once he had tied the basket to the front part of his body, he tried to climb the tree, but it was too difficult.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-06-w.mp3",
+          "exAudio": "alist/grd-31-u12-06-e.mp3"
         },
         {
           "en": "success",
@@ -1378,7 +1698,9 @@
           "pos": "명사",
           "ko": "성공",
           "ex": "He tried again and again without success.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-07-w.mp3",
+          "exAudio": "alist/grd-31-u12-07-e.mp3"
         },
         {
           "en": "back",
@@ -1386,7 +1708,9 @@
           "pos": "명사",
           "ko": "등",
           "ex": "Take back your wisdom! he said.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-08-w.mp3",
+          "exAudio": "alist/grd-31-u12-08-e.mp3"
         },
         {
           "en": "easily",
@@ -1394,7 +1718,9 @@
           "pos": "부사",
           "ko": "쉽게, 수월하게",
           "ex": "Anansi put the basket on his back and climbed the tree easily.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-09-w.mp3",
+          "exAudio": "alist/grd-31-u12-09-e.mp3"
         },
         {
           "en": "collect",
@@ -1402,7 +1728,9 @@
           "pos": "동사",
           "ko": "모으다",
           "ex": "I walked all over the village and collected so much wisdom that I am the wisest creature ever, but my baby son is still wiser than me.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-10-w.mp3",
+          "exAudio": "alist/grd-31-u12-10-e.mp3"
         },
         {
           "en": "clever",
@@ -1410,7 +1738,9 @@
           "pos": "형용사",
           "ko": "영리한",
           "ex": "Anansi the spider knew that he was very clever, but he also knew he wasn’t wise.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-11-w.mp3",
+          "exAudio": "alist/grd-31-u12-11-e.mp3"
         },
         {
           "en": "basket",
@@ -1418,7 +1748,9 @@
           "pos": "명사",
           "ko": "바구니",
           "ex": "He threw the basket into the air and went home.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-12-w.mp3",
+          "exAudio": "alist/grd-31-u12-12-e.mp3"
         },
         {
           "en": "without",
@@ -1426,7 +1758,9 @@
           "pos": "전치사",
           "ko": "~없이",
           "ex": "He tried again and again without success.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-13-w.mp3",
+          "exAudio": "alist/grd-31-u12-13-e.mp3"
         },
         {
           "en": "carry",
@@ -1434,7 +1768,9 @@
           "pos": "동사",
           "ko": "나르다, 옮기다",
           "ex": "“Why don’t you carry the basket on your back instead?” his son said.",
-          "tip": ""
+          "tip": "",
+          "audio": "alist/grd-31-u12-14-w.mp3",
+          "exAudio": "alist/grd-31-u12-14-e.mp3"
         }
       ]
     }
