@@ -841,7 +841,7 @@
   }
   .ex-rate:active{background:#E5EBF4}
   .ex-rate.slow{background:var(--orange-soft); color:var(--orange2); border-color:#FFD2B5}
-  /* 어학시험 3세트: 원어민 듣기 속도 3단계 바 + 뜻/영어 가리기 칩을 '핵심 표현 5개' 머리말 아래로 옮긴 자리 */
+  /* 어학시험 3세트: 듣기 속도 3단계 바 + 뜻/영어 가리기 칩을 '핵심 표현 5개' 머리말 아래로 옮긴 자리 */
   .exam-tools{margin:8px 0 8px}
   .exam-tools .speed-row{margin-bottom:8px}
   .exam-tools .exam-mask-row{display:flex; flex-wrap:wrap; gap:8px}
@@ -1055,8 +1055,8 @@
           </p>
 
           <div class="speed-row" id="speedRow">
-            <span class="speed-lb" id="speedLabel" title="단어·예문 원어민 듣기(TTS) 속도 — AI 음성은 🎧 버튼 옆 속도 버튼으로 바꿔요">원어민 듣기 속도</span>
-            <div class="seg" role="group" aria-label="원어민 듣기 속도 선택 (단어·예문 TTS)">
+            <span class="speed-lb" id="speedLabel" title="듣기 속도 — 단어·예문 원어민 듣기(TTS)와 AI 음성 MP3 에 함께 적용돼요">듣기 속도</span>
+            <div class="seg" role="group" aria-label="듣기 속도 선택 (단어·예문 TTS · AI 음성 MP3)">
               <button class="rate-btn" data-rate="0.65" aria-pressed="false">0.65x 천천히</button>
               <button class="rate-btn on" data-rate="0.8" aria-pressed="true">0.8x 보통</button>
               <button class="rate-btn" data-rate="1" aria-pressed="false">1.0x 원어민</button>
@@ -24590,20 +24590,17 @@
      State
      ============================================================ */
   var prefs = loadPrefs();
-  /* 재생 속도 3단계 — 0.65 천천히 / 0.8 보통(기본) / 1.0 원어민.
+  /* 듣기 속도 3단계 — 0.65 천천히 / 0.8 보통(기본) / 1.0 원어민.
+     · 2026-12-29 부터 AI 음성 MP3(playbackRate)도 이 3단계(state.rate)를 그대로 따릅니다(단일 기준).
+       예전의 MP3 전용 저장값(prefs.mp3Rate · 1.0/0.85)은 무시합니다.
      · 2026-12-27 이전 저장값(prefs.rate 0.8·1)은 새 기본 0.8 로 한 번 맞추고(prefs.rateV2),
        그 뒤 사용자가 고른 값은 그대로 기억합니다. */
+  var RATE_STEPS = [0.65, 0.8, 1];
   function validRate(r) { r = parseFloat(r); return r === 0.65 || r === 0.8 || r === 1 ? r : 0; }
   function initialRate() {
     var p = loadPrefs();
     if (p.rateV2 && validRate(p.rate)) return validRate(p.rate);
     return 0.8;
-  }
-  /* AI 음성 MP3 전용 속도 — TTS(state.rate · 기본 0.8x)와 따로 둡니다. 기본 1.0x, 0.85x 선택. */
-  function validMp3Rate(r) { r = parseFloat(r); return r === 0.85 || r === 1 ? r : 0; }
-  function initialMp3Rate() {
-    var p = loadPrefs();
-    return validMp3Rate(p.mp3Rate) || 1;
   }
   var state = {
     set: null,
@@ -24623,8 +24620,7 @@
     bundle: null,        /* ?articles= 묶음 모드일 때 기사 목록 (아니면 null) */
     solo: false,         /* ?set= 단독 교재 모드 — 이 교재 밖(102개 전체 목록)으로 나가지 않는다 */
     listen: {},          /* 이번 방문에서 기사별로 '따라 말했어요' 누른 개수 */
-    rate: initialRate(),
-    mp3Rate: initialMp3Rate(),   /* AI 음성 MP3 속도 — 기본 1.0x (TTS state.rate 와 따로) */
+    rate: initialRate(),         /* 듣기 속도 — TTS·AI 음성 MP3 공통 단일 값 (0.65 / 0.8 / 1.0) */
     audioSource: "",             /* 마지막으로 실제 재생된 소스: "mp3" | "tts" */
     sound: prefs.sound === false ? false : true
   };
@@ -25422,7 +25418,8 @@
      AI 음성 MP3 — 어학시험 모범 답변 30개 · 성인 6줄 대화 120개
        · exam/opic-u01.mp3 · toeic-u01.mp3 · ielts-u01.mp3 (각 10개 = 30개)
        · adult/bk-life1-d01.mp3 … bk-biz-lv3-d20.mp3 (6세트 × 20 = 120개)
-       · 재생 속도는 TTS(state.rate · 기본 0.8x)와 따로 — MP3 기본 1.0x, 버튼 옆 '속도 1.0x' 토글로 1.0x ↔ 0.85x(state.mp3Rate · prefs.mp3Rate).
+       · 재생 속도는 상단 듣기 속도 3단계(state.rate · 기본 0.8x · 0.65x 천천히 / 0.8x 보통 / 1.0x 원어민)를 그대로 따릅니다.
+         버튼 옆 '속도' 버튼([data-act="mp3-rate"])도 같은 state.rate 를 표시하고 누르면 0.65 → 0.8 → 1.0 → 0.65 순서로 바뀝니다.
        · MP3 가 없거나 재생에 실패하면 기존 TTS(speak)로 넘어가되, 반드시 토스트로 알립니다(조용한 폴백 금지).
        · 시작 전 mp3.load()(Android WebView 대응) · preload="metadata" · preservesPitch(속도를 바꿔도 목소리 높이 유지).
      ============================================================ */
@@ -25436,35 +25433,55 @@
     var rel = setsBase().replace(/sets\/$/, "audio/");
     try { return new URL(rel, window.location.href).href; } catch (e) { return rel; }
   }
-  function mp3RateText(r) { r = validMp3Rate(r) || 1; return r === 1 ? "1.0x" : String(r) + "x"; }
+  /* 듣기 속도 표기·순환 — TTS 와 AI 음성 MP3 공통 (0.65x 천천히 / 0.8x 보통 / 1.0x 원어민) */
+  function rateText(r) { r = validRate(r) || 0.8; return r === 1 ? "1.0x" : String(r) + "x"; }
+  function nextRate(r) {
+    r = validRate(r) || 0.8;
+    return RATE_STEPS[(RATE_STEPS.indexOf(r) + 1) % RATE_STEPS.length];
+  }
+  function rateToastText(r) {
+    r = validRate(r) || 0.8;
+    return "듣기 속도 " + rateText(r) + (r === 1 ? " 원어민" : r === 0.65 ? " 천천히" : " 보통");
+  }
   function applyMp3Rate(a, r) {
+    r = validRate(r) || 0.8;
     try { a.defaultPlaybackRate = r; a.playbackRate = r; } catch (e) {}
     try { a.preservesPitch = true; } catch (e) {}
     try { a.webkitPreservesPitch = true; } catch (e) {}
     try { a.mozPreservesPitch = true; } catch (e) {}
   }
-  function syncMp3RateButtons() {
-    var r = validMp3Rate(state.mp3Rate) || 1;
-    var next = r === 1 ? 0.85 : 1;
+  /* 상단 3단계 버튼(.rate-btn)과 AI 음성 '속도' 버튼([data-act="mp3-rate"])을 state.rate 한 값으로 맞춘다 */
+  function syncRateUI() {
+    var r = validRate(state.rate) || 0.8;
+    $$(".rate-btn").forEach(function (x) {
+      var on = (validRate(x.getAttribute("data-rate")) || 0.8) === r;
+      x.classList.toggle("on", on);
+      x.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    var nr = nextRate(r);
     $$('[data-act="mp3-rate"]').forEach(function (b) {
-      b.textContent = "속도 " + mp3RateText(r);
-      b.classList.toggle("slow", r !== 1);
-      b.setAttribute("title", "AI 음성 속도 — 기본 1.0x · 0.85x");
-      b.setAttribute("aria-label", "AI 음성 속도 바꾸기 · 지금 " + mp3RateText(r) + " (누르면 " + mp3RateText(next) + ")");
+      b.textContent = "속도 " + rateText(r);
+      b.classList.toggle("slow", r === 0.65);
+      b.setAttribute("title", "듣기 속도 — " + rateText(r) + " (누르면 " + rateText(nr) + ")");
+      b.setAttribute("aria-label", "듣기 속도 바꾸기 · 지금 " + rateText(r) + " (누르면 " + rateText(nr) + ")");
     });
   }
-  function setMp3Rate(r, announce) {
-    var v = validMp3Rate(r) || 1;
-    state.mp3Rate = v;
-    prefs.mp3Rate = v;
+  function setRate(r, announce) {
+    var v = validRate(r) || 0.8;
+    state.rate = v;
+    prefs.rate = v;
+    prefs.rateV2 = 1;
+    try { delete prefs.mp3Rate; } catch (e) {}
     savePrefs(prefs);
-    if (mp3) applyMp3Rate(mp3, v);
-    syncMp3RateButtons();
-    if (announce) toast(v === 1 ? "AI 음성 1.0x 기본 속도로 들어요" : "AI 음성 0.85x 조금 천천히 들어요");
+    if (mp3) applyMp3Rate(mp3, v);   /* 재생 중인 AI 음성에도 바로 적용 */
+    syncRateUI();
+    if (announce) toast(rateToastText(v));
   }
   function toggleMp3Rate() {
-    setMp3Rate(state.mp3Rate === 1 ? 0.85 : 1, true);
+    setRate(nextRate(state.rate), true);
   }
+  /* 예전 이름 호환 — 이제 AI 음성 속도는 state.rate 3단계와 같은 하나의 값입니다 */
+  function setMp3Rate(r, announce) { setRate(r, announce); }
   function adultAudioRel(setId, dayIdx) {
     if (!ADULT_AUDIO_SETS[setId]) return "";
     var day = (dayIdx || 0) + 1;
@@ -25506,7 +25523,7 @@
     mp3Token = token;
     mp3Btn = btn || null;
     mp3Fallback = fallbackText || "";
-    var rate = validMp3Rate(state.mp3Rate) || 1;
+    var rate = validRate(state.rate) || 0.8;
     var done = false;
 
     var fallback = function (err) {
@@ -25539,7 +25556,7 @@
       state.audioSource = "mp3";
       mp3.setAttribute("data-source", "mp3");
       if (btn) btn.setAttribute("data-source", "mp3");
-      toast("🎧 AI 음성 재생 중 (" + mp3RateText(mp3.playbackRate || rate) + ")");
+      toast("🎧 AI 음성 재생 중 (" + rateText(rate) + ")");
     };
     mp3.onended = function () {
       if (mp3Token !== token) return;
@@ -25548,8 +25565,9 @@
     };
     mp3.src = audioBase() + rel;
     mp3.setAttribute("data-source", "mp3-loading");
-    try { mp3.load(); } catch (e) {}
     applyMp3Rate(mp3, rate);
+    try { mp3.load(); } catch (e) {}
+    applyMp3Rate(mp3, rate);   /* load() 뒤에도 한 번 더 — 브라우저가 기본값으로 되돌리는 경우 대비 */
     try {
       var pr = mp3.play();
       if (btn) setAudioBtn(btn, true);
@@ -25691,7 +25709,7 @@
   var learnHideEnAll = $("#hideEnAll");
   var learnSpeedLabel = $("#speedLabel");
   var SPEED_LABEL_TITLE_DEFAULT = learnSpeedLabel ? learnSpeedLabel.getAttribute("title") : "";
-  var SPEED_LABEL_TITLE_EXAM = "질문·표현 🔈 원어민 듣기(TTS) 속도 — AI 음성(🎧)은 질문지·모범 답변의 '속도' 버튼으로 바꿔요";
+  var SPEED_LABEL_TITLE_EXAM = "듣기 속도 — 질문·표현 원어민 듣기(TTS)와 AI 음성 MP3 질문지·모범 답변에 함께 적용돼요";
   function placeLearnToolsForExam(exam) {
     if (!learnSpeedRow || !learnToolRow || !learnHideAll || !learnHideEnAll) return;
     if (!exam) {
@@ -25705,7 +25723,7 @@
         learnToolRow.insertBefore(learnHideEnAll, meta);
       }
       if (learnSpeedLabel) {
-        learnSpeedLabel.textContent = "원어민 듣기 속도";
+        learnSpeedLabel.textContent = "듣기 속도";
         learnSpeedLabel.setAttribute("title", SPEED_LABEL_TITLE_DEFAULT);
       }
       return;
@@ -25738,7 +25756,7 @@
        · AI 음성 MP3: freetalk/t{01..20}-{warmup|e1..5}.mp3 를 재생,
          나머지(tNN-q1..5 · after1..3)는 파일만 남겨 다음에 다시 쓸 수 있게 둠.
        · 버튼은 #examPrep 클릭 위임이 playMp3OrTts(rel, btn, say) 로 재생
-         (기본 1.0x · '속도' 버튼으로 1.0x ↔ 0.85x · 실패 시에만 TTS 폴백 + 토스트).
+         (공통 듣기 속도 state.rate 따름 · '속도' 버튼으로 0.65 → 0.8 → 1.0 순환 · 실패 시에만 TTS 폴백 + 토스트).
      ============================================================ */
   function ftAudio(name) { return name ? "freetalk/" + name + ".mp3" : ""; }
   function ftLevelClass(lv) {
@@ -25781,7 +25799,7 @@
           '<span class="ex-kicker">🎙️ Free Talk · Topic ' + esc(ft.no || "") + '</span>' +
           '<span class="ex-time">⏱ Warm-Up 1분</span>' +
           '<span class="ex-top-right"><span class="ex-target">' + esc(ft.theme || "") + '</span>' +
-            '<button class="ex-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + mp3RateText(state.mp3Rate) + '</button>' +
+            '<button class="ex-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + rateText(state.rate) + '</button>' +
           '</span>' +
         '</div>' +
         '<div class="ex-sub">' + esc(d.name) + '<small>' + esc(ft.themeKo || "") + ' · ' + esc(ft.theme || "") + '</small></div>' +
@@ -25801,7 +25819,7 @@
     box.hidden = false;
     box.setAttribute("aria-label", "프리토크 Warm-Up & A/B 선택과 핵심 표현 5개");
     placeLearnToolsForExam(true);
-    syncMp3RateButtons();
+    syncRateUI();
 
     if (modelBox) { modelBox.hidden = true; modelBox.innerHTML = ""; }
     /* Before → After · Quick Starters · 1-Minute Challenge 는 수업 시간에 강사와 진행 — 화면에서 뺀다 */
@@ -25892,7 +25910,7 @@
       '<div class="ex-card" aria-label="질문지">' +
         '<div class="ex-card-top">' + kicker + timeChip +
           '<span class="ex-top-right">' + target +
-            '<button class="ex-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + mp3RateText(state.mp3Rate) + '</button>' +
+            '<button class="ex-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + rateText(state.rate) + '</button>' +
           '</span>' +
         '</div>' +
         body +
@@ -25906,7 +25924,7 @@
       '<div class="ex-sec-h">🎯 핵심 표현 5개 <span>뜻 가리기 · 영어 가리기 그대로 써요</span></div>';
     box.hidden = false;
     placeLearnToolsForExam(true);
-    syncMp3RateButtons();
+    syncRateUI();
 
     if (modelBox) {
       modelBox.innerHTML =
@@ -25914,7 +25932,7 @@
         '<div class="exam-model-btns">' +
           '<button class="em-toggle" type="button" data-act="toggle-model" aria-expanded="false" aria-controls="emBody">모범 답변 보기</button>' +
           '<button class="em-audio" type="button" data-act="play-model-audio" aria-label="모범 답변을 AI 음성으로 듣기">🎧 AI 음성으로 듣기</button>' +
-          '<button class="em-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + mp3RateText(state.mp3Rate) + '</button>' +
+          '<button class="em-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + rateText(state.rate) + '</button>' +
         '</div>' +
         '<div class="em-hide-note" id="emHideNote">🙈 모범 답변은 가려 두었어요.<br>먼저 내 말로 답해 본 뒤 <b>[모범 답변 보기]</b>를 눌러 확인해 보세요.</div>' +
         '<div class="em-body collapsed" id="emBody" aria-hidden="true">' +
@@ -26103,7 +26121,7 @@
         '<div class="dlg-btns">' +
           '<button class="dlg-all dlg-ko-all" data-act="toggle-dlg-ko" aria-pressed="false" aria-label="대화 한글 해석 모두 보기">해석 보기</button>' +
           '<button class="dlg-all" data-act="speak-dlg-all" aria-pressed="false" aria-label="대화 전체 듣기 (AI 음성, 없으면 원어민 음성)">🎧 전체 듣기</button>' +
-          '<button class="dlg-all dlg-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + mp3RateText(state.mp3Rate) + '</button>' +
+          '<button class="dlg-all dlg-rate mp3-rate-btn" type="button" data-act="mp3-rate">속도 ' + rateText(state.rate) + '</button>' +
         '</div>' +
       '</div>' +
       '<ol class="dlg-lines">' +
@@ -26122,6 +26140,7 @@
       }).join("") +
       '</ol>';
     syncDlgKoBtn();
+    syncRateUI();
   }
 
   $("#dialogueCard").addEventListener("click", function (e) {
@@ -26358,18 +26377,8 @@
 
   $$(".rate-btn").forEach(function (b) {
     b.addEventListener("click", function () {
-      state.rate = validRate(b.getAttribute("data-rate")) || 0.8;
-      $$(".rate-btn").forEach(function (x) {
-        var on = x === b;
-        x.classList.toggle("on", on);
-        x.setAttribute("aria-pressed", on ? "true" : "false");
-      });
-      prefs.rate = state.rate;
-      prefs.rateV2 = 1;
-      savePrefs(prefs);
-      /* 이 3단계 속도는 원어민 듣기(TTS) 전용 — AI 음성 MP3 는 버튼 옆 '속도' 토글(state.mp3Rate)이 따로입니다 */
-      toast(state.rate === 1 ? "원어민 듣기 1.0x 속도로 들어요"
-        : state.rate === 0.65 ? "원어민 듣기 0.65x 천천히 들어요" : "원어민 듣기 0.8x 보통 속도로 들어요");
+      /* 듣기 속도 3단계 — TTS 와 AI 음성 MP3(state.rate)에 함께 적용 */
+      setRate(validRate(b.getAttribute("data-rate")) || 0.8, true);
     });
   });
 
@@ -26822,7 +26831,8 @@
     examSets: EXAM_SETS,        /* 어학시험 예습형 3세트 (bk-exam-opic · bk-exam-toeic · bk-exam-ielts) */
     freetalkSets: FREETALK_SETS, /* 프리토크 20주제 예습형 1세트 (bk-freetalk-20-topics · Topic 01~20) */
     getRate: function () { return state.rate; },
-    getMp3Rate: function () { return state.mp3Rate; },
+    getMp3Rate: function () { return state.rate; },   /* AI 음성 MP3 도 state.rate 3단계 공통 */
+    setRate: setRate,
     setMp3Rate: setMp3Rate,
     getAudioSource: function () { return state.audioSource; },
     audioBase: audioBase,
@@ -26831,7 +26841,7 @@
       return {
         src: mp3.currentSrc || mp3.src || "", rate: mp3.playbackRate, defaultRate: mp3.defaultPlaybackRate,
         preload: mp3.preload, paused: mp3.paused, source: mp3.getAttribute("data-source") || "",
-        preservesPitch: !!mp3.preservesPitch
+        preservesPitch: !!(mp3.preservesPitch || mp3.webkitPreservesPitch || mp3.mozPreservesPitch)
       };
     },
     pickVoice: pickVoice
@@ -26841,13 +26851,7 @@
   $("#soundBtn").setAttribute("aria-pressed", state.sound ? "true" : "false");
   $("#soundBtn").setAttribute("aria-label", state.sound ? "효과음 끄기" : "효과음 켜기");
 
-  $$(".rate-btn").forEach(function (b) {
-    var r = validRate(b.getAttribute("data-rate")) || 0.8;
-    var on = r === state.rate;
-    b.classList.toggle("on", on);
-    b.setAttribute("aria-pressed", on ? "true" : "false");
-  });
-  syncMp3RateButtons();
+  syncRateUI();   /* 상단 듣기 속도 3단계(.rate-btn)와 AI 음성 '속도' 버튼 초기 상태 맞춤 */
 
   initSpeechBar();
   if (!SPEECH_OK) {
