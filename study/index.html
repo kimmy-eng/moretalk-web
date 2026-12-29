@@ -423,22 +423,23 @@
   /* ---------- Quiz ---------- */
   .qbar{flex:1; height:8px; border-radius:99px; background:#E7ECF4; overflow:hidden}
   .qbar i{display:block; height:100%; width:0; border-radius:99px; background:linear-gradient(90deg,#F2661C,#F0A32B); transition:width .35s ease}
-  .quiz-body{padding:20px 18px 30px; display:flex; flex-direction:column; min-height:100%}
-  .q-count{font-size:11.5px; font-weight:900; letter-spacing:.08em; color:var(--muted); margin-bottom:10px}
+  /* 2026-12-30: 퀴즈 정답 후에도 문제 + 보기 4개 + 피드백 + [다음 문제 →] 가 모바일 한 화면(390×844)에 들어오도록 상하 여백을 다듬음 */
+  .quiz-body{padding:12px 18px 8px; display:flex; flex-direction:column; min-height:100%}
+  .q-count{font-size:11.5px; font-weight:900; letter-spacing:.08em; color:var(--muted); margin-bottom:4px}
   .q-count span{color:var(--orange)}
-  .q-type{font-size:11.5px; font-weight:800; color:var(--blue2); background:var(--blue-soft); border-radius:99px; padding:4px 10px; align-self:flex-start; margin-bottom:12px}
+  .q-type{font-size:11.5px; font-weight:800; color:var(--blue2); background:var(--blue-soft); border-radius:99px; padding:4px 10px; align-self:flex-start; margin-bottom:8px}
   .q-prompt{
-    font-size:clamp(22px,6.4vw,27px); font-weight:900; line-height:1.34; letter-spacing:-.025em;
-    overflow-wrap:anywhere; margin-bottom:8px;
+    font-size:clamp(22px,6.4vw,27px); font-weight:900; line-height:1.3; letter-spacing:-.025em;
+    overflow-wrap:anywhere; margin-bottom:2px;
   }
   .q-prompt.ko{font-size:clamp(24px,7vw,29px)}
-  .q-meta{display:flex; align-items:center; gap:10px; min-height:44px; margin:10px 0 16px; flex-wrap:wrap}
+  .q-meta{display:flex; align-items:center; gap:10px; min-height:22px; margin:2px 0 8px; flex-wrap:wrap}
   .q-meta .ipa{font-size:13px}
   .chip.small{min-height:44px; font-size:12px; padding:0 13px}
-  .opts{display:flex; flex-direction:column; gap:10px; margin-top:2px}
+  .opts{display:flex; flex-direction:column; gap:8px; margin-top:2px}
   .opt{
     display:flex; align-items:center; gap:12px; width:100%; text-align:left;
-    min-height:64px; padding:12px 15px; border-radius:17px;
+    min-height:56px; padding:10px 14px; border-radius:16px;
     background:#fff; border:1.5px solid var(--line); font-size:16px; font-weight:800;
     line-height:1.4; letter-spacing:-.01em; color:var(--ink);
     transition:transform .1s, border-color .15s, background .15s, box-shadow .15s;
@@ -450,20 +451,22 @@
     font-size:11.5px; font-weight:900; background:#F2F5FA; color:var(--muted);
   }
   .opt.correct{border-color:var(--mint); background:var(--mint-soft); color:#086B54; box-shadow:0 3px 12px rgba(15,182,142,.16)}
-  .opt.correct .opt-key{background:var(--mint); color:#fff}
-  .opt.wrong{border-color:#F3B4B4; background:#FFF2F2; color:#B0322F}
-  .opt.wrong .opt-key{background:#E4695F; color:#fff}
+  .opt.correct .opt-key{background:var(--mint); color:#fff; font-size:15px}
+  .opt.correct .opt-t{font-weight:900}
+  .opt.wrong{border-color:#E4695F; background:#FFF0F0; color:#B0322F}
+  .opt.wrong .opt-key{background:#E4695F; color:#fff; font-size:15px}
+  .opt.wrong .opt-t{text-decoration:line-through; text-decoration-thickness:2px; text-decoration-color:#D9534F}
   .opt:disabled{cursor:default}
-  .fb{margin-top:14px; font-size:13px; line-height:1.62; border-radius:14px; padding:0; max-height:0; overflow:hidden; transition:max-height .25s ease, padding .25s ease; color:var(--muted)}
-  .fb.ok, .fb.no{max-height:240px; padding:12px 14px; margin-top:14px}
+  .fb{margin-top:0; font-size:13.5px; line-height:1.5; border-radius:14px; padding:0; max-height:0; overflow:hidden; transition:max-height .25s ease, padding .25s ease; color:var(--muted)}
+  .fb.ok, .fb.no{max-height:120px; padding:8px 12px; margin-top:8px}
   .fb.ok{background:var(--mint-soft); border:1px solid #BDECDE; color:#0A7A5E}
   .fb.no{background:#FFF5F4; border:1px solid #F6D3CE; color:#A83A33}
   .fb b{font-weight:900}
   .fb .fb-ex{display:block; margin-top:5px; font-style:italic; color:#516075; font-size:12.5px}
 
-  .quiz-body{padding-bottom:24px}
+  .quiz-body{padding-bottom:8px}
   #quizBar .btn-primary{margin-top:2px}
-  .q-dots{display:flex; gap:8px; justify-content:center; align-items:center; margin-top:auto; padding:26px 0 6px}
+  .q-dots{display:flex; gap:8px; justify-content:center; align-items:center; margin-top:auto; padding:8px 0 0}
   .q-dot{width:7px; height:7px; border-radius:50%; background:#DCE3EE; transition:background .2s, transform .2s}
   .q-dot.on{background:#C3CEDF}
   .q-dot.now{background:var(--orange); transform:scale(1.5)}
@@ -881,6 +884,9 @@
   .ex-ba.after .ex-ba-tag{background:#fff; color:var(--mint2)}
   .ex-ba p{font-size:15px; font-weight:700; line-height:1.55; color:var(--ink); overflow-wrap:anywhere}
   .ex-ba-arrow{text-align:center; font-size:15px; font-weight:900; color:var(--orange); line-height:1}
+  /* After 만 기본 가림 + [After 답변 보기] ↔ [After 답변 가리기] 토글 (모범 답변과 같은 em-toggle · em-hide-note 재사용) */
+  .ex-ba.after.collapsed{display:none}
+  .ex-ba-row .em-toggle{flex:0 0 auto; width:100%; min-height:46px}
   .ex-tips{margin:11px 0 0; padding:11px 12px; background:#F8FAFD; border-radius:14px}
   .ex-tips summary{cursor:pointer; font-size:12.5px; font-weight:900; color:var(--ink2); list-style:none}
   .ex-tips summary::-webkit-details-marker{display:none}
@@ -1097,7 +1103,6 @@
           <h2 class="q-prompt" id="qPrompt">—</h2>
           <div class="q-meta" id="qMeta">
             <span class="ipa" id="qIpa"></span>
-            <button class="chip small" id="qListen">🔊 발음 듣기</button>
           </div>
           <div class="opts" id="qOpts"></div>
           <div class="fb" id="qFb" role="status" aria-live="polite"></div>
@@ -12823,7 +12828,7 @@
 
   /* ============================================================
      어학시험 예습형 미니노트 (2026-12-27) — OPIc · TOEIC Speaking · IELTS Speaking 각 10유닛
-       · 유닛마다: 질문지 → 내 키워드 메모 → 핵심 표현 5 → 모범 답변(기본 가림 + AI 음성) → Before → After
+       · 유닛마다: 핵심 표현 5 → 질문지 → 내 키워드 메모 → 모범 답변(기본 가림 + AI 음성) → Before → After(After 기본 가림)
        · 모범 답변 AI 음성: /study/audio/exam/{opic,toeic,ielts}-u{01..10}.mp3 (30개)
        · 기존 bk-exam(3회차)은 그대로 유지 — 새 전용 세트 3개를 함께 제공합니다.
      ============================================================ */
@@ -12838,7 +12843,7 @@
     "tag": "어학시험 대비 — OPIc (오픽) 10유닛 · 예습형 미니노트",
     "title": "어학시험 대비 · OPIc (오픽) 10유닛",
     "short": "OPIc (오픽) 10유닛",
-    "sub": "질문지 → 내 키워드 메모 → 핵심 표현 5 → 모범 답변(AI 음성) → Before → After",
+    "sub": "핵심 표현 5 → 질문지 → 내 키워드 메모 → 모범 답변(AI 음성) → Before → After",
     "time": "10분",
     "days": [
       {
@@ -14210,7 +14215,7 @@
     "tag": "어학시험 대비 — TOEIC Speaking 10유닛 · 예습형 미니노트",
     "title": "어학시험 대비 · TOEIC Speaking 10유닛",
     "short": "TOEIC Speaking 10유닛",
-    "sub": "실전 문항 + 표 → 내 키워드 메모 → 핵심 표현 5 → 모범 답변(AI 음성) → Before → After",
+    "sub": "핵심 표현 5 → 실전 문항 + 표 → 내 키워드 메모 → 모범 답변(AI 음성) → Before → After",
     "time": "10분",
     "days": [
       {
@@ -15579,7 +15584,7 @@
     "tag": "어학시험 대비 — IELTS Speaking 10유닛 · 예습형 미니노트",
     "title": "어학시험 대비 · IELTS Speaking 10유닛",
     "short": "IELTS Speaking 10유닛",
-    "sub": "Part 2 Cue Card · Part 3 → 키워드 메모 → 핵심 표현 5 → Band 7 모범 답변(AI 음성) → Before → After",
+    "sub": "핵심 표현 5 → Part 2 Cue Card · Part 3 → 키워드 메모 → Band 7 모범 답변(AI 음성) → Before → After",
     "time": "10분",
     "days": [
       {
@@ -25353,7 +25358,7 @@
       $("#introText").innerHTML = isFree
         ? "<b>프리토크 예습 순서</b> — ① Warm-Up &amp; A/B Pick a Side → ② 핵심 표현 5개. 질문·표현은 <b>🔈 버튼</b>으로 AI 음성으로 들을 수 있어요."
         : isExam
-        ? "<b>어학시험 예습 순서</b> — ① 질문지 → ② 내 키워드 메모 → ③ 핵심 표현 5개 → ④ 모범 답변(기본 가림 · AI 음성) → ⑤ Before → After. 질문·표현은 <b>🔈 버튼</b>으로 자연스러운 원어민 음성으로 들을 수 있어요."
+        ? "<b>어학시험 예습 순서</b> — ① 핵심 표현 5개 → ② 질문지 → ③ 내 키워드 메모 → ④ 모범 답변(기본 가림 · AI 음성) → ⑤ Before → After(After 기본 가림). 질문·표현은 <b>🔈 버튼</b>으로 자연스러운 원어민 음성으로 들을 수 있어요."
         : DEFAULT_INTRO_HTML;
     }
 
@@ -25830,8 +25835,8 @@
   }
 
   /* ============================================================
-     어학시험 예습형 미니노트 — 질문지 → 내 키워드 메모 → 핵심 표현 5
-       → 모범 답변(기본 가림 + AI 음성) → Before → After
+     어학시험 예습형 미니노트 — 핵심 표현 5 → 질문지 → 내 키워드 메모
+       → 모범 답변(기본 가림 + AI 음성) → Before → After(After 기본 가림)
      ============================================================ */
   var MEMO_KEY = "moretalk_study_memo_v1";
   function loadMemos() { try { return JSON.parse(localStorage.getItem(MEMO_KEY)) || {}; } catch (e) { return {}; } }
@@ -25956,6 +25961,18 @@
   var learnHideAll = $("#hideAll");
   var learnHideEnAll = $("#hideEnAll");
   var learnSpeedLabel = $("#speedLabel");
+  /* 어학시험 3세트의 새 순서 ① 핵심 표현 5개 — 핵심 표현 카드(#cardList)를 #examPrep 안
+     '🎯 핵심 표현 5개' 머리말(#examExprHead) 아래로 잠시 옮겼다가, 다른 세트·프리토크에서는
+     원래 자리(#examPrep 바로 뒤 · #examModel 앞)로 되돌린다. 노드를 그대로 옮기므로
+     기존 이벤트 리스너와 id 도 살아 있다. (#examPrep.innerHTML 를 새로 그리기 전에 반드시 복원) */
+  var learnCardList = $("#cardList");
+  var learnCardListHome = learnCardList ? learnCardList.parentNode : null;
+  var learnCardListNext = learnCardList ? learnCardList.nextElementSibling : null;
+  function restoreLearnCardList() {
+    if (learnCardList && learnCardListHome && learnCardList.parentNode !== learnCardListHome) {
+      learnCardListHome.insertBefore(learnCardList, learnCardListNext);
+    }
+  }
   var SPEED_LABEL_TITLE_DEFAULT = learnSpeedLabel ? learnSpeedLabel.getAttribute("title") : "";
   var SPEED_LABEL_TITLE_EXAM = "듣기 속도 — 질문·표현 원어민 듣기(TTS)와 AI 음성 MP3 질문지·모범 답변에 함께 적용돼요";
   function placeLearnToolsForExam(exam) {
@@ -25970,13 +25987,16 @@
         learnToolRow.insertBefore(learnHideAll, meta);
         learnToolRow.insertBefore(learnHideEnAll, meta);
       }
+      restoreLearnCardList();
       if (learnSpeedLabel) {
         learnSpeedLabel.textContent = "듣기 속도";
         learnSpeedLabel.setAttribute("title", SPEED_LABEL_TITLE_DEFAULT);
       }
       return;
     }
-    /* 어학시험: #examPrep 의 마지막(.ex-sec-h = '🎯 핵심 표현 5개') 바로 아래에 도구 줄을 붙인다 */
+    /* 어학시험: '🎯 핵심 표현 5개' 머리말(#examExprHead) 바로 아래에 도구 줄(속도 바 + 가리기 칩)을 붙이고,
+       핵심 표현 카드(#cardList)도 그 아래로 옮긴다 → ① 핵심 표현 5개 → ② 질문지 → ③ 내 키워드 메모
+       프리토크: 마지막 .ex-sec-h 아래에 붙이고 카드는 원래 자리(바로 뒤) 그대로 둔다. */
     var box = $("#examPrep");
     if (!box) return;
     var slot = document.createElement("div");
@@ -25988,7 +26008,14 @@
     maskRow.appendChild(learnHideEnAll);
     slot.appendChild(learnSpeedRow);
     slot.appendChild(maskRow);
-    box.appendChild(slot);
+    var head = box.querySelector("#examExprHead") || box.querySelector(".ex-sec-h");
+    if (head && head.parentNode === box) box.insertBefore(slot, head.nextSibling);
+    else box.appendChild(slot);
+    if (head && head.id === "examExprHead" && learnCardList) {
+      box.insertBefore(learnCardList, slot.nextSibling);
+    } else {
+      restoreLearnCardList();
+    }
     if (learnSpeedLabel) {
       learnSpeedLabel.textContent = "🔈 듣기 속도";
       learnSpeedLabel.setAttribute("title", SPEED_LABEL_TITLE_EXAM);
@@ -26033,6 +26060,7 @@
   function renderFreetalkPrep(set, d) {
     var box = $("#examPrep"), modelBox = $("#examModel"), baBox = $("#examBeforeAfter");
     if (!box) return;
+    restoreLearnCardList();   /* 어학시험에서 옮겼던 #cardList 를 box.innerHTML 덮어쓰기 전에 원래 자리로 */
     var ft = d.freetalk || {};
     var prefix = ft.audioPrefix || "";
     var warm = ft.warmup || {};
@@ -26114,8 +26142,9 @@
   function renderExamPrep(set, d) {
     var box = $("#examPrep"), modelBox = $("#examModel"), baBox = $("#examBeforeAfter");
     if (!box) return;
+    restoreLearnCardList();   /* #examPrep.innerHTML 를 덮어쓰기 전에 #cardList 를 원래 자리로 */
     if (d && d.freetalk) { renderFreetalkPrep(set, d); return; }
-    box.setAttribute("aria-label", "어학시험 질문지와 내 키워드 메모");
+    box.setAttribute("aria-label", "어학시험 핵심 표현 5개·질문지·내 키워드 메모");
     var prep = d && d.examPrep;
     if (!prep) {
       box.setAttribute("aria-label", "질문지와 내 키워드 메모");
@@ -26154,7 +26183,10 @@
         }).join("") + '</div>'
       : "";
 
+    /* 새 순서 ① 핵심 표현 5개 → ② 질문지 → ③ 내 키워드 메모 → ④ 모범 답변 → ⑤ Before → After.
+       핵심 표현 카드(#cardList)는 placeLearnToolsForExam(true) 가 이 머리말 바로 아래로 옮긴다. */
     box.innerHTML =
+      '<div class="ex-sec-h" id="examExprHead">🎯 핵심 표현 5개 <span>뜻 가리기 · 영어 가리기 그대로 써요</span></div>' +
       '<div class="ex-card" aria-label="질문지">' +
         '<div class="ex-card-top">' + kicker + timeChip +
           '<span class="ex-top-right">' + target +
@@ -26168,8 +26200,7 @@
         '<textarea class="ex-memo" id="examMemo" data-memo-key="' + esc(key) + '" placeholder="질문을 보고 답에 넣을 키워드만 적어 보세요 (영어·한국어 모두 OK)" aria-label="내 키워드 메모">' + esc(saved) + '</textarea>' +
         hints +
         '<div class="ex-memo-row"><span class="ex-memo-hint">서버로 보내지 않고 이 휴대폰에만 저장돼요.</span><span class="ex-memo-save" id="examMemoSave">' + (saved ? "저장됨 ✓" : "") + '</span></div>' +
-      '</div>' +
-      '<div class="ex-sec-h">🎯 핵심 표현 5개 <span>뜻 가리기 · 영어 가리기 그대로 써요</span></div>';
+      '</div>';
     box.hidden = false;
     placeLearnToolsForExam(true);
     syncRateUI();
@@ -26198,12 +26229,16 @@
 
     if (baBox) {
       var ba = prep.beforeAfter || {};
+      /* Before 는 바로 보이고, After 만 기본 가림(collapsed) — [After 답변 보기] ↔ [After 답변 가리기] 토글.
+         renderExamPrep 이 유닛·세트가 바뀔 때마다 다시 그리므로 항상 기본 닫힘으로 초기화된다. */
       baBox.innerHTML =
         '<div class="ex-ba-label">↗ ' + esc(ba.label || "Before → After") + '</div>' +
         '<div class="ex-ba-row">' +
           '<div class="ex-ba before"><span class="ex-ba-tag">' + esc(ba.beforeLabel || "Before") + '</span><p>' + markHi(ba.before, []) + '</p></div>' +
           '<div class="ex-ba-arrow" aria-hidden="true">↓</div>' +
-          '<div class="ex-ba after"><span class="ex-ba-tag">' + esc(ba.afterLabel || "After") + '</span><p>' + markHi(ba.after, ba.afterHighlights) + '</p></div>' +
+          '<button class="em-toggle" type="button" data-act="toggle-after" aria-expanded="false" aria-controls="baAfter">After 답변 보기</button>' +
+          '<div class="em-hide-note" id="baHideNote">🙈 더 좋은 답변은 가려 두었어요. 직접 바꿔 말해 본 뒤 눌러 보세요.</div>' +
+          '<div class="ex-ba after collapsed" id="baAfter" aria-hidden="true"><span class="ex-ba-tag">' + esc(ba.afterLabel || "After") + '</span><p>' + markHi(ba.after, ba.afterHighlights) + '</p></div>' +
         '</div>' +
         (prep.tips && prep.tips.length
           ? '<details class="ex-tips"><summary>' + esc(prep.tipsLabel || "💡 혼자 연습 팁") +
@@ -26239,6 +26274,19 @@
     if (sv) sv.textContent = "저장됨 ✓";
   });
   $("#examBeforeAfter").addEventListener("click", function (e) {
+    var afterBtn = e.target.closest('[data-act="toggle-after"]');
+    if (afterBtn) {
+      var after = $("#baAfter"), note = $("#baHideNote");
+      if (!after) return;
+      var open = after.classList.contains("collapsed");
+      after.classList.toggle("collapsed", !open);
+      after.setAttribute("aria-hidden", open ? "false" : "true");
+      afterBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      afterBtn.textContent = open ? "After 답변 가리기" : "After 답변 보기";
+      if (note) note.hidden = !!open;
+      if (open) { try { after.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e2) {} }
+      return;
+    }
     var rateBtn = e.target.closest('[data-act="mp3-rate"]');
     if (rateBtn) { toggleMp3Rate(); return; }
     var btn = e.target.closest('[data-act="speak-exam"]');
@@ -26745,9 +26793,8 @@
     prompt.className = "q-prompt" + (q.type === "ko2en" ? " ko" : "");
 
     $("#qIpa").textContent = q.type === "en2ko" ? q.item.ipa : "";
-    $("#qListen").hidden = q.type !== "en2ko";
-    $("#qListen").setAttribute("aria-label", "문제 발음 듣기");
-    $("#qMeta").hidden = q.type !== "en2ko";
+    /* 🔊 발음 듣기 버튼은 제거(en2ko 포함 항상 미표시) — IPA 표시만 남긴다 */
+    $("#qMeta").hidden = q.type !== "en2ko" || !String(q.item.ipa || "").trim();
 
     $("#qOpts").innerHTML = q.opts.map(function (o, i) {
       return '<button class="opt" data-i="' + i + '">' +
@@ -26777,28 +26824,34 @@
     var picked = parseInt(btn.getAttribute("data-i"), 10);
     var isRight = !!q.opts[picked].ok;
 
+    /* 정답 보기 = ✓(초록) · 사용자가 고른 오답 = ✕(빨강 + 취소선) — 고른 뒤에만 바꿔 끼운다 */
     $$(".opt", $("#qOpts")).forEach(function (b, i) {
       b.disabled = true;
-      if (q.opts[i].ok) b.classList.add("correct");
+      if (q.opts[i].ok) {
+        b.classList.add("correct");
+        var okKey = b.querySelector(".opt-key");
+        if (okKey) okKey.textContent = "✓";
+      }
     });
 
+    /* 정답 피드백은 예문 없이 깔끔하게 1~2줄 — 정답이에요! 👏 {정답} / 아쉬워요. 정답은 {정답} */
+    var ansText = q.type === "ko2en" ? q.item.en : q.item.ko;
     var fb = $("#qFb");
     if (isRight) {
       state.score += 1;
       sfxCorrect();
       if (navigator.vibrate) { try { navigator.vibrate(14); } catch (err) {} }
       fb.className = "fb ok";
-      fb.innerHTML = "<b>정답이에요! 👏</b> <span>" + esc(q.item.en) + "</span>" +
-        '<span class="fb-ex">' + esc(q.item.ex) + "</span>";
+      fb.innerHTML = "<b>정답이에요! 👏</b> <span>" + esc(ansText) + "</span>";
     } else {
       btn.classList.add("wrong");
+      var noKey = btn.querySelector(".opt-key");
+      if (noKey) noKey.textContent = "✕";
       state.wrong.push(q.item);
       sfxWrong();
       if (navigator.vibrate) { try { navigator.vibrate([10, 60, 10]); } catch (err) {} }
       fb.className = "fb no";
-      fb.innerHTML = "<b>아쉬워요.</b> 정답은 <b>" +
-        esc(q.type === "ko2en" ? q.item.en : q.item.ko) + "</b>" +
-        '<span class="fb-ex">' + esc(q.item.ex) + "</span>";
+      fb.innerHTML = "<b>아쉬워요.</b> 정답은 <b>" + esc(ansText) + "</b>";
     }
 
     var last = state.qi === state.quiz.length - 1;
@@ -26811,14 +26864,16 @@
     $("#qbarFill").style.width = Math.round(((state.qi + 1) / state.quiz.length) * 100) + "%";
     $("#qbar").setAttribute("aria-valuenow", String(state.qi + 1));
 
-    fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    var qs = $("#quizScroll");
+    /* 한 화면에 다 들어가면 스크롤하지 않는다 — 넘칠 때만(작은 화면) 피드백 쪽으로 내린다 */
     var qIdx = state.qi;
     setTimeout(function () {
-      if (state.qi === qIdx && $("#scrQuiz").classList.contains("active")) {
+      if (state.qi !== qIdx || !$("#scrQuiz").classList.contains("active")) return;
+      var qs = $("#quizScroll");
+      if (qs && qs.scrollHeight > qs.clientHeight + 2) {
+        fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
         qs.scrollTop = qs.scrollHeight;
       }
-    }, 280);
+    }, 320);
   });
 
   $("#qNext").addEventListener("click", function () {
@@ -26830,12 +26885,6 @@
     }
   });
 
-  $("#qListen").addEventListener("click", function () {
-    var q = state.quiz[state.qi];
-    if (!q) return;
-    if (q.item.audio) { playMp3OrTts(q.item.audio, this, q.item.say || q.item.en); return; }
-    speak(q.item.say || q.item.en, this);
-  });
 
   /* ============================================================
      Result
