@@ -1,10 +1,10 @@
 {
   "schema": "moretalk.daily-topics.v1",
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
   "note": "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01·02·03·04·05·08 6개) 공용 원본. 수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. 성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다.",
   "dailyLatest": {
-    "setId": "news-kr",
+    "setId": "business",
     "day": 7
   },
   "sets": [
@@ -1258,10 +1258,162 @@
               "exAudio": "news/business-d6-12-e.mp3"
             }
           ]
+        },
+        {
+          "label": "Day 7",
+          "name": "실전",
+          "note": "새해 경영·중기·금융 핵심",
+          "createdAt": "2026-12-31",
+          "items": [
+            {
+              "en": "regulatory barrier",
+              "say": "regulatory barrier",
+              "ipa": "/ˈreɡjələtɔːri ˈbæriər/",
+              "pos": "명사구",
+              "ko": "규제 장벽",
+              "ex": "Business leaders urged the government to remove regulatory barriers that discourage company growth.",
+              "exKo": "재계 지도자들은 기업 성장을 가로막는 규제 장벽을 없애 달라고 정부에 촉구했어요.",
+              "tip": "barrier는 '장벽'. 규제를 없애거나 낮춘다는 뜻으로 remove·ease regulatory barriers라고 써요.",
+              "audio": "news/business-d7-01-w.mp3",
+              "exAudio": "news/business-d7-01-e.mp3"
+            },
+            {
+              "en": "scale up",
+              "say": "scale up",
+              "ipa": "/skeɪl ʌp/",
+              "pos": "구동사",
+              "ko": "규모를 키우다, 사업을 확장하다",
+              "ex": "Support shrinks and regulations increase as small firms scale up into mid-sized companies.",
+              "exKo": "작은 기업이 중견기업으로 규모를 키울수록 지원은 줄고 규제는 늘어나요.",
+              "tip": "scale(규모) + up. 명사형은 scale-up(확장)이고, 반대는 scale down(규모를 줄이다)이에요.",
+              "audio": "news/business-d7-02-w.mp3",
+              "exAudio": "news/business-d7-02-e.mp3"
+            },
+            {
+              "en": "profit-sharing",
+              "say": "profit-sharing",
+              "ipa": "/ˈprɑːfɪt ˌʃerɪŋ/",
+              "pos": "명사",
+              "ko": "성과 배분, 이익 공유",
+              "ex": "Management decisions such as profit-sharing should not become a source of labor-management conflict.",
+              "exKo": "이익 공유 같은 경영 사안이 노사 갈등의 원인이 돼서는 안 된다고 강조했어요.",
+              "tip": "profit(이익) + sharing(나눔). 경영 성과를 직원과 나눈다는 뜻이에요. 성과급은 performance bonus라고 해요.",
+              "audio": "news/business-d7-03-w.mp3",
+              "exAudio": "news/business-d7-03-e.mp3"
+            },
+            {
+              "en": "labor-management",
+              "say": "labor-management",
+              "ipa": "/ˈleɪbər ˈmænɪdʒmənt/",
+              "pos": "형용사",
+              "ko": "노사의, 노동자와 경영진의",
+              "ex": "The two sides agreed to build a stable labor-management relationship this year.",
+              "exKo": "양측은 올해 안정적인 노사 관계를 만들기로 합의했어요.",
+              "tip": "labor(노동자) + management(경영진). 노사 협력은 labor-management cooperation, 노조는 labor union이에요.",
+              "audio": "news/business-d7-04-w.mp3",
+              "exAudio": "news/business-d7-04-e.mp3"
+            },
+            {
+              "en": "balanced growth",
+              "say": "balanced growth",
+              "ipa": "/ˈbælənst ɡroʊθ/",
+              "pos": "명사구",
+              "ko": "균형 성장",
+              "ex": "The head of the SME federation put balanced growth at the center of his New Year message.",
+              "exKo": "중소기업연합회 회장은 신년사에서 균형 성장을 핵심으로 내세웠어요.",
+              "tip": "대기업만이 아니라 중소기업과 자영업자도 함께 성장한다는 뜻이에요. 쏠린 성장은 uneven growth라고 해요.",
+              "audio": "news/business-d7-05-w.mp3",
+              "exAudio": "news/business-d7-05-e.mp3"
+            },
+            {
+              "en": "virtuous cycle",
+              "say": "virtuous cycle",
+              "ipa": "/ˈvɜːrtʃuəs ˈsaɪkl/",
+              "pos": "명사구",
+              "ko": "선순환",
+              "ex": "Investment and hiring by small firms should feed back into consumption and create a virtuous cycle.",
+              "exKo": "중소기업의 투자와 채용이 소비로 이어져 선순환을 만들어야 해요.",
+              "tip": "여기서 virtuous는 '덕스러운'이 아니라 '좋은 쪽으로 도는'이라는 뜻이에요. 반대는 vicious cycle(악순환)이에요.",
+              "audio": "news/business-d7-06-w.mp3",
+              "exAudio": "news/business-d7-06-e.mp3"
+            },
+            {
+              "en": "exit channel",
+              "say": "exit channel",
+              "ipa": "/ˈeɡzɪt ˈtʃænl/",
+              "pos": "명사구",
+              "ko": "투자금 회수 통로",
+              "ex": "Venture firms want the Kosdaq to play a bigger role as an exit channel for investors.",
+              "exKo": "벤처기업들은 코스닥이 투자자의 투자금 회수 통로로 더 큰 역할을 하길 바라요.",
+              "tip": "exit는 '나가기'지만 투자에서는 '투자금을 회수하는 것'이에요. 회수 시장은 exit market이라고도 해요.",
+              "audio": "news/business-d7-07-w.mp3",
+              "exAudio": "news/business-d7-07-e.mp3"
+            },
+            {
+              "en": "borrowing conditions",
+              "say": "borrowing conditions",
+              "ipa": "/ˈbɑːroʊɪŋ kənˈdɪʃnz/",
+              "pos": "명사구",
+              "ko": "대출 여건, 자금 조달 여건",
+              "ex": "Sixty-three percent of small and medium-sized firms expect borrowing conditions to worsen next year.",
+              "exKo": "중소기업의 63퍼센트가 내년 대출 여건이 나빠질 것으로 예상했어요.",
+              "tip": "borrow(빌리다)에 -ing를 붙인 말이에요. conditions를 복수로 써서 '여건'을 뜻하고, 대출 금리는 lending rate예요.",
+              "audio": "news/business-d7-08-w.mp3",
+              "exAudio": "news/business-d7-08-e.mp3"
+            },
+            {
+              "en": "self-employed",
+              "say": "self-employed",
+              "ipa": "/ˌself ɪmˈplɔɪd/",
+              "pos": "형용사·명사",
+              "ko": "자영업의, 자영업자",
+              "ex": "Growth gains have yet to reach smaller businesses and self-employed merchants.",
+              "exKo": "성장의 온기는 아직 중소기업과 자영업자에게 미치지 못했어요.",
+              "tip": "the self-employed라고 하면 '자영업자들' 전체를 가리켜요. 한 사람은 a self-employed person이라고 해요.",
+              "audio": "news/business-d7-09-w.mp3",
+              "exAudio": "news/business-d7-09-e.mp3"
+            },
+            {
+              "en": "early-stage",
+              "say": "early-stage",
+              "ipa": "/ˈɜːrli steɪdʒ/",
+              "pos": "형용사",
+              "ko": "초기 단계의",
+              "ex": "The fund will supply capital to early-stage and regional venture companies.",
+              "exKo": "그 기금은 초기 단계 벤처기업과 지역 기업에 자금을 공급할 거예요.",
+              "tip": "early(이른) + stage(단계). 초기 투자자는 early-stage investors, 후기는 late-stage라고 해요.",
+              "audio": "news/business-d7-10-w.mp3",
+              "exAudio": "news/business-d7-10-e.mp3"
+            },
+            {
+              "en": "domestic demand",
+              "say": "domestic demand",
+              "ipa": "/dəˈmestɪk dɪˈmænd/",
+              "pos": "명사구",
+              "ko": "내수, 국내 수요",
+              "ex": "Weak domestic demand is eroding cash flow at many self-employed businesses.",
+              "exKo": "약한 내수 탓에 많은 자영업자의 현금 흐름이 갉아먹히고 있어요.",
+              "tip": "domestic(국내의) + demand(수요). '내수 진작'은 boost domestic demand라고 해요.",
+              "audio": "news/business-d7-11-w.mp3",
+              "exAudio": "news/business-d7-11-e.mp3"
+            },
+            {
+              "en": "debt restructuring",
+              "say": "debt restructuring",
+              "ipa": "/ˈdet ˌriːˈstrʌktʃərɪŋ/",
+              "pos": "명사구",
+              "ko": "채무 조정",
+              "ex": "The government will offer debt restructuring to small business owners hit by the pandemic.",
+              "exKo": "정부는 팬데믹 피해를 본 소상공인에게 채무 조정을 지원할 거예요.",
+              "tip": "debt(빚) + restructuring(재구성). 갚는 기한을 늘리거나 이자를 낮춰 주는 것이고, 동사로는 restructure debt라고 해요.",
+              "audio": "news/business-d7-12-w.mp3",
+              "exAudio": "news/business-d7-12-e.mp3"
+            }
+          ]
         }
       ],
-      "dayCount": 6,
-      "itemCount": 69
+      "dayCount": 7,
+      "itemCount": 81
     },
     {
       "id": "smalltalk",
