@@ -681,6 +681,44 @@
   .at-badge.test{color:var(--mint2); background:var(--mint-soft)}
   .at-badge.listen{color:var(--blue2); background:var(--blue-soft)}
 
+  /* ---------- 교재 2권 묶음 (?books=) ---------- */
+  .bk-hero{padding-top:2px}
+  .bk-chip{display:inline-flex; align-items:center; height:30px; padding:0 12px; border-radius:99px;
+    background:var(--orange-soft); color:var(--orange2); font-size:12.5px; font-weight:900; letter-spacing:.005em}
+  .bk-h1{font-size:clamp(26px,7.8vw,32px); line-height:1.25; letter-spacing:-.03em; font-weight:900;
+    margin:12px 0 10px; word-break:keep-all}
+  .bk-sub{font-size:13.5px; font-weight:700; color:var(--muted); line-height:1.6; word-break:keep-all}
+  .bk-sub b{color:var(--ink2); font-weight:800}
+  .bk-steps{margin-top:4px; font-size:13px; font-weight:800; color:var(--muted); letter-spacing:.005em}
+  .bk-list{display:flex; flex-direction:column; gap:14px; margin-top:18px}
+  .bk-card{display:block; width:100%; text-align:left; background:#fff; border:1.5px solid var(--line);
+    border-radius:22px; padding:17px 16px 14px; box-shadow:0 4px 16px rgba(16,35,60,.06);
+    transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease}
+  .bk-card.main{border-color:#F6BE98; box-shadow:0 6px 20px rgba(234,88,12,.10)}
+  .bk-card.second{border-color:#C9D7EA}
+  .bk-card:active{transform:scale(.988)}
+  .bk-card.bk-loading{opacity:.72}
+  .bk-top{display:flex; align-items:center; justify-content:space-between; gap:8px}
+  .bk-badge{display:inline-flex; align-items:center; height:28px; padding:0 12px; border-radius:99px;
+    font-size:12.5px; font-weight:900; letter-spacing:-.005em; white-space:nowrap}
+  .bk-badge.main{background:var(--orange-soft); color:var(--orange2)}
+  .bk-badge.second{background:var(--blue-soft); color:var(--blue2)}
+  .bk-meta{font-size:11.5px; font-weight:800; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .bk-title{display:block; margin:14px 0 0; font-size:21px; font-weight:900; line-height:1.28;
+    letter-spacing:-.028em; word-break:keep-all; overflow-wrap:anywhere}
+  .bk-day{display:block; margin-top:5px; font-size:14px; font-weight:800; color:var(--ink2);
+    line-height:1.5; word-break:keep-all; overflow-wrap:anywhere}
+  .bk-line{display:block; height:1px; background:var(--line); margin:14px 0 12px}
+  .bk-foot{display:flex; align-items:center; justify-content:space-between; gap:10px}
+  .bk-foottxt{font-size:12.5px; font-weight:800; color:var(--muted); white-space:nowrap}
+  .bk-open{flex:none; display:inline-flex; align-items:center; justify-content:center; gap:4px; min-width:104px; height:48px;
+    padding:0 20px; border-radius:14px; background:#EA580C; color:#fff; font-size:16px; font-weight:900;
+    letter-spacing:-.01em; box-shadow:0 4px 12px rgba(234,88,12,.28)}
+  .bk-card.second .bk-open{background:#0F172A; box-shadow:0 4px 12px rgba(15,23,42,.22)}
+  .bk-tip{margin-top:16px; background:var(--blue-soft); border:1px solid #CFE2FA; border-radius:18px;
+    padding:14px 15px; font-size:12.5px; font-weight:700; color:#1E4E8C; line-height:1.68; word-break:keep-all}
+  .bk-tip b{font-weight:900; color:#173F73}
+
   @media (max-width:359px){
     .day-pill{padding:7px 11px 6px}
     .day-pill b{font-size:12.5px}
@@ -1020,6 +1058,28 @@
           <h1>이번 수업 기사,<br>여기서 골라요</h1>
           <p class="bundle-guide" id="bundleGuide">📰 영문 기사 모음 · 총 3편 · 원하는 기사를 눌러 예습·복습하세요</p>
           <div class="art-list" id="bundleList"></div>
+          <p class="home-foot">모어톡 미니노트 · 수강생 무료 학습 프로그램</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 교재 2권 묶음 (?books=id1:day1,id2:day2) ================= -->
+    <section class="screen" id="scrBookBundle" aria-label="오늘의 교재 목록">
+      <header class="home-head">
+        <div class="brand">
+          <img class="brand-logo" id="booksLogo" alt="" width="86" height="34" aria-hidden="true">
+          <span class="brand-txt"><b>모어톡 미니노트</b><i>5분 <span class="pp">예습·복습</span> 단어장</i></span>
+        </div>
+        <span class="bundle-count" id="booksBadge">오늘의 학습 2권</span>
+      </header>
+      <div class="scroll" id="booksScroll">
+        <div class="home-body bk-hero">
+          <span class="bk-chip">알림톡 버튼 1개로 묶음 열기</span>
+          <h1 class="bk-h1" id="booksHero">오늘 수업할 교재<br>2권이 준비됐어요!</h1>
+          <p class="bk-sub" id="booksSub">오늘은 이 중에서 선생님이 고른 교재로 수업해요.</p>
+          <p class="bk-steps">듣고 → 따라 말하고 → 1분 테스트</p>
+          <div class="bk-list" id="booksList"></div>
+          <p class="bk-tip" id="booksTip"><b>한 권을 보다가 왼쪽 위 [←] 버튼을 누르면 이 2권 목록으로 돌아와요!</b> 다른 학생 교재나 전체 홈 화면은 보이지 않아요.</p>
           <p class="home-foot">모어톡 미니노트 · 수강생 무료 학습 프로그램</p>
         </div>
       </div>
@@ -21523,101 +21583,101 @@
   /* ============================================================
      교재 단어 세트 (91권) — study/sets/<id>.json 한 권씩만 내려받습니다
        · LMS가 보내는 ?set=<id>&unit=<n> 링크로만 열립니다 (홈 목록에는 넣지 않음)
-       · 교재 이름은 드러내지 않고 중립 제목(t)과 중립 id 만 씁니다
-       · t = 세트 제목 · d = 회차(Unit) 수 · n = 표현 수
+       · t = 중립 제목(학습 화면 기본) · d = 회차(Unit) 수 · n = 표현 수
+       · b = 2권 묶음(?books=) 카드에 보여 주는 깔끔한 교재 이름 (출판사 이름 없이 책 이름만)
      ============================================================ */
   var CATALOG = {
-    "grd-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-14": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-15": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 95},
-    "grd-16": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 95},
-    "grd-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-24": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-25": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-26": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "grd-31": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
-    "grd-32": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
-    "grd-33": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
-    "grd-34": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
-    "grd-35": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
-    "grd-36": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168},
-    "kid-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "kid-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "kid-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 68},
-    "kid-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "kid-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 73},
-    "kid-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "kid-31": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64},
-    "kid-32": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64},
-    "kid-33": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64},
-    "lv-01": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "lv-02": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 76},
-    "lv-03": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 76},
-    "lv-04": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "lv-05": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "lv-06": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72},
-    "lv-07": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 152},
-    "lv-08": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 144},
-    "lv-09": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 167},
-    "lv-10": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 164},
-    "lv-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "lv-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "lv-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120},
-    "lv-14": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120},
-    "lv-15": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
-    "lv-16": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
-    "lv-17": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
-    "lv-18": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160},
-    "lv-19": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 192},
-    "lv-20": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 192},
-    "rd-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "rd-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "rd-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96},
-    "rd-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108},
-    "rd-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108},
-    "rd-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108},
-    "rd-31": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 121},
-    "rd-32": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120},
-    "rd-33": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 121},
-    "rd-41": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132},
-    "rd-42": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132},
-    "rd-43": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132},
-    "rd-51": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156},
-    "rd-52": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156},
-    "rd-53": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156},
-    "rd-61": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 154},
-    "rd-62": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 153},
-    "rd-63": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 151},
-    "rd-c1": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 160},
-    "rd-c2": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 200},
-    "rd-c3": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 300},
-    "rd-cp1": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 500},
-    "rd-cp2": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 559},
-    "rd-cp3": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 600},
-    "rd-k1": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 95},
-    "rd-k2": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 95},
-    "rd-k3": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 80},
-    "rd-k4": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 80},
-    "rd-p1": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
-    "rd-p2": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
-    "rd-p3": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
-    "rd-p4": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480},
-    "snd-11": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 78},
-    "snd-12": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 69},
-    "snd-13": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 70},
-    "snd-21": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 78},
-    "snd-22": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 66},
-    "snd-23": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 59},
-    "snd-24": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 67},
-    "snd-25": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 67},
-    "snd-31": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 91},
-    "snd-32": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 84},
-    "snd-33": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 81},
-    "snd-34": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 83}
+    "grd-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Basic 1"},
+    "grd-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Basic 2"},
+    "grd-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Basic 3"},
+    "grd-14": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Basic 4"},
+    "grd-15": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 95, "b": "Wonderful World Basic 5"},
+    "grd-16": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 95, "b": "Wonderful World Basic 6"},
+    "grd-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Prime 1"},
+    "grd-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Prime 2"},
+    "grd-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Prime 3"},
+    "grd-24": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Prime 4"},
+    "grd-25": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Prime 5"},
+    "grd-26": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "Wonderful World Prime 6"},
+    "grd-31": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168, "b": "Wonderful World Master 1"},
+    "grd-32": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168, "b": "Wonderful World Master 2"},
+    "grd-33": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168, "b": "Wonderful World Master 3"},
+    "grd-34": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168, "b": "Wonderful World Master 4"},
+    "grd-35": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168, "b": "Wonderful World Master 5"},
+    "grd-36": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 168, "b": "Wonderful World Master 6"},
+    "kid-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "Reading Rookie Starter 1"},
+    "kid-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "Reading Rookie Starter 2"},
+    "kid-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 68, "b": "Reading Rookie Starter 3"},
+    "kid-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "Reading Rookie 1"},
+    "kid-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 73, "b": "Reading Rookie 2"},
+    "kid-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "Reading Rookie 3"},
+    "kid-31": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64, "b": "Reading Jelly 1"},
+    "kid-32": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64, "b": "Reading Jelly 2"},
+    "kid-33": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 64, "b": "Reading Jelly 3"},
+    "lv-01": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "30-word Reading 1"},
+    "lv-02": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 76, "b": "30-word Reading 2"},
+    "lv-03": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 76, "b": "40-word Reading 1"},
+    "lv-04": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "40-word Reading 2"},
+    "lv-05": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "50-word Reading 1"},
+    "lv-06": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 72, "b": "50-word Reading 2"},
+    "lv-07": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 152, "b": "60-word Reading 1"},
+    "lv-08": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 144, "b": "60-word Reading 2"},
+    "lv-09": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 167, "b": "80-word Reading 1"},
+    "lv-10": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 164, "b": "80-word Reading 2"},
+    "lv-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "100-word Reading 1"},
+    "lv-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "100-word Reading 2"},
+    "lv-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120, "b": "120-word Reading 1"},
+    "lv-14": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120, "b": "120-word Reading 2"},
+    "lv-15": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160, "b": "150-word Reading 1"},
+    "lv-16": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160, "b": "150-word Reading 2"},
+    "lv-17": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160, "b": "180-word Reading 1"},
+    "lv-18": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 160, "b": "180-word Reading 2"},
+    "lv-19": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 192, "b": "210-word Reading 1"},
+    "lv-20": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 192, "b": "210-word Reading 2"},
+    "rd-11": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "The Best Reading 1.1"},
+    "rd-12": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "The Best Reading 1.2"},
+    "rd-13": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 96, "b": "The Best Reading 1.3"},
+    "rd-21": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108, "b": "The Best Reading 2.1"},
+    "rd-22": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108, "b": "The Best Reading 2.2"},
+    "rd-23": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 108, "b": "The Best Reading 2.3"},
+    "rd-31": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 121, "b": "The Best Reading 3.1"},
+    "rd-32": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 120, "b": "The Best Reading 3.2"},
+    "rd-33": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 121, "b": "The Best Reading 3.3"},
+    "rd-41": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132, "b": "The Best Reading 4.1"},
+    "rd-42": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132, "b": "The Best Reading 4.2"},
+    "rd-43": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 132, "b": "The Best Reading 4.3"},
+    "rd-51": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156, "b": "The Best Reading 5.1"},
+    "rd-52": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156, "b": "The Best Reading 5.2"},
+    "rd-53": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 156, "b": "The Best Reading 5.3"},
+    "rd-61": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 154, "b": "The Best Reading 6.1"},
+    "rd-62": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 153, "b": "The Best Reading 6.2"},
+    "rd-63": {"t": "리딩 핵심 단어 (Unit 1~12)", "d": 12, "n": 151, "b": "The Best Reading 6.3"},
+    "rd-c1": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 160, "b": "Reading Cue 1"},
+    "rd-c2": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 200, "b": "Reading Cue 2"},
+    "rd-c3": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 300, "b": "Reading Cue 3"},
+    "rd-cp1": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 500, "b": "Reading Cue Plus 1"},
+    "rd-cp2": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 559, "b": "Reading Cue Plus 2"},
+    "rd-cp3": {"t": "리딩 핵심 단어 (Unit 1~20)", "d": 20, "n": 600, "b": "Reading Cue Plus 3"},
+    "rd-k1": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 95, "b": "Reading Juice for Kids 1"},
+    "rd-k2": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 95, "b": "Reading Juice for Kids 2"},
+    "rd-k3": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 80, "b": "Reading Juice for Kids 3"},
+    "rd-k4": {"t": "리딩 핵심 단어 (Unit 1~16)", "d": 16, "n": 80, "b": "Reading Juice for Kids 4"},
+    "rd-p1": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480, "b": "Reading Juice Plus 1"},
+    "rd-p2": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480, "b": "Reading Juice Plus 2"},
+    "rd-p3": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480, "b": "Reading Juice Plus 3"},
+    "rd-p4": {"t": "리딩 핵심 단어 (Unit 1~20 + Review)", "d": 24, "n": 480, "b": "Reading Juice Plus 4"},
+    "snd-11": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 78, "b": "Phonics Monster 3rd 1"},
+    "snd-12": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 69, "b": "Phonics Monster 3rd 2"},
+    "snd-13": {"t": "파닉스 핵심 단어 (Unit 1~9)", "d": 8, "n": 70, "b": "Phonics Monster 3rd 3"},
+    "snd-21": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 78, "b": "Best Phonics 1"},
+    "snd-22": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 66, "b": "Best Phonics 2"},
+    "snd-23": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 59, "b": "Best Phonics 3"},
+    "snd-24": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 67, "b": "Best Phonics 4"},
+    "snd-25": {"t": "파닉스 핵심 단어 (Unit 1~8)", "d": 8, "n": 67, "b": "Best Phonics 5"},
+    "snd-31": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 91, "b": "Phonics Race 2nd 1"},
+    "snd-32": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 84, "b": "Phonics Race 2nd 2"},
+    "snd-33": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 81, "b": "Phonics Race 2nd 3"},
+    "snd-34": {"t": "파닉스 핵심 단어 (Unit 1~10)", "d": 10, "n": 83, "b": "Phonics Race 2nd 4"}
   };
   var CATALOG_SETS = [];     /* ?set= 으로 한 번 불러온 교재 세트 */
   var CATALOG_LOADING = {};  /* 같은 세트를 두 번 내려받지 않도록 */
@@ -25613,6 +25673,7 @@
     filter: "all",
     grp: "all",
     bundle: null,        /* ?articles= 묶음 모드일 때 기사 목록 (아니면 null) */
+    books: null,         /* ?books= 2권 묶음 모드일 때 교재 항목 목록 [{ id, day, source, set }] (아니면 null) */
     solo: false,         /* ?set= 단독 교재 모드 — 이 교재 밖(102개 전체 목록)으로 나가지 않는다 */
     listen: {},          /* 이번 방문에서 기사별로 '따라 말했어요' 누른 개수 */
     rate: initialRate(),         /* 듣기 속도 — TTS·AI 음성 MP3 공통 단일 값 (0.65 / 0.8 / 1.0) */
@@ -26145,7 +26206,8 @@
     hideEnAllBtn.textContent = "🙈 영어 모두 가리기";
     $("#learnBack").setAttribute("aria-label",
       state.solo ? "이 학습 안에서만 볼 수 있어요" :
-      (isBundle() ? "기사 목록으로 돌아가기" : "미니노트 홈으로 돌아가기"));
+      (isBookBundle() ? "오늘의 교재 목록으로 돌아가기" :
+      (isArticleBundle() ? "기사 목록으로 돌아가기" : "미니노트 홈으로 돌아가기")));
     /* 단독 모드(?set= · ?article=) — ←를 숨겨 다른 교재 전체 목록으로 나가지 못하게 한다 */
     $("#learnBack").hidden = state.solo;
 
@@ -26213,10 +26275,11 @@
     return set.days.length - 1;
   }
 
-  /* 교재 단어 세트 한 권만 내려받아 연다 — ?set=<id>&unit=<n> */
-  function loadCatalogSet(id, dayQ) {
+  /* 교재 단어 세트 한 권만 내려받아 연다 — ?set=<id>&unit=<n> · ?books= 묶음 카드에서 열 때(opts.bundle) */
+  function loadCatalogSet(id, dayQ, opts) {
     if (!CATALOG[id]) return false;
     if (CATALOG_LOADING[id]) return true;
+    var bundleMode = !!(opts && opts.bundle);
     CATALOG_LOADING[id] = 1;
     toast("단어 세트를 불러오는 중…");
     fetch(setsBase() + id + ".json")
@@ -26229,15 +26292,24 @@
         data.id = id;
         if (!data.grp) data.grp = "book";
         prepareSet(data);
+        /* 2권 묶음에서 열면 카드와 같은 깔끔한 교재 이름(책 이름만)으로 제목을 맞춤 */
+        if (bundleMode && CATALOG[id] && CATALOG[id].b) data.title = CATALOG[id].b;
         CATALOG_SETS.push(data);
         CATALOG_LOADING[id] = 0;
         hideToast();   /* "불러오는 중" 안내가 학습 카드를 가리지 않게 바로 닫습니다 */
-        openSet(id, dayIndexForUnit(data, dayQ), { solo: true });
+        if (bundleMode) {
+          var list = state.books || [];
+          for (var bi = 0; bi < list.length; bi++) {
+            if (list[bi].id === id && !list[bi].set) list[bi].set = data;
+          }
+        }
+        openSet(id, dayIndexForUnit(data, dayQ), { solo: !bundleMode });
       })
       .catch(function () {
         CATALOG_LOADING[id] = 0;
         toast("단어 세트를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.");
-        show("scrHome");
+        if (bundleMode && isBookBundle()) { renderBookBundle(); show("scrBookBundle"); }
+        else show("scrHome");
       });
     return true;
   }
@@ -26279,7 +26351,9 @@
        · 기사 학습 화면의 ←는 다시 묶음 목록으로 돌아온다
        · URL의 ?articles=... 는 그대로 두어 새로고침해도 묶음이 유지된다
      ============================================================ */
-  function isBundle() { return !!(state.bundle && state.bundle.length); }
+  function isArticleBundle() { return !!(state.bundle && state.bundle.length); }
+  function isBookBundle() { return !!(state.books && state.books.length); }
+  function isBundle() { return isArticleBundle() || isBookBundle(); }
 
   function readArticleBundle(q) {
     if (!q || !q.get("articles")) return null;   /* 파라미터 없음 = 일반 홈 */
@@ -26307,7 +26381,7 @@
 
   /* 묶음(?articles=) 안에서 이 기사가 몇 번째인지 — 묶음이 아니면 '' */
   function bundleOrdinal(set) {
-    if (!isBundle() || !set) return "";
+    if (!isArticleBundle() || !set) return "";
     for (var i = 0; i < state.bundle.length; i++) {
       if (state.bundle[i].id === set.id) return ordinal(i + 1);
     }
@@ -26371,6 +26445,186 @@
   }
 
   /* ============================================================
+     교재 2권 묶음 — ?books=<id1>:<day1>,<id2>:<day2>  (교재가 두 권인 학생 공용)
+       · 알림톡 버튼 1개로 이 화면이 열리고, 주교재 / 2번째 교재 카드만 보여 줍니다
+       · 카드를 누르면 그 교재의 그 회차(Unit / Story / Topic …)를 묶음 모드로 열고,
+         학습 화면 왼쪽 위 ← 는 전체 홈이 아니라 이 2권 목록으로 돌아옵니다
+       · ?books=... 는 그대로 두어 새로고침해도 이 묶음이 유지됩니다
+       · setId 자리에 daily 를 넣으면 ?set=daily 처럼 뉴스·시사 최신 이슈 단어장의 가장 최근 회차로 풀립니다
+       · :<day> 를 빼면 1(또는 daily 의 최신 회차), URL 인코딩된 콜론·쉼표(%3A · %2C)도 받습니다
+     ============================================================ */
+  function decodeQueryPart(text) {
+    var s = String(text || "");
+    if (/%3A|%2C/i.test(s)) { try { s = decodeURIComponent(s); } catch (e) {} }
+    return s;
+  }
+
+  function resolveBookEntry(rawId, rawDay) {
+    var id = String(rawId || "").trim();
+    if (!id) return null;
+    var day = parseInt(rawDay, 10);
+    if (!day || day < 1) day = 1;
+    if (id.toLowerCase() === "daily") {
+      var ft = freeTalkLatest();
+      if (!ft) return null;
+      var ftSet = findSet(ft.setId);
+      if (!ftSet || !ftSet.days || !ftSet.days.length) return null;
+      return { id: ftSet.id, day: Math.min(Math.max(ft.day || ftSet.days.length, 1), ftSet.days.length), source: "set", set: ftSet, daily: true };
+    }
+    var art = findArticle(id);
+    if (art) return { id: art.id, day: 1, source: "article", set: art };
+    var s = findSet(id);
+    if (s && CATALOG[s.id]) {
+      return { id: s.id, day: Math.min(day, CATALOG[s.id].d || (s.days ? s.days.length : 1)), source: "catalog", set: s, catalogId: s.id };
+    }
+    if (s) {
+      var n = (s.days && s.days.length) || 1;
+      return { id: s.id, day: Math.min(day, n), source: "set", set: s };
+    }
+    if (CATALOG[id]) {
+      return { id: id, day: Math.min(day, CATALOG[id].d || 1), source: "catalog", set: null, catalogId: id };
+    }
+    return null;
+  }
+
+  /* "id1:day1,id2:day2" → 유효한 교재 항목 목록 (없는 id 는 무시). books 파라미터가 없으면 null */
+  function readBookBundle(q) {
+    if (!q || !q.get("books")) return null;
+    var text = decodeQueryPart(q.get("books"));
+    var out = [], seen = {};
+    text.split(",").forEach(function (part) {
+      part = part.trim();
+      if (!part) return;
+      var bits = part.split(":");
+      var entry = resolveBookEntry(bits[0], bits.length > 1 ? bits[1] : "");
+      if (entry && !seen[entry.id]) { seen[entry.id] = 1; out.push(entry); }
+    });
+    return out;   /* 유효한 교재가 하나도 없으면 빈 배열 */
+  }
+
+  function bookEntryTitle(entry) {
+    var c = CATALOG[entry.id];
+    if (entry.source === "catalog") return (c && (c.b || c.t)) || entry.id;
+    var set = entry.set;
+    if (!set) return (c && (c.b || c.t)) || entry.id;
+    if (entry.source === "article") return set.title || set.short || set.id;
+    return set.short || set.title || entry.id;
+  }
+
+  function bookKindLabel(entry) {
+    if (entry.daily) return "뉴스·시사";
+    if (entry.source === "article") return "영문 기사";
+    if (CATALOG[entry.id]) return entry.id.indexOf("snd-") === 0 ? "파닉스" : "핵심 단어";
+    var id = entry.id;
+    if (id === "bk-freetalk-20-topics") return "프리토크";
+    if (/^bk-exam/.test(id)) return "어학시험";
+    if (/^bk-comic/.test(id)) return "코믹북";
+    if (/^bk-story|^bk-adult|^bk-starter/.test(id)) return "스토리북";
+    if (/^bk-life/.test(id)) return "생활영어";
+    if (/^bk-biz/.test(id)) return "비즈니스";
+    return "주제 단어";
+  }
+
+  /* 이 교재 항목이 여는 회차 인덱스 (0부터). 카탈로그 교재의 day 는 Unit 번호 */
+  function bookEntryDayIndex(entry) {
+    var set = entry.set;
+    if (!set || !set.days || !set.days.length) return 0;
+    if (entry.source === "catalog") return dayIndexForUnit(set, entry.day);
+    return Math.min(Math.max((entry.day || 1) - 1, 0), set.days.length - 1);
+  }
+
+  function bookEntryDayText(entry) {
+    var set = entry.set;
+    if (set && set.days && set.days.length) {
+      var d = set.days[bookEntryDayIndex(entry)];
+      if (d) return d.label + (d.name ? " · " + d.name : "");
+    }
+    if (entry.source === "catalog") return "Unit " + (entry.day || 1);
+    if (entry.source === "article") return "영문 기사";
+    return "1회차";
+  }
+
+  function bookEntryHasMp3(entry) {
+    var set = entry.set;
+    if (!set || !set.days || !set.days.length) return false;
+    return dayHasMp3(set, bookEntryDayIndex(entry));
+  }
+
+  function renderBookBundle() {
+    var list = state.books || [];
+    var n = list.length;
+    $("#booksBadge").textContent = "오늘의 학습 " + n + "권";
+    $("#booksHero").innerHTML = "오늘 수업할 교재<br>" + n + "권이 준비됐어요!";
+    $("#booksTip").innerHTML = n > 1
+      ? "<b>한 권을 보다가 왼쪽 위 [←] 버튼을 누르면 이 " + n + "권 목록으로 돌아와요!</b> 다른 학생 교재나 전체 홈 화면은 보이지 않아요."
+      : "<b>왼쪽 위 [←] 버튼을 누르면 이 교재 목록으로 돌아와요!</b> 다른 학생 교재나 전체 홈 화면은 보이지 않아요.";
+    $("#booksList").innerHTML = list.map(function (entry, i) {
+      var title = bookEntryTitle(entry);
+      var meta = bookKindLabel(entry) + (bookEntryHasMp3(entry) ? " · MP3" : "");
+      var dayTxt = bookEntryDayText(entry);
+      var badge = i === 0 ? "주교재" : "2번째 교재";
+      var cls = i === 0 ? "main" : "second";
+      var loading = (entry.source === "catalog" && !entry.set) ? " bk-loading" : "";
+      return '<button class="bk-card ' + cls + loading + '" data-book="' + esc(entry.id) + '" data-idx="' + i + '"' +
+          ' aria-label="' + esc(badge + " · " + title + " · " + dayTxt + " 열기") + '">' +
+          '<span class="bk-top">' +
+            '<span class="bk-badge ' + cls + '">' + esc(badge) + '</span>' +
+            '<span class="bk-meta">' + esc(meta) + '</span>' +
+          '</span>' +
+          '<b class="bk-title">' + esc(title) + '</b>' +
+          '<span class="bk-day">' + esc(dayTxt) + '</span>' +
+          '<span class="bk-line" aria-hidden="true"></span>' +
+          '<span class="bk-foot">' +
+            '<span class="bk-foottxt">예습 · 복습하기</span>' +
+            '<span class="bk-open">열기 <span aria-hidden="true">→</span></span>' +
+          '</span>' +
+        '</button>';
+    }).join("");
+    document.title = (n > 1 ? "📚 오늘의 교재 " + n + "권" : "📚 오늘의 교재") + " · 모어톡 미니노트";
+    updateStampUI();
+    loadBookBundleMeta();
+  }
+
+  /* 교재 단어 세트(카탈로그)가 아직 안 받아졌으면 이 2권만 조용히 내려받아 회차 이름·MP3 여부를 채웁니다.
+     (전체 91권을 한꺼번에 받지 않습니다 — 화면에 뜬 2권의 작은 JSON 만) */
+  function loadBookBundleMeta() {
+    var list = state.books || [];
+    list.forEach(function (entry) {
+      if (entry.source !== "catalog" || entry.set || entry._loading) return;
+      var id = entry.catalogId || entry.id;
+      entry._loading = true;
+      fetch(setsBase() + id + ".json")
+        .then(function (res) { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
+        .then(function (data) {
+          if (!data || !data.days || !data.days.length) throw new Error("empty set");
+          data.id = id;
+          if (!data.grp) data.grp = "book";
+          prepareSet(data);
+          if (CATALOG[id] && CATALOG[id].b) data.title = CATALOG[id].b;
+          entry.set = data;
+          entry._loading = false;
+          if (!findSet(id)) CATALOG_SETS.push(data);
+          if (isBookBundle() && $("#scrBookBundle").classList.contains("active")) renderBookBundle();
+        })
+        .catch(function () { entry._loading = false; });
+    });
+  }
+
+  function openBookBundle(list) {
+    state.books = (list || []).slice();
+    renderBookBundle();
+    show("scrBookBundle");
+    $("#bottomBar").hidden = true;
+  }
+
+  function openBookEntry(entry) {
+    if (!entry) return;
+    var set = entry.set || findSet(entry.id);
+    if (set) { openSet(set.id, bookEntryDayIndex(entry), { solo: false }); return; }
+    if (entry.source === "catalog") { loadCatalogSet(entry.catalogId || entry.id, entry.day, { bundle: true }); }
+  }
+
+  /* ============================================================
      딥링크 — ?articles=<id,id,...> / ?article=<id> / ?set=<id>&day=<1부터>
      ============================================================ */
   function openFromUrl() {
@@ -26381,6 +26635,24 @@
     /* ?day=3 · ?unit=3 모두 3회차(유닛)로 엽니다 (LMS 링크는 unit 을 씁니다) */
     var dayQ = parseInt(q.get("day") || q.get("unit") || "1", 10);
     if (isNaN(dayQ) || dayQ < 1) dayQ = 1;
+
+    /* 교재 2권 묶음 — ?books=id1:day1,id2:day2 (전체 홈 대신 지정된 교재만 목록으로) */
+    var books = readBookBundle(q);
+    if (books) {
+      if (!books.length) {
+        toast("요청한 교재 묶음을 찾지 못했어요");
+        return false;   /* 일반 홈으로 */
+      }
+      openBookBundle(books);
+      /* ?books=...&book=<id> — 묶음 안의 한 교재를 바로 열기 (← 는 2권 목록으로) */
+      var pickBook = String(q.get("book") || "").trim();
+      if (pickBook) {
+        for (var bj = 0; bj < books.length; bj++) {
+          if (books[bj].id === pickBook) { openBookEntry(books[bj]); break; }
+        }
+      }
+      return true;
+    }
 
     /* 묶음 모드 — 전체 홈 대신 지정된 기사만 목록으로 */
     var bundle = readArticleBundle(q);
@@ -27696,12 +27968,14 @@
       nextBtn.hidden = true;
     }
 
-    /* 묶음 모드에서는 완료 화면의 두 버튼도 전체 홈 대신 기사 목록으로 */
+    /* 묶음 모드(기사 묶음 · 교재 2권 묶음)에서는 완료 화면의 두 버튼도 전체 홈 대신 그 목록으로 */
     /* 단독 교재 모드에서는 완료 화면에서도 이 교재 밖으로 나갈 버튼을 두지 않는다 */
+    var bookBundleMode = isBookBundle();
+    var articleBundleMode = isArticleBundle() && !bookBundleMode;
     $("#doneOther").textContent = state.solo
       ? (set.article ? "이 기사로 돌아가기" : "이 교재로 돌아가기")
-      : (isBundle() ? "다른 기사 보기" : "다른 주제 하러 가기");
-    $("#doneHome").textContent = isBundle() ? "기사 목록으로" : "홈으로";
+      : (bookBundleMode ? "다른 교재 보기" : (articleBundleMode ? "다른 기사 보기" : "다른 주제 하러 가기"));
+    $("#doneHome").textContent = bookBundleMode ? "2권 목록으로" : (articleBundleMode ? "기사 목록으로" : "홈으로");
     /* 단독 모드(?set= · ?article=) — 이 학습 밖으로 나갈 수 없게 완료 화면도 잠근다 */
     $("#doneHome").hidden = state.solo;
 
@@ -27730,7 +28004,8 @@
     }
     updateStampUI();
     renderHome();
-    if (isBundle()) renderBundle();
+    if (isBookBundle()) renderBookBundle();
+    else if (isArticleBundle()) renderBundle();
   }
 
   /* ============================================================
@@ -27777,7 +28052,15 @@
     openSet(card.getAttribute("data-art"), 0);
   });
 
-  /* 학습 화면·완료 화면에서 돌아갈 곳 — 묶음 모드면 기사 목록, 아니면 홈 */
+  $("#booksList").addEventListener("click", function (e) {
+    var card = e.target.closest(".bk-card");
+    if (!card) return;
+    var idx = parseInt(card.getAttribute("data-idx"), 10);
+    if (isNaN(idx) || !state.books || !state.books[idx]) return;
+    openBookEntry(state.books[idx]);
+  });
+
+  /* 학습 화면·완료 화면에서 돌아갈 곳 — 묶음 모드면 그 묶음 목록, 아니면 홈 */
   function backToMenu() {
     /* 단독 모드에서는 전체 홈으로 나가지 않고 이 학습 화면으로 돌아온다 */
     if (state.solo && state.set) {
@@ -27787,7 +28070,13 @@
       $("#bottomBar").hidden = false;
       return;
     }
-    if (isBundle()) {
+    if (isBookBundle()) {
+      renderBookBundle();
+      show("scrBookBundle");
+      $("#bottomBar").hidden = true;
+      return;
+    }
+    if (isArticleBundle()) {
       renderBundle();
       show("scrBundle");
       return;
@@ -27855,7 +28144,7 @@
      ============================================================ */
   /* 향후 LMS·Supabase 연동용 최소 공개 훅 (읽기 전용) */
   window.MoreTalkStudy = {
-    version: "5.2-freetalk-short",
+    version: "5.3-books-bundle",
     daily: DAILY_LATEST,        /* 매일 아침 업데이트가 적는 마지막 갱신 (전체 세트) */
     freeTalk: freeTalkLatest(), /* ?set=daily(프리톡 링크)가 여는 세트·회차 — 항상 뉴스·시사 이슈 최신 */
     newsIssueSets: NEWS_ISSUE_SETS,
@@ -27884,8 +28173,25 @@
       return true;
     },
     bundle: function () {
-      return isBundle() ? state.bundle.map(function (s) { return s.id; }) : [];
+      return isArticleBundle() ? state.bundle.map(function (s) { return s.id; }) : [];
     },
+    openBooks: function (spec) {   /* "id1:day1,id2:day2" 또는 [[id,day],...] → 교재 2권 묶음 목록 */
+      var list = readBookBundle(new URLSearchParams("books=" + encodeURIComponent(String(spec || ""))));
+      if (!list || !list.length) return false;
+      openBookBundle(list);
+      return true;
+    },
+    openBook: function (id) {   /* 묶음 목록 안의 한 교재를 바로 열기 */
+      if (!isBookBundle()) return false;
+      for (var i = 0; i < state.books.length; i++) {
+        if (state.books[i].id === id) { openBookEntry(state.books[i]); return true; }
+      }
+      return false;
+    },
+    bookBundle: function () {
+      return isBookBundle() ? state.books.map(function (b) { return b.id + ":" + b.day; }) : [];
+    },
+    isBookBundle: isBookBundle,
     getStamps: function () { return loadStore().stamps; },
     getTodayCount: stampsToday,
     getTotalCount: stampsTotal,
@@ -27924,7 +28230,10 @@
 
   /* 묶음 화면 헤더도 홈과 같은 워드마크 로고를 쓴다 (base64 중복 없이 복사) */
   var homeLogo = document.querySelector("#scrHome .brand-logo");
-  if (homeLogo) $("#bundleLogo").setAttribute("src", homeLogo.getAttribute("src"));
+  if (homeLogo) {
+    $("#bundleLogo").setAttribute("src", homeLogo.getAttribute("src"));
+    $("#booksLogo").setAttribute("src", homeLogo.getAttribute("src"));
+  }
 
   renderHome();
   if (!openFromUrl()) { show("scrHome"); }
