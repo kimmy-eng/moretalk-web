@@ -49,6 +49,10 @@
 - 2026-12-28(스토리북·코믹북 14권 첫 단원 전체): 대표 14권(스토리북 7 + 코믹북 7)을 '표지 + 첫 단원 전체'로 늘렸습니다 — 스토리북 5장(`{slug}-1..5.webp` = 표지 · BEFORE YOU READ · PART 1 READ 1 · PART 1 READ 2 · PART 1 CHECK IN), 코믹북 6장(`{slug}-1..6.webp` = 표지 · SCENE 1~4 · CHECK IN Part 1). 라벨은 `LEVEL_BOOKS[kind].pages`, 이미지는 LMS 최신 PDF(`moretalk-lms/public/books` 12-24·12-25판)에서 `work/unit1_preview/make_unit1_previews.py` 로 1280×720 q82 · `-sm` 560×315 webp 생성. 페이저에 현재 위치 배지 `{i} / {N}`(`#tbCounter`) 추가, `data-pages` 라벨 상한 3→8, 모바일(≤680px)은 라벨 대신 숫자 도트(36px)로 한 줄 표시. 기존 `-3`(마지막 쪽)은 첫 단원 3쪽으로 교체. 10권(every·business·freetalk·exam)은 Unit 1·Topic 01이 이미 전체라 변경 없음.
 - 수강료 상단(`#pricing .section-head`): 1줄 안내 + 3열 표(`.tuition-table` — 수업 횟수 | 4주 총 횟수 | 변경·보강) + 1줄 안내(`.tuition-note`). 값: 주1회→4회→1회, 주2회→8회→2회, 주3회→12회→3회, 주5회→20회→4회. (dajeong-web `src/styles-overrides.css` 도 같은 표 스타일)
 
+### 미니노트 하단 링크
+
+- 2027-01-01: 미니노트(홈 · 영문 기사 묶음 · 교재 2권 묶음) 하단 푸터(`.home-foot`)에 **`수업 취소·사전 결석 신청 →`**(`https://lms.moretalk.co.kr/cancel`) 작은 링크를 추가했습니다. 개인정보·토큰 없이 LMS 학부모 직접 사전 취소 페이지로 이동합니다.
+
 ### 법적 고지 페이지
 
 - `/privacy/`(개인정보처리방침)와 `/terms/`(이용약관)는 `dajeongedu.kr/GDx55` 문안을 바탕으로 모어톡 사업자 정보(상호 More talk 모어톡 · 대표 김세진 · 사업자등록번호 678-06-03684 · 충청남도 천안시 서북구 성정공원2길 14, 401 디043호 · 010-6553-5090 · 카카오톡 채널)와 4주 횟수제 규정(주 1회 1회 · 주 2회 2회 · 주 3회 3회 · 주 5회 4회)에 맞춰 정리했습니다. 통신판매업 신고는 2027-01-02 예정으로 표기했고 신고번호는 넣지 않았습니다.
