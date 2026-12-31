@@ -1,10 +1,10 @@
 {
   "schema": "moretalk.daily-topics.v1",
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "source": "moretalk-web/study/index.html — SETS 배열 + DAILY_LATEST",
   "note": "모어톡 미니노트 · DJ Tutor 미니노트가 함께 읽는 매일 갱신 주제 세트(01·02·03·04·05·08 6개) 공용 원본. 수정은 study/index.html 의 SETS 를 고친 뒤 scripts/export_study_topics.py 를 실행해 다시 만듭니다. 성인 사이트(DJ Tutor) 노출 필터는 각 사이트의 상수표 한 곳에서 관리합니다.",
   "dailyLatest": {
-    "setId": "business",
+    "setId": "phrasal",
     "day": 7
   },
   "sets": [
@@ -2675,10 +2675,162 @@
               "exAudio": "news/phrasal-d6-12-e.mp3"
             }
           ]
+        },
+        {
+          "label": "Day 7",
+          "name": "실전",
+          "note": "경제·안보 헤드라인 구동사 12",
+          "createdAt": "2027-01-01",
+          "items": [
+            {
+              "en": "fall through",
+              "say": "fall through",
+              "ipa": "/fɔːl θruː/",
+              "pos": "구동사",
+              "ko": "무산되다, (계획이) 물거품이 되다",
+              "ex": "The planned merger fell through after the antitrust regulator blocked the deal.",
+              "exKo": "공정거래 당국이 거래를 막으면서 그 합병 계획은 무산됐어요.",
+              "tip": "계획·협상·거래가 '중간에 빠져나가다'라는 이미지예요. 뉴스에는 과거형 fell through로 자주 나와요. through를 '쓰루'로 약하게 붙여 읽어요.",
+              "audio": "news/phrasal-d7-01-w.mp3",
+              "exAudio": "news/phrasal-d7-01-e.mp3"
+            },
+            {
+              "en": "come under",
+              "say": "come under",
+              "ipa": "/kʌm ˈʌndər/",
+              "pos": "구동사",
+              "ko": "받다, (압박·공격·비판을) 당하다",
+              "ex": "Korea's two largest chipmakers came under pressure as foreign investors sold tech shares.",
+              "exKo": "외국인 투자자들이 기술주를 팔면서 국내 양대 반도체 기업이 압박을 받았어요.",
+              "tip": "come under + 압박·공격·비판·조사. '~ 아래로 들어가다'에서 '~을 받다'가 됐어요. 뒤에 오는 명사를 묶어서 외워 두면 좋아요.",
+              "audio": "news/phrasal-d7-02-w.mp3",
+              "exAudio": "news/phrasal-d7-02-e.mp3"
+            },
+            {
+              "en": "push ahead with",
+              "say": "push ahead with",
+              "ipa": "/pʊʃ əˈhed wɪð/",
+              "pos": "구동사",
+              "ko": "강행하다, 밀어붙여 진행하다",
+              "ex": "The unions say the government is pushing ahead with the relocation without assessing the risks.",
+              "exKo": "노조는 정부가 위험을 평가하지도 않은 채 이전을 강행하고 있다고 말했어요.",
+              "tip": "push ahead with + 계획·사업. 반대가 있어도 멈추지 않고 앞으로 밀고 간다는 뉘앙스예요. ahead를 '어헤드'로 또렷하게 읽어요.",
+              "audio": "news/phrasal-d7-03-w.mp3",
+              "exAudio": "news/phrasal-d7-03-e.mp3"
+            },
+            {
+              "en": "head off",
+              "say": "head off",
+              "ipa": "/hed ɔːf/",
+              "pos": "구동사",
+              "ko": "사전에 막다, 차단하다",
+              "ex": "The regulator said it had to step in early to head off monopoly concerns in a market that has yet to form.",
+              "exKo": "규제 당국은 아직 형성되지 않은 시장에서 독점 우려를 사전에 막으려고 일찍 개입해야 했다고 밝혔어요.",
+              "tip": "head off + 문제·위기·위협. '앞을 가로막다'라는 이미지로, 일이 커지기 전에 막는다는 뜻이에요. head는 '헤드'로 짧게 읽어요.",
+              "audio": "news/phrasal-d7-04-w.mp3",
+              "exAudio": "news/phrasal-d7-04-e.mp3"
+            },
+            {
+              "en": "drag on",
+              "say": "drag on",
+              "ipa": "/dræɡ ɑːn/",
+              "pos": "구동사",
+              "ko": "질질 끌다, 길어지다",
+              "ex": "The merger review dragged on for more than a year, and the stock swap was postponed three times.",
+              "exKo": "합병 심사가 1년 넘게 길어지면서 주식 교환은 세 차례나 연기됐어요.",
+              "tip": "drag는 '끌다'. 시간이 '끌려서 길어진다'는 뜻이라 사건·회의·협상이 주어로 자주 와요. 진행형 dragging on도 많이 써요.",
+              "audio": "news/phrasal-d7-05-w.mp3",
+              "exAudio": "news/phrasal-d7-05-e.mp3"
+            },
+            {
+              "en": "close out",
+              "say": "close out",
+              "ipa": "/kloʊz aʊt/",
+              "pos": "구동사",
+              "ko": "(한 해·거래를) 마무리하다, 마감하다",
+              "ex": "The benchmark index closed out the year with a loss of over 1 percent.",
+              "exKo": "대표 지수는 1퍼센트 넘는 하락으로 한 해를 마무리했어요.",
+              "tip": "close out + 한 해·분기·계정. '닫아서 끝내다'라는 뜻으로, close out the year는 연말 결산 기사 단골 표현이에요.",
+              "audio": "news/phrasal-d7-06-w.mp3",
+              "exAudio": "news/phrasal-d7-06-e.mp3"
+            },
+            {
+              "en": "edge up",
+              "say": "edge up",
+              "ipa": "/edʒ ʌp/",
+              "pos": "구동사",
+              "ko": "소폭 오르다, 조금 상승하다",
+              "ex": "Core inflation also edged up to 3 percent in December.",
+              "exKo": "12월 근원 물가도 3퍼센트로 소폭 올랐어요.",
+              "tip": "edge는 '조금씩 움직이다'. edge up은 아주 조금 오르다, edge down은 조금 내리다예요. 경제 기사에서 자주 보여요.",
+              "audio": "news/phrasal-d7-07-w.mp3",
+              "exAudio": "news/phrasal-d7-07-e.mp3"
+            },
+            {
+              "en": "push up",
+              "say": "push up",
+              "ipa": "/pʊʃ ʌp/",
+              "pos": "구동사",
+              "ko": "밀어 올리다, (가격을) 끌어올리다",
+              "ex": "Higher memory chip costs pushed up desktop and laptop prices.",
+              "exKo": "메모리 칩 가격이 오르면서 데스크톱과 노트북 가격이 밀려 올라갔어요.",
+              "tip": "push up + 가격·비용·수치. 반대는 push down(끌어내리다)이에요. 붙여서 '푸시 업'처럼 말하면 운동 이름처럼 들려요.",
+              "audio": "news/phrasal-d7-08-w.mp3",
+              "exAudio": "news/phrasal-d7-08-e.mp3"
+            },
+            {
+              "en": "feed into",
+              "say": "feed into",
+              "ipa": "/fiːd ˈɪntuː/",
+              "pos": "구동사",
+              "ko": "영향을 미치다, (가격·결과에) 반영되다",
+              "ex": "Higher oil prices also fed into domestic and international airfares through fuel surcharges.",
+              "exKo": "유가 상승은 유류 할증료를 통해 국내외 항공권 가격에도 영향을 미쳤어요.",
+              "tip": "feed into + 가격·결정·결과. '먹이를 넣다'에서 '영향을 보태다'라는 뜻이 됐어요. 과거형은 fed into예요.",
+              "audio": "news/phrasal-d7-09-w.mp3",
+              "exAudio": "news/phrasal-d7-09-e.mp3"
+            },
+            {
+              "en": "kick in",
+              "say": "kick in",
+              "ipa": "/kɪk ɪn/",
+              "pos": "구동사",
+              "ko": "(효과·규정이) 시작되다, 발동되다",
+              "ex": "Both sides traded deadly strikes hours before the New Year ceasefire kicked in.",
+              "exKo": "양측은 새해 휴전이 시작되기 몇 시간 전에도 치명적인 공격을 주고받았어요.",
+              "tip": "kick in은 규정·효과·약효가 '갑자기 작동을 시작하다'라는 뜻이에요. kick off(경기·행사를 시작하다)와 헷갈리지 마세요.",
+              "audio": "news/phrasal-d7-10-w.mp3",
+              "exAudio": "news/phrasal-d7-10-e.mp3"
+            },
+            {
+              "en": "knock out",
+              "say": "knock out",
+              "ipa": "/nɑːk aʊt/",
+              "pos": "구동사",
+              "ko": "(전력·시설을) 마비시키다, 작동하지 못하게 만들다",
+              "ex": "The overnight attack knocked out power and water supplies for thousands of residents.",
+              "exKo": "그날 밤 공격으로 수천 명의 주민이 전기와 물 공급이 끊겼어요.",
+              "tip": "knock out + 전력·시설·기능. '쳐서 나가떨어지게 하다'라는 이미지예요. 스포츠에서는 '탈락시키다'라는 뜻도 있어요.",
+              "audio": "news/phrasal-d7-11-w.mp3",
+              "exAudio": "news/phrasal-d7-11-e.mp3"
+            },
+            {
+              "en": "call up",
+              "say": "call up",
+              "ipa": "/kɔːl ʌp/",
+              "pos": "구동사",
+              "ko": "소집하다, (군인·예비역을) 불러내다",
+              "ex": "Cuba is calling up military reservists as tensions with Washington rise.",
+              "exKo": "쿠바는 미국과의 긴장이 커지면서 예비군을 소집하고 있어요.",
+              "tip": "call up + 군인·예비군·선수. 군대 문맥에서는 '소집하다', 스포츠에서는 '대표팀에 뽑다'라는 뜻이에요. 명사형은 call-up이에요.",
+              "audio": "news/phrasal-d7-12-w.mp3",
+              "exAudio": "news/phrasal-d7-12-e.mp3"
+            }
+          ]
         }
       ],
-      "dayCount": 6,
-      "itemCount": 69
+      "dayCount": 7,
+      "itemCount": 81
     },
     {
       "id": "news-kr",
